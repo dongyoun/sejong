@@ -1,57 +1,57 @@
 {
   "product": "sejong",
-  "version": "3.5.8",
-  "date": "2026-11-28",
+  "version": "3.5.9",
+  "date": "2026-12-03",
   "minVersion": "0.0.0",
   "page": "https://hyperseven.pages.dev",
-  "notes": "오래 켜 두고 써도 문서가 바로 열립니다.\n- 앱을 켜 둔 채 새 기능을 받아도, 다시 시작할 때까지 문서 열기와 모든 기능을 그대로 씁니다.\n- 윈도우에서 처음 로그인하거나 AI 키를 넣은 바로 뒤 앱이 갑자기 꺼져도, 다음에 켜면 그대로 이어집니다.\n- 문서 비교 결과가 비교한 문서와 같은 형식의 새 문서로 열립니다.",
+  "notes": "첨삭을 AI로 반영하고 나면 문서가 깨끗해집니다.\n- AI 제안을 적용하면 그 제안이 반영한 빨간펜 표시도 함께 정리됩니다. 되돌리면 표시도 함께 돌아옵니다.\n- 내 컴퓨터 AI의 제안 요약이 읽기 쉬운 말로 나옵니다.",
   "mac": {
     "arm64": {
       "dmg": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.8/HyperSeven-Office-3.5.8-arm64.dmg",
-        "size": 150194681,
-        "sha256": "b5b8f746087f19a4040cb2779818e09b99b5e9c729f24e1464f432bf8740c3ec"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.9/HyperSeven-Office-3.5.9-arm64.dmg",
+        "size": 150202736,
+        "sha256": "5a9c393d0c349e1503d439d44a6445c8f35d31a0c1e90124ef0ff95b739c3707"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.8/HyperSeven-Office-3.5.8-arm64.zip",
-        "size": 144381418,
-        "sha256": "4f75a35feff096d4eee30923122689d0e289c5486da2d752116c58f9f6201779"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.9/HyperSeven-Office-3.5.9-arm64.zip",
+        "size": 144382297,
+        "sha256": "228b6c50b3eb8ae06bc705af4345126bd58cf09676727dfad7f4093e17ae9afc"
       }
     },
     "x64": {
       "dmg": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.8/HyperSeven-Office-3.5.8-x64.dmg",
-        "size": 157755274,
-        "sha256": "6f3e4d312de668a6a4bee29ae55762e9935fdf6e03af21759344eb65a4cfa1d1"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.9/HyperSeven-Office-3.5.9-x64.dmg",
+        "size": 157757771,
+        "sha256": "03b17606ee820db42fca1a28764612f448965f68552b74fbd3d9f1be0f28d393"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.8/HyperSeven-Office-3.5.8-x64.zip",
-        "size": 151952965,
-        "sha256": "51c2867f4a742ba8cb2d5705238e3299d179b34d8550ef786b37ea2b575d8e98"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.9/HyperSeven-Office-3.5.9-x64.zip",
+        "size": 151953859,
+        "sha256": "a3bdfa160fa54b84a48235561028433300d9beec3de85f572681f9facb10e626"
       }
     }
   },
   "win": {
     "x64": {
       "exe": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.8/HyperSeven-Office-3.5.8-win-x64.exe",
-        "size": 124505246,
-        "sha256": "9c23121f52ff1a3cacff62e6fe1601f3ca7d1f687027941193d390957d02bac3"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.9/HyperSeven-Office-3.5.9-win-x64.exe",
+        "size": 124506107,
+        "sha256": "2c2aaa0ada385e458990c734808f18c24974bd25c0bffdddea7b2019c5c4b867"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.8/HyperSeven-Office-3.5.8-win-x64.zip",
-        "size": 161570150,
-        "sha256": "abd0de48a1d75443f145d5d89a6873404975130435f3c4300309ec9f3af72aca"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.9/HyperSeven-Office-3.5.9-win-x64.zip",
+        "size": 161571035,
+        "sha256": "651737eb104d7e13a764068943e2104c588b2317cf610a690ea7dd21033774cd"
       }
     }
   },
   "bundle": {
-    "version": "3.5.8",
-    "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.8/HyperSeven-Office-bundle-3.5.8.zip",
-    "size": 5318905,
-    "sha256": "9d277346eb1c3d5bd837b1771f7535455063cc9a6809286bfa99fb9359aabeac",
+    "version": "3.5.9",
+    "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.9/HyperSeven-Office-bundle-3.5.9.zip",
+    "size": 5320229,
+    "sha256": "474dfab5c2f273a69585a65cf82388b95409311392226ed4da4aca789a6de44a",
     "shellMin": "3.2.0",
-    "notes": "오래 켜 두고 써도 문서가 바로 열립니다.\n- 앱을 켜 둔 채 새 기능을 받아도, 다시 시작할 때까지 문서 열기와 모든 기능을 그대로 씁니다.\n- 윈도우에서 처음 로그인하거나 AI 키를 넣은 바로 뒤 앱이 갑자기 꺼져도, 다음에 켜면 그대로 이어집니다.\n- 문서 비교 결과가 비교한 문서와 같은 형식의 새 문서로 열립니다."
+    "notes": "첨삭을 AI로 반영하고 나면 문서가 깨끗해집니다.\n- AI 제안을 적용하면 그 제안이 반영한 빨간펜 표시도 함께 정리됩니다. 되돌리면 표시도 함께 돌아옵니다.\n- 내 컴퓨터 AI의 제안 요약이 읽기 쉬운 말로 나옵니다."
   },
   "config": {
     "flags": {},
@@ -60,5 +60,5 @@
       "report": "https://hyperseven.pages.dev/api/report"
     }
   },
-  "sig": "rEhUKYP4Lphanh8maSPSgGVEI2yWEECCdDpWRqXIGJH8eElCqZgpqInfR7XzejOEum46Y4CDy+8AYhD/vVHhCg=="
+  "sig": "Tf1tEiKzVR0GFcREDvIHFbaAnh81a6dOIqbaTCjeEoFAW3gQOK/wOZoH8AWLfOwkw1NNW1QmqKZG4O9cyoN4AQ=="
 }
