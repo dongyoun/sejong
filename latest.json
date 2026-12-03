@@ -1,57 +1,57 @@
 {
   "product": "sejong",
-  "version": "3.5.9",
+  "version": "3.5.10",
   "date": "2026-12-03",
   "minVersion": "0.0.0",
   "page": "https://hyperseven.pages.dev",
-  "notes": "첨삭을 AI로 반영하고 나면 문서가 깨끗해집니다.\n- AI 제안을 적용하면 그 제안이 반영한 빨간펜 표시도 함께 정리됩니다. 되돌리면 표시도 함께 돌아옵니다.\n- 내 컴퓨터 AI의 제안 요약이 읽기 쉬운 말로 나옵니다.",
+  "notes": "문제 알림을 보내기 전에 경로와 파일 이름을 지웁니다.\n- 오류 글에 든 폴더 경로와 확장자가 있는 파일 이름, 메일 주소를 지우고 보냅니다.\n- 열지 못한 파일은 확장자만, 입력 문제 때의 키 조작은 키 종류와 시각만 담습니다.",
   "mac": {
     "arm64": {
       "dmg": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.9/HyperSeven-Office-3.5.9-arm64.dmg",
-        "size": 150202736,
-        "sha256": "5a9c393d0c349e1503d439d44a6445c8f35d31a0c1e90124ef0ff95b739c3707"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.10/HyperSeven-Office-3.5.10-arm64.dmg",
+        "size": 150202110,
+        "sha256": "678e010ce1e87ac34ff7f7e69d2835941ee3e7d12215c43a59a8382d87da447a"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.9/HyperSeven-Office-3.5.9-arm64.zip",
-        "size": 144382297,
-        "sha256": "228b6c50b3eb8ae06bc705af4345126bd58cf09676727dfad7f4093e17ae9afc"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.10/HyperSeven-Office-3.5.10-arm64.zip",
+        "size": 144384137,
+        "sha256": "d497c7b2433917805c6bf67a545f26ec03922cefb9b04734ed85e7f96a2ce151"
       }
     },
     "x64": {
       "dmg": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.9/HyperSeven-Office-3.5.9-x64.dmg",
-        "size": 157757771,
-        "sha256": "03b17606ee820db42fca1a28764612f448965f68552b74fbd3d9f1be0f28d393"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.10/HyperSeven-Office-3.5.10-x64.dmg",
+        "size": 157757430,
+        "sha256": "a6d3ace50398d02983cc6bb6296a326d44dea7936c014a9aa713afab099b26a4"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.9/HyperSeven-Office-3.5.9-x64.zip",
-        "size": 151953859,
-        "sha256": "a3bdfa160fa54b84a48235561028433300d9beec3de85f572681f9facb10e626"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.10/HyperSeven-Office-3.5.10-x64.zip",
+        "size": 151955698,
+        "sha256": "1faeb8a91bd290c24905a6f3b286ba10c7d4caab2bb2f7998fd24563d898272d"
       }
     }
   },
   "win": {
     "x64": {
       "exe": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.9/HyperSeven-Office-3.5.9-win-x64.exe",
-        "size": 124506107,
-        "sha256": "2c2aaa0ada385e458990c734808f18c24974bd25c0bffdddea7b2019c5c4b867"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.10/HyperSeven-Office-3.5.10-win-x64.exe",
+        "size": 124507683,
+        "sha256": "f82c4e1bd7cd9d851f6726138e944c4119c05882885bfccdb2183755c44a664b"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.9/HyperSeven-Office-3.5.9-win-x64.zip",
-        "size": 161571035,
-        "sha256": "651737eb104d7e13a764068943e2104c588b2317cf610a690ea7dd21033774cd"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.10/HyperSeven-Office-3.5.10-win-x64.zip",
+        "size": 161572861,
+        "sha256": "3c355cf9bc6dc54d59395170bd33ab88a30adb1e9136937000c56868d853c547"
       }
     }
   },
   "bundle": {
-    "version": "3.5.9",
-    "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.9/HyperSeven-Office-bundle-3.5.9.zip",
-    "size": 5320229,
-    "sha256": "474dfab5c2f273a69585a65cf82388b95409311392226ed4da4aca789a6de44a",
+    "version": "3.5.10",
+    "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.10/HyperSeven-Office-bundle-3.5.10.zip",
+    "size": 5322039,
+    "sha256": "19e946d46220a7e7dfe2535d56746d872326aea8df6df03597b0c3716c8551eb",
     "shellMin": "3.2.0",
-    "notes": "첨삭을 AI로 반영하고 나면 문서가 깨끗해집니다.\n- AI 제안을 적용하면 그 제안이 반영한 빨간펜 표시도 함께 정리됩니다. 되돌리면 표시도 함께 돌아옵니다.\n- 내 컴퓨터 AI의 제안 요약이 읽기 쉬운 말로 나옵니다."
+    "notes": "문제 알림을 보내기 전에 경로와 파일 이름을 지웁니다.\n- 오류 글에 든 폴더 경로와 확장자가 있는 파일 이름, 메일 주소를 지우고 보냅니다.\n- 열지 못한 파일은 확장자만, 입력 문제 때의 키 조작은 키 종류와 시각만 담습니다."
   },
   "config": {
     "flags": {},
@@ -60,5 +60,5 @@
       "report": "https://hyperseven.pages.dev/api/report"
     }
   },
-  "sig": "Tf1tEiKzVR0GFcREDvIHFbaAnh81a6dOIqbaTCjeEoFAW3gQOK/wOZoH8AWLfOwkw1NNW1QmqKZG4O9cyoN4AQ=="
+  "sig": "LbK9lnW2ybcz/Sx1CaB3UAQGWyvsuIKfv/mdqdCfPkJ6pAZLEPTJ0gDmKrWPOAXsYfVDgjD7dyNqqcdkYguZDQ=="
 }
