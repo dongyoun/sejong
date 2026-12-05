@@ -1,43 +1,43 @@
 {
   "product": "hyperseven-cad",
-  "version": "1.3.13",
-  "date": "2026-12-03",
+  "version": "1.3.14",
+  "date": "2026-12-06",
   "minVersion": "0.0.0",
-  "page": "https://github.com/dongyoun/hyperseven-cad/releases/tag/v1.3.13",
-  "notes": "하이퍼세븐 캐드 1.3.13: 큰 도면이나 그래픽 메모리가 모자란 컴퓨터에서 앱이 꺼지던 것을 고쳤습니다. 글자가 더 또렷해지고, 도면 세트에 일람표가 들어갑니다. 자세한 내용은 내려받기 쪽에 있습니다.",
+  "page": "https://github.com/dongyoun/hyperseven-cad/releases/tag/v1.3.14",
+  "notes": "하이퍼세븐 캐드 1.3.14: 내장 · 외장 그래픽을 함께 가진 윈도우 노트북에서 켜자마자 꺼지던 원인을 고쳤습니다. 실 면적 · 물량 · 문과 창 옮기기의 틀림을 바로잡고, 큰 건물에서 빨라졌습니다. 자세한 내용은 내려받기 쪽에 있습니다.",
   "mac": {
     "arm64": {
       "dmg": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.3.13/HyperSeven-CAD-1.3.13-arm64.dmg",
-        "size": 82310368,
-        "sha256": "fdc5e8778f5f99ebc27bd4be9b159675a4e408e7d9298e2f31b6e65687771770"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.3.14/HyperSeven-CAD-1.3.14-arm64.dmg",
+        "size": 82477382,
+        "sha256": "c2bf97b4ec312ed0c8c2949a4e18066bf0b040f3dd31b5ffc56b87f2f1499809"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.3.13/HyperSeven-CAD-1.3.13-arm64.zip",
-        "size": 74753690,
-        "sha256": "c9a3fedf8391a59593718785d726a4495490b29bc0aead0e62304ee1e10a9b96"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.3.14/HyperSeven-CAD-1.3.14-arm64.zip",
+        "size": 74928074,
+        "sha256": "0dc4aa20edf5d842c1323f89aca08d188fa2068e817775af303228ede1a89dd5"
       }
     },
     "x64": {
       "dmg": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.3.13/HyperSeven-CAD-1.3.13-x64.dmg",
-        "size": 95750516,
-        "sha256": "acf9eafa2b8c39d5d236b822f32553d0b23734bd3c5204f59e40f67acaf1cb3a"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.3.14/HyperSeven-CAD-1.3.14-x64.dmg",
+        "size": 94750673,
+        "sha256": "e3e1ce1f1d597d5e6edefddf9de4f27d3a97da59336822ef3dc98d08cd69cf93"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.3.13/HyperSeven-CAD-1.3.13-x64.zip",
-        "size": 85860439,
-        "sha256": "2f85ab536e0399118491d88442f89e28942c042e66a35dc74b2600d8414e7847"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.3.14/HyperSeven-CAD-1.3.14-x64.zip",
+        "size": 85028307,
+        "sha256": "54d06fd190de956e4973ba324dfa07dbf03cacb81ab002de01bbde24c2ad3203"
       }
     }
   },
-  "notes_en": "HyperSeven CAD 1.3.13: fixes the app closing on very large drawings or when graphics memory runs out. Text is easier to read, and drawing sets now include schedules. See the download page for details.",
+  "notes_en": "HyperSeven CAD 1.3.14: fixes the cause of the app closing at start on Windows laptops with both built-in and separate graphics. Room areas, quantities and moving doors and windows are corrected, and large buildings are faster. See the download page for details.",
   "win": {
     "x64": {
       "zip": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.3.13/HyperSeven-CAD-1.3.13-win-x64.zip",
-        "size": 95166039,
-        "sha256": "071e744ddc6db0f294c14702f8cacccf8dea54a089076b60ff687ffd19a398e6"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.3.14/HyperSeven-CAD-1.3.14-win-x64.zip",
+        "size": 95394274,
+        "sha256": "04abd939af9ec0eda267540d828dd4520525f8f920f7eeff3ca096813121cc9f"
       }
     }
   }
