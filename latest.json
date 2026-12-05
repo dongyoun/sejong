@@ -1,57 +1,57 @@
 {
   "product": "sejong",
-  "version": "3.5.10",
-  "date": "2026-12-03",
+  "version": "3.5.11",
+  "date": "2026-12-05",
   "minVersion": "0.0.0",
   "page": "https://hyperseven.pages.dev",
-  "notes": "문제 알림을 보내기 전에 경로와 파일 이름을 지웁니다.\n- 오류 글에 든 폴더 경로와 확장자가 있는 파일 이름, 메일 주소를 지우고 보냅니다.\n- 열지 못한 파일은 확장자만, 입력 문제 때의 키 조작은 키 종류와 시각만 담습니다.",
+  "notes": "첨삭을 AI로 반영할 때 그은 자리만 정확히 고칩니다.\n- 한 글자에 줄을 그으면, 문단에 같은 글자가 여럿이어도 그은 그 글자만 지웁니다.\n- AI가 반영한 첨삭만 정리하고, 남은 첨삭은 그대로 둡니다.\n- 반영한 편집을 저장하지 않고 닫으면, 다시 열 때 첨삭도 그대로 돌아옵니다.\n- 문제 알림은 긴 오류 글도 곧바로 정리하고, 예전 판에서 쌓인 기록도 같은 기준으로 다듬어 보냅니다.",
   "mac": {
     "arm64": {
       "dmg": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.10/HyperSeven-Office-3.5.10-arm64.dmg",
-        "size": 150202110,
-        "sha256": "678e010ce1e87ac34ff7f7e69d2835941ee3e7d12215c43a59a8382d87da447a"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.11/HyperSeven-Office-3.5.11-arm64.dmg",
+        "size": 150220692,
+        "sha256": "ccac24e632d31cc902b210df397fb70040b9f6b68a60a8e9aabc0a36bb5c6ada"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.10/HyperSeven-Office-3.5.10-arm64.zip",
-        "size": 144384137,
-        "sha256": "d497c7b2433917805c6bf67a545f26ec03922cefb9b04734ed85e7f96a2ce151"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.11/HyperSeven-Office-3.5.11-arm64.zip",
+        "size": 144386349,
+        "sha256": "f2dbcd219190fb7cb92dcdab18724bdaa88851e7b9d61dbee23245327d1b1556"
       }
     },
     "x64": {
       "dmg": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.10/HyperSeven-Office-3.5.10-x64.dmg",
-        "size": 157757430,
-        "sha256": "a6d3ace50398d02983cc6bb6296a326d44dea7936c014a9aa713afab099b26a4"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.11/HyperSeven-Office-3.5.11-x64.dmg",
+        "size": 157752457,
+        "sha256": "6a2e4303c193036aaefbc6a40776aad5de8df30a3c5832853f5c8d268b20b838"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.10/HyperSeven-Office-3.5.10-x64.zip",
-        "size": 151955698,
-        "sha256": "1faeb8a91bd290c24905a6f3b286ba10c7d4caab2bb2f7998fd24563d898272d"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.11/HyperSeven-Office-3.5.11-x64.zip",
+        "size": 151957904,
+        "sha256": "b49fcce6dd6dbdc12828bca4b3842ad4e01f0fc72c0615695f11e6fbb75c7be1"
       }
     }
   },
   "win": {
     "x64": {
       "exe": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.10/HyperSeven-Office-3.5.10-win-x64.exe",
-        "size": 124507683,
-        "sha256": "f82c4e1bd7cd9d851f6726138e944c4119c05882885bfccdb2183755c44a664b"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.11/HyperSeven-Office-3.5.11-win-x64.exe",
+        "size": 124509917,
+        "sha256": "7e4f7ba18661e224af94a888a768682bc30815237fb4ff849cb11a8f05694c89"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.10/HyperSeven-Office-3.5.10-win-x64.zip",
-        "size": 161572861,
-        "sha256": "3c355cf9bc6dc54d59395170bd33ab88a30adb1e9136937000c56868d853c547"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.11/HyperSeven-Office-3.5.11-win-x64.zip",
+        "size": 161575108,
+        "sha256": "bc683917e67fb42aaee7b013a2413fde1656cfe1d801b37c1231d23ed6cd4c8b"
       }
     }
   },
   "bundle": {
-    "version": "3.5.10",
-    "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.10/HyperSeven-Office-bundle-3.5.10.zip",
-    "size": 5322039,
-    "sha256": "19e946d46220a7e7dfe2535d56746d872326aea8df6df03597b0c3716c8551eb",
+    "version": "3.5.11",
+    "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.11/HyperSeven-Office-bundle-3.5.11.zip",
+    "size": 5323436,
+    "sha256": "ad489fb30ee4836b617c94a6277f126e9bfdc09c9d4edc78729b3bfc74154582",
     "shellMin": "3.2.0",
-    "notes": "문제 알림을 보내기 전에 경로와 파일 이름을 지웁니다.\n- 오류 글에 든 폴더 경로와 확장자가 있는 파일 이름, 메일 주소를 지우고 보냅니다.\n- 열지 못한 파일은 확장자만, 입력 문제 때의 키 조작은 키 종류와 시각만 담습니다."
+    "notes": "첨삭을 AI로 반영할 때 그은 자리만 정확히 고칩니다.\n- 한 글자에 줄을 그으면, 문단에 같은 글자가 여럿이어도 그은 그 글자만 지웁니다.\n- AI가 반영한 첨삭만 정리하고, 남은 첨삭은 그대로 둡니다.\n- 반영한 편집을 저장하지 않고 닫으면, 다시 열 때 첨삭도 그대로 돌아옵니다.\n- 문제 알림은 긴 오류 글도 곧바로 정리하고, 예전 판에서 쌓인 기록도 같은 기준으로 다듬어 보냅니다."
   },
   "config": {
     "flags": {},
@@ -60,5 +60,5 @@
       "report": "https://hyperseven.pages.dev/api/report"
     }
   },
-  "sig": "LbK9lnW2ybcz/Sx1CaB3UAQGWyvsuIKfv/mdqdCfPkJ6pAZLEPTJ0gDmKrWPOAXsYfVDgjD7dyNqqcdkYguZDQ=="
+  "sig": "p4CMwpSQad0kMUImF5m0SPrsd1GhcwsBzTRy/vB9Nis6u1TGoSVzerW2eZmwQK754OoMJEZgQ2t2zbM34fXACQ=="
 }
