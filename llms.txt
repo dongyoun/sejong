@@ -1,6 +1,6 @@
 # 하이퍼세븐 (HyperSeven)
 
-> 사람에게는 익숙하고 AI에게는 일하기 좋은, 맥·윈도우용 무료 저작도구. 하이퍼세븐 오피스는 한글(HWP·HWPX)·워드(DOCX)·엑셀(XLSX)·파워포인트(PPTX)·PDF 를, 하이퍼세븐 캐드는 DWG·SKP·3DM·IFC 를 받은 형식 그대로 열고 고치고 저장한다. 두 앱 모두 MCP 서버와 명령줄이 들어 있어, AI 에이전트가 파일을 구조로 읽고 바꿀 곳만 고친다. 모든 기능 무료. 만든 곳은 히스테리시스(HYSTERESIS).
+> 사람에게는 익숙하고 AI에게는 일하기 좋은, 맥·윈도우용 무료 저작도구. 하이퍼세븐 오피스는 한글(HWP·HWPX)·워드(DOCX)·엑셀(XLSX)·파워포인트(PPTX)·PDF 를, 하이퍼세븐 캐드는 DWG·SKP·3DM·IFC 를 받은 형식 그대로 열고 고치고 저장한다. 두 앱 모두 MCP 서버와 명령줄이 들어 있어, AI 에이전트가 파일을 구조로 읽고 바꿀 곳만 고친다. 모든 기능 무료. 만든 곳은 하이퍼세븐랩스(HyperSeven Labs).
 >
 > HyperSeven is a free authoring suite for Mac and Windows — familiar for people, built for agents. HyperSeven Office opens, edits and saves Hangul (HWP/HWPX), Word, Excel, PowerPoint and PDF files in their own formats; HyperSeven CAD does the same for DWG, SKP, 3DM and IFC. Both ship with an MCP server and a command line, so an agent reads a file's structure and changes only what it needs to.
 

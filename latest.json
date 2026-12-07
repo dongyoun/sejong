@@ -58,14 +58,7 @@
     "links": {
       "support": "https://github.com/dongyoun/sejong/issues",
       "report": "https://hyperseven.pages.dev/api/report"
-    },
-    "notice": {
-      "id": "operator-2026-12-15",
-      "level": "info",
-      "until": "2026-12-15",
-      "text": "12월 15일부터 하이퍼세븐 운영자가 하이퍼세븐랩스로 바뀝니다 — 홈페이지의 이용약관·개인정보 처리방침에 알렸습니다. From Dec 15, HyperSeven is operated by HyperSeven Labs (see Terms and Privacy on our website).",
-      "link": "https://hypersevenlabs.com/privacy#transfer"
     }
   },
-  "sig": "PYn7FRNVkTOeBI0XtA7eBwSzk104EVBun2nq3K8uOSu83l6qznRfIPEVDRzDZgrdKhSTwTV9kTGdr0odexOyAg=="
+  "sig": "Zlo6VRw9rpUUgoDeGQnMK2VXVfxYQMl/Mp36IWkneRngt4pntl3yYCTVkwVm8XYe8HtY3mb5r1J5snO72nA9Dw=="
 }
