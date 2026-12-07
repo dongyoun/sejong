@@ -36,4 +36,4 @@ Both apps ship with an MCP server and a command line, so there is nothing extra 
 
 본 제품은 한글과컴퓨터의 한글 문서 파일(.hwp) 공개 문서를 참고하여 개발하였습니다. ‘한글’과 ‘HWP’는 한글과컴퓨터의 상표이며, 하이퍼세븐은 한글과컴퓨터와 관계가 없습니다.
 
-© 2026 히스테리시스 (HYSTERESIS) · 하이퍼세븐은 히스테리시스의 제품입니다.
+© 2026 하이퍼세븐랩스 (HyperSeven Labs) · 하이퍼세븐은 하이퍼세븐랩스의 제품입니다.
