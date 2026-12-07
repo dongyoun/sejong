@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en" data-store data-sponsor data-mail>
+<head>
+  <meta charset="utf-8" />
+  <script>(function(){var o={"dongyoun.github.io":7,"hyperseven.pages.dev":0};if(location.host in o)location.replace("https://hypersevenlabs.com"+location.pathname.slice(o[location.host])+location.search+location.hash)})()</script>
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light" />
+  <meta name="theme-color" content="#ffffff" />
+  <title>Quick guide — HyperSeven Office</title>
+  <meta name="description" content="A ten-minute tour of HyperSeven Office: getting the app and the first screen, the window at a glance, Find a Command (⌘K), opening and saving, Docs, Sheets, Slides, PDF, HyperAI, connecting AI agents, and shortcuts." />
+  <meta property="og:site_name" content="HyperSeven" />
+  <meta property="og:title" content="Quick guide — HyperSeven Office" />
+  <meta property="og:description" content="A ten-minute tour of HyperSeven Office: getting the app and the first screen, the window at a glance, Find a Command (⌘K), opening and saving, Docs, Sheets, Slides, PDF, HyperAI, connecting AI agents, and shortcuts." />
+  <meta property="og:image" content="https://hypersevenlabs.com/assets/og-en.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="canonical" href="https://hypersevenlabs.com/en/office-quick" />
+  <meta property="og:url" content="https://hypersevenlabs.com/en/office-quick" />
+  <link rel="alternate" hreflang="ko" href="https://hypersevenlabs.com/office-quick" />
+  <link rel="alternate" hreflang="en" href="https://hypersevenlabs.com/en/office-quick" />
+  <link rel="alternate" hreflang="x-default" href="https://hypersevenlabs.com/office-quick" />
+  <link rel="icon" href="../assets/favicon-32.png" sizes="32x32" />
+  <link rel="icon" href="../assets/brand/icon-labs.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="../assets/style.css?v=a34011b790" />
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="HyperSeven home"><img src="../assets/brand/hyperseven.svg" alt="HyperSeven" width="165" height="24" /></a>
+      <nav aria-label="Main menu">
+        <a href="office.html">Office</a>
+        <a href="cad.html">CAD</a>
+        <a href="manuals.html" aria-current="page">Manual</a>
+        
+        <a class="nav-support sponsor-only" href="support.html" aria-label="Support"><span aria-hidden="true">♥</span> Support</a>
+        <a class="nav-cta" href="office.html#download">Download</a>
+      </nav>
+      <details class="lang"><summary aria-label="Change language"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z" /></svg><span>English</span></summary><div class="lang-list"><a href="../office-quick.html" hreflang="ko" lang="ko" data-l="ko">한국어</a><a href="../en/office-quick.html" hreflang="en" lang="en" data-l="en" aria-current="true">English</a><a href="../ja/index.html" hreflang="ja" lang="ja" data-l="ja">日本語</a></div></details>
+    </div>
+  </header>
+
+<!-- Office quick guide (2026-12-07). Facts come only from manual.html — when the manual changes, check this page too. -->
+  <main>
+    <div class="wrap doc-head">
+      <div class="kicker">Quick guide · HyperSeven Office</div>
+      <h1>A ten-minute tour</h1>
+      <p>The things to know first, on one page: open what you receive, edit it, and save it in the format the other side uses. Menu names and shortcuts are written as they appear in the app's English interface. To learn step by step, see the <a href="manual.html">manual</a>.</p>
+      <div class="fmts hero-fmts" aria-label="Formats it opens"><span class="fmt o">HWP</span><span class="fmt o">HWPX</span><span class="fmt o">DOCX</span><span class="fmt o">XLSX</span><span class="fmt o">PPTX</span><span class="fmt o">PDF</span></div>
+    </div>
+
+    <div class="wrap doc">
+      <nav class="toc" aria-label="Quick guide contents">
+        <details open>
+          <summary>Contents</summary>
+          <div class="grp">Start</div>
+          <a href="#get">Getting the app</a>
+          <a href="#screen">The window at a glance</a>
+          <a href="#find">Find a Command — ⌘K</a>
+          <div class="grp">Documents</div>
+          <a href="#files">Opening and saving</a>
+          <a href="#writer">Docs</a>
+          <a href="#sheet">Sheets</a>
+          <a href="#slides">Slides</a>
+          <a href="#pdf">PDF</a>
+          <div class="grp">AI</div>
+          <a href="#ai">HyperAI</a>
+          <a href="#agents">Connecting AI agents</a>
+          <div class="grp">Help</div>
+          <a href="#keys">Shortcuts</a>
+          <a href="#more">More</a>
+        </details>
+      </nav>
+
+      <article class="manual">
+        <section>
+          <h2 id="get">Getting the app</h2>
+          <ul>
+            <li><b>Mac</b> — Get the .dmg from <a href="office.html#download">Download</a>, open it and drag <b>HyperSeven Office</b> into the <b>Applications</b> folder. It runs on Apple Silicon and Intel Macs (<b>Intel Mac</b>).</li>
+            <li class="store-only"><b>Windows</b> — Click <b>Download for Windows</b>; the Microsoft Store installs the app and keeps it up to date. You can also use <b>Installer file (.exe)</b> below it. It runs on Windows 10 and 11 (64-bit).</li>
+            <li class="exe-only"><b>Windows</b> — Run the .exe. It installs right away and opens the app, with no admin rights needed. It runs on Windows 10 and 11 (64-bit).</li>
+          </ul>
+          <p>The <b>Docs</b> (blue), <b>Sheets</b> (green) and <b>Slides</b> (orange) lights at the top go to an open document of that kind, or create one. Templates such as an official letter, a report and meeting minutes are in <span class="menu">File › Templates…</span>.</p>
+          <p>The app checks for a new version when it starts and every six hours, and tells you in a window when one is out. Replacing the app with a new version keeps your documents and settings.</p>
+        </section>
+
+        <section>
+          <h2 id="screen">The window at a glance</h2>
+          <figure><div class="window"><img src="../assets/manual/en/doc-convert-window.webp" loading="lazy" width="1280" height="800" alt="A received Hangul document open in the app: mode lights and menu bar at the top, the toolbar and formatting bar, the task pane on the right and the status bar at the bottom"></div><figcaption>A received Hangul document, open.</figcaption></figure>
+          <ul>
+            <li><b>Menu bar</b> — menus change with the document. Inside a table a Table menu appears, selecting an object adds an Object menu, and PDFs get a PDF menu. The right end holds Find a Command, AI, Shortcuts and Task Pane buttons, plus Sign in.</li>
+            <li><b>Toolbar and formatting bar</b> — click a menu name and the toolbar switches to that menu's buttons. Below it are styles, font, size, alignment and line spacing.</li>
+            <li><b>Document tabs</b> — appear once two or more documents are open. A ● marks unsaved changes.</li>
+            <li><b>Task pane</b> — Object, Table, Format, Styles and Outline tabs. Turn it on and off with <span class="menu">View › Task Pane</span>.</li>
+            <li><b>Markup pen</b> — draw and highlight on the document with the pen button at the bottom right of the document window. Markup stays on screen only; it is not printed or saved into the file.</li>
+            <li><b>Status bar</b> — page, line and cell, insert/overwrite mode and a zoom slider (10–400%). Click the page field to go to a page.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2 id="find">Find a Command — ⌘K</h2>
+          <p>Press <kbd>⌘K</kbd> (<kbd>Ctrl+K</kbd> on Windows) or click <b>Find a Command</b> in the menu bar and type a few letters. No need to know where a menu lives. It's the same key in HyperSeven CAD.</p>
+          <div class="callout"><p>Right-click any menu item or toolbar button to change its shortcut on the spot. For a dark window, choose <span class="menu">View › Appearance</span>.</p></div>
+        </section>
+
+        <section>
+          <h2 id="files">Opening and saving</h2>
+          <p>Open what you receive and save it in the format the other side uses.</p>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>Format</th><th>Save</th></tr></thead>
+              <tbody>
+                <tr><td>Hangul HWP · HWPX</td><td>Same format (HWP distribution documents are read-only)</td></tr>
+                <tr><td>Word DOCX</td><td>DOCX · keeps the original structure</td></tr>
+                <tr><td>Older Word DOC · RTF · ODT</td><td>Saved as a new DOCX</td></tr>
+                <tr><td>Excel XLSX · XLSM · CSV</td><td>Same format</td></tr>
+                <tr><td>Older Excel XLS · ODS</td><td>Saved as XLSX</td></tr>
+                <tr><td>PowerPoint PPTX · older PPT</td><td>PPTX</td></tr>
+                <tr><td>PDF</td><td>Your edits are written on top of the original</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <ul>
+            <li><b>Open</b> — <span class="menu">File › Open…</span> <kbd>⌘O</kbd>, double-click a file, or drop it on the window. Several files open as tabs of one window.</li>
+            <li><b>Save</b> — <kbd>⌘S</kbd> saves in the format you received. For another format, <span class="menu">File › Export As</span> offers HWP, HWPX, DOCX, PDF, HTML, TXT and PNG.</li>
+            <li><b>Autosave</b> — every minute, on this computer only. If the app quits unexpectedly, a Document Recovery window appears the next time you open it.</li>
+            <li><b>Passwords</b> — protected files ask for their password. <span class="menu">File › Password…</span> sets one on HWPX, DOCX, XLSX and PPTX files.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2 id="writer">Docs</h2>
+          <p>Most Hangul shortcuts and menu names work as they do in Hancom Hangul.</p>
+          <ul>
+            <li><b>Characters and paragraphs</b> — Character… <kbd>⌘L</kbd>, Paragraph… <kbd>⌘T</kbd>, Styles… <kbd>F6</kbd>. Styles 1–10 are on <kbd>⌃1</kbd>–<kbd>⌃0</kbd>.</li>
+            <li><b>Tables</b> — create one with <kbd>⌃N</kbd>, <kbd>T</kbd> and fill it, moving between cells with <kbd>Tab</kbd>. <kbd>F5</kbd> starts a cell block, and <kbd>M</kbd> merges the cells. Formulas are in <span class="menu">Table › Formula…</span>.</li>
+            <li><b>Pages</b> — Page Setup <kbd>F7</kbd>, <span class="menu">Page › Page Numbers…</span>, Header/Footer <kbd>⌃N</kbd>, <kbd>H</kbd>. Print… <kbd>⌘P</kbd> also offers several pages per sheet and booklet layout.</li>
+            <li><b>Spelling</b> — words that may be misspelled get a red wavy underline. Right-click one for suggestions, or check the whole document with <kbd>F8</kbd>.</li>
+            <li><b>Markup pen</b> — <span class="menu">Insert › Markup Pen</span> or the pen button gives you a red pen and a highlighter. Strokes stick to the text and move with it.</li>
+          </ul>
+          <figure><img src="../assets/manual/en/doc-table-filled.webp" loading="lazy" width="968" height="260" alt="A three-column table in a document, filled in"><figcaption>Fill a table with <kbd>Tab</kbd>.</figcaption></figure>
+        </section>
+
+        <section>
+          <h2 id="sheet">Sheets</h2>
+          <p>Excel files open in Sheets. Cells and formatting you don't touch are saved exactly as they were.</p>
+          <ul>
+            <li><b>Functions</b> — over 420. Type <kbd>=</kbd> and a few letters in a cell to get a list of functions; pick one, then drag over cells to add the range.</li>
+            <li><b>AutoSum</b> <kbd>⌥=</kbd> · <b>Format Cells…</b> <kbd>⌘1</kbd> · <b>Filter</b> <kbd>⌘⇧L</kbd></li>
+            <li><b>Charts</b> — select a range and choose a type, such as <span class="menu">Insert › Chart › Column</span>. Charts are saved as standard Excel charts.</li>
+            <li><b>Linking to documents</b> — <span class="menu">Edit › Copy as Link (to Documents and Slides)</span>, paste into a document or deck, and it follows when the sheet changes.</li>
+          </ul>
+          <figure><img src="../assets/manual/en/sheet-sum-list.webp" loading="lazy" width="560" height="363" alt="Typing =SU in a cell shows a list of functions including SUM"><figcaption>Find a function with <kbd>=</kbd> and a few letters.</figcaption></figure>
+        </section>
+
+        <section>
+          <h2 id="slides">Slides</h2>
+          <p>PowerPoint files (PPTX, PPSX, POTX and older PPT) open in Slides.</p>
+          <ul>
+            <li><b>A new deck</b> — click the <b>Slides</b> light and pick a theme in <span class="menu">Slide › Change Theme…</span>. <kbd>⌘M</kbd> adds a slide.</li>
+            <li><b>Slides from a document</b> — in a document, <span class="menu">File › Make Slides from This Document…</span> turns each heading into a slide.</li>
+            <li><b>Presenting</b> — <kbd>F5</kbd> from the beginning, <kbd>⇧F5</kbd> from the current slide, <kbd>⌥F5</kbd> Presenter View, <kbd>Esc</kbd> to end. With two displays, the audience view fills the other one.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2 id="pdf">PDF</h2>
+          <p>Opening a PDF adds a PDF menu. Edit it in place, without converting it to Hangul or Word.</p>
+          <ul>
+            <li><b>Edit text</b> — choose <span class="menu">PDF › Edit Text &amp; Images</span> and click the text; an editing box opens in the same font and size.</li>
+            <li><b>Sign</b> — in <span class="menu">PDF › Add Signature…</span>, draw your signature or type your name, then click where it goes.</li>
+            <li><b>Mark and organize</b> — <span class="menu">PDF › Mark Text</span> (highlight, underline, strikethrough) and <span class="menu">PDF › Organize Pages</span> (delete, merge, extract, rotate).</li>
+            <li><b>Save</b> — your edits go into the PDF and look the same in other PDF apps. Scanned pages and vertical text can't be edited.</li>
+          </ul>
+          <figure><img src="../assets/manual/en/pdf-sign-signature.webp" loading="lazy" width="588" height="402" alt="The Add Signature window with a handwritten signature drawn in it"><figcaption>Your signature is kept for next time.</figcaption></figure>
+        </section>
+
+        <section>
+          <h2 id="ai">HyperAI</h2>
+          <p>Open it on the right with the <b>AI</b> button in the menu bar or <span class="menu">Tools › HyperAI</span>. It reads your documents, sheets and slides and turns plain-language requests into proposed edits.</p>
+          <ul>
+            <li><b>Connect</b> — under the gear (⚙) at the top of the panel, sign in (Apple, Google or Kakao) and enter your Claude API key, or choose <b>Model on This Computer (Ollama)</b>. Connecting is free, and a model on your computer keeps your document on it.</li>
+            <li><b>Apply</b> — proposed edits arrive as cards. Nothing changes until you click <b>Apply</b>, and <kbd>⌘Z</kbd> undoes it.</li>
+            <li><b>Right-click</b> — select text and right-click to polish just that part with HyperAI.</li>
+            <li><b>With markup</b> — mark up with the markup pen, then ask to “apply my markup”; HyperAI reads where you drew.</li>
+          </ul>
+          <figure><img src="../assets/manual/en/ai-connect-pane.webp" loading="lazy" width="340" height="653" alt="The HyperAI panel open on the right" style="max-width: 300px"><figcaption>The HyperAI panel.</figcaption></figure>
+        </section>
+
+        <section>
+          <h2 id="agents">Connecting AI agents</h2>
+          <p>Connect HyperSeven Office to an AI agent such as Claude Code or Claude Desktop, and the agent reads Hangul, Word, Excel and PowerPoint files and changes only what needs changing. It's built into the app; there's nothing else to install.</p>
+          <ul>
+            <li><span class="menu">Tools › Connect AI (MCP)…</span> shows the command to add. Copy it with <b>Copy</b> and give it to your agent.</li>
+            <li>Ask the agent in plain words, for example “in notice.hwp, change the moving date to the 15th of next month.” Only that changes; the formatting stays.</li>
+            <li>Saving over the original keeps the previous file as a .bak. The tool list and command line are in the <a href="manual.html#agents">manual</a>.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2 id="keys">Shortcuts</h2>
+          <p>These are Mac keys. The Windows version uses the Hangul Windows keys; see the list in <span class="menu">Tools › Shortcut Help</span>.</p>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>Action</th><th>Keys</th></tr></thead>
+              <tbody>
+                <tr><td>Find a Command</td><td><kbd>⌘K</kbd></td></tr>
+                <tr><td>New Document · Templates</td><td><kbd>⌘N</kbd> · <kbd>⌃⌥N</kbd></td></tr>
+                <tr><td>Open · Save · Save As</td><td><kbd>⌘O</kbd> · <kbd>⌘S</kbd> · <kbd>⇧⌘S</kbd></td></tr>
+                <tr><td>Page Setup · Print</td><td><kbd>F7</kbd> · <kbd>⌘P</kbd></td></tr>
+                <tr><td>Find · Find and Replace</td><td><kbd>⌘F</kbd> · <kbd>⇧⌘H</kbd></td></tr>
+                <tr><td>Character · Paragraph · Styles</td><td><kbd>⌘L</kbd> · <kbd>⌘T</kbd> · <kbd>F6</kbd></td></tr>
+                <tr><td>Table · Picture</td><td><kbd>⌃N</kbd>, <kbd>T</kbd> · <kbd>⌃N</kbd>, <kbd>I</kbd></td></tr>
+                <tr><td>Page Numbers · Header/Footer</td><td><kbd>⌃N</kbd>, <kbd>P</kbd> · <kbd>⌃N</kbd>, <kbd>H</kbd></td></tr>
+                <tr><td>Spelling · Shortcut Help</td><td><kbd>F8</kbd> · <kbd>⇧⌘/</kbd></td></tr>
+                <tr><td>Undo · Redo</td><td><kbd>⌘Z</kbd> · <kbd>⇧⌘Z</kbd></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="muted small"><kbd>⌃N</kbd>, <kbd>T</kbd> means press <kbd>⌃N</kbd>, then <kbd>T</kbd> within four seconds.</p>
+        </section>
+
+        <section>
+          <h2 id="more">More</h2>
+          <ul>
+            <li><a href="manual.html">Manual</a> — step-by-step guides with pictures, from writing a notice and sending a Hangul file as Word to totals, charts and signing a PDF.</li>
+            <li><b>Report a problem</b> — write one line in <span class="menu">Tools › Report a Problem…</span>. Your document's contents are not sent.</li>
+            <li><a href="cad-quick.html">CAD quick guide</a> — a ten-minute tour of HyperSeven CAD.</li>
+          </ul>
+        </section>
+      </article>
+    </div>
+  </main>
+
+
+  <footer>
+    <div class="wrap">
+      <div>
+        <a class="brand" href="index.html"><img src="../assets/brand/hyperseven.svg" alt="HyperSeven" width="151" height="22" /></a>
+        <p class="tagline">From words to walls.</p>
+        <p class="social"><span>Follow</span><a href="https://x.com/hypersevenlabs" target="_blank" rel="noopener">X</a><a href="https://www.instagram.com/hypersevenlabs/" target="_blank" rel="noopener">Instagram</a><a href="https://www.threads.com/@hypersevenlabs" target="_blank" rel="noopener">Threads</a><a href="https://www.youtube.com/@hypersevenlabs" target="_blank" rel="noopener">YouTube</a></p>
+        <p class="legal">본 제품은 한글과컴퓨터의 한글 문서 파일(.hwp) 공개 문서를 참고하여 개발하였습니다. (This product was developed with reference to Hancom’s published HWP document file format.) Hangul and HWP are trademarks of Hancom Inc.</p>
+        <p class="legal">Operated by HYSTERESIS (Republic of Korea) · Representative: 신인수 · Business reg. no. 729-75-00526</p>
+        <p class="legal">© 2026 HYSTERESIS · HyperSeven is a product of HYSTERESIS.</p>
+      </div>
+      <div class="cols">
+        <div>
+          <h4>Tools</h4>
+          <ul>
+            <li><a href="office.html">HyperSeven Office</a></li>
+            <li><a href="cad.html">HyperSeven CAD</a></li><li><a href="references.html">Reference gallery</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Help</h4>
+          <ul>
+            <li><a href="manuals.html">Manual</a></li>
+            <li><a href="../notes.html">Release notes (Korean)</a></li>
+            <li><a href="office.html#faq">FAQ</a></li>
+            <li><a href="../llms.txt">Guide for AI agents</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="business.html">Work with us</a></li>
+            <li><a data-contact href="https://github.com/dongyoun/sejong/issues">Report on GitHub</a></li>
+            <li class="mail-only"><a data-email href="#">Email us</a></li>
+            <li class="sponsor-only"><a href="support.html">Support HyperSeven</a></li>
+            <li><a href="terms.html">Terms of service</a></li>
+            <li><a href="privacy.html">Privacy policy</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="../assets/site.js?v=2b4cea6221" data-root="../"></script>
+</body>
+</html>

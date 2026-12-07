@@ -34,7 +34,7 @@
       <nav aria-label="주 메뉴">
         <a href="office.html">오피스</a>
         <a href="cad.html">캐드</a>
-        <a href="cad-manual.html" aria-current="page">매뉴얼</a>
+        <a href="manuals.html" aria-current="page">매뉴얼</a>
         <a href="notes.html">업데이트</a>
         <a class="nav-support sponsor-only" href="support.html" aria-label="응원하기"><span aria-hidden="true">♥</span> 응원하기</a>
         <a class="nav-cta" href="cad.html#download">다운로드</a>
@@ -77,7 +77,7 @@
       <article class="manual">
         <section>
           <h2 id="overview">한 모델, 여러 일</h2>
-          <p>건물의 기획 · 설계부터 협력 분야(구조 · 설비 · 전기 · 소방)와의 협업, 시공, 운영까지 같은 모델에서 합니다. 2D 도면, 3D 모델, 곡면, BIM 이 한 파일에 있고, 작업 공간은 그 모델을 다루는 도구 묶음입니다.</p>
+          <p>건물의 기획 · 설계부터 협력 분야(구조 · 설비 · 전기 · 소방)와의 협업, 시공, 운영까지 같은 모델에서 합니다. 2D 도면, 3D 모델, 곡면, BIM이 한 파일에 있고, 작업 공간은 그 모델을 다루는 도구 묶음입니다.</p>
           <div class="tbl">
             <table>
               <thead><tr><th>작업 공간</th><th>하는 일</th></tr></thead>
@@ -92,7 +92,7 @@
             </table>
           </div>
           <figure><div class="window dark"><img src="assets/manual/cad/ko/q-atlas.webp" loading="lazy" width="1600" height="1012" alt="찾기 창의 기능 지도 보기. 작업 공간마다 도구 묶음이 한 창에 펼쳐져 있다"></div><figcaption>앱의 기능 지도(⌘K). 이 쪽의 ‘작업 공간’과 같은 차례입니다.</figcaption></figure>
-          <p>다른 프로그램에서 쓰던 명령은 명령줄과 찾기(<kbd>⌘K</kbd>)에서 그 이름으로 부릅니다. AutoCAD · Rhino · SketchUp · Revit · Archicad 의 명령 가운데 옮겨 올 것으로 삼은 2,919개에서 2,916개가 ‘동작’(주 경로와 주요 옵션이 된다. 원본과 하나하나 대조하지는 않았다)이고, 3개는 일부만 됩니다. 기능 지도에 없는 이런 명령도 이름으로 돕니다.</p>
+          <p>다른 프로그램에서 쓰던 명령은 명령줄과 찾기(<kbd>⌘K</kbd>)에서 그 이름으로 부릅니다. AutoCAD · Rhino · SketchUp · Revit · Archicad의 명령 가운데 옮겨 올 것으로 삼은 2,919개에서 2,916개가 ‘동작’(주 경로와 주요 옵션이 된다. 원본과 하나하나 대조하지는 않았다)이고, 3개는 일부만 됩니다. 기능 지도에 없는 이런 명령도 이름으로 돕니다.</p>
         </section>
 
         <section>
@@ -1106,7 +1106,7 @@
             <li><b>전기</b> — 전선관 · 케이블 트레이 · 전선 · 조명 기구 · 전기 기기 · 콘센트·스위치를 놓고, 분전반 일람표로 회로와 부하 합계를 봅니다.</li>
             <li><b>소방</b> — 스프링클러를 놓고, <a href="#modules">피난</a> 모듈로 층마다 보행거리와 직통계단의 수 · 사이 거리를 조문에 대어 봅니다.</li>
           </ul>
-          <p>IFC 로 내보내면 이 요소들이 제 분류로 나갑니다: 기초 IfcFooting, 철근 IfcReinforcingBar, 덕트 IfcDuctSegment, 배관 IfcPipeSegment, 전선관 · 케이블 트레이 IfcCableCarrierSegment, 스프링클러 IfcFireSuppressionTerminal, 조명 기구 IfcLightFixture.</p>
+          <p>IFC로 내보내면 이 요소들이 제 분류로 나갑니다: 기초 IfcFooting, 철근 IfcReinforcingBar, 덕트 IfcDuctSegment, 배관 IfcPipeSegment, 전선관 · 케이블 트레이 IfcCableCarrierSegment, 스프링클러 IfcFireSuppressionTerminal, 조명 기구 IfcLightFixture.</p>
         </section>
 
         <section>
@@ -1135,7 +1135,7 @@
             <li><b>모델 함께 보기</b> — 모듈 탭의 머리에서 누르면 모델은 위, 표는 아래로 나눠 봅니다. 모델에서 요소를 고르면 표가 그 줄로 가고, 표의 줄을 누르면 그 요소를 고릅니다.</li>
             <li><b>색으로 보기</b> — 뷰 위의 <b>색으로 보기</b>에서 모듈을 고르면 그 모듈이 본 것(바뀜 · 어긋남 · 끝남)이 모델에 색으로 입혀집니다.</li>
             <li><b>요소 이력</b> — 확인 · 현장 · 운영 · 공정표 같은 모듈의 기록이 오른쪽 패널의 <b>이력</b>에 함께 나오고, 줄을 누르면 그 모듈 탭이 열립니다.</li>
-            <li>모듈이 모델을 고치자고 할 때는 AI 의 제안처럼 뷰 아래 가운데의 제안 카드로 옵니다.</li>
+            <li>모듈이 모델을 고치자고 할 때는 AI의 제안처럼 뷰 아래 가운데의 제안 카드로 옵니다.</li>
           </ul>
         </section>
 
@@ -1145,15 +1145,15 @@
           <div class="fmts"><span class="fmt">IFC</span><span class="fmt">DWG</span><span class="fmt">DXF</span><span class="fmt">PDF</span><span class="fmt">gbXML</span><span class="fmt">RVT</span><span class="fmt">RFA</span><span class="fmt">3DM</span><span class="fmt">SKP</span><span class="fmt">STEP<small>step · stp</small></span><span class="fmt">FBX</span><span class="fmt">USD<small>usd · usda · usdc · usdz</small></span><span class="fmt">OBJ</span><span class="fmt">STL</span><span class="fmt">PLY</span><span class="fmt">glTF<small>gltf · glb</small></span><span class="fmt">DAE</span><span class="fmt">IGES<small>igs · iges</small></span><span class="fmt">3DS</span><span class="fmt">WMF</span></div>
           <h3>내보내는 형식</h3>
           <div class="fmts"><span class="fmt">IFC</span><span class="fmt">DXF</span><span class="fmt">DWG</span><span class="fmt">SKP</span><span class="fmt">3DM</span><span class="fmt">STEP</span><span class="fmt">IGES<small>igs</small></span><span class="fmt">3DS</span><span class="fmt">WMF</span><span class="fmt">EPS</span><span class="fmt">SAT</span><span class="fmt">DXX</span><span class="fmt">FBX</span><span class="fmt">USD<small>usda</small></span><span class="fmt">DAE</span><span class="fmt">OBJ</span><span class="fmt">STL</span><span class="fmt">PLY</span><span class="fmt">glTF<small>glb</small></span></div>
-          <p>문서는 설계 소스(.sdz) 한 파일에 담기고, DWG · DXF 는 그 형식 그대로 저장합니다. 도면은 <b>출력</b>에서 PDF · 인쇄로 냅니다.</p>
+          <p>문서는 설계 소스(.sdz) 한 파일에 담기고, DWG · DXF는 그 형식 그대로 저장합니다. 도면은 <b>출력</b>에서 PDF · 인쇄로 냅니다.</p>
           <h3>협력사와 주고받기</h3>
           <ul>
-            <li><b>IFC</b> — 열면 제안 카드가 BIM 으로 바꿀지 묻고, 내보내면 건축 · 구조 · 설비 요소가 IFC 분류로 나갑니다. 프로젝트 매개변수도 함께 나갑니다.</li>
-            <li><b>겹친 모델 · 간섭 검토</b> — 협력사 파일을 <b>겹쳐 열기</b>로 지금 문서에 겹치고, 오른쪽 패널 <b>협업</b> 탭의 <b>간섭 검토</b>에서 두 무리가 파고드는 곳을 찾습니다. 명령줄의 <kbd>CLASH</kbd> 도 같은 일을 합니다.</li>
+            <li><b>IFC</b> — 열면 제안 카드가 BIM으로 바꿀지 묻고, 내보내면 건축 · 구조 · 설비 요소가 IFC 분류로 나갑니다. 프로젝트 매개변수도 함께 나갑니다.</li>
+            <li><b>겹친 모델 · 간섭 검토</b> — 협력사 파일을 <b>겹쳐 열기</b>로 지금 문서에 겹치고, 오른쪽 패널 <b>협업</b> 탭의 <b>간섭 검토</b>에서 두 무리가 파고드는 곳을 찾습니다. 명령줄의 <kbd>CLASH</kbd>도 같은 일을 합니다.</li>
             <li><b>이슈 · BCF</b> — 이슈를 BCF 3.0 파일로 내보내고 가져옵니다(<b>협업</b> 탭의 이슈).</li>
             <li><b>납품 요건 (IDS)</b> — buildingSMART IDS 파일로 속성 · 재료 · 분류 요건을 검사하고, 어긋난 요소로 갑니다. 값이 정해진 요구는 바로 채웁니다.</li>
             <li><b>판 비교</b> — 지금 문서를 옛 판과 견주어 달라진 것을 찾습니다.</li>
-            <li><b>COBie</b> — <b>준공 인계 자료</b>(<kbd>COBIE</kbd>)가 COBie 표를 XLSX 로 쓰고, <b>인계</b> 모듈이 확인한 자산과 받은 문서를 넘깁니다.</li>
+            <li><b>COBie</b> — <b>준공 인계 자료</b>(<kbd>COBIE</kbd>)가 COBie 표를 XLSX로 쓰고, <b>인계</b> 모듈이 확인한 자산과 받은 문서를 넘깁니다.</li>
           </ul>
           <h3>함께 쓰기</h3>
           <ul>
@@ -1164,7 +1164,7 @@
 
         <section>
           <h2 id="ai">AI</h2>
-          <p>AI 는 사람과 같은 명령으로 일하고, 만든 것은 보라색 제안으로 남아 사람이 수락하거나 거부합니다.</p>
+          <p>AI는 사람과 같은 명령으로 일하고, 만든 것은 보라색 제안으로 남아 사람이 수락하거나 거부합니다.</p>
           <div class="tbl">
             <table>
               <thead><tr><th>도구</th><th>하는 일</th></tr></thead>
@@ -1178,11 +1178,11 @@
           </div>
           <ul>
             <li><b>하이퍼 AI</b> — 로그인하고 <b>내 AI 키</b> 카드에 Claude · GPT · Gemini 가운데 하나의 API 키를 넣어 씁니다. 키는 이 컴퓨터의 열쇠고리(맥 키체인 · 윈도우 자격 증명 관리자)에 둡니다.</li>
-            <li><b>바깥 AI (MCP)</b> — 앱 안의 MCP 서버로 Claude 데스크톱 · Claude Code · Codex 같은 에이전트가 붙습니다. 로그인도 API 키도 없이 씁니다. 바깥 AI 가 쓰는 도구는 53개이고, 켠 모듈이 있으면 모듈 도구 하나가 더 붙습니다. 일하는 동안 창 위 띠에 누가 무엇을 하는지 보이고, <b>화면 따라가기</b>로 따라 보고 <b>중지</b>로 그 AI 의 다음 요청을 막습니다.</li>
-            <li><b>설계 자동화</b> — API 키가 없을 때는 계산이 정해진 카드(대지 · 법규 조건 · 점검 · BIM · 도면 세트)만 돌고, 매스 대안이나 글 지시는 AI 가 붙어 있을 때 합니다.</li>
+            <li><b>바깥 AI (MCP)</b> — 앱 안의 MCP 서버로 Claude 데스크톱 · Claude Code · Codex 같은 에이전트가 붙습니다. 로그인도 API 키도 없이 씁니다. 바깥 AI가 쓰는 도구는 53개이고, 켠 모듈이 있으면 모듈 도구 하나가 더 붙습니다. 일하는 동안 창 위 띠에 누가 무엇을 하는지 보이고, <b>화면 따라가기</b>로 따라 보고 <b>중지</b>로 그 AI의 다음 요청을 막습니다.</li>
+            <li><b>설계 자동화</b> — API 키가 없을 때는 계산이 정해진 카드(대지 · 법규 조건 · 점검 · BIM · 도면 세트)만 돌고, 매스 대안이나 글 지시는 AI가 붙어 있을 때 합니다.</li>
             <li><b>AI 렌더</b> — <b>건물은 그대로 두기</b>를 켜면 배경과 주변만 바꾸고 건물 부분은 렌더 그대로 둡니다.</li>
           </ul>
-          <p class="tm">AutoCAD · Revit · DWG · FBX 는 Autodesk, SketchUp 은 Trimble, Rhino · Grasshopper 는 Robert McNeel &amp; Associates, Archicad 는 Graphisoft 의 상표입니다. 하이퍼세븐 캐드는 이 회사들과 제휴 관계가 없습니다.</p>
+          <p class="tm">AutoCAD · Revit · DWG · FBX는 Autodesk, SketchUp은 Trimble, Rhino · Grasshopper는 Robert McNeel &amp; Associates, Archicad는 Graphisoft의 상표입니다. 하이퍼세븐 캐드는 이 회사들과 제휴 관계가 없습니다.</p>
         </section>
       </article>
     </div>
@@ -1210,7 +1210,7 @@
         <div>
           <h4>지원</h4>
           <ul>
-            <li><a href="cad-manual.html">매뉴얼</a></li>
+            <li><a href="manuals.html">매뉴얼</a></li>
             <li><a href="notes.html">업데이트 내역</a></li>
             <li><a href="office.html#faq">자주 묻는 질문</a></li>
             <li><a href="llms.txt">AI 에이전트용 안내</a></li>

@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="ko" data-store data-sponsor data-mail>
+<head>
+  <meta charset="utf-8" />
+  <script>(function(){var o={"dongyoun.github.io":7,"hyperseven.pages.dev":0};if(location.host in o)location.replace("https://hypersevenlabs.com"+location.pathname.slice(o[location.host])+location.search+location.hash)})()</script>
+  <script>(function(){try{if(["dongyoun.github.io","hyperseven.pages.dev"].indexOf(location.host)>=0)return;try{localStorage.removeItem('hs.site.lang')}catch(e){}var a={"en":"en/office-quick.html","ja":"en/office-quick.html"},s='';try{s=sessionStorage.getItem('hs.site.lang')||''}catch(e){}if(s==='ko'||/bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent))return;var w=a[s]?s:'';if(!w){var ls=[].concat(navigator.languages&&navigator.languages.length?[].slice.call(navigator.languages):[navigator.language||'']).map(function(x){return String(x).slice(0,2).toLowerCase()}),tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}if(ls.indexOf('ko')>=0||tz==='Asia/Seoul')return;for(var i=0;i<ls.length&&!w;i++)if(a[ls[i]])w=ls[i];if(!w)w=tz==='Asia/Tokyo'&&a.ja?'ja':'en'}if(a[w])location.replace(a[w]+location.search+location.hash)}catch(e){}})()</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light" />
+  <meta name="theme-color" content="#ffffff" />
+  <title>퀵매뉴얼 — 하이퍼세븐 오피스</title>
+  <meta name="description" content="하이퍼세븐 오피스를 10분 안에 둘러봅니다: 받기와 첫 화면, 화면 한 장, 명령 찾기(⌘K), 열기와 저장, 글 문서, 셈, 발표, PDF, 하이퍼 AI, AI 에이전트 연결, 단축키." />
+  <meta property="og:site_name" content="HyperSeven" />
+  <meta property="og:title" content="퀵매뉴얼 — 하이퍼세븐 오피스" />
+  <meta property="og:description" content="하이퍼세븐 오피스를 10분 안에 둘러봅니다: 받기와 첫 화면, 화면 한 장, 명령 찾기(⌘K), 열기와 저장, 글 문서, 셈, 발표, PDF, 하이퍼 AI, AI 에이전트 연결, 단축키." />
+  <meta property="og:image" content="https://hypersevenlabs.com/assets/og.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="canonical" href="https://hypersevenlabs.com/office-quick" />
+  <meta property="og:url" content="https://hypersevenlabs.com/office-quick" />
+  <link rel="alternate" hreflang="ko" href="https://hypersevenlabs.com/office-quick" />
+  <link rel="alternate" hreflang="en" href="https://hypersevenlabs.com/en/office-quick" />
+  <link rel="alternate" hreflang="x-default" href="https://hypersevenlabs.com/office-quick" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" />
+  <link rel="icon" href="assets/brand/icon-labs.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="assets/style.css?v=a34011b790" />
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="하이퍼세븐 처음 화면"><img src="assets/brand/hyperseven.svg" alt="HyperSeven" width="165" height="24" /></a>
+      <nav aria-label="주 메뉴">
+        <a href="office.html">오피스</a>
+        <a href="cad.html">캐드</a>
+        <a href="manuals.html" aria-current="page">매뉴얼</a>
+        <a href="notes.html">업데이트</a>
+        <a class="nav-support sponsor-only" href="support.html" aria-label="응원하기"><span aria-hidden="true">♥</span> 응원하기</a>
+        <a class="nav-cta" href="office.html#download">다운로드</a>
+      </nav>
+      <details class="lang"><summary aria-label="언어 바꾸기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z" /></svg><span>한국어</span></summary><div class="lang-list"><a href="office-quick.html" hreflang="ko" lang="ko" data-l="ko" aria-current="true">한국어</a><a href="en/office-quick.html" hreflang="en" lang="en" data-l="en">English</a><a href="ja/index.html" hreflang="ja" lang="ja" data-l="ja">日本語</a></div></details>
+    </div>
+  </header>
+
+<!-- 오피스 퀵매뉴얼 (2026-12-07, 사용자 "한글도 퀵매뉴얼로 편집하라"). 사실은 manual.html 에서만 가져온다 — 매뉴얼을 고치면 여기도 함께 본다. -->
+  <main>
+    <div class="wrap doc-head">
+      <div class="kicker">퀵매뉴얼 · 하이퍼세븐 오피스</div>
+      <h1>10분 만에 둘러보기</h1>
+      <p>받은 문서를 열고, 고치고, 상대가 쓰는 형식으로 저장하기까지 먼저 알아 둘 것만 한 쪽에 모았습니다. 메뉴 이름과 단축키는 앱에 보이는 그대로 적었습니다. 하나씩 따라 하려면 <a href="manual.html">매뉴얼</a>로 갑니다.</p>
+      <div class="fmts hero-fmts" aria-label="여는 형식"><span class="fmt o">HWP</span><span class="fmt o">HWPX</span><span class="fmt o">DOCX</span><span class="fmt o">XLSX</span><span class="fmt o">PPTX</span><span class="fmt o">PDF</span></div>
+    </div>
+
+    <div class="wrap doc">
+      <nav class="toc" aria-label="퀵매뉴얼 목차">
+        <details open>
+          <summary>목차</summary>
+          <div class="grp">시작</div>
+          <a href="#get">받기와 첫 화면</a>
+          <a href="#screen">화면 한 장</a>
+          <a href="#find">명령 찾기 — ⌘K</a>
+          <div class="grp">문서</div>
+          <a href="#files">열기와 저장</a>
+          <a href="#writer">글 문서</a>
+          <a href="#sheet">셈</a>
+          <a href="#slides">발표</a>
+          <a href="#pdf">PDF</a>
+          <div class="grp">AI</div>
+          <a href="#ai">하이퍼 AI</a>
+          <a href="#agents">AI 에이전트 연결</a>
+          <div class="grp">도움</div>
+          <a href="#keys">단축키</a>
+          <a href="#more">더 보기</a>
+        </details>
+      </nav>
+
+      <article class="manual">
+        <section>
+          <h2 id="get">받기와 첫 화면</h2>
+          <ul>
+            <li><b>맥</b> — <a href="office.html#download">내려받기</a>에서 .dmg를 받아 열고, <b>HyperSeven Office</b>를 <b>응용 프로그램</b> 폴더로 끌어 놓습니다. Apple Silicon 맥과 인텔 맥(<b>인텔 맥용</b>)에서 돌아갑니다.</li>
+            <li class="store-only"><b>윈도우</b> — <b>윈도우용 다운로드</b>를 누르면 Microsoft Store에서 설치하고 새 버전도 자동으로 받습니다. 그 아래 <b>설치 파일로 받기 (.exe)</b>로 설치해도 됩니다. 윈도우 10·11 (64비트)에서 돌아갑니다.</li>
+            <li class="exe-only"><b>윈도우</b> — .exe를 받아 실행하면 바로 설치되고 앱이 뜹니다. 관리자 권한은 필요 없습니다. 윈도우 10·11 (64비트)에서 돌아갑니다.</li>
+          </ul>
+          <p>위쪽 신호등의 <b>글</b>(파랑)·<b>셈</b>(초록)·<b>발표</b>(주황)를 누르면 그 종류의 문서로 가고, 열린 것이 없으면 새로 만듭니다. 공문·보고서·회의록 같은 틀은 <span class="menu">파일 › 문서마당</span>에 있습니다.</p>
+          <p>앱은 켤 때와 6시간마다 새 버전을 확인하고, 있으면 ‘새 버전’ 창으로 알립니다. 새 판으로 바꿔 넣어도 문서와 설정은 그대로입니다.</p>
+        </section>
+
+        <section>
+          <h2 id="screen">화면 한 장</h2>
+          <figure><div class="window"><img src="assets/manual/ko/doc-convert-window.webp" loading="lazy" width="1280" height="800" alt="받은 한글 문서 ‘안내문.hwp’를 연 화면. 위에 신호등과 메뉴 막대, 도구 상자, 서식 도구 모음, 오른쪽에 작업 창, 아래에 상태 표시줄"></div><figcaption>받은 한글 문서를 연 화면.</figcaption></figure>
+          <ul>
+            <li><b>메뉴 막대</b> — 문서 종류에 따라 메뉴가 바뀝니다. 표 안에서는 ‘표’, 개체를 고르면 ‘개체’, PDF에서는 ‘PDF’ 메뉴가 더 붙습니다. 오른쪽 끝에 명령 찾기·AI·단축키·작업 창 단추와 로그인이 있습니다.</li>
+            <li><b>도구 상자와 서식 도구 모음</b> — 메뉴 이름을 누르면 도구 상자가 그 메뉴의 단추로 바뀝니다. 그 아래에 스타일·글꼴·크기·정렬·줄 간격이 있습니다.</li>
+            <li><b>문서 탭</b> — 문서가 둘 이상 열리면 생깁니다. 저장하지 않은 문서에는 ● 표시가 붙습니다.</li>
+            <li><b>작업 창</b> — 개체·표·서식·스타일·개요 탭입니다. <span class="menu">보기 › 작업 창</span>으로 켜고 끕니다.</li>
+            <li><b>첨삭 펜</b> — 문서 창 오른쪽 아래의 펜 단추로 문서 위에 긋고 칠합니다. 화면에만 남고 인쇄·저장 파일에는 들어가지 않습니다.</li>
+            <li><b>상태 표시줄</b> — 쪽·줄·칸, 삽입/수정 상태와 확대 막대(10~400%)를 보여 줍니다. 쪽 칸을 누르면 찾아가기가 열립니다.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2 id="find">명령 찾기 — ⌘K</h2>
+          <p><kbd>⌘K</kbd>(윈도우 <kbd>Ctrl+K</kbd>)나 메뉴 막대의 <b>명령 찾기</b>를 누르고 이름이나 초성 몇 자를 칩니다. 메뉴가 어디 있는지 몰라도 바로 실행합니다. 하이퍼세븐 캐드에서도 같은 키입니다.</p>
+          <div class="callout"><p>메뉴 항목이나 도구 단추를 오른쪽 단추로 누르면 그 기능의 단축키를 바로 바꿉니다. 화면을 어둡게 쓰려면 <span class="menu">보기 › 화면 테마</span>에서 고릅니다.</p></div>
+        </section>
+
+        <section>
+          <h2 id="files">열기와 저장</h2>
+          <p>받은 파일을 그대로 열고, 상대가 쓰는 형식으로 저장합니다.</p>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>형식</th><th>저장</th></tr></thead>
+              <tbody>
+                <tr><td>한글 HWP · HWPX</td><td>그 형식 그대로 (HWP 배포용 문서는 읽기만)</td></tr>
+                <tr><td>워드 DOCX</td><td>DOCX · 원본 구조를 지키며</td></tr>
+                <tr><td>옛 워드 DOC · RTF · ODT</td><td>DOCX로 새로 저장</td></tr>
+                <tr><td>엑셀 XLSX · XLSM · CSV</td><td>그 형식 그대로</td></tr>
+                <tr><td>옛 엑셀 XLS · ODS</td><td>XLSX로 저장</td></tr>
+                <tr><td>파워포인트 PPTX · 옛 PPT</td><td>PPTX</td></tr>
+                <tr><td>PDF</td><td>원본 위에 고친 것만 덧씌워 저장</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <ul>
+            <li><b>열기</b> — <span class="menu">파일 › 불러오기</span> <kbd>⌘O</kbd>, 파일을 두 번 누르기, 창에 끌어다 놓기. 여러 파일은 한 창의 탭으로 열립니다.</li>
+            <li><b>저장</b> — <kbd>⌘S</kbd>는 받은 형식 그대로 저장합니다. 다른 형식은 <span class="menu">파일 › 다른 형식으로 저장하기</span>에서 HWP·HWPX·DOCX·PDF·HTML·TXT·PNG를 고릅니다.</li>
+            <li><b>자동 저장</b> — 1분마다 이 컴퓨터 안에만 저장합니다. 앱이 갑자기 꺼지면 다음에 켤 때 ‘문서 복구’ 창이 뜹니다.</li>
+            <li><b>암호 문서</b> — 열 때 암호를 묻습니다. <span class="menu">파일 › 문서 암호…</span>로 HWPX·DOCX·XLSX·PPTX에 암호를 겁니다.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2 id="writer">글 문서</h2>
+          <p>한컴오피스 한글의 단축키와 메뉴 이름을 대부분 그대로 씁니다.</p>
+          <ul>
+            <li><b>글자와 문단</b> — 글자 모양 <kbd>⌘L</kbd>, 문단 모양 <kbd>⌘T</kbd>, 스타일 <kbd>F6</kbd>. 스타일 1~10은 <kbd>⌃1</kbd>~<kbd>⌃0</kbd>입니다.</li>
+            <li><b>표</b> — <kbd>⌃N</kbd>, <kbd>T</kbd>로 만들고 <kbd>Tab</kbd>으로 칸을 옮겨 가며 채웁니다. <kbd>F5</kbd>로 셀 블록을 잡고 <kbd>M</kbd>을 누르면 셀이 합쳐집니다. 계산식은 <span class="menu">표 › 계산식</span>에 있습니다.</li>
+            <li><b>쪽</b> — 편집 용지 <kbd>F7</kbd>, 쪽 번호 <span class="menu">쪽 › 쪽 번호 매기기</span>, 머리말/꼬리말 <kbd>⌃N</kbd>, <kbd>H</kbd>. 인쇄 <kbd>⌘P</kbd>에서 모아 찍기와 소책자 모양도 고릅니다.</li>
+            <li><b>맞춤법</b> — 틀렸을 수 있는 말에 빨간 물결 밑줄이 그어집니다. 오른쪽 단추로 누르면 고칠 말이 나오고, 문서 전체는 <kbd>F8</kbd>로 봅니다.</li>
+            <li><b>첨삭 펜</b> — <span class="menu">입력 › 첨삭 펜</span>이나 펜 단추로 빨간펜·형광펜을 씁니다. 획은 글에 붙어 있어서 글이 밀려도 따라갑니다.</li>
+          </ul>
+          <figure><img src="assets/manual/ko/doc-table-filled.webp" loading="lazy" width="968" height="260" alt="글 문서에 넣은 3칸 표에 품목을 채운 모습"><figcaption>표는 <kbd>Tab</kbd>으로 칸을 옮기며 채웁니다.</figcaption></figure>
+        </section>
+
+        <section>
+          <h2 id="sheet">셈</h2>
+          <p>엑셀 파일은 셈으로 열립니다. 저장하면 손대지 않은 칸과 서식은 원본 그대로 남습니다.</p>
+          <ul>
+            <li><b>함수</b> — 420여 개. 칸에 <kbd>=</kbd>를 치고 몇 글자만 치면 함수 목록이 뜨고, 고른 뒤 칸을 끌면 범위가 들어갑니다. 한글 입력 상태로 쳐도 함수 이름으로 바뀝니다.</li>
+            <li><b>자동 합계</b> <kbd>⌥=</kbd> · <b>셀 서식</b> <kbd>⌘1</kbd> · <b>필터</b> <kbd>⌘⇧L</kbd></li>
+            <li><b>차트</b> — 범위를 고르고 <span class="menu">입력 › 차트 › 세로 막대형</span>처럼 종류를 누릅니다. 엑셀의 표준 차트로 저장됩니다.</li>
+            <li><b>문서로 연결</b> — <span class="menu">편집 › 연결하여 복사 (한글·발표로)</span>한 표를 글 문서나 발표에 붙이면, 시트 값이 바뀔 때 따라옵니다.</li>
+          </ul>
+          <figure><img src="assets/manual/ko/sheet-sum-list.webp" loading="lazy" width="560" height="368" alt="셈의 칸에 =SU 를 치자 SUM 등 함수 목록이 뜬 모습"><figcaption><kbd>=</kbd>와 몇 글자로 함수를 찾습니다.</figcaption></figure>
+        </section>
+
+        <section>
+          <h2 id="slides">발표</h2>
+          <p>파워포인트 파일(PPTX·PPSX·POTX, 옛 PPT)은 발표로 열립니다.</p>
+          <ul>
+            <li><b>새 발표</b> — 신호등의 <b>발표</b>를 누르고, <span class="menu">슬라이드 › 테마 바꾸기…</span>에서 테마를 고릅니다. 새 슬라이드는 <kbd>⌘M</kbd>입니다.</li>
+            <li><b>글 문서로 발표 만들기</b> — 글 문서에서 <span class="menu">파일 › 이 문서로 발표 만들기…</span>를 누르면 제목마다 슬라이드가 생깁니다.</li>
+            <li><b>발표하기</b> — <kbd>F5</kbd> 처음부터, <kbd>⇧F5</kbd> 현재 슬라이드부터, <kbd>⌥F5</kbd> 발표자 보기, <kbd>Esc</kbd> 끝내기. 모니터가 둘이면 청중 화면은 다른 모니터에 띄웁니다.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2 id="pdf">PDF</h2>
+          <p>PDF를 열면 메뉴에 ‘PDF’가 붙습니다. 한글이나 워드로 바꾸지 않고 그 자리에서 고칩니다.</p>
+          <ul>
+            <li><b>글 고치기</b> — <span class="menu">PDF › 글·그림 고치기</span>를 고르고 고칠 글을 누르면, 같은 글꼴과 크기의 편집 칸이 열립니다.</li>
+            <li><b>서명</b> — <span class="menu">PDF › 서명 넣기</span>에서 손글씨로 서명하거나 이름을 쳐서 만들고, 놓을 자리를 누릅니다.</li>
+            <li><b>칠하기와 쪽 정리</b> — <span class="menu">PDF › 글에 칠하기</span>(형광펜·밑줄·취소선), <span class="menu">PDF › 쪽 정리</span>(지우기·합치기·빼내기·돌리기).</li>
+            <li><b>저장</b> — 고친 것이 PDF 안에 들어가 다른 PDF 프로그램에서도 똑같이 보입니다. 스캔한 쪽과 세로쓰기 글은 고칠 수 없습니다.</li>
+          </ul>
+          <figure><img src="assets/manual/ko/pdf-sign-signature.webp" loading="lazy" width="588" height="405" alt="PDF 서명 넣기 창. 손글씨 칸에 서명을 그린 모습"><figcaption>만든 서명은 기억해 두었다가 다음에 바로 씁니다.</figcaption></figure>
+        </section>
+
+        <section>
+          <h2 id="ai">하이퍼 AI</h2>
+          <p>메뉴 막대의 <b>AI</b> 단추나 <span class="menu">도구 › 하이퍼 AI</span>로 오른쪽에 엽니다. 문서·셈·발표를 읽고, 말로 시킨 일을 고칠 안으로 냅니다.</p>
+          <ul>
+            <li><b>연결</b> — 창 위의 톱니(⚙)에서 로그인(애플·구글·카카오)하고 내 Claude API 키를 넣거나, <b>내 컴퓨터 모델 (Ollama)</b>을 고릅니다. 연결은 무료이고, 내 컴퓨터 모델은 문서가 밖으로 나가지 않습니다.</li>
+            <li><b>적용</b> — 고칠 안은 카드로 나옵니다. <b>적용</b>을 눌러야 문서에 들어가고, <kbd>⌘Z</kbd>로 되돌립니다.</li>
+            <li><b>오른쪽 클릭</b> — 글을 고르고 오른쪽 클릭하면 그 부분만 하이퍼 AI로 다듬습니다.</li>
+            <li><b>첨삭과 함께</b> — 첨삭 펜으로 표시한 뒤 ‘첨삭대로 고쳐 줘’라고 하면 그은 자리를 읽고 고칠 안을 냅니다.</li>
+          </ul>
+          <figure><img src="assets/manual/ko/ai-connect-pane.webp" loading="lazy" width="340" height="653" alt="오른쪽에 연 하이퍼 AI 창" style="max-width: 300px"><figcaption>하이퍼 AI 창.</figcaption></figure>
+        </section>
+
+        <section>
+          <h2 id="agents">AI 에이전트 연결</h2>
+          <p>Claude Code·Claude Desktop 같은 AI 에이전트에 하이퍼세븐 오피스를 붙이면, 에이전트가 한글·워드·엑셀·파워포인트 파일을 직접 읽고 바꿀 곳만 고칩니다. 앱 안에 들어 있어 따로 설치할 것은 없습니다.</p>
+          <ul>
+            <li><span class="menu">도구 › AI 연결 (MCP)…</span>를 누르면 붙이는 명령이 나옵니다. <b>복사</b>로 복사해 에이전트에 넣습니다.</li>
+            <li>에이전트에게 말로 시킵니다. 예: ‘안내문.hwp 에서 이전 날짜를 다음 달 15일로 바꿔 줘’. 시킨 곳만 바뀌고 서식은 그대로입니다.</li>
+            <li>원본과 같은 이름으로 저장하면 이전 파일을 .bak으로 하나 남깁니다. 도구 목록과 명령줄은 <a href="manual.html#agents">매뉴얼</a>에 있습니다.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2 id="keys">단축키</h2>
+          <p>아래는 맥 키입니다. 윈도우판은 한글 Windows 방식 키를 쓰고, 목록은 <span class="menu">도구 › 단축키 도움말</span>에서 봅니다.</p>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>기능</th><th>키</th></tr></thead>
+              <tbody>
+                <tr><td>명령 찾기</td><td><kbd>⌘K</kbd></td></tr>
+                <tr><td>새 문서 · 문서마당</td><td><kbd>⌘N</kbd> · <kbd>⌃⌥N</kbd></td></tr>
+                <tr><td>불러오기 · 저장 · 다른 이름으로</td><td><kbd>⌘O</kbd> · <kbd>⌘S</kbd> · <kbd>⇧⌘S</kbd></td></tr>
+                <tr><td>편집 용지 · 인쇄</td><td><kbd>F7</kbd> · <kbd>⌘P</kbd></td></tr>
+                <tr><td>찾기 · 찾아 바꾸기</td><td><kbd>⌘F</kbd> · <kbd>⇧⌘H</kbd></td></tr>
+                <tr><td>글자 모양 · 문단 모양 · 스타일</td><td><kbd>⌘L</kbd> · <kbd>⌘T</kbd> · <kbd>F6</kbd></td></tr>
+                <tr><td>표 · 그림</td><td><kbd>⌃N</kbd>, <kbd>T</kbd> · <kbd>⌃N</kbd>, <kbd>I</kbd></td></tr>
+                <tr><td>쪽 번호 · 머리말/꼬리말</td><td><kbd>⌃N</kbd>, <kbd>P</kbd> · <kbd>⌃N</kbd>, <kbd>H</kbd></td></tr>
+                <tr><td>맞춤법 · 단축키 도움말</td><td><kbd>F8</kbd> · <kbd>⇧⌘/</kbd></td></tr>
+                <tr><td>되돌리기 · 다시 실행</td><td><kbd>⌘Z</kbd> · <kbd>⇧⌘Z</kbd></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="muted small"><kbd>⌃N</kbd>, <kbd>T</kbd>는 <kbd>⌃N</kbd>을 누르고 4초 안에 <kbd>T</kbd>를 누르는 것입니다.</p>
+        </section>
+
+        <section>
+          <h2 id="more">더 보기</h2>
+          <ul>
+            <li><a href="manual.html">매뉴얼</a> — 공문 쓰기, 한글 파일을 워드로 보내기, 합계와 차트, PDF 서명까지 그림과 함께 따라 합니다.</li>
+            <li><b>문제 알리기</b> — <span class="menu">도구 › 문제 알리기…</span>에 한 줄만 적어 보냅니다. 문서 내용은 보내지 않습니다.</li>
+            <li><a href="cad-quick.html">캐드 퀵매뉴얼</a> — 하이퍼세븐 캐드를 10분 만에 둘러봅니다.</li>
+          </ul>
+        </section>
+      </article>
+    </div>
+  </main>
+
+
+  <footer>
+    <div class="wrap">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/brand/hyperseven.svg" alt="HyperSeven" width="151" height="22" /></a>
+        <p class="tagline">글짓기부터 집짓기까지.</p>
+        <p class="social"><span>소식</span><a href="https://x.com/hypersevenlabs" target="_blank" rel="noopener">X</a><a href="https://www.instagram.com/hypersevenlabs/" target="_blank" rel="noopener">Instagram</a><a href="https://www.threads.com/@hypersevenlabs" target="_blank" rel="noopener">Threads</a><a href="https://www.youtube.com/@hypersevenlabs" target="_blank" rel="noopener">YouTube</a></p>
+        <p class="legal">본 제품은 한글과컴퓨터의 한글 문서 파일(.hwp) 공개 문서를 참고하여 개발하였습니다. ‘한글’과 ‘HWP’는 한글과컴퓨터의 상표입니다.</p>
+        <p class="legal">히스테리시스 · 대표 신인수 · 사업자등록번호 729-75-00526 · 경기도 용인시 수지구 동천로178번길 22, 301호</p>
+        <p class="legal">© 2026 히스테리시스 (HYSTERESIS) · 하이퍼세븐은 히스테리시스의 제품입니다.</p>
+      </div>
+      <div class="cols">
+        <div>
+          <h4>도구</h4>
+          <ul>
+            <li><a href="office.html">하이퍼세븐 오피스</a></li>
+            <li><a href="cad.html">하이퍼세븐 캐드</a></li><li><a href="references.html">레퍼런스 갤러리</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>지원</h4>
+          <ul>
+            <li><a href="manuals.html">매뉴얼</a></li>
+            <li><a href="notes.html">업데이트 내역</a></li>
+            <li><a href="office.html#faq">자주 묻는 질문</a></li>
+            <li><a href="llms.txt">AI 에이전트용 안내</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>문의</h4>
+          <ul>
+            <li><a href="business.html">함께 일하기</a></li>
+            <li><a data-contact href="https://github.com/dongyoun/sejong/issues">GitHub에 남기기</a></li>
+            <li class="mail-only"><a data-email href="#">이메일로 연락하기</a></li>
+            <li class="sponsor-only"><a href="support.html">응원하기</a></li>
+            <li><a href="terms.html">이용약관</a></li>
+            <li><a href="privacy.html">개인정보 처리방침</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/site.js?v=2b4cea6221" data-root=""></script>
+</body>
+</html>
