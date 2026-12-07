@@ -1,7 +1,7 @@
 {
   "product": "sejong",
   "version": "3.5.11",
-  "date": "2026-12-05",
+  "date": "2026-12-08",
   "minVersion": "0.0.0",
   "page": "https://hyperseven.pages.dev",
   "notes": "첨삭을 AI로 반영할 때 그은 자리만 정확히 고칩니다.\n- 한 글자에 줄을 그으면, 문단에 같은 글자가 여럿이어도 그은 그 글자만 지웁니다.\n- AI가 반영한 첨삭만 정리하고, 남은 첨삭은 그대로 둡니다.\n- 반영한 편집을 저장하지 않고 닫으면, 다시 열 때 첨삭도 그대로 돌아옵니다.\n- 문제 알림은 긴 오류 글도 곧바로 정리하고, 예전 판에서 쌓인 기록도 같은 기준으로 다듬어 보냅니다.",
@@ -58,7 +58,14 @@
     "links": {
       "support": "https://github.com/dongyoun/sejong/issues",
       "report": "https://hyperseven.pages.dev/api/report"
+    },
+    "notice": {
+      "id": "operator-2026-12-15",
+      "level": "info",
+      "until": "2026-12-15",
+      "text": "12월 15일부터 하이퍼세븐 운영자가 하이퍼세븐랩스로 바뀝니다 — 홈페이지의 이용약관·개인정보 처리방침에 알렸습니다. From Dec 15, HyperSeven is operated by HyperSeven Labs (see Terms and Privacy on our website).",
+      "link": "https://hypersevenlabs.com/privacy#transfer"
     }
   },
-  "sig": "p4CMwpSQad0kMUImF5m0SPrsd1GhcwsBzTRy/vB9Nis6u1TGoSVzerW2eZmwQK754OoMJEZgQ2t2zbM34fXACQ=="
+  "sig": "PYn7FRNVkTOeBI0XtA7eBwSzk104EVBun2nq3K8uOSu83l6qznRfIPEVDRzDZgrdKhSTwTV9kTGdr0odexOyAg=="
 }
