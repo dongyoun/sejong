@@ -1,0 +1,1235 @@
+<!doctype html>
+<html lang="ko" data-store data-sponsor data-mail>
+<head>
+  <meta charset="utf-8" />
+  <script>(function(){var o={"dongyoun.github.io":7,"hyperseven.pages.dev":0};if(location.host in o)location.replace("https://hypersevenlabs.com"+location.pathname.slice(o[location.host])+location.search+location.hash)})()</script>
+  <script>(function(){try{if(["dongyoun.github.io","hyperseven.pages.dev"].indexOf(location.host)>=0)return;try{localStorage.removeItem('hs.site.lang')}catch(e){}var a={"en":"en/cad-features.html","ja":"en/cad-features.html"},s='';try{s=sessionStorage.getItem('hs.site.lang')||''}catch(e){}if(s==='ko'||/bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent))return;var w=a[s]?s:'';if(!w){var ls=[].concat(navigator.languages&&navigator.languages.length?[].slice.call(navigator.languages):[navigator.language||'']).map(function(x){return String(x).slice(0,2).toLowerCase()}),tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}if(ls.indexOf('ko')>=0||tz==='Asia/Seoul')return;for(var i=0;i<ls.length&&!w;i++)if(a[ls[i]])w=ls[i];if(!w)w=tz==='Asia/Tokyo'&&a.ja?'ja':'en'}if(a[w])location.replace(a[w]+location.search+location.hash)}catch(e){}})()</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light" />
+  <meta name="theme-color" content="#ffffff" />
+  <title>기능 모두 보기 — 하이퍼세븐 캐드</title>
+  <meta name="description" content="하이퍼세븐 캐드의 기능을 한 쪽에: 기획·법규, 작업 공간마다의 도구(기능 지도), 구조·설비·전기·소방, 설계 다음의 일(모듈), 협업과 파일 형식, AI." />
+  <meta property="og:site_name" content="HyperSeven" />
+  <meta property="og:title" content="기능 모두 보기 — 하이퍼세븐 캐드" />
+  <meta property="og:description" content="하이퍼세븐 캐드의 기능을 한 쪽에: 기획·법규, 작업 공간마다의 도구(기능 지도), 구조·설비·전기·소방, 설계 다음의 일(모듈), 협업과 파일 형식, AI." />
+  <meta property="og:image" content="https://hypersevenlabs.com/assets/og.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="canonical" href="https://hypersevenlabs.com/cad-features" />
+  <meta property="og:url" content="https://hypersevenlabs.com/cad-features" />
+  <link rel="alternate" hreflang="ko" href="https://hypersevenlabs.com/cad-features" />
+  <link rel="alternate" hreflang="en" href="https://hypersevenlabs.com/en/cad-features" />
+  <link rel="alternate" hreflang="x-default" href="https://hypersevenlabs.com/cad-features" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" />
+  <link rel="icon" href="assets/brand/icon-labs.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="assets/style.css?v=a34011b790" />
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="하이퍼세븐 처음 화면"><img src="assets/brand/hyperseven.svg" alt="HyperSeven" width="165" height="24" /></a>
+      <nav aria-label="주 메뉴">
+        <a href="office.html">오피스</a>
+        <a href="cad.html">캐드</a>
+        <a href="cad-manual.html" aria-current="page">매뉴얼</a>
+        <a href="notes.html">업데이트</a>
+        <a class="nav-support sponsor-only" href="support.html" aria-label="응원하기"><span aria-hidden="true">♥</span> 응원하기</a>
+        <a class="nav-cta" href="cad.html#download">다운로드</a>
+      </nav>
+      <details class="lang"><summary aria-label="언어 바꾸기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z" /></svg><span>한국어</span></summary><div class="lang-list"><a href="cad-features.html" hreflang="ko" lang="ko" data-l="ko" aria-current="true">한국어</a><a href="en/cad-features.html" hreflang="en" lang="en" data-l="en">English</a><a href="ja/index.html" hreflang="ja" lang="ja" data-l="ja">日本語</a></div></details>
+    </div>
+  </header>
+
+<!-- 이 쪽은 캐드 저장소의 scripts/manual/build.py 가 docs/manual/ 에서 만든다. 여기서 고치지 않는다. -->
+  <main>
+    <div class="wrap doc-head">
+      <div class="kicker blue">기능 모두 보기 · 하이퍼세븐 캐드</div>
+      <h1>앱에 있는 도구를 한 쪽에</h1>
+      <p>앱의 기능 지도와 같은 차례로 작업 공간마다의 도구를 적었습니다. 도구 이름과 설명은 앱 화면의 글 그대로이고, 앱의 코드에서 뽑아 만듭니다. 처음이라면 <a href="cad-quick.html">퀵매뉴얼</a>부터 봅니다.</p>
+    </div>
+
+    <div class="wrap doc">
+      <nav class="toc" aria-label="기능 모두 보기 목차">
+        <details open>
+          <summary>목차</summary>
+          <div class="grp">한눈에</div>
+          <a href="#overview">한 모델, 여러 일</a>
+          <a href="#plan">기획 · 법규</a>
+          <div class="grp">저작 — 기능 지도</div>
+          <a href="#authoring">작업 공간</a>
+          <a href="#ws-draft">2D 제도</a>
+          <a href="#ws-model">3D 모델링</a>
+          <a href="#ws-surface">곡면 모델링</a>
+          <a href="#ws-bim">BIM 설계</a>
+          <a href="#ws-render">렌더</a>
+          <a href="#ws-node">노드 트리</a>
+          <div class="grp">협력과 그다음</div>
+          <a href="#disciplines">구조 · 설비 · 전기 · 소방</a>
+          <a href="#modules">설계 다음의 일</a>
+          <a href="#files">협업 · 파일</a>
+          <a href="#ai">AI</a>
+        </details>
+      </nav>
+
+      <article class="manual">
+        <section>
+          <h2 id="overview">한 모델, 여러 일</h2>
+          <p>건물의 기획 · 설계부터 협력 분야(구조 · 설비 · 전기 · 소방)와의 협업, 시공, 운영까지 같은 모델에서 합니다. 2D 도면, 3D 모델, 곡면, BIM 이 한 파일에 있고, 작업 공간은 그 모델을 다루는 도구 묶음입니다.</p>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>작업 공간</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td><a href="#ws-draft">2D 제도</a></td><td>선·원·치수로 평면 도면을 그립니다. 종이에 자를 대고 그리듯이 (DWG·DXF)</td></tr>
+                <tr><td><a href="#ws-model">3D 모델링</a></td><td>면을 그리고 밀고 당겨 입체를 빠르게 만듭니다 (SKP)</td></tr>
+                <tr><td><a href="#ws-surface">곡면 모델링</a></td><td>곡선을 긋고 곡면으로 이어 매끄럽고 정밀한 형태를 만듭니다 (3DM·STEP)</td></tr>
+                <tr><td><a href="#ws-bim">BIM 설계</a></td><td>BIM은 건물 정보 모델입니다. 선이 아니라 벽·문·창·바닥 같은 부품으로 건물을 짓습니다. 평면·단면·수량표가 자동으로 따라옵니다 (IFC·RVT)</td></tr>
+                <tr><td><a href="#ws-render">렌더</a></td><td>만든 모델에 재질과 빛을 입혀 사진 같은 이미지를 만듭니다</td></tr>
+                <tr><td><a href="#ws-node">노드 트리</a></td><td>숫자와 규칙을 상자(노드)로 놓고 선으로 이어 형태를 만듭니다. AI에게 말로 시켜 노드 트리를 짜게 할 수도 있습니다. 숫자를 바꾸면 형태가 따라 바뀐다 (GH 가져오기)</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <figure><div class="window dark"><img src="assets/manual/cad/ko/q-atlas.webp" loading="lazy" width="1600" height="1012" alt="찾기 창의 기능 지도 보기. 작업 공간마다 도구 묶음이 한 창에 펼쳐져 있다"></div><figcaption>앱의 기능 지도(⌘K). 이 쪽의 ‘작업 공간’과 같은 차례입니다.</figcaption></figure>
+          <p>다른 프로그램에서 쓰던 명령은 명령줄과 찾기(<kbd>⌘K</kbd>)에서 그 이름으로 부릅니다. AutoCAD · Rhino · SketchUp · Revit · Archicad 의 명령 가운데 옮겨 올 것으로 삼은 2,919개에서 2,916개가 ‘동작’(주 경로와 주요 옵션이 된다. 원본과 하나하나 대조하지는 않았다)이고, 3개는 일부만 됩니다. 기능 지도에 없는 이런 명령도 이름으로 돕니다.</p>
+        </section>
+
+        <section>
+          <h2 id="plan">기획 · 법규</h2>
+          <p>대지 경계와 법규 조건에서 지을 수 있는 크기를 보고, 그린 모델을 재어 봅니다. 법규 값은 참고로 보여 주고, 그리기를 막지 않습니다.</p>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>도구</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>인허가 검토</td><td>건폐율·용적률·높이·일조·주차를 모델에서 계산하고 구적도를 냅니다</td></tr>
+                <tr><td>법정 최대 볼륨</td><td>정북 일조·공동주택 채광 사선으로 깎인 최대 덩어리와 규모 상한을 냅니다</td></tr>
+                <tr><td>대지 경계선</td><td>일점쇄선과 면적. 면적표의 대지면적이 됩니다</td></tr>
+                <tr><td>면적 평면</td><td>층마다 벽 중심선까지 면적을 측정하고 면적 평면을 만듭니다</td></tr>
+                <tr><td>면적 방식</td><td>면적 계산 방식을 표로 관리합니다</td></tr>
+                <tr><td>매스</td><td>덩어리를 만들고 건물로 바꿉니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>단계</th><th>모듈</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>기획</td><td>요구</td><td>필요한 실과 면적을 적어 두고, 그린 모델이 그것을 얼마나 채웠는지 봅니다</td></tr>
+                <tr><td>설계</td><td>피난</td><td>층마다 가장 먼 곳과 계단까지의 보행거리를 재고, 직통계단의 수와 사이 거리를 조문에 대어 봅니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>인허가 검토가 쓰는 건폐율 · 용적률 상한은 인허가 검토 설정에서 고른 용도지역과 직접 넣은 값에서 옵니다. 실제 인허가는 그 지역의 법령과 조례로 확인합니다.</p>
+        </section>
+
+        <section>
+          <h2 id="authoring">작업 공간</h2>
+          <p>찾기(<kbd>⌘K</kbd>)의 <b>기능 지도</b>와 같은 차례와 묶음입니다. 한 작업 공간 안에서 같은 도구는 한 번만 적었고, 이름이나 하는 일이 그 작업 공간 도구 줄의 도구와 같은 것은 끝의 <b>다른 방식</b>에 모았습니다. 같은 도구가 여러 작업 공간에 있으면 그 작업 공간마다 적었습니다.</p>
+          <h3 id="ws-draft">2D 제도</h3>
+          <p>선·원·치수로 평면 도면을 그립니다. 종이에 자를 대고 그리듯이 (DWG·DXF)</p>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>그리기</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>선</td><td>연속으로 선을 그립니다</td></tr>
+                <tr><td>폴리선</td><td>선과 호를 하나로 만듭니다. 폭을 지정할 수 있습니다</td></tr>
+                <tr><td>사각형</td><td>두 코너를 지정해 사각형을 그립니다</td></tr>
+                <tr><td>원</td><td>중심과 반지름, 또는 2점·3점·접선으로 원을 그립니다</td></tr>
+                <tr><td>호</td><td>시작점·중심·끝점·각도 등 11가지 방법으로 호를 그립니다</td></tr>
+                <tr><td>타원</td><td>축과 거리로 타원이나 타원 호를 그립니다</td></tr>
+                <tr><td>다각형</td><td>내접·외접·모서리 길이로 정다각형을 그립니다</td></tr>
+                <tr><td>스플라인</td><td>지정한 점을 지나는 매끄러운 곡선을 그립니다</td></tr>
+                <tr><td>점</td><td>지정한 위치에 점을 배치합니다</td></tr>
+                <tr><td>도넛</td><td>폭이 있는 고리를 그립니다</td></tr>
+                <tr><td>무한선</td><td>끝없이 뻗는 기준선을 수평·수직·각도로 그립니다</td></tr>
+                <tr><td>반직선</td><td>한 점에서 한쪽으로 끝없이 뻗는 선을 그립니다</td></tr>
+                <tr><td>다중선</td><td>나란한 선 여러 줄을 한 번에 그립니다</td></tr>
+                <tr><td>수정 구름</td><td>수정할 곳을 구름 모양 선으로 둘러 표시합니다</td></tr>
+                <tr><td>가림막</td><td>뒤를 가립니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>주석</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>이어 재기 치수</td><td>벽·그리드·기둥·문을 차례로 클릭해 연속 치수를 답니다. 요소를 따라갑니다</td></tr>
+                <tr><td>치수</td><td>선이나 벽면을 누르거나 두 점을 찍고, 치수선 자리를 누릅니다</td></tr>
+                <tr><td>문자</td><td>점을 지정하고 글자를 입력합니다</td></tr>
+                <tr><td>지시선</td><td>화살표와 글자로 지시선을 그립니다</td></tr>
+                <tr><td>해치</td><td>닫힌 곡선을 칠합니다</td></tr>
+                <tr><td>태그</td><td>요소의 번호를 그 곁에 붙입니다. 요소를 따라갑니다</td></tr>
+                <tr><td>모두 태그</td><td>이 층의 문·창에 태그를 붙입니다</td></tr>
+                <tr><td>표고</td><td>슬래브·지붕이나 단면의 높이를 표시합니다</td></tr>
+                <tr><td>좌표</td><td>N·E 값을 표시합니다</td></tr>
+                <tr><td>경사</td><td>지붕 면의 경사를 표시합니다</td></tr>
+                <tr><td>방위표</td><td>북쪽을 가리키는 기호를 도면에 배치합니다</td></tr>
+                <tr><td>뷰 참조</td><td>뷰가 배치된 시트 번호를 따라갑니다</td></tr>
+                <tr><td>재질 태그</td><td>클릭한 요소의 재질 이름을 지정한 위치에 답니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>상세</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>상세 부재</td><td>상세도에 배치하는 2D 부재. 라이브러리에서 그림으로 선택해도 됩니다</td></tr>
+                <tr><td>반복 상세</td><td>선을 따라 부재를 반복합니다</td></tr>
+                <tr><td>단열재</td><td>폭을 정해 물결 무늬 단열재를 그립니다</td></tr>
+                <tr><td>기호</td><td>방위·중심선·번호 노트 같은 기호를 놓습니다</td></tr>
+                <tr><td>번호 노트</td><td>번호 기호를 배치하고 내용은 노트 블록에 모읍니다</td></tr>
+                <tr><td>경간 방향</td><td>슬래브의 경간 방향을 정하고 기호를 표시합니다</td></tr>
+                <tr><td>디딤판 번호</td><td>계단을 따라 번호를 붙입니다</td></tr>
+                <tr><td>보 주석</td><td>이 층의 보에 이름을 표기합니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>수정</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>이동</td><td>선택한 항목을 기준점에서 새 위치로 옮깁니다</td></tr>
+                <tr><td>복사</td><td>선택한 항목을 기준점에서 새 위치로 복사합니다</td></tr>
+                <tr><td>회전</td><td>기준점을 중심으로 선택한 항목을 돌립니다</td></tr>
+                <tr><td>대칭</td><td>두 점을 잇는 선을 기준으로 대칭 복사합니다</td></tr>
+                <tr><td>배율</td><td>기준점에서 선택한 항목의 크기를 바꿉니다</td></tr>
+                <tr><td>간격 띄우기</td><td>거리나 통과점을 정해 나란히 띄운 선을 그립니다</td></tr>
+                <tr><td>자르기</td><td>자를 쪽을 클릭하세요</td></tr>
+                <tr><td>연장</td><td>늘일 쪽을 클릭하세요</td></tr>
+                <tr><td>모깎기</td><td>두 곡선을 둥글게 연결합니다</td></tr>
+                <tr><td>모따기</td><td>두 곡선을 비스듬히 연결합니다</td></tr>
+                <tr><td>늘이기</td><td>창에 포함된 점만 이동합니다</td></tr>
+                <tr><td>배열</td><td>선택한 항목을 줄과 칸의 격자로 복사합니다</td></tr>
+                <tr><td>원형 배열</td><td>중심 둘레로 돌려 가며 복사합니다</td></tr>
+                <tr><td>끊기</td><td>두 점 사이를 삭제합니다</td></tr>
+                <tr><td>연결</td><td>맞닿은 곡선을 하나로 잇습니다</td></tr>
+                <tr><td>길이 조정</td><td>증분·퍼센트·합계·끌기로 선의 길이를 바꿉니다</td></tr>
+                <tr><td>폴리선 편집</td><td>폴리선을 닫거나 잇고 폭과 정점을 수정합니다</td></tr>
+                <tr><td>정렬</td><td>원본 점을 대상 점에 맞춥니다</td></tr>
+                <tr><td>분해</td><td>낱개로 풉니다</td></tr>
+                <tr><td>삭제</td><td>선택한 것을 삭제합니다</td></tr>
+                <tr><td>중복 정리</td><td>겹친 선과 같은 객체를 정리합니다</td></tr>
+                <tr><td>속성 맞추기</td><td>원본 속성을 옮깁니다</td></tr>
+                <tr><td>묶기</td><td>컴포넌트로 묶습니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>구속</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>수평 구속</td><td>선을 수평으로 구속합니다</td></tr>
+                <tr><td>수직 구속</td><td>선을 수직으로 구속합니다</td></tr>
+                <tr><td>평행 구속</td><td>둘째 선이 첫째와 나란해집니다</td></tr>
+                <tr><td>직교 구속</td><td>둘째 선이 첫째와 직각이 됩니다</td></tr>
+                <tr><td>일치 구속</td><td>두 점을 일치시킵니다</td></tr>
+                <tr><td>같은 길이</td><td>두 선의 길이를 같게 합니다</td></tr>
+                <tr><td>접함 구속</td><td>원이 선이나 다른 원에 접하도록 구속합니다</td></tr>
+                <tr><td>고정</td><td>움직이지 않게 고정합니다</td></tr>
+                <tr><td>자동 구속</td><td>거의 맞는 관계를 찾아 구속합니다</td></tr>
+                <tr><td>치수 구속</td><td>이름 붙은 치수가 형상을 결정합니다</td></tr>
+                <tr><td>구속 삭제</td><td>선택한 객체의 구속을 삭제합니다</td></tr>
+                <tr><td>매개변수</td><td>이름 붙은 값을 수정합니다</td></tr>
+                <tr><td>구속 설정</td><td>구속 막대·치수 값 표시와 자동 구속 허용값을 정합니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>레이어</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>레이어 격리</td><td>선택한 객체의 레이어만 남깁니다</td></tr>
+                <tr><td>격리 해제</td><td>레이어를 격리하기 전 상태로 되돌립니다</td></tr>
+                <tr><td>레이어 끄기</td><td>선택한 객체의 레이어를 끕니다</td></tr>
+                <tr><td>모두 켜기</td><td>모든 레이어를 켭니다</td></tr>
+                <tr><td>레이어 동결</td><td>선택한 객체의 레이어를 동결합니다</td></tr>
+                <tr><td>레이어 잠금</td><td>선택한 객체의 레이어를 잠급니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>조회</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>거리</td><td>두 점 사이의 거리를 잽니다</td></tr>
+                <tr><td>면적</td><td>점이나 객체로 면적을 잽니다. 더하고 뺄 수 있습니다</td></tr>
+                <tr><td>객체 정보</td><td>선택한 객체의 값을 봅니다</td></tr>
+                <tr><td>점 좌표</td><td>점의 좌표를 봅니다</td></tr>
+                <tr><td>LISP 불러오기</td><td>.lsp를 불러옵니다. 끌어다 놓아도 됩니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h3 id="ws-model">3D 모델링</h3>
+          <p>면을 그리고 밀고 당겨 입체를 빠르게 만듭니다 (SKP)</p>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>그리기</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>선</td><td>지정하는 대로 연결합니다. 닫히면 면이 생기고 면 위에 그으면 나뉩니다</td></tr>
+                <tr><td>자유 곡선</td><td>끌어서 그립니다. 끝이 시작에 닿으면 면이 생깁니다</td></tr>
+                <tr><td>사각형</td><td>두 구석으로 사각형 면을 그립니다. 면 위에서는 그 면에 놓입니다</td></tr>
+                <tr><td>회전 사각형</td><td>첫 변을 어느 방향으로든 긋고 높이를 줍니다</td></tr>
+                <tr><td>원</td><td>중심과 반지름. 면 위면 그 면에 배치됩니다</td></tr>
+                <tr><td>다각형</td><td>변의 수·중심·반지름으로 다각형을 그립니다</td></tr>
+                <tr><td>호</td><td>두 끝점과 볼록한 높이로 호를 그립니다</td></tr>
+                <tr><td>세 점 호</td><td>시작점, 호 위의 점, 끝점으로 호를 그립니다</td></tr>
+                <tr><td>호(중심)</td><td>중심, 시작점, 끼인각으로 호를 그립니다</td></tr>
+                <tr><td>부채꼴</td><td>호와 두 반지름. 닫혀서 면이 생깁니다</td></tr>
+                <tr><td>3D 글자</td><td>글자를 면과 입체로 만듭니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>붙는 형상</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>밀기·당기기</td><td>면을 클릭해 끕니다. 맞은편까지 밀면 뚫립니다</td></tr>
+                <tr><td>간격 띄우기</td><td>면 안쪽으로 고리를 긋습니다</td></tr>
+                <tr><td>따라가기</td><td>면을 선택한 경로로 쓸어 갑니다</td></tr>
+                <tr><td>이동</td><td>선택한 항목을 옮깁니다. 붙은 형상이 따라 늘어납니다</td></tr>
+                <tr><td>회전</td><td>선택한 항목을 회전합니다. 면 위에서는 그 면의 축으로 돕니다</td></tr>
+                <tr><td>배율</td><td>상자의 손잡이를 끌어 크기를 바꿉니다. 코너는 균등하게 바뀝니다</td></tr>
+                <tr><td>지우개</td><td>모서리를 삭제하면 그 면도 없어지고, 같은 평면이면 합쳐집니다</td></tr>
+                <tr><td>그룹 만들기</td><td>그룹으로 묶으면 바깥 형상에 붙지 않습니다. 두 번 클릭하면 안으로 들어갑니다</td></tr>
+                <tr><td>컴포넌트</td><td>복사한 것이 함께 바뀝니다. 두 번 클릭하면 안으로 들어갑니다</td></tr>
+                <tr><td>그룹 해제</td><td>그룹을 풀어 바깥 형상에 붙입니다</td></tr>
+                <tr><td>모서리 나누기</td><td>끝으로 갈수록 많이 나눕니다. 입력하면 조각 수입니다</td></tr>
+                <tr><td>곡선으로 결합</td><td>이어진 모서리가 하나로 선택됩니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>안내선</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>줄자</td><td>두 점을 재고 안내점을 둡니다. 모서리에서 끌면 나란한 안내선이 됩니다</td></tr>
+                <tr><td>각도기</td><td>중심과 기준선을 정하고 각도로 안내선을 둡니다</td></tr>
+                <tr><td>안내선 삭제</td><td>현재 맥락의 안내선을 모두 삭제합니다</td></tr>
+                <tr><td>치수</td><td>두 점이나 모서리를 재어 공중에 둡니다. 모서리가 움직이면 따라갑니다</td></tr>
+                <tr><td>지시선 글</td><td>지정한 곳의 길이·면적·좌표를 읽어 글로 표기합니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>카메라</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>눈 위치</td><td>지정한 곳 위 눈높이에 섭니다. 이어서 둘러봅니다</td></tr>
+                <tr><td>둘러보기</td><td>눈을 그대로 두고 끌어서 고개를 돌립니다</td></tr>
+                <tr><td>걷기</td><td>끌어서 걷습니다. 화살표로도 걸을 수 있습니다</td></tr>
+                <tr><td>시야각</td><td>도나 35mm처럼 입력합니다</td></tr>
+                <tr><td>2점 투시</td><td>세로선이 수직으로 서는 2점 투시로 표시합니다</td></tr>
+                <tr><td>앞 시점</td><td>지나온 시점으로 돌아갑니다</td></tr>
+                <tr><td>다음 시점</td><td>되돌아온 시점에서 다시 다음 시점으로 갑니다</td></tr>
+                <tr><td>장면 저장</td><td>현재 시점을 이름 붙여 저장합니다</td></tr>
+                <tr><td>장면 재생</td><td>장면을 차례로 지나갑니다. 다시 클릭하면 멈춥니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>지형</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>빈 판에서</td><td>칸 크기와 두 코너로 지형 판을 만듭니다</td></tr>
+                <tr><td>등고선에서</td><td>선택한 선의 점들로 삼각망을 짭니다</td></tr>
+                <tr><td>다듬기</td><td>둘레를 정하고 클릭해서 올리거나 내립니다</td></tr>
+                <tr><td>얹기</td><td>선택한 선을 위에서 내려 지형에 긋습니다</td></tr>
+                <tr><td>찍기</td><td>면의 윤곽 위치를 평평하게 찍고 둘레를 비탈로 연결합니다</td></tr>
+                <tr><td>잘게 나누기</td><td>선택한 삼각형이 넷이 됩니다</td></tr>
+                <tr><td>대각선 바꾸기</td><td>두 삼각형 사이 모서리를 다른 대각선으로 바꿉니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>솔리드</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>솔리드 합치기</td><td>닫힌 그룹 둘을 하나의 솔리드로 합칩니다</td></tr>
+                <tr><td>솔리드 빼기</td><td>첫 그룹에서 둘째 그룹을 뺍니다</td></tr>
+                <tr><td>솔리드 겹친 부분</td><td>두 그룹이 겹친 부분만 남깁니다</td></tr>
+                <tr><td>바깥 껍질</td><td>여러 그룹을 합치고 안쪽 면을 없앱니다</td></tr>
+                <tr><td>솔리드 다듬기</td><td>첫 그룹은 그대로 두고 둘째에서 겹친 부분을 뺍니다</td></tr>
+                <tr><td>솔리드 나누기</td><td>겹친 부분과 나머지 둘, 세 조각이 됩니다</td></tr>
+                <tr><td>붙는 형상으로</td><td>가져온 메시나 입체를 면과 모서리로 바꿔 직접 수정합니다</td></tr>
+                <tr><td>부드럽게</td><td>모서리를 숨기고 면을 이어 보이게 합니다</td></tr>
+                <tr><td>면 교차</td><td>면끼리 만나는 곳에 모서리를 긋습니다</td></tr>
+                <tr><td>면 뒤집기</td><td>뒷면이 보이는 면을 바로잡습니다</td></tr>
+                <tr><td>면 방향 맞추기</td><td>이어진 면의 앞뒤를 한 면에 맞춥니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>곡선·입체</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>면</td><td>면을 그립니다. 면 위에도 그릴 수 있습니다</td></tr>
+                <tr><td>곡선 밀어올리기</td><td>곡선을 높이만큼 밀어 올려 면이나 입체를 만듭니다</td></tr>
+                <tr><td>회전체</td><td>곡선을 축 둘레로 돌려 회전체를 만듭니다</td></tr>
+                <tr><td>로프트</td><td>곡선들 사이를 연결합니다</td></tr>
+                <tr><td>스윕</td><td>단면 곡선을 레일을 따라 쓸어 곡면을 만듭니다</td></tr>
+                <tr><td>파이프</td><td>곡선을 따라 둥근 관을 만듭니다</td></tr>
+                <tr><td>세분</td><td>다각형 틀을 부드러운 곡면으로 세분합니다</td></tr>
+                <tr><td>모서리 깎기</td><td>모서리를 깎습니다</td></tr>
+                <tr><td>등고선</td><td>입체를 일정 간격으로 자릅니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>제도</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>폴리선</td><td>선과 호를 하나로 만듭니다. 폭을 지정할 수 있습니다</td></tr>
+                <tr><td>타원</td><td>축과 거리로 타원이나 타원 호를 그립니다</td></tr>
+                <tr><td>스플라인</td><td>지정한 점을 지나는 매끄러운 곡선을 그립니다</td></tr>
+                <tr><td>점</td><td>지정한 위치에 점을 배치합니다</td></tr>
+                <tr><td>도넛</td><td>폭이 있는 고리를 그립니다</td></tr>
+                <tr><td>무한선</td><td>끝없이 뻗는 기준선을 수평·수직·각도로 그립니다</td></tr>
+                <tr><td>반직선</td><td>한 점에서 한쪽으로 끝없이 뻗는 선을 그립니다</td></tr>
+                <tr><td>다중선</td><td>나란한 선 여러 줄을 한 번에 그립니다</td></tr>
+                <tr><td>수정 구름</td><td>수정할 곳을 구름 모양 선으로 둘러 표시합니다</td></tr>
+                <tr><td>가림막</td><td>뒤를 가립니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>수정</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>복사</td><td>선택한 항목을 기준점에서 새 위치로 복사합니다</td></tr>
+                <tr><td>대칭</td><td>두 점을 잇는 선을 기준으로 대칭 복사합니다</td></tr>
+                <tr><td>자르기</td><td>자를 쪽을 클릭하세요</td></tr>
+                <tr><td>연장</td><td>늘일 쪽을 클릭하세요</td></tr>
+                <tr><td>모깎기</td><td>두 곡선을 둥글게 연결합니다</td></tr>
+                <tr><td>모따기</td><td>두 곡선을 비스듬히 연결합니다</td></tr>
+                <tr><td>늘이기</td><td>창에 포함된 점만 이동합니다</td></tr>
+                <tr><td>배열</td><td>선택한 항목을 줄과 칸의 격자로 복사합니다</td></tr>
+                <tr><td>원형 배열</td><td>중심 둘레로 돌려 가며 복사합니다</td></tr>
+                <tr><td>끊기</td><td>두 점 사이를 삭제합니다</td></tr>
+                <tr><td>연결</td><td>맞닿은 곡선을 하나로 잇습니다</td></tr>
+                <tr><td>길이 조정</td><td>증분·퍼센트·합계·끌기로 선의 길이를 바꿉니다</td></tr>
+                <tr><td>폴리선 편집</td><td>폴리선을 닫거나 잇고 폭과 정점을 수정합니다</td></tr>
+                <tr><td>정렬</td><td>원본 점을 대상 점에 맞춥니다</td></tr>
+                <tr><td>분해</td><td>낱개로 풉니다</td></tr>
+                <tr><td>중복 정리</td><td>겹친 선과 같은 객체를 정리합니다</td></tr>
+                <tr><td>속성 맞추기</td><td>원본 속성을 옮깁니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>보기·재질</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>칠하기</td><td>재질을 입힙니다</td></tr>
+                <tr><td>조명</td><td>렌더에서 빛을 냅니다</td></tr>
+                <tr><td>측정</td><td>두 점 사이의 거리를 잽니다</td></tr>
+                <tr><td>AI 렌더</td><td>지금 뷰의 형태를 바탕으로, 글로 적은 분위기대로 사진 같은 그림을 만듭니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>다른 방식</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>밀기·당기기</td><td>면을 클릭해 끕니다</td></tr>
+                <tr><td>합치기</td><td>선택한 입체들을 하나로 합칩니다</td></tr>
+                <tr><td>빼기</td><td>앞 것에서 뒤 것을 뺍니다</td></tr>
+                <tr><td>교차</td><td>입체들이 겹친 부분만 남깁니다</td></tr>
+                <tr><td>선</td><td>연속으로 선을 그립니다</td></tr>
+                <tr><td>사각형</td><td>두 코너를 지정해 사각형을 그립니다</td></tr>
+                <tr><td>원</td><td>중심과 반지름, 또는 2점·3점·접선으로 원을 그립니다</td></tr>
+                <tr><td>호</td><td>시작점·중심·끝점·각도 등 11가지 방법으로 호를 그립니다</td></tr>
+                <tr><td>다각형</td><td>내접·외접·모서리 길이로 정다각형을 그립니다</td></tr>
+                <tr><td>이동</td><td>선택한 항목을 기준점에서 새 위치로 옮깁니다</td></tr>
+                <tr><td>회전</td><td>기준점을 중심으로 선택한 항목을 돌립니다</td></tr>
+                <tr><td>배율</td><td>기준점에서 선택한 항목의 크기를 바꿉니다</td></tr>
+                <tr><td>간격 띄우기</td><td>거리나 통과점을 정해 나란히 띄운 선을 그립니다</td></tr>
+                <tr><td>삭제</td><td>선택한 것을 삭제합니다</td></tr>
+                <tr><td>묶기</td><td>컴포넌트로 묶습니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h3 id="ws-surface">곡면 모델링</h3>
+          <p>곡선을 긋고 곡면으로 이어 매끄럽고 정밀한 형태를 만듭니다 (3DM·STEP)</p>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>NURBS 곡선</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>곡선(제어점)</td><td>제어점으로 그립니다</td></tr>
+                <tr><td>곡선(지나는 점)</td><td>지정한 점을 지납니다</td></tr>
+                <tr><td>원뿔 곡선</td><td>양 끝과 꼭짓점, 비로 원뿔 곡선을 그립니다</td></tr>
+                <tr><td>곡선 이어 그리기</td><td>끝에서 제어점을 더 배치합니다</td></tr>
+                <tr><td>곡선 연결</td><td>두 곡선 끝을 접선을 유지해 연결합니다</td></tr>
+                <tr><td>호로 연결</td><td>두 곡선 끝을 호 둘로 연결합니다</td></tr>
+                <tr><td>NURBS로</td><td>선·원·호를 제어점 곡선으로 바꿉니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>NURBS 곡면</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>로프트</td><td>곡선들 사이를 연결합니다</td></tr>
+                <tr><td>스윕</td><td>단면 곡선을 레일을 따라 쓸어 곡면을 만듭니다</td></tr>
+                <tr><td>두 레일 스윕</td><td>단면 곡선을 두 레일 사이로 쓸어 곡면을 만듭니다</td></tr>
+                <tr><td>회전체</td><td>곡선을 축 둘레로 돌려 회전체를 만듭니다</td></tr>
+                <tr><td>레일 회전체</td><td>레일을 따라 커지며 회전합니다</td></tr>
+                <tr><td>곡선 밀어올리기</td><td>곡선을 높이만큼 밀어 올려 면이나 입체를 만듭니다</td></tr>
+                <tr><td>경로로 밀기</td><td>곡선을 경로대로 이동시켜 밉니다</td></tr>
+                <tr><td>변으로 곡면</td><td>변 곡선 둘·셋·넷으로 곡면을 만듭니다</td></tr>
+                <tr><td>곡선 그물</td><td>두 방향의 곡선을 지나는 곡면을 만듭니다</td></tr>
+                <tr><td>덮는 곡면</td><td>점과 곡선을 얇은 판으로 덮습니다</td></tr>
+                <tr><td>점으로 곡면</td><td>서너 점을 코너로 하는 곡면을 만듭니다</td></tr>
+                <tr><td>점 격자 곡면</td><td>격자의 점을 지납니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>곡면 편집</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>곡면 연결</td><td>두 곡면의 변을 접선이 이어지게 연결합니다</td></tr>
+                <tr><td>곡면 맞추기</td><td>변을 다른 변에 맞춥니다</td></tr>
+                <tr><td>곡면 합치기</td><td>변을 맞댄 두 곡면을 하나로 합칩니다</td></tr>
+                <tr><td>곡면 연장</td><td>변을 더 연장합니다</td></tr>
+                <tr><td>곡면 간격 띄우기</td><td>곡면을 법선 방향으로 띄워 새 곡면을 만듭니다</td></tr>
+                <tr><td>곡면 나누기</td><td>등매개변수 곡선에서 곡면을 나눕니다</td></tr>
+                <tr><td>곡면 펴기</td><td>평면으로 폅니다</td></tr>
+                <tr><td>등매개변수 곡선</td><td>곡면 위 곡선을 추출합니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>제어점</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>제어점 켜기</td><td>제어점을 켜고 끕니다. 끌어서 수정합니다</td></tr>
+                <tr><td>제어점 끄기</td><td>모두 끕니다</td></tr>
+                <tr><td>U 줄 선택</td><td>선택한 제어점이 속한 U 방향 줄을 모두 선택합니다</td></tr>
+                <tr><td>V 줄 선택</td><td>선택한 제어점이 속한 V 방향 줄을 모두 선택합니다</td></tr>
+                <tr><td>다시 만들기</td><td>제어점 수와 차수를 정해 다시 만듭니다</td></tr>
+                <tr><td>차수 변경</td><td>올려도 모양은 그대로입니다</td></tr>
+                <tr><td>매듭 넣기</td><td>모양은 그대로, 제어점이 늘어납니다</td></tr>
+                <tr><td>매듭 제거</td><td>지정한 곳에 가까운 매듭을 뺍니다</td></tr>
+                <tr><td>곡선 줄이기</td><td>허용 오차 안에서 곡선의 제어점을 줄입니다</td></tr>
+                <tr><td>곡선 다듬기</td><td>곡률의 굴곡을 줄입니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>곡선·입체</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>면</td><td>면을 그립니다. 면 위에도 그릴 수 있습니다</td></tr>
+                <tr><td>밀기·당기기</td><td>면을 클릭해 끕니다</td></tr>
+                <tr><td>파이프</td><td>곡선을 따라 둥근 관을 만듭니다</td></tr>
+                <tr><td>세분</td><td>다각형 틀을 부드러운 곡면으로 세분합니다</td></tr>
+                <tr><td>모서리 깎기</td><td>모서리를 깎습니다</td></tr>
+                <tr><td>등고선</td><td>입체를 일정 간격으로 자릅니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>불리언</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>합치기</td><td>선택한 입체들을 하나로 합칩니다</td></tr>
+                <tr><td>빼기</td><td>앞 것에서 뒤 것을 뺍니다</td></tr>
+                <tr><td>교차</td><td>입체들이 겹친 부분만 남깁니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>제도</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>선</td><td>연속으로 선을 그립니다</td></tr>
+                <tr><td>폴리선</td><td>선과 호를 하나로 만듭니다. 폭을 지정할 수 있습니다</td></tr>
+                <tr><td>사각형</td><td>두 코너를 지정해 사각형을 그립니다</td></tr>
+                <tr><td>원</td><td>중심과 반지름, 또는 2점·3점·접선으로 원을 그립니다</td></tr>
+                <tr><td>호</td><td>시작점·중심·끝점·각도 등 11가지 방법으로 호를 그립니다</td></tr>
+                <tr><td>타원</td><td>축과 거리로 타원이나 타원 호를 그립니다</td></tr>
+                <tr><td>다각형</td><td>내접·외접·모서리 길이로 정다각형을 그립니다</td></tr>
+                <tr><td>스플라인</td><td>지정한 점을 지나는 매끄러운 곡선을 그립니다</td></tr>
+                <tr><td>점</td><td>지정한 위치에 점을 배치합니다</td></tr>
+                <tr><td>도넛</td><td>폭이 있는 고리를 그립니다</td></tr>
+                <tr><td>무한선</td><td>끝없이 뻗는 기준선을 수평·수직·각도로 그립니다</td></tr>
+                <tr><td>반직선</td><td>한 점에서 한쪽으로 끝없이 뻗는 선을 그립니다</td></tr>
+                <tr><td>다중선</td><td>나란한 선 여러 줄을 한 번에 그립니다</td></tr>
+                <tr><td>수정 구름</td><td>수정할 곳을 구름 모양 선으로 둘러 표시합니다</td></tr>
+                <tr><td>가림막</td><td>뒤를 가립니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>수정</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>이동</td><td>선택한 항목을 기준점에서 새 위치로 옮깁니다</td></tr>
+                <tr><td>복사</td><td>선택한 항목을 기준점에서 새 위치로 복사합니다</td></tr>
+                <tr><td>회전</td><td>기준점을 중심으로 선택한 항목을 돌립니다</td></tr>
+                <tr><td>대칭</td><td>두 점을 잇는 선을 기준으로 대칭 복사합니다</td></tr>
+                <tr><td>배율</td><td>기준점에서 선택한 항목의 크기를 바꿉니다</td></tr>
+                <tr><td>간격 띄우기</td><td>거리나 통과점을 정해 나란히 띄운 선을 그립니다</td></tr>
+                <tr><td>자르기</td><td>자를 쪽을 클릭하세요</td></tr>
+                <tr><td>연장</td><td>늘일 쪽을 클릭하세요</td></tr>
+                <tr><td>모깎기</td><td>두 곡선을 둥글게 연결합니다</td></tr>
+                <tr><td>모따기</td><td>두 곡선을 비스듬히 연결합니다</td></tr>
+                <tr><td>늘이기</td><td>창에 포함된 점만 이동합니다</td></tr>
+                <tr><td>배열</td><td>선택한 항목을 줄과 칸의 격자로 복사합니다</td></tr>
+                <tr><td>원형 배열</td><td>중심 둘레로 돌려 가며 복사합니다</td></tr>
+                <tr><td>끊기</td><td>두 점 사이를 삭제합니다</td></tr>
+                <tr><td>연결</td><td>맞닿은 곡선을 하나로 잇습니다</td></tr>
+                <tr><td>길이 조정</td><td>증분·퍼센트·합계·끌기로 선의 길이를 바꿉니다</td></tr>
+                <tr><td>폴리선 편집</td><td>폴리선을 닫거나 잇고 폭과 정점을 수정합니다</td></tr>
+                <tr><td>정렬</td><td>원본 점을 대상 점에 맞춥니다</td></tr>
+                <tr><td>분해</td><td>낱개로 풉니다</td></tr>
+                <tr><td>삭제</td><td>선택한 것을 삭제합니다</td></tr>
+                <tr><td>중복 정리</td><td>겹친 선과 같은 객체를 정리합니다</td></tr>
+                <tr><td>속성 맞추기</td><td>원본 속성을 옮깁니다</td></tr>
+                <tr><td>묶기</td><td>컴포넌트로 묶습니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>보기·재질</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>칠하기</td><td>재질을 입힙니다</td></tr>
+                <tr><td>조명</td><td>렌더에서 빛을 냅니다</td></tr>
+                <tr><td>측정</td><td>두 점 사이의 거리를 잽니다</td></tr>
+                <tr><td>AI 렌더</td><td>지금 뷰의 형태를 바탕으로, 글로 적은 분위기대로 사진 같은 그림을 만듭니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h3 id="ws-bim">BIM 설계</h3>
+          <p>BIM은 건물 정보 모델입니다. 선이 아니라 벽·문·창·바닥 같은 부품으로 건물을 짓습니다. 평면·단면·수량표가 자동으로 따라옵니다 (IFC·RVT)</p>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>구조체</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>벽</td><td>두 점을 이어 벽을 세웁니다. 숫자로 길이를 지정합니다</td></tr>
+                <tr><td>슬래브</td><td>외곽을 지정하거나 벽 외곽을 따라 바닥판을 만듭니다</td></tr>
+                <tr><td>지붕</td><td>외곽을 지정하거나 벽 외곽을 따라 지붕을 올립니다</td></tr>
+                <tr><td>천장</td><td>외곽을 지정하거나 실 안쪽을 클릭해 천장을 만듭니다</td></tr>
+                <tr><td>기둥</td><td>배치할 점을 지정하세요</td></tr>
+                <tr><td>보</td><td>두 점을 연결하세요</td></tr>
+                <tr><td>커튼월</td><td>두 점을 이어 유리벽을 세웁니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>개구부</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>문</td><td>벽 위를 클릭해 문을 냅니다</td></tr>
+                <tr><td>창</td><td>벽 위를 클릭해 창을 냅니다</td></tr>
+                <tr><td>개구부</td><td>벽이나 슬래브에 구멍을 냅니다</td></tr>
+                <tr><td>샤프트</td><td>지나는 슬래브·지붕·천장을 뚫습니다</td></tr>
+                <tr><td>천창</td><td>지붕을 뚫고 그 면에 놓입니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>동선</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>계단</td><td>시작점과 방향을 지정하세요</td></tr>
+                <tr><td>경사로</td><td>시작과 끝을 지정하세요</td></tr>
+                <tr><td>난간</td><td>경로를 지정하세요</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>공간·기준</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>실</td><td>벽으로 둘러싸인 안쪽을 클릭하세요</td></tr>
+                <tr><td>실 경계선</td><td>벽 없이 실을 나눕니다</td></tr>
+                <tr><td>면적</td><td>벽 중심선까지 잰 면적. 면적 평면에 칠로 표시됩니다</td></tr>
+                <tr><td>면적 경계선</td><td>면적을 나눕니다</td></tr>
+                <tr><td>그리드</td><td>기준선을 배치합니다</td></tr>
+                <tr><td>층 추가</td><td>이름과 높이를 정해 층을 추가합니다</td></tr>
+                <tr><td>층 표</td><td>층 이름과 높이를 표로 수정합니다</td></tr>
+                <tr><td>단면 뷰</td><td>평면에 단면선을 긋습니다. 두 번 클릭하면 열립니다</td></tr>
+                <tr><td>콜아웃</td><td>평면의 한 곳을 큰 축척으로 봅니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>대지·기타</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>지형</td><td>등고선이나 높이 점으로 지형을 만듭니다</td></tr>
+                <tr><td>패드</td><td>윤곽 위치의 지형을 파고 앉는 슬래브를 만듭니다</td></tr>
+                <tr><td>지형 영역</td><td>지표를 따르는 다른 재질의 영역을 만듭니다. 길과 마당에 씁니다</td></tr>
+                <tr><td>지형 점</td><td>점을 추가하고 높이를 입력합니다</td></tr>
+                <tr><td>등고선 값</td><td>그은 선이 등고선과 만나는 곳마다 높이를 표기합니다</td></tr>
+                <tr><td>대지 경계선</td><td>일점쇄선과 면적. 면적표의 대지면적이 됩니다</td></tr>
+                <tr><td>법정 최대 볼륨</td><td>정북 일조·공동주택 채광 사선으로 깎인 최대 덩어리와 규모 상한을 냅니다</td></tr>
+                <tr><td>매스</td><td>덩어리를 만들고 건물로 바꿉니다</td></tr>
+                <tr><td>벽을 지붕에</td><td>선택한 벽의 윗변을 지붕 밑면에 붙입니다</td></tr>
+                <tr><td>조명</td><td>렌더에서 빛을 냅니다</td></tr>
+                <tr><td>카메라</td><td>눈과 볼 곳을 지정해 장면을 만듭니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>매스에서 BIM</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>BIM으로 변환</td><td>선택한 입체를 층·벽·바닥·지붕으로 바꿉니다. 원본은 매스 레이어로 옮깁니다</td></tr>
+                <tr><td>매스 바닥</td><td>선택한 입체를 층마다 잘라 바닥을 만듭니다</td></tr>
+                <tr><td>면에서 벽</td><td>면을 클릭하면 벽이 세워집니다. 구멍은 창, 바닥의 파임은 문이 됩니다</td></tr>
+                <tr><td>면에서 바닥</td><td>수평 면을 클릭하면 바닥이 됩니다</td></tr>
+                <tr><td>면에서 지붕</td><td>눕거나 기운 면을 클릭하면 지붕이 됩니다</td></tr>
+                <tr><td>면에서 커튼월</td><td>곧게 선 면을 클릭하면 커튼월이 됩니다</td></tr>
+                <tr><td>매스 켜고 끄기</td><td>바꾸고 남은 원본을 켜고 끕니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>개념 매스</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>윤곽으로 형상</td><td>윤곽 하나는 밀어 올리고 여럿은 연결합니다</td></tr>
+                <tr><td>면 칸 나누기</td><td>셀로 나누고 패널을 배치합니다</td></tr>
+                <tr><td>적응 부품</td><td>지정한 점 2~4개에 맞춰 늘어납니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>부지</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>정지</td><td>현재 지표를 기준으로 절토·성토를 계산합니다</td></tr>
+                <tr><td>지형 나누기</td><td>꺾은선으로 둘로 나눕니다</td></tr>
+                <tr><td>지형 합치기</td><td>둘을 하나로 합칩니다</td></tr>
+                <tr><td>주차 구획</td><td>폭과 길이를 바꿀 수 있는 주차 구획을 놓습니다</td></tr>
+                <tr><td>부지 부품</td><td>나무. 값으로 크기를 바꿉니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>점군</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>점군 연결</td><td>XYZ·PTS·PLY·LAS 스캔 점군 파일을 연결합니다</td></tr>
+                <tr><td>점군 자르기</td><td>평면 윤곽으로 자릅니다</td></tr>
+                <tr><td>점군 단면</td><td>세로면의 점을 선으로 연결합니다</td></tr>
+                <tr><td>점군 등고선</td><td>높이마다 잘라 선으로 만듭니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>협업</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>공동 작업 시작</td><td>현재 문서를 공유 폴더의 중앙 모델로 만듭니다</td></tr>
+                <tr><td>중앙 모델에 연결</td><td>내 복사본을 만들어 함께 작업합니다</td></tr>
+                <tr><td>중앙과 맞추기</td><td>내 것을 올리고 남의 것을 받습니다</td></tr>
+                <tr><td>최신 받기</td><td>올리지 않고 받기만 합니다</td></tr>
+                <tr><td>차용 반납</td><td>내가 차용한 요소를 모두 반납합니다</td></tr>
+                <tr><td>차용</td><td>선택한 요소를 차용합니다</td></tr>
+                <tr><td>편집 요청</td><td>다른 사람이 쓰는 요소를 요청하고, 받은 요청을 수락합니다</td></tr>
+                <tr><td>작업 세트</td><td>모델을 나누고 뷰에서 켜고 끕니다</td></tr>
+                <tr><td>함께 일하는 사람</td><td>누가 언제 동기화했고 무엇을 차용했는지 표시합니다</td></tr>
+                <tr><td>중앙 기록</td><td>누가 언제 무엇을 올렸는지 표시합니다</td></tr>
+                <tr><td>백업으로 되돌리기</td><td>중앙 파일을 예전 버전으로 되돌립니다</td></tr>
+                <tr><td>메시지</td><td>함께 일하는 사람에게 남깁니다</td></tr>
+                <tr><td>복사·감시</td><td>링크의 층·그리드·기둥·벽·바닥을 복사하고 감시합니다</td></tr>
+                <tr><td>조정 검토</td><td>링크에서 달라진 것을 보고 맞춥니다</td></tr>
+                <tr><td>좌표 조정 설정</td><td>복사할 때의 층 높이 차이와 이름 규칙을 정합니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>구조</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>독립기초</td><td>기둥 아래 기초. 윗면이 층 높이에 놓입니다</td></tr>
+                <tr><td>줄기초</td><td>벽을 따라갑니다</td></tr>
+                <tr><td>가새</td><td>두 점과 높이로 가새를 놓습니다</td></tr>
+                <tr><td>보 배열</td><td>윤곽을 일정 간격으로 가로지르는 보를 놓습니다</td></tr>
+                <tr><td>트러스</td><td>두 점과 춤, 칸 수로 트러스를 만듭니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>구조 요소</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>구조 벽</td><td>하중을 받는 구조 벽을 세웁니다</td></tr>
+                <tr><td>구조 바닥</td><td>하중을 받는 구조 바닥을 만듭니다</td></tr>
+                <tr><td>구조 기둥</td><td>하중을 받는 구조 기둥을 놓습니다</td></tr>
+                <tr><td>프리캐스트 나누기</td><td>벽·슬래브를 폭으로 나눠 번호를 줍니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>철근</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>철근</td><td>보·기둥에 주근과 띠철근을 넣습니다</td></tr>
+                <tr><td>면 철근</td><td>슬래브·벽 면에 철근을 격자로 놓습니다</td></tr>
+                <tr><td>길 철근</td><td>슬래브 위에 그린 길을 따라 철근을 놓습니다</td></tr>
+                <tr><td>철망 면</td><td>슬래브 전체에 용접 철망을 깝니다</td></tr>
+                <tr><td>철망 한 장</td><td>정한 크기의 철망 한 장을 놓습니다</td></tr>
+                <tr><td>철근 피복</td><td>요소에 든 철근 전체의 피복 두께를 정합니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>강재 부품</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>강재 접합</td><td>보 끝에 받침판과 볼트 접합을 놓습니다</td></tr>
+                <tr><td>강판</td><td>폭·높이·두께를 정해 강판을 놓습니다</td></tr>
+                <tr><td>볼트</td><td>줄과 칸 수를 정해 배열합니다</td></tr>
+                <tr><td>앵커</td><td>줄과 칸 수를 정해 배열합니다</td></tr>
+                <tr><td>전단 스터드</td><td>줄과 칸 수를 정해 배열합니다</td></tr>
+                <tr><td>용접</td><td>점을 지정해 연결합니다</td></tr>
+                <tr><td>보 구멍</td><td>옆에서 뚫습니다</td></tr>
+                <tr><td>보 따내기</td><td>보 끝의 윗면이나 밑면을 따냅니다</td></tr>
+                <tr><td>보 모서리 따내기</td><td>보 끝의 옆 모서리를 따냅니다</td></tr>
+                <tr><td>보 빗자르기</td><td>보의 끝을 비스듬한 면으로 자릅니다</td></tr>
+                <tr><td>보 줄이기</td><td>끝에서 줄입니다</td></tr>
+                <tr><td>보 윤곽 따내기</td><td>보 끝을 옆에서 본 세모꼴로 따냅니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>해석·하중</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>해석 모델</td><td>보·기둥 축과 슬래브 면을 추출합니다</td></tr>
+                <tr><td>해석 연결</td><td>두 점을 연결하세요</td></tr>
+                <tr><td>지지 조건</td><td>부재 끝의 지지 조건을 고정이나 힌지로 정합니다</td></tr>
+                <tr><td>점 하중</td><td>크기와 하중 경우를 정해 하중을 놓습니다</td></tr>
+                <tr><td>선 하중</td><td>크기와 하중 경우를 정해 하중을 놓습니다</td></tr>
+                <tr><td>면 하중</td><td>크기와 하중 경우를 정해 하중을 놓습니다</td></tr>
+                <tr><td>하중 경우</td><td>하중 경우의 이름과 성격을 정합니다</td></tr>
+                <tr><td>하중 조합</td><td>하중 경우에 계수를 곱해 더한 조합을 만듭니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>설비</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>덕트</td><td>경로를 지정해 덕트를 놓습니다. 크기·높이·계통을 정할 수 있습니다</td></tr>
+                <tr><td>배관</td><td>경로를 지정해 배관을 놓습니다. 지름·높이·계통을 정할 수 있습니다</td></tr>
+                <tr><td>전선관</td><td>지정한 경로를 따라 전선관을 배치합니다</td></tr>
+                <tr><td>케이블 트레이</td><td>지정한 경로를 따라 케이블 트레이를 배치합니다</td></tr>
+                <tr><td>디퓨저</td><td>천장 높이에 배치합니다</td></tr>
+                <tr><td>기계 기기</td><td>지정한 위치에 기계 기기를 배치합니다</td></tr>
+                <tr><td>위생 기구</td><td>지정한 위치에 위생 기구를 배치합니다</td></tr>
+                <tr><td>스프링클러</td><td>지정한 위치에 스프링클러를 배치합니다</td></tr>
+                <tr><td>조명 기구</td><td>지정한 위치에 조명 기구를 배치합니다</td></tr>
+                <tr><td>전기 기기</td><td>지정한 위치에 전기 기기를 배치합니다</td></tr>
+                <tr><td>콘센트·스위치</td><td>지정한 위치에 콘센트나 스위치를 배치합니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>관로 도구</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>주름 덕트</td><td>지정한 점을 곡선으로 이어 둥근 주름 덕트를 놓습니다</td></tr>
+                <tr><td>주름 관</td><td>지정한 점을 곡선으로 이어 주름 관을 놓습니다</td></tr>
+                <tr><td>주름 관으로 변환</td><td>선택한 관로를 곡선으로 연결합니다</td></tr>
+                <tr><td>전선</td><td>평면에 전선을 곡선과 가닥 빗금으로 그립니다</td></tr>
+                <tr><td>덕트 자리 잡기</td><td>중심선과 크기만 정해 자리를 잡습니다</td></tr>
+                <tr><td>배관 자리 잡기</td><td>중심선과 크기만 정해 자리를 잡습니다</td></tr>
+                <tr><td>자리 잡기를 관로로</td><td>입체로 바꿉니다</td></tr>
+                <tr><td>관 부속</td><td>관로 위에 방향과 크기를 따라 배치합니다</td></tr>
+                <tr><td>제어 기기</td><td>벽에 붙는 스위치 같은 제어 기기를 놓습니다</td></tr>
+                <tr><td>나란한 관로</td><td>가로·세로 수와 간격을 정해 나란한 관로를 만듭니다</td></tr>
+                <tr><td>관로 높이 맞춤</td><td>관로의 위·가운데·밑을 첫 관로 높이에 맞춥니다</td></tr>
+                <tr><td>관로 배치 만들기</td><td>기기들을 줄기와 곁가지로 연결합니다</td></tr>
+                <tr><td>계통 범례</td><td>계통별 수와 길이를 표로 표시합니다</td></tr>
+                <tr><td>압력 손실 표</td><td>계통별 길이·꺾임·압력 손실을 표로 표시합니다</td></tr>
+                <tr><td>분전반 일람표</td><td>분전반의 회로와 부하 합계를 표로 표시합니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>공간·부하</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>공간</td><td>벽으로 둘러싸인 칸. 벽을 따라갑니다</td></tr>
+                <tr><td>공간 태그</td><td>공간의 이름·번호·면적 태그를 답니다</td></tr>
+                <tr><td>공간 경계선</td><td>벽 없이 칸을 나눕니다</td></tr>
+                <tr><td>구역</td><td>공간을 묶고 설정 온도를 지정합니다</td></tr>
+                <tr><td>난방·냉방 부하</td><td>바깥벽·창·환기로 난방·냉방 부하의 근삿값을 계산합니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>주석</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>이어 재기 치수</td><td>벽·그리드·기둥·문을 차례로 클릭해 연속 치수를 답니다. 요소를 따라갑니다</td></tr>
+                <tr><td>치수</td><td>선이나 벽면을 누르거나 두 점을 찍고, 치수선 자리를 누릅니다</td></tr>
+                <tr><td>문자</td><td>점을 지정하고 글자를 입력합니다</td></tr>
+                <tr><td>지시선</td><td>화살표와 글자로 지시선을 그립니다</td></tr>
+                <tr><td>해치</td><td>닫힌 곡선을 칠합니다</td></tr>
+                <tr><td>태그</td><td>요소의 번호를 그 곁에 붙입니다. 요소를 따라갑니다</td></tr>
+                <tr><td>모두 태그</td><td>이 층의 문·창에 태그를 붙입니다</td></tr>
+                <tr><td>표고</td><td>슬래브·지붕이나 단면의 높이를 표시합니다</td></tr>
+                <tr><td>좌표</td><td>N·E 값을 표시합니다</td></tr>
+                <tr><td>경사</td><td>지붕 면의 경사를 표시합니다</td></tr>
+                <tr><td>방위표</td><td>북쪽을 가리키는 기호를 도면에 배치합니다</td></tr>
+                <tr><td>뷰 참조</td><td>뷰가 배치된 시트 번호를 따라갑니다</td></tr>
+                <tr><td>재질 태그</td><td>클릭한 요소의 재질 이름을 지정한 위치에 답니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>실·기준</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>실 태그</td><td>안을 클릭해 이름·번호·면적을 배치합니다</td></tr>
+                <tr><td>면적 태그</td><td>면적 평면에 이름과 면적 태그를 답니다</td></tr>
+                <tr><td>기준면</td><td>모든 층과 단면에 보이는 기준선. 작업면이 됩니다</td></tr>
+                <tr><td>작업면</td><td>그릴 기준면을 이름·선택·세 점으로 정합니다</td></tr>
+                <tr><td>처마 반자</td><td>지붕 윤곽에서 벽 바깥까지의 처마 밑을 반자로 막습니다</td></tr>
+                <tr><td>지붕 잇기</td><td>한 변을 연장해 다른 지붕에서 끝냅니다</td></tr>
+                <tr><td>도머 뚫기</td><td>도머를 두른 벽 안쪽의 지붕을 뚫습니다</td></tr>
+                <tr><td>면 나누기</td><td>면 일부를 다른 재질로 칠합니다</td></tr>
+                <tr><td>그림 붙이기</td><td>면에 간판·포스터 같은 그림을 붙입니다</td></tr>
+                <tr><td>코너 창</td><td>모퉁이 기둥 없이 두 벽에 걸친 창을 냅니다</td></tr>
+                <tr><td>셸</td><td>윤곽을 밀거나 회전해 두께 있는 판을 만듭니다</td></tr>
+                <tr><td>내부 입면</td><td>실을 클릭하면 네 벽을 보는 뷰를 만듭니다</td></tr>
+                <tr><td>정의로 저장</td><td>선택한 요소를 다시 쓸 정의로 만듭니다</td></tr>
+                <tr><td>모델 글자</td><td>글자를 밀어 올린 입체를 만듭니다</td></tr>
+                <tr><td>면적 방식</td><td>면적 계산 방식을 표로 관리합니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>그룹</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>그룹 만들기</td><td>선택한 요소를 묶습니다. 멤버는 실제 요소입니다</td></tr>
+                <tr><td>그룹 배치</td><td>클릭할 때마다 그룹을 하나씩 놓습니다</td></tr>
+                <tr><td>그룹 편집</td><td>하나를 수정하면 나머지가 따라옵니다</td></tr>
+                <tr><td>그룹 해제</td><td>요소는 남습니다</td></tr>
+                <tr><td>그룹으로 불러오기</td><td>다른 프로젝트 파일을 그룹으로 불러옵니다</td></tr>
+                <tr><td>다른 파일의 뷰 넣기</td><td>다른 파일의 제도 뷰를 그린 내용과 함께 넣습니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>뷰</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>평면 뷰</td><td>현재 층의 평면을 엽니다</td></tr>
+                <tr><td>천장 평면</td><td>천장을 위로 보는 평면을 엽니다</td></tr>
+                <tr><td>면적 평면</td><td>층마다 벽 중심선까지 면적을 측정하고 면적 평면을 만듭니다</td></tr>
+                <tr><td>입면 뷰</td><td>남·북·서·동 입면을 엽니다</td></tr>
+                <tr><td>제도 뷰</td><td>모델과 무관한 상세도를 그립니다</td></tr>
+                <tr><td>일람표</td><td>뷰 탭의 일람표로 이동합니다</td></tr>
+                <tr><td>새 시트</td><td>빈 종이를 엽니다. 뷰를 끌어다 놓으세요</td></tr>
+                <tr><td>도곽</td><td>시트의 도곽 필드로 이동합니다</td></tr>
+                <tr><td>뷰 복제</td><td>현재 평면 뷰를 복제합니다</td></tr>
+                <tr><td>범위 상자</td><td>여러 뷰가 함께 쓰는 자르기. 뷰 필드에서 선택합니다</td></tr>
+                <tr><td>평면 영역</td><td>사각형 안을 다른 높이로 잘라 표시합니다. 중층·높은 창에 씁니다</td></tr>
+                <tr><td>연결선</td><td>시트가 나뉘는 위치를 표시합니다</td></tr>
+                <tr><td>단면 뷰 스타일</td><td>단면선 기호·이름표·해치의 모양을 정합니다(AutoCAD 방식)</td></tr>
+                <tr><td>상세 뷰 스타일</td><td>콜아웃 기호·뷰 테두리·이름표의 모양을 정합니다(AutoCAD 방식)</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>BIM 수정</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>프로파일</td><td>닫힌 폴리선에서 이름 붙은 단면을 만듭니다. 기둥·보·스윕이 사용합니다</td></tr>
+                <tr><td>정렬</td><td>기준선에 나란한 변을 맞춥니다</td></tr>
+                <tr><td>같은 것 만들기</td><td>선택한 요소의 타입으로 그 명령을 시작합니다</td></tr>
+                <tr><td>타입 맞추기</td><td>한 요소의 타입을 다른 요소에 적용합니다</td></tr>
+                <tr><td>자르기·늘이기</td><td>기준선까지 벽을 자르거나 늘입니다. 여러 개를 연속으로 할 수 있습니다</td></tr>
+                <tr><td>벽 나누기</td><td>지정한 위치에서 벽을 둘로 나눕니다</td></tr>
+                <tr><td>틈 나누기</td><td>벽을 틈을 두고 나눕니다</td></tr>
+                <tr><td>모서리 맞추기</td><td>두 벽을 모서리에서 만나게 합니다</td></tr>
+                <tr><td>벽 반전</td><td>벽의 안팎을 바꿉니다. 문·창은 제자리에 둡니다</td></tr>
+                <tr><td>접합 끊기</td><td>클릭한 쪽 벽 끝이 이웃과 연결되지 않습니다</td></tr>
+                <tr><td>접합 연결</td><td>끊은 벽 끝을 다시 연결합니다</td></tr>
+                <tr><td>벽 윤곽</td><td>벽 면 위에 고리를 그려 윤곽을 바꿉니다</td></tr>
+                <tr><td>형상 연결</td><td>우선하는 요소가 겹친 부분을 잘라 냅니다</td></tr>
+                <tr><td>연결 해제</td><td>형상 연결로 잘라 낸 것을 되돌립니다</td></tr>
+                <tr><td>연결 순서</td><td>어느 쪽이 자를지 바꿉니다</td></tr>
+                <tr><td>슬래브 형상</td><td>점을 지정하고 높이를 입력합니다. 물매·배수에 씁니다</td></tr>
+                <tr><td>슬래브 나눔선</td><td>두 점 사이가 같이 오르내립니다</td></tr>
+                <tr><td>돌출 지붕</td><td>세운 평면의 윤곽을 밉니다</td></tr>
+                <tr><td>층으로 복사</td><td>선택한 요소를 다른 층에 똑같이 배치합니다</td></tr>
+                <tr><td>철거</td><td>현재 단계에서 철거로 표시합니다. 삭제하지 않습니다</td></tr>
+                <tr><td>고정</td><td>옮기거나 삭제하지 못하게 합니다</td></tr>
+                <tr><td>고정 해제</td><td>고정한 요소를 다시 옮기고 삭제할 수 있게 풉니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>관리</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>프로젝트 정보</td><td>번호, 의뢰인, 위치, 사용자 필드. 도곽이 읽습니다</td></tr>
+                <tr><td>프로젝트 매개변수</td><td>범주마다 필드를 추가합니다. 일람표와 IFC로 내보냅니다</td></tr>
+                <tr><td>전역 값</td><td>값과 수식. 치수와 필드를 연결합니다</td></tr>
+                <tr><td>객체 스타일</td><td>범주별 선과 채움 모양을 정합니다</td></tr>
+                <tr><td>범주·그래픽</td><td>이 뷰의 범주별 표시와 그래픽 덮어쓰기를 정합니다</td></tr>
+                <tr><td>뷰 필터</td><td>규칙으로 숨기고 덮어씁니다</td></tr>
+                <tr><td>단계·대안</td><td>공사 단계와 설계 대안을 관리합니다</td></tr>
+                <tr><td>표준 가져오기</td><td>다른 프로젝트의 재질·타입·매개변수·도곽을 가져옵니다</td></tr>
+                <tr><td>범례 뷰</td><td>타입과 기호를 나열하는 뷰. 시트 여러 장에 배치합니다</td></tr>
+                <tr><td>범례 부품</td><td>타입이나 정의의 모양을 범례에 배치합니다</td></tr>
+                <tr><td>숨은선 보이기</td><td>가려진 요소를 이 뷰에서 파선으로 표시합니다</td></tr>
+                <tr><td>숨은선 제거</td><td>끊은 선을 다시 숨깁니다</td></tr>
+                <tr><td>절단 윤곽</td><td>이 뷰에서 절단면 모양을 추가하고 제외합니다</td></tr>
+                <tr><td>2D 요소 삽입</td><td>다른 프로젝트의 제도 뷰 내용을 현재 뷰에 넣습니다</td></tr>
+                <tr><td>경고 보기</td><td>모델의 문제와 해결 방법을 표시합니다</td></tr>
+                <tr><td>프로젝트 단위</td><td>길이·면적·부피·경사의 단위와 자릿수를 정합니다</td></tr>
+                <tr><td>뷰 템플릿</td><td>이 뷰로 템플릿을 만들거나 뷰에 템플릿을 적용합니다</td></tr>
+                <tr><td>축척별 상세도</td><td>새 뷰가 축척에 맞는 상세도로 시작합니다</td></tr>
+                <tr><td>분류 코드</td><td>타입에 붙이는 코드 표. 파일로 교환합니다</td></tr>
+                <tr><td>재질 자산</td><td>밀도·열전도율·비열. U 값과 무게가 사용합니다</td></tr>
+                <tr><td>화살촉</td><td>치수와 지시선이 쓰는 화살촉 모양을 관리합니다</td></tr>
+                <tr><td>설비 설정</td><td>크기 표·유체·거칠기·꺾임 손실 등 설비 계산 값을 정합니다</td></tr>
+                <tr><td>구조 설정</td><td>간략한 평면에서 쓰는 보 기호 등 구조 표시를 정합니다</td></tr>
+                <tr><td>공정</td><td>요소 세트에 날짜를 붙입니다. 날짜를 끌면 3D가 그날의 모습이 됩니다</td></tr>
+                <tr><td>내역서</td><td>단가와 물량을 곱해 금액을 계산합니다</td></tr>
+                <tr><td>준공 인계 자료</td><td>COBie 표를 XLSX로 씁니다</td></tr>
+                <tr><td>Revit·Archicad 자료 읽기</td><td>추가 기능이 쓴 JSON을 타입과 매개변수까지 읽습니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>부품</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>정의 배치</td><td>라이브러리의 정의를 배치합니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>수정</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>이동</td><td>선택한 항목을 기준점에서 새 위치로 옮깁니다</td></tr>
+                <tr><td>복사</td><td>선택한 항목을 기준점에서 새 위치로 복사합니다</td></tr>
+                <tr><td>회전</td><td>기준점을 중심으로 선택한 항목을 돌립니다</td></tr>
+                <tr><td>대칭</td><td>두 점을 잇는 선을 기준으로 대칭 복사합니다</td></tr>
+                <tr><td>배율</td><td>기준점에서 선택한 항목의 크기를 바꿉니다</td></tr>
+                <tr><td>간격 띄우기</td><td>거리나 통과점을 정해 나란히 띄운 선을 그립니다</td></tr>
+                <tr><td>자르기</td><td>자를 쪽을 클릭하세요</td></tr>
+                <tr><td>연장</td><td>늘일 쪽을 클릭하세요</td></tr>
+                <tr><td>모깎기</td><td>두 곡선을 둥글게 연결합니다</td></tr>
+                <tr><td>모따기</td><td>두 곡선을 비스듬히 연결합니다</td></tr>
+                <tr><td>늘이기</td><td>창에 포함된 점만 이동합니다</td></tr>
+                <tr><td>배열</td><td>선택한 항목을 줄과 칸의 격자로 복사합니다</td></tr>
+                <tr><td>원형 배열</td><td>중심 둘레로 돌려 가며 복사합니다</td></tr>
+                <tr><td>끊기</td><td>두 점 사이를 삭제합니다</td></tr>
+                <tr><td>연결</td><td>맞닿은 곡선을 하나로 잇습니다</td></tr>
+                <tr><td>길이 조정</td><td>증분·퍼센트·합계·끌기로 선의 길이를 바꿉니다</td></tr>
+                <tr><td>폴리선 편집</td><td>폴리선을 닫거나 잇고 폭과 정점을 수정합니다</td></tr>
+                <tr><td>분해</td><td>낱개로 풉니다</td></tr>
+                <tr><td>삭제</td><td>선택한 것을 삭제합니다</td></tr>
+                <tr><td>중복 정리</td><td>겹친 선과 같은 객체를 정리합니다</td></tr>
+                <tr><td>속성 맞추기</td><td>원본 속성을 옮깁니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>다른 방식</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>정렬</td><td>원본 점을 대상 점에 맞춥니다</td></tr>
+                <tr><td>묶기</td><td>컴포넌트로 묶습니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h3 id="ws-render">렌더</h3>
+          <p>만든 모델에 재질과 빛을 입혀 사진 같은 이미지를 만듭니다</p>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>보기·재질</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>칠하기</td><td>재질을 입힙니다</td></tr>
+                <tr><td>조명</td><td>렌더에서 빛을 냅니다</td></tr>
+                <tr><td>측정</td><td>두 점 사이의 거리를 잽니다</td></tr>
+                <tr><td>AI 렌더</td><td>지금 뷰의 형태를 바탕으로, 글로 적은 분위기대로 사진 같은 그림을 만듭니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h3 id="ws-node">노드 트리</h3>
+          <p>숫자와 규칙을 상자(노드)로 놓고 선으로 이어 형태를 만듭니다. AI에게 말로 시켜 노드 트리를 짜게 할 수도 있습니다. 숫자를 바꾸면 형태가 따라 바뀐다 (GH 가져오기)</p>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>입체</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>면</td><td>면을 그립니다. 면 위에도 그릴 수 있습니다</td></tr>
+                <tr><td>밀기·당기기</td><td>면을 클릭해 끕니다</td></tr>
+                <tr><td>곡선 밀어올리기</td><td>곡선을 높이만큼 밀어 올려 면이나 입체를 만듭니다</td></tr>
+                <tr><td>회전체</td><td>곡선을 축 둘레로 돌려 회전체를 만듭니다</td></tr>
+                <tr><td>로프트</td><td>곡선들 사이를 연결합니다</td></tr>
+                <tr><td>스윕</td><td>단면 곡선을 레일을 따라 쓸어 곡면을 만듭니다</td></tr>
+                <tr><td>파이프</td><td>곡선을 따라 둥근 관을 만듭니다</td></tr>
+                <tr><td>세분</td><td>다각형 틀을 부드러운 곡면으로 세분합니다</td></tr>
+                <tr><td>모서리 깎기</td><td>모서리를 깎습니다</td></tr>
+                <tr><td>등고선</td><td>입체를 일정 간격으로 자릅니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section>
+          <h2 id="disciplines">구조 · 설비 · 전기 · 소방</h2>
+          <p>협력 분야의 요소는 <a href="#ws-bim">BIM 설계</a>의 묶음에 있고, 건축 요소와 같은 모델에 놓입니다. 도구마다의 설명은 위 작업 공간 표에 있습니다.</p>
+          <h3>구조</h3>
+          <ul>
+            <li><b>구조</b> — 독립기초 · 줄기초 · 가새 · 보 배열 · 트러스</li>
+            <li><b>구조 요소</b> — 구조 벽 · 구조 바닥 · 구조 기둥 · 프리캐스트 나누기</li>
+            <li><b>철근</b> — 철근 · 면 철근 · 길 철근 · 철망 면 · 철망 한 장 · 철근 피복</li>
+            <li><b>강재 부품</b> — 강재 접합 · 강판 · 볼트 · 앵커 · 전단 스터드 · 용접 · 보 구멍 · 보 따내기 · 보 모서리 따내기 · 보 빗자르기 · 보 줄이기 · 보 윤곽 따내기</li>
+            <li><b>해석·하중</b> — 해석 모델 · 해석 연결 · 지지 조건 · 점 하중 · 선 하중 · 면 하중 · 하중 경우 · 하중 조합</li>
+          </ul>
+          <p><b>해석·하중</b> 묶음은 해석 모델(보 · 기둥 축과 슬래브 면)을 뽑고 하중 · 하중 경우 · 하중 조합 · 지지 조건을 모델에 적어 두는 도구입니다. 부재 크기를 정하는 구조 계산(해석)은 이 앱에서 하지 않습니다.</p>
+          <h3>설비 · 전기 · 소방</h3>
+          <ul>
+            <li><b>설비</b> — 덕트 · 배관 · 전선관 · 케이블 트레이 · 디퓨저 · 기계 기기 · 위생 기구 · 스프링클러 · 조명 기구 · 전기 기기 · 콘센트·스위치</li>
+            <li><b>관로 도구</b> — 주름 덕트 · 주름 관 · 주름 관으로 변환 · 전선 · 덕트 자리 잡기 · 배관 자리 잡기 · 자리 잡기를 관로로 · 관 부속 · 제어 기기 · 나란한 관로 · 관로 높이 맞춤 · 관로 배치 만들기 · 계통 범례 · 압력 손실 표 · 분전반 일람표</li>
+            <li><b>공간·부하</b> — 공간 · 공간 태그 · 공간 경계선 · 구역 · 난방·냉방 부하</li>
+          </ul>
+          <ul>
+            <li><b>설비</b> — 덕트 · 배관은 경로를 짚어 놓고 크기 · 높이 · 계통을 정합니다. 계통 범례와 압력 손실 표를 내고, 난방 · 냉방 부하는 바깥벽 · 창 · 환기로 근삿값을 셉니다.</li>
+            <li><b>전기</b> — 전선관 · 케이블 트레이 · 전선 · 조명 기구 · 전기 기기 · 콘센트·스위치를 놓고, 분전반 일람표로 회로와 부하 합계를 봅니다.</li>
+            <li><b>소방</b> — 스프링클러를 놓고, <a href="#modules">피난</a> 모듈로 층마다 보행거리와 직통계단의 수 · 사이 거리를 조문에 대어 봅니다.</li>
+          </ul>
+          <p>IFC 로 내보내면 이 요소들이 제 분류로 나갑니다: 기초 IfcFooting, 철근 IfcReinforcingBar, 덕트 IfcDuctSegment, 배관 IfcPipeSegment, 전선관 · 케이블 트레이 IfcCableCarrierSegment, 스프링클러 IfcFireSuppressionTerminal, 조명 기구 IfcLightFixture.</p>
+        </section>
+
+        <section>
+          <h2 id="modules">설계 다음의 일 — 모듈</h2>
+          <p>기획에서 운영까지의 일이 모듈로 들어 있습니다. 모듈은 같은 모델을 읽어 표로 보여 주고, 탐색기 <b>뷰·시트</b>의 <b>모듈</b> 묶음이나 찾기(<kbd>⌘K</kbd>)에서 이름으로 열면 가운데 탭으로 열립니다. 처음에는 모두 켜져 있고, 그 묶음 끝의 <b>켜고 끄기…</b>에서 끕니다.</p>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>단계</th><th>모듈</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>기획</td><td>요구</td><td>필요한 실과 면적을 적어 두고, 그린 모델이 그것을 얼마나 채웠는지 봅니다</td></tr>
+                <tr><td>설계</td><td>변경 영향</td><td>기준이나 발행본 뒤로 무엇을 바꿨고 무엇이 따라 바뀌었으며 물량·금액·규모가 얼마나 늘고 줄었는지 봅니다</td></tr>
+                <tr><td>설계</td><td>도면 발행</td><td>낸 도면과 모델을 그때 그대로 굳혀 두고, 무엇이 언제 나갔는지 봅니다</td></tr>
+                <tr><td>설계</td><td>피난</td><td>층마다 가장 먼 곳과 계단까지의 보행거리를 재고, 직통계단의 수와 사이 거리를 조문에 대어 봅니다</td></tr>
+                <tr><td>견적</td><td>물량</td><td>콘크리트·거푸집·마감·창호를 지어진 형상에서 재고, 공제 기준과 사람이 정한 값을 겹쳐 줄마다 식을 남깁니다</td></tr>
+                <tr><td>견적</td><td>내역</td><td>물량에 재료비·노무비·경비 단가를 붙이고, 엑셀로 나갔다 돌아와도 사람이 적은 값을 지킵니다</td></tr>
+                <tr><td>견적</td><td>공정표</td><td>받은 공정표를 모델에 붙여 오늘과 다음 2주, 늦은 곳을 봅니다. 공정표를 다시 받아도 연결이 이어집니다</td></tr>
+                <tr><td>시공</td><td>현장</td><td>도면에서 자리를 짚어 남긴 사진과 고칠 곳을 모으고, 법이 정한 찍어야 할 사진이 다 있는지 봅니다</td></tr>
+                <tr><td>시공</td><td>자재</td><td>공급원 승인 · 반입과 출고 · 품질시험을 쌓고, 승인 없이 들어온 것과 모자란 시험을 셈합니다</td></tr>
+                <tr><td>준공</td><td>확인</td><td>보고 잰 것을 기록으로 남기고, 요소마다 무엇이 확인됐는지 셈합니다. LOD 500 은 적지 않고 기록에서 나옵니다</td></tr>
+                <tr><td>준공</td><td>인계</td><td>확인한 자산과 받은 문서를 발주자 양식 · COBie · 앱 없이 여는 묶음으로 넘기고, 넘긴 뒤 달라진 것을 압니다</td></tr>
+                <tr><td>운영</td><td>운영</td><td>관리자의 엑셀 대장을 그대로 읽고, 갈아 끼운 자산의 이력을 잇고, 법정 점검 · 하자 기한을 사람이 선택한 대상만 셉니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <ul>
+            <li><b>모델 함께 보기</b> — 모듈 탭의 머리에서 누르면 모델은 위, 표는 아래로 나눠 봅니다. 모델에서 요소를 고르면 표가 그 줄로 가고, 표의 줄을 누르면 그 요소를 고릅니다.</li>
+            <li><b>색으로 보기</b> — 뷰 위의 <b>색으로 보기</b>에서 모듈을 고르면 그 모듈이 본 것(바뀜 · 어긋남 · 끝남)이 모델에 색으로 입혀집니다.</li>
+            <li><b>요소 이력</b> — 확인 · 현장 · 운영 · 공정표 같은 모듈의 기록이 오른쪽 패널의 <b>이력</b>에 함께 나오고, 줄을 누르면 그 모듈 탭이 열립니다.</li>
+            <li>모듈이 모델을 고치자고 할 때는 AI 의 제안처럼 뷰 아래 가운데의 제안 카드로 옵니다.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2 id="files">협업 · 파일</h2>
+          <h3>여는 형식</h3>
+          <div class="fmts"><span class="fmt">IFC</span><span class="fmt">DWG</span><span class="fmt">DXF</span><span class="fmt">PDF</span><span class="fmt">gbXML</span><span class="fmt">RVT</span><span class="fmt">RFA</span><span class="fmt">3DM</span><span class="fmt">SKP</span><span class="fmt">STEP<small>step · stp</small></span><span class="fmt">FBX</span><span class="fmt">USD<small>usd · usda · usdc · usdz</small></span><span class="fmt">OBJ</span><span class="fmt">STL</span><span class="fmt">PLY</span><span class="fmt">glTF<small>gltf · glb</small></span><span class="fmt">DAE</span><span class="fmt">IGES<small>igs · iges</small></span><span class="fmt">3DS</span><span class="fmt">WMF</span></div>
+          <h3>내보내는 형식</h3>
+          <div class="fmts"><span class="fmt">IFC</span><span class="fmt">DXF</span><span class="fmt">DWG</span><span class="fmt">SKP</span><span class="fmt">3DM</span><span class="fmt">STEP</span><span class="fmt">IGES<small>igs</small></span><span class="fmt">3DS</span><span class="fmt">WMF</span><span class="fmt">EPS</span><span class="fmt">SAT</span><span class="fmt">DXX</span><span class="fmt">FBX</span><span class="fmt">USD<small>usda</small></span><span class="fmt">DAE</span><span class="fmt">OBJ</span><span class="fmt">STL</span><span class="fmt">PLY</span><span class="fmt">glTF<small>glb</small></span></div>
+          <p>문서는 설계 소스(.sdz) 한 파일에 담기고, DWG · DXF 는 그 형식 그대로 저장합니다. 도면은 <b>출력</b>에서 PDF · 인쇄로 냅니다.</p>
+          <h3>협력사와 주고받기</h3>
+          <ul>
+            <li><b>IFC</b> — 열면 제안 카드가 BIM 으로 바꿀지 묻고, 내보내면 건축 · 구조 · 설비 요소가 IFC 분류로 나갑니다. 프로젝트 매개변수도 함께 나갑니다.</li>
+            <li><b>겹친 모델 · 간섭 검토</b> — 협력사 파일을 <b>겹쳐 열기</b>로 지금 문서에 겹치고, 오른쪽 패널 <b>협업</b> 탭의 <b>간섭 검토</b>에서 두 무리가 파고드는 곳을 찾습니다. 명령줄의 <kbd>CLASH</kbd> 도 같은 일을 합니다.</li>
+            <li><b>이슈 · BCF</b> — 이슈를 BCF 3.0 파일로 내보내고 가져옵니다(<b>협업</b> 탭의 이슈).</li>
+            <li><b>납품 요건 (IDS)</b> — buildingSMART IDS 파일로 속성 · 재료 · 분류 요건을 검사하고, 어긋난 요소로 갑니다. 값이 정해진 요구는 바로 채웁니다.</li>
+            <li><b>판 비교</b> — 지금 문서를 옛 판과 견주어 달라진 것을 찾습니다.</li>
+            <li><b>COBie</b> — <b>준공 인계 자료</b>(<kbd>COBIE</kbd>)가 COBie 표를 XLSX 로 쓰고, <b>인계</b> 모듈이 확인한 자산과 받은 문서를 넘깁니다.</li>
+          </ul>
+          <h3>함께 쓰기</h3>
+          <ul>
+            <li><b>협업</b> — 공동 작업 시작 · 중앙 모델에 연결 · 중앙과 맞추기 · 최신 받기 · 차용 반납 · 차용 · 편집 요청 · 작업 세트 · 함께 일하는 사람 · 중앙 기록 · 백업으로 되돌리기 · 메시지 · 복사·감시 · 조정 검토 · 좌표 조정 설정</li>
+          </ul>
+          <p>공유 폴더에 중앙 모델을 두고, 각자 내 복사본에서 일한 뒤 중앙과 맞춥니다.</p>
+        </section>
+
+        <section>
+          <h2 id="ai">AI</h2>
+          <p>AI 는 사람과 같은 명령으로 일하고, 만든 것은 보라색 제안으로 남아 사람이 수락하거나 거부합니다.</p>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>도구</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>하이퍼 AI</td><td>말로 설계합니다</td></tr>
+                <tr><td>빨간 펜</td><td>고칠 곳에 표시하고 말로 지시합니다. AI가 제안으로 답합니다</td></tr>
+                <tr><td>설계 자동화</td><td>대지에서 매스 대안·점검·도면까지 카드로 잇는 넓은 판을 엽니다</td></tr>
+                <tr><td>AI 렌더</td><td>지금 뷰의 형태를 바탕으로, 글로 적은 분위기대로 사진 같은 그림을 만듭니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <ul>
+            <li><b>하이퍼 AI</b> — 로그인하고 <b>내 AI 키</b> 카드에 Claude · GPT · Gemini 가운데 하나의 API 키를 넣어 씁니다. 키는 이 컴퓨터의 열쇠고리(맥 키체인 · 윈도우 자격 증명 관리자)에 둡니다.</li>
+            <li><b>바깥 AI (MCP)</b> — 앱 안의 MCP 서버로 Claude 데스크톱 · Claude Code · Codex 같은 에이전트가 붙습니다. 로그인도 API 키도 없이 씁니다. 바깥 AI 가 쓰는 도구는 53개이고, 켠 모듈이 있으면 모듈 도구 하나가 더 붙습니다. 일하는 동안 창 위 띠에 누가 무엇을 하는지 보이고, <b>화면 따라가기</b>로 따라 보고 <b>중지</b>로 그 AI 의 다음 요청을 막습니다.</li>
+            <li><b>설계 자동화</b> — API 키가 없을 때는 계산이 정해진 카드(대지 · 법규 조건 · 점검 · BIM · 도면 세트)만 돌고, 매스 대안이나 글 지시는 AI 가 붙어 있을 때 합니다.</li>
+            <li><b>AI 렌더</b> — <b>건물은 그대로 두기</b>를 켜면 배경과 주변만 바꾸고 건물 부분은 렌더 그대로 둡니다.</li>
+          </ul>
+          <p class="tm">AutoCAD · Revit · DWG · FBX 는 Autodesk, SketchUp 은 Trimble, Rhino · Grasshopper 는 Robert McNeel &amp; Associates, Archicad 는 Graphisoft 의 상표입니다. 하이퍼세븐 캐드는 이 회사들과 제휴 관계가 없습니다.</p>
+        </section>
+      </article>
+    </div>
+  </main>
+
+
+  <footer>
+    <div class="wrap">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/brand/hyperseven.svg" alt="HyperSeven" width="151" height="22" /></a>
+        <p class="tagline">글짓기부터 집짓기까지.</p>
+        <p class="social"><span>소식</span><a href="https://x.com/hypersevenlabs" target="_blank" rel="noopener">X</a><a href="https://www.instagram.com/hypersevenlabs/" target="_blank" rel="noopener">Instagram</a><a href="https://www.threads.com/@hypersevenlabs" target="_blank" rel="noopener">Threads</a><a href="https://www.youtube.com/@hypersevenlabs" target="_blank" rel="noopener">YouTube</a></p>
+        <p class="legal">본 제품은 한글과컴퓨터의 한글 문서 파일(.hwp) 공개 문서를 참고하여 개발하였습니다. ‘한글’과 ‘HWP’는 한글과컴퓨터의 상표입니다.</p>
+        <p class="legal">히스테리시스 · 대표 신인수 · 사업자등록번호 729-75-00526 · 경기도 용인시 수지구 동천로178번길 22, 301호</p>
+        <p class="legal">© 2026 히스테리시스 (HYSTERESIS) · 하이퍼세븐은 히스테리시스의 제품입니다.</p>
+      </div>
+      <div class="cols">
+        <div>
+          <h4>도구</h4>
+          <ul>
+            <li><a href="office.html">하이퍼세븐 오피스</a></li>
+            <li><a href="cad.html">하이퍼세븐 캐드</a></li><li><a href="references.html">레퍼런스 갤러리</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>지원</h4>
+          <ul>
+            <li><a href="cad-manual.html">매뉴얼</a></li>
+            <li><a href="notes.html">업데이트 내역</a></li>
+            <li><a href="office.html#faq">자주 묻는 질문</a></li>
+            <li><a href="llms.txt">AI 에이전트용 안내</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>문의</h4>
+          <ul>
+            <li><a href="business.html">함께 일하기</a></li>
+            <li><a data-contact href="https://github.com/dongyoun/sejong/issues">GitHub에 남기기</a></li>
+            <li class="mail-only"><a data-email href="#">이메일로 연락하기</a></li>
+            <li class="sponsor-only"><a href="support.html">응원하기</a></li>
+            <li><a href="terms.html">이용약관</a></li>
+            <li><a href="privacy.html">개인정보 처리방침</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/site.js?v=2b4cea6221" data-root=""></script>
+</body>
+</html>

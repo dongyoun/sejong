@@ -37,7 +37,7 @@
         <a href="cad-manual.html" aria-current="page">Manual</a>
         
         <a class="nav-support sponsor-only" href="support.html" aria-label="Support"><span aria-hidden="true">♥</span> Support</a>
-        <a class="nav-cta" href="office.html#download">Download</a>
+        <a class="nav-cta" href="cad.html#download">Download</a>
       </nav>
       <details class="lang"><summary aria-label="Change language"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z" /></svg><span>English</span></summary><div class="lang-list"><a href="../cad-manual.html" hreflang="ko" lang="ko" data-l="ko">한국어</a><a href="../en/cad-manual.html" hreflang="en" lang="en" data-l="en" aria-current="true">English</a><a href="../ja/index.html" hreflang="ja" lang="ja" data-l="ja">日本語</a></div></details>
     </div>
@@ -81,7 +81,7 @@
           <p>HyperSeven CAD runs on Macs (Apple Silicon and Intel) and on Windows 10 and 11 (64-bit).</p>
           <ul>
             <li><b>Mac</b> — Get the .dmg from <a href="cad.html#download">Download</a>, open it and drag <b>HyperSeven CAD</b> into the <b>Applications</b> folder. For an Intel Mac, use <b>Intel Mac</b> under the download button.</li>
-            <li><b>Windows</b> — Click <b>Download for Windows</b> to install from the Microsoft Store. If you use <b>Zip file (.zip)</b> below it, unzip the file and open <b>supercad.exe</b>.</li>
+            <li><b>Windows</b> — Click <b>Download for Windows</b>, unzip the .zip file and open <b>supercad.exe</b>. To install from the store instead, click <b>Microsoft Store</b> below it.</li>
           </ul>
           <h3>First launch</h3>
           <p>On the Mac, if macOS asks whether to open an app downloaded from the internet, click <b>Open</b>. On Windows, if you opened the app from the .zip and see “Windows protected your PC”, click <b>More info → Run anyway</b>.</p>
@@ -120,29 +120,29 @@
             <li>Printing and PDF both happen in one window: <span class="menu">File › Output…</span> (<kbd>⌘P</kbd>, <kbd>Ctrl+P</kbd> on Windows).</li>
             <li>Saving starts in your Documents folder, and the app asks once before overwriting an existing file.</li>
           </ul>
-          <p>The app tells you when a new version is out.</p>
+          <p>The app tells you when a new version is out. On the Mac, the new version is downloaded in the background; click <b>Update now</b> and the app asks you to save any changed documents, closes, swaps in the new version and opens again (from 1.4.0). After it reopens, it asks whether to move the installers (dmg · zip) left in your Downloads folder to the Trash. An app opened straight from the disk image, without moving it to the <b>Applications</b> folder, cannot be swapped and shows <b>Download</b> instead. An app installed from the Microsoft Store is updated by the Store.</p>
         </section>
 
         <section>
           <h2 id="screen">The window</h2>
-          <p>From top to bottom: the <b>top bar</b>; the <b>tool rail</b>, <b>browser</b>, <b>canvas</b> and <b>inspector</b> in the middle; then the <b>command line</b> and the <b>status bar</b>.</p>
-          <figure><div class="window dark"><img src="../assets/manual/cad/en/screen.webp" loading="lazy" width="1600" height="1012" alt="The Courtyard House sample open. Tool rail and browser on the left, the 3D canvas in the middle, the inspector on the right and the command line below"></div><figcaption>The Courtyard House sample with one wall selected. Its length shows as a number on the canvas, and the inspector on the right shows the wall's values.</figcaption></figure>
+          <p>From top to bottom: the <b>top bar</b>; the <b>tool rail</b>, <b>browser</b>, <b>viewport</b> and <b>right panel</b> in the middle; then the <b>command line</b> and the <b>status bar</b>.</p>
+          <figure><div class="window dark"><img src="../assets/manual/cad/en/screen.webp" loading="lazy" width="1600" height="1012" alt="The Courtyard House sample open. Tool rail and browser on the left, the 3D viewport in the middle, the right panel on the right and the command line below"></div><figcaption>The Courtyard House sample with one wall selected. Its length shows as a number in the viewport, and the right panel shows the wall's values.</figcaption></figure>
           <ul>
-            <li><b>Top bar</b> — On the left, the document name with undo and redo. In the middle, six workspaces: <b>2D Drafting</b>, <b>3D Modeling</b>, <b>Surface Modeling</b>, <b>BIM Design</b>, <b>Render</b> and <b>Node Tree</b> (shortened to 2D, 3D, Surfaces, BIM, Render and Node in a narrow window). On the right, <b>Find a command</b>, the AI button, and the buttons that fold the side panels. Support is under <b>Help › Support us…</b>.</li>
-            <li><b>Workspaces</b> — A workspace is a set of tools, not a separate program. There is one model, and whatever you make in any workspace lands in it. The grid button next to the workspaces shows every tool in one window.</li>
-            <li><b>Tool rail</b> — On the left, the tools of the current workspace with their names. <b>Hide names</b> at the bottom leaves only the icons; <b>All tools</b> and <b>Settings</b> sit just above it.</li>
+            <li><b>Top bar</b> — On the left, the document name with undo and redo. In the middle, six workspaces: <b>2D Drafting</b>, <b>3D Modeling</b>, <b>Surface Modeling</b>, <b>BIM Design</b>, <b>Render</b> and <b>Node Tree</b> (shortened to 2D, 3D, Surfaces, BIM, Render and Node in a narrow window). On the right, <b>Find</b>, the AI button, and the buttons that open and close the browser and the right panel. Support is under <b>Help › Support us…</b>.</li>
+            <li><b>Workspaces</b> — A workspace is a set of tools, not a separate program. There is one model, and whatever you make in any workspace lands in it. The <b>Feature Map</b> in Find (<kbd>⌘K</kbd>) shows the tools of every workspace at a glance.</li>
+            <li><b>Tool rail</b> — On the left, the tools of the current workspace with their names. <b>Hide names</b> at the bottom leaves only the icons; <b>All tools</b> (it opens the same view in Find) and <b>Settings</b> sit just above it.</li>
             <li><b>Browser</b> — Next to the tool rail, the model listed by <b>Space</b>, <b>Kind</b> or <b>Structure</b>. The icon tabs above (their names show under the icons) switch to layers, views and sheets, the library, and materials.</li>
-            <li><b>View tabs</b> — 3D, plans, sections and sheets open as tabs above the canvas. Use <b>+</b> next to them to open a new view.</li>
-            <li><b>Inspector</b> — On the right, the values of what you selected. With nothing selected, <b>What next</b> comes first. In a plan, <b>Draw walls</b> · <b>Add a door</b> · <b>Add a window</b> · <b>Make a section</b> · <b>This view to PDF</b> · <b>Make a drawing set</b> are one click each, and the settings of the current view and the document are folded below under <b>View settings</b>.</li>
+            <li><b>View tabs</b> — 3D, plans, sections and sheets open as tabs above the viewport. Use <b>+</b> next to them to open a new view. Modules open here as tabs too, from the <b>Modules</b> group under <b>Views and sheets</b> in the browser or by name in <kbd>⌘K</kbd>.</li>
+            <li><b>Right panel</b> — On the right, the values of what you selected. With nothing selected, <b>To do</b> comes first: modules with something to look at, and the things you often do in the current view. In a plan, <b>Draw walls</b> · <b>Add a door</b> · <b>Add a window</b> · <b>Make a section</b> · <b>This view to PDF</b> · <b>Make a drawing set</b> are one click each, and the settings of the current view and the document are folded below under <b>View settings</b>. A task in progress, such as the 10-minute walkthrough, stays at the top, and when you close the panel it stays as a card at the bottom left of the viewport. Select one element and the folded <b>History</b> at the bottom shows what happened to it, newest first: when it was made, what changed and who changed it, and the last change (from 1.4.0). Changes made since you opened the file are not saved in it; the file keeps only each element's last change.</li>
             <li><b>Command line</b> — One line at the bottom of the window. Type anywhere and the text goes here; a command's prompts and options appear here too. Korean command names (<b>벽</b> · <b>문</b> · <b>창</b> · <b>치수</b>) also run with <kbd>Enter</kbd>.</li>
             <li><b>Status bar</b> — At the very bottom: drawing aids such as snap and ortho, the coordinates, the current layer and level, and the number of elements.</li>
           </ul>
-          <p>A blank document starts as a wide canvas with both side panels folded. The browser opens when you draw something, and the inspector when you select something. On laptops with a window 1440 wide or less, the browser starts folded (open it with the browser button on the top bar). Press <kbd>⌘0</kbd> (<kbd>Ctrl+0</kbd>) to hide all the frames and see only the canvas.</p>
-          <h3>Find a command — ⌘K</h3>
-          <p>Press <kbd>⌘K</kbd> (<kbd>Ctrl+K</kbd>) or click <b>Find a command</b> in the top bar, and type a name you know. Full names and aliases both work, and <kbd>Enter</kbd> starts the command. Every command shows one line about what it does and its category.</p>
-          <figure><div class="window dark"><img src="../assets/manual/cad/en/palette.webp" loading="lazy" width="1164" height="1022" alt="Find a command with “dimension” typed. The dimension commands are listed and the first one has a description"></div><figcaption>Find a command with “dimension” typed. Choose with ↑↓ and run with Enter.</figcaption></figure>
+          <p>A blank document starts as a wide viewport with both side panels folded. The browser opens when you draw something, and the right panel when you select something. On laptops with a window 1440 wide or less, the browser starts folded (open it with the browser button on the top bar). Press <kbd>⌘0</kbd> (<kbd>Ctrl+0</kbd>) to hide all the frames and see only the viewport.</p>
+          <h3>Find — ⌘K</h3>
+          <p>Press <kbd>⌘K</kbd> (<kbd>Ctrl+K</kbd>) or click <b>Find</b> in the top bar, and type a name you know. Full names and aliases both work, and <kbd>Enter</kbd> starts the command. Every command shows one line about what it does and its category. Under the search box are four views: <b>Find</b>, <b>All tools</b> (the tools of the current workspace), <b>Feature Map</b> (the tools of every workspace) and <b>Other names</b> (the commands that match names you know from other programs). What you type filters the list in any view.</p>
+          <figure><div class="window dark"><img src="../assets/manual/cad/en/palette.webp" loading="lazy" width="1164" height="1022" alt="Find with “dimension” typed. The dimension commands are listed and the first one has a description"></div><figcaption>Find with “dimension” typed. Choose with ↑↓ and run with Enter.</figcaption></figure>
           <h3>PDF in one go — This view to PDF</h3>
-          <p><b>This view to PDF</b> asks only for paper and scale, places the plan, section, elevation or 3D view you are looking at on a sheet and writes a PDF. One undo removes the sheet, and exporting the same view again updates that sheet. Choose <b>Drawing set</b> in the same window to place every level's plan, four elevations and the sections one per sheet at one scale, as one PDF. If there are doors, windows or rooms, a schedule sheet is added (from 1.3.13). Find it in <b>What next</b>, at the top of the Output window, in the <b>File</b> menu and in <kbd>⌘K</kbd>.</p>
+          <p><b>This view to PDF</b> asks only for paper and scale, places the plan, section, elevation or 3D view you are looking at on a sheet and writes a PDF. One undo removes the sheet, and exporting the same view again updates that sheet. Choose <b>Drawing set</b> in the same window to place every level's plan, four elevations and the sections one per sheet at one scale, as one PDF. If there are doors, windows or rooms, a schedule sheet is added (from 1.3.13). Find it in <b>To do</b>, at the top of the Output window, in the <b>File</b> menu and in <kbd>⌘K</kbd>.</p>
           <h3>How to use the current command — F1</h3>
           <p>Press <kbd>F1</kbd> while a command is running. Under <b>Current command</b>, the <b>Command help</b> window shows how to use it in three lines, what it is asking now and the options you can choose. Hover over a tool button to see one line about what it does.</p>
           <figure><div class="window dark"><img src="../assets/manual/cad/en/f1.webp" loading="lazy" width="1436" height="798" alt="Command help opened while using the Line command. Under Current command there are three lines on how to use it"></div><figcaption>F1 pressed while drawing a line.</figcaption></figure>
@@ -152,7 +152,7 @@
           <h2 id="guides">Step by step</h2>
           <p>Follow four ways of working from start to finish: 2D only, 3D first, BIM first, or mixed. Whichever you start with, the work continues in the same file. Every picture shows the real app.</p>
           <div class="g-index"><div><b>Four ways to work</b><a href="#g-2d">Draw a 2D drawing</a><a href="#g-3d">Build a 3D model</a><a href="#g-bim">Build a house with BIM</a><a href="#g-mix">Turn a 3D mass into a building and dimension the plan</a></div></div>
-          <article class="guide" id="g-2d" data-script="flow_manual_01_d2_plan" data-digest="d759740d3fb3">
+          <article class="guide" id="g-2d" data-script="flow_manual_01_d2_plan" data-digest="ac9f7af4ecfe">
             <div class="g-kicker">2D</div>
             <h3>Draw a 2D drawing</h3>
             <p class="g-lead">Draw an 8 × 6 m room, add dimensions and text, and open the Output window. You type a command name and press <kbd>Enter</kbd>.</p>
@@ -176,9 +176,9 @@
                 </tbody>
               </table>
             </div>
-            <div class="g-tips"><b>Good to know</b><ul><li>Commands also run by their full names. Type <kbd>RECTANG</kbd> or <kbd>DIMLINEAR</kbd> and press <kbd>Enter</kbd>.</li><li>Press <kbd>F1</kbd> while a command is running to see how to use it in three lines.</li><li>Dimensions read in whole millimetres by default. Select a dimension you drew and pick <kbd>0.0</kbd> · <kbd>0.00</kbd> (up to two decimals), <kbd>ft-in</kbd> (feet-inches) or <kbd>in</kbd> (inches) under <b>Dimension units</b> in the inspector: every dimension in the document changes, and one <kbd>⌘Z</kbd> brings them back.</li><li>Save with <kbd>⌘S</kbd> (<kbd>Ctrl+S</kbd>). To hand the drawing over in another format, use <span class="menu">File › Save As…</span> or <span class="menu">File › Export…</span>.</li></ul></div>
+            <div class="g-tips"><b>Good to know</b><ul><li>Commands also run by their full names. Type <kbd>RECTANG</kbd> or <kbd>DIMLINEAR</kbd> and press <kbd>Enter</kbd>.</li><li>Press <kbd>F1</kbd> while a command is running to see how to use it in three lines.</li><li>Dimensions read in whole millimetres by default. Select a dimension you drew and pick <kbd>0.0</kbd> · <kbd>0.00</kbd> (up to two decimals), <kbd>ft-in</kbd> (feet-inches) or <kbd>in</kbd> (inches) under <b>Dimension units</b> in the right panel: every dimension in the document changes, and one <kbd>⌘Z</kbd> brings them back.</li><li>Save with <kbd>⌘S</kbd> (<kbd>Ctrl+S</kbd>). To hand the drawing over in another format, use <span class="menu">File › Save As…</span> or <span class="menu">File › Export…</span>.</li></ul></div>
           </article>
-          <article class="guide" id="g-3d" data-script="flow_manual_02_m3d_mass" data-digest="a3f97cb3a9e5">
+          <article class="guide" id="g-3d" data-script="flow_manual_02_m3d_mass" data-digest="e3bda62af451">
             <div class="g-kicker">3D</div>
             <h3>Build a 3D model</h3>
             <p class="g-lead">Draw a rectangle and push it up into an 8 × 6 × 4 m box, cut a hole through the middle, and apply a material. Each tool is one key.</p>
@@ -202,7 +202,7 @@
             </div>
             <div class="g-tips"><b>Good to know</b><ul><li>Double-click a group to go inside and edit it; press <kbd>Esc</kbd> to come back out.</li><li>Drag with the right button to orbit, and hold <kbd>Shift</kbd> while dragging with the right button to pan. Scroll to zoom in and out at the pointer.</li><li>Undo what you just did with <kbd>⌘Z</kbd> (<kbd>Ctrl+Z</kbd>).</li></ul></div>
           </article>
-          <article class="guide" id="g-bim" data-script="flow_manual_03_bim_house" data-digest="10d38f00cc68">
+          <article class="guide" id="g-bim" data-script="flow_manual_03_bim_house" data-digest="bd1338f7afb0">
             <div class="g-kicker">BIM</div>
             <h3>Build a house with BIM</h3>
             <p class="g-lead">Place walls, a door, windows, a floor, a roof and a room to build an 8 × 6 m house, then draw a section and open it. Each tool is two letters.</p>
@@ -230,7 +230,7 @@
             </div>
             <div class="g-tips"><b>Good to know</b><ul><li>Use <b>+</b> next to the view tabs to open other floor plans, sections, elevations and schedules as tabs.</li><li>Click a wall to see its length and the distance to its neighbors as numbers. Click a number and type a value: the wall moves, and the connected walls, rooms and dimensions follow.</li><li>You can also pick tools from the buttons in the tool rail on the left. To find one by name, press <kbd>⌘K</kbd> (<kbd>Ctrl+K</kbd>).</li></ul></div>
           </article>
-          <article class="guide" id="g-mix" data-script="flow_manual_04_mass_to_bim" data-digest="443af8af7a39">
+          <article class="guide" id="g-mix" data-script="flow_manual_04_mass_to_bim" data-digest="874323669849">
             <div class="g-kicker">Mixed</div>
             <h3>Turn a 3D mass into a building and dimension the plan</h3>
             <p class="g-lead">Shape the form in 3D first, turn it into walls, floors and a roof, then add a dimension on the plan. There is one model, and everything you make lands in it.</p>
@@ -258,13 +258,13 @@
 
         <section>
           <h2 id="assistant">Turn on Hyper AI</h2>
-          <p>HyperSeven CAD is free, and you use AI whichever way suits you. Hyper AI inside the app works after you sign in and enter your own Anthropic API key. To use AI without a key, connect an outside AI such as Claude through the built-in connector (MCP) — see Connecting AI agents below. Hyper AI reads the model and turns what you ask for into purple proposals.</p>
+          <p>HyperSeven CAD is free, and you use AI whichever way suits you. Hyper AI inside the app works after you sign in and enter your own API key (Claude, GPT or Gemini). To use AI without a key, connect an outside AI such as Claude through the built-in connector (MCP) — see Connecting AI agents below. Hyper AI reads the model and turns what you ask for into purple proposals.</p>
           <ol class="g-steps">
             <li data-script="fixF2_05_signed_out_free_ai_panel"><p>Click the AI button in the top bar to open the <b>Hyper AI</b> panel on the right. The card at the top shows both ways. Under <b>Your API key</b>, sign in with one of the buttons: <b>Sign in with Apple</b>, <b>Sign in with Google</b> or <b>Login with Kakao</b>.</p><figure><div class="window dark"><img src="../assets/manual/cad/en/ai-login.webp" loading="lazy" width="1184" height="960" alt="The Hyper AI panel. The card &#x27;HyperSeven CAD is free&#x27; shows Your API key with three sign-in buttons, and Outside AI with a Copy connection settings button"></div><figcaption>The Hyper AI panel before signing in. The app is free, and AI comes two ways.</figcaption></figure></li>
-            <li><p>After you sign in, a box for the key appears below the card. Paste an API key made in the Anthropic Console (it starts with <kbd>sk-ant-</kbd>) and click <b>Save</b>. The key is stored in this computer's keychain, so you enter it only once.</p><figure><div class="window dark"><img src="../assets/manual/cad/en/ai-key.webp" loading="lazy" width="1184" height="800" alt="The Hyper AI panel after signing in, with a box for a key that starts with sk-ant- and a Save button"></div><figcaption>After signing in. Put your API key in the key box.</figcaption></figure></li>
-            <li><p>Type what you want in the box at the bottom of the panel and click <b>Send</b>. What the AI makes is placed on screen as purple proposals, and a strip above the canvas shows how many there are and the result of the checks. The model changes only when you click <b>Accept</b>; <b>Discard</b> removes the proposals. Edits, moves and deletions of existing things are proposals too, and <b>Discard</b> puts them back as they were (from 1.3.12).</p><figure><div class="window dark shot-ex"><span class="shot-tag">Example scene</span><img src="../assets/manual/cad/en/ai-proposal.webp" loading="lazy" width="1600" height="1012" alt="After a request to put solar panels on the roof, the AI has placed 104 panels as purple proposals. The strip above the canvas has Accept and Discard buttons"></div><figcaption>Ask in words and the result stays as purple proposals. This example scene was captured with a scripted conversation.</figcaption></figure></li>
+            <li><p>After you sign in, the <b>My AI keys</b> card appears at the top of the panel. Choose the company you have a key from — <b>Claude</b>, <b>GPT</b> or <b>Gemini</b> — paste the API key from that company into the two-line box (the <b>Paste</b> button works too) and click <b>Save</b>. The company is recognized from the start of the key (<kbd>sk-ant-</kbd> · <kbd>sk-</kbd> · <kbd>AIza</kbd>). If you have no key yet, <b>Create a key</b> opens that company's key page. The key is stored only in this computer's keychain, so you enter it only once. Once it is saved, the app loads the models you can use with that key, and you choose one under <b>Model</b> in the card. Switching to another company starts a new chat (from 1.4.0).</p><figure><div class="window dark"><img src="../assets/manual/cad/en/ai-key.webp" loading="lazy" width="1184" height="800" alt="The Hyper AI panel after signing in. The My AI keys card at the top has a Claude · GPT · Gemini choice, a two-line key box, and Paste and Save buttons"></div><figcaption>After signing in. Put your key in the My AI keys card.</figcaption></figure></li>
+            <li><p>Type what you want in the box at the bottom of the panel and click <b>Send</b>. What the AI makes is placed on screen as purple proposals, and the proposal card at the bottom center of the view shows how many there are and the result of the checks. The model changes only when you click <b>Accept</b>; <b>Discard</b> removes the proposals. Edits, moves and deletions of existing things are proposals too, and <b>Discard</b> puts them back as they were (from 1.3.12).</p><figure><div class="window dark shot-ex"><span class="shot-tag">Example scene</span><img src="../assets/manual/cad/en/ai-proposal.webp" loading="lazy" width="1600" height="1012" alt="After a request to put solar panels on the roof, the AI has placed 104 panels as purple proposals. The proposal card at the bottom center of the view has Accept and Discard buttons"></div><figcaption>Ask in words and the result stays as purple proposals. This example scene was captured with a scripted conversation.</figcaption></figure></li>
           </ol>
-          <div class="g-tips"><b>Good to know</b><ul><li>The app is free. Hyper AI usage is billed to your own API key by Anthropic. An outside AI over MCP needs no key.</li><li>AI answers can be wrong, so check before you accept.</li><li>Sign-in uses the same account as HyperSeven Office.</li></ul></div>
+          <div class="g-tips"><b>Good to know</b><ul><li>The app is free. Hyper AI sends your requests straight to that AI company (Anthropic, OpenAI or Google) with your own key. An outside AI over MCP needs no key.</li><li>AI answers can be wrong, so check before you accept.</li><li>Sign-in uses the same account as HyperSeven Office.</li></ul></div>
         </section>
 
         <section>
@@ -277,11 +277,11 @@
           <ul>
             <li><b>Claude Desktop</b> — if Claude Desktop is on this computer, click <b>Connect to Claude Desktop</b> once under <b>Outside AI</b> in the card of the Hyper AI panel (from 1.3.11). Only this app is added to Claude's settings file, other servers stay as they are, and a copy of the old settings is kept in the same folder. Quit Claude completely and open it again to connect. To add it by hand, click <b>Copy connection settings</b> and paste it in Claude Desktop under Settings › Developer › Edit Config.</li>
             <li><b>Codex</b> — for Codex (the app, CLI and IDE share one configuration), run the same kind of line in a terminal once: <code>codex mcp add hyperseven-cad -- "/Applications/HyperSeven CAD.app/Contents/MacOS/supercad" mcp</code>. <b>Connect another AI app</b> in the Hyper AI panel shows the line for this computer with <b>Copy</b> (from 1.3.11).</li>
-            <li><b>Claude Code on Windows</b> — click <b>Connect another AI app</b> in the same place to see the command for this computer. Click <b>Copy</b> and paste it into a terminal. After you add your own key, the same is under <b>How to connect</b> at the top of the panel.</li>
+            <li><b>Claude Code on Windows</b> — click <b>Connect another AI app</b> in the same place to see the command for this computer. Click <b>Copy</b> and paste it into a terminal. After you sign in, the same is under <b>How to connect</b> at the top of the panel.</li>
           </ul>
           <p>An outside AI connects without a HyperSeven sign-in or an API key.</p>
           <h3>Changes stay as proposals</h3>
-          <p>While the app window is open, the agent edits the same document you are looking at. What the agent makes stays as purple proposals, and you choose <b>Accept</b> or <b>Discard</b>. Edits, moves and deletions of things that already exist are proposals too (from 1.3.12). An edited element shows its new shape in purple with its old shape faintly behind it, and the strip says what changes, for example 'Width 1200 mm → 1800 mm'. Something the agent deletes stays translucent purple until you accept. <b>Discard</b> puts everything back as it was. The green dot at the top of the Hyper AI panel means an external AI can connect to this window.</p>
+          <p>While the app window is open, the agent edits the same document you are looking at. What the agent makes stays as purple proposals, and you choose <b>Accept</b> or <b>Discard</b>. Edits, moves and deletions of things that already exist are proposals too (from 1.3.12). An edited element shows its new shape in purple with its old shape faintly behind it, and the proposal card at the bottom center of the view says what changes, for example 'Width 1200 mm → 1800 mm'. Something the agent deletes stays translucent purple until you accept. <b>Discard</b> puts everything back as it was. The green dot at the top of the Hyper AI panel means an external AI can connect to this window.</p>
         </section>
 
         <section>
@@ -302,7 +302,7 @@
             <table>
               <thead><tr><th>Action</th><th>Keys</th></tr></thead>
               <tbody>
-                <tr><td>Find a command</td><td><kbd>⌘K</kbd> (<kbd>Ctrl+K</kbd>)</td></tr>
+                <tr><td>Find</td><td><kbd>⌘K</kbd> (<kbd>Ctrl+K</kbd>)</td></tr>
                 <tr><td>Command help</td><td><kbd>F1</kbd></td></tr>
                 <tr><td>New · Open</td><td><kbd>⌘N</kbd> · <kbd>⌘O</kbd> (<kbd>Ctrl+N</kbd> · <kbd>Ctrl+O</kbd>)</td></tr>
                 <tr><td>Save · Save As</td><td><kbd>⌘S</kbd> · <kbd>⇧⌘S</kbd> (<kbd>Ctrl+S</kbd> · <kbd>Ctrl+Shift+S</kbd>)</td></tr>
@@ -312,7 +312,7 @@
                 <tr><td>Switch between open documents (previous · next)</td><td><kbd>⇧⌘[</kbd> · <kbd>⇧⌘]</kbd> (<kbd>Ctrl+Shift+[</kbd> · <kbd>Ctrl+Shift+]</kbd>)</td></tr>
                 <tr><td>Settings</td><td><kbd>⌘,</kbd> (<kbd>Ctrl+,</kbd>)</td></tr>
                 <tr><td>Focus mode</td><td><kbd>⌘0</kbd> (<kbd>Ctrl+0</kbd>)</td></tr>
-                <tr><td>Feedback</td><td><kbd>⌘⇧F</kbd> (<kbd>Ctrl+Shift+F</kbd>)</td></tr>
+                <tr><td>Report a problem</td><td><kbd>⌘⇧F</kbd> (<kbd>Ctrl+Shift+F</kbd>)</td></tr>
                 <tr><td>Confirm · Step back one level</td><td><kbd>Enter</kbd> · <kbd>Esc</kbd></td></tr>
                 <tr><td>Lock to a reference axis (Line · Move · Copy) · Pick the rotation axis in 3D</td><td><kbd>→</kbd> X · <kbd>←</kbd> Y · <kbd>↑</kbd> Z (3D) · <kbd>↓</kbd> release</td></tr>
               </tbody>
@@ -324,8 +324,9 @@
               <thead><tr><th>Gesture</th><th>What it does</th></tr></thead>
               <tbody>
                 <tr><td>Scroll (wheel · two fingers on a trackpad)</td><td>Zoom in and out at the pointer</td></tr>
-                <tr><td>Right-drag</td><td>Pan in Command style and Two-letter style; orbit in Single-key style and Surface style</td></tr>
-                <tr><td><kbd>Shift</kbd> + right-drag</td><td>Orbit in Command style and Two-letter style; pan in Single-key style and Surface style</td></tr>
+                <tr><td>Right-drag</td><td>Orbit in 3D in every style (from 1.4.0); pan in plans and 2D</td></tr>
+                <tr><td><kbd>Shift</kbd> + right-drag</td><td>Pan in 3D</td></tr>
+                <tr><td>Middle-drag (hold the wheel down)</td><td>In 3D, pan in Command style and Two-letter style, orbit in Single-key style and Surface style (<kbd>Shift</kbd> swaps them); pan in plans and 2D</td></tr>
                 <tr><td>Left-drag from an empty spot</td><td>Select with a box — left to right takes only what is fully inside, right to left also takes what the box crosses</td></tr>
               </tbody>
             </table>

@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="ko" data-store data-sponsor data-mail>
+<head>
+  <meta charset="utf-8" />
+  <script>(function(){var o={"dongyoun.github.io":7,"hyperseven.pages.dev":0};if(location.host in o)location.replace("https://hypersevenlabs.com"+location.pathname.slice(o[location.host])+location.search+location.hash)})()</script>
+  <script>(function(){try{if(["dongyoun.github.io","hyperseven.pages.dev"].indexOf(location.host)>=0)return;try{localStorage.removeItem('hs.site.lang')}catch(e){}var a={"en":"en/cad-quick.html","ja":"en/cad-quick.html"},s='';try{s=sessionStorage.getItem('hs.site.lang')||''}catch(e){}if(s==='ko'||/bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent))return;var w=a[s]?s:'';if(!w){var ls=[].concat(navigator.languages&&navigator.languages.length?[].slice.call(navigator.languages):[navigator.language||'']).map(function(x){return String(x).slice(0,2).toLowerCase()}),tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}if(ls.indexOf('ko')>=0||tz==='Asia/Seoul')return;for(var i=0;i<ls.length&&!w;i++)if(a[ls[i]])w=ls[i];if(!w)w=tz==='Asia/Tokyo'&&a.ja?'ja':'en'}if(a[w])location.replace(a[w]+location.search+location.hash)}catch(e){}})()</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light" />
+  <meta name="theme-color" content="#ffffff" />
+  <title>퀵매뉴얼 — 하이퍼세븐 캐드</title>
+  <meta name="description" content="하이퍼세븐 캐드를 10분 안에 둘러봅니다: 받기와 첫 화면, 화면 한 장, 찾기(⌘K), 작업 공간과 한 모델, 구조·설비·전기·소방, 설계 다음의 일(모듈), AI 와 함께, 요소 이력, 열고 내보내는 형식, 단축키." />
+  <meta property="og:site_name" content="HyperSeven" />
+  <meta property="og:title" content="퀵매뉴얼 — 하이퍼세븐 캐드" />
+  <meta property="og:description" content="하이퍼세븐 캐드를 10분 안에 둘러봅니다: 받기와 첫 화면, 화면 한 장, 찾기(⌘K), 작업 공간과 한 모델, 구조·설비·전기·소방, 설계 다음의 일(모듈), AI 와 함께, 요소 이력, 열고 내보내는 형식, 단축키." />
+  <meta property="og:image" content="https://hypersevenlabs.com/assets/og.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="canonical" href="https://hypersevenlabs.com/cad-quick" />
+  <meta property="og:url" content="https://hypersevenlabs.com/cad-quick" />
+  <link rel="alternate" hreflang="ko" href="https://hypersevenlabs.com/cad-quick" />
+  <link rel="alternate" hreflang="en" href="https://hypersevenlabs.com/en/cad-quick" />
+  <link rel="alternate" hreflang="x-default" href="https://hypersevenlabs.com/cad-quick" />
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" />
+  <link rel="icon" href="assets/brand/icon-labs.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="assets/style.css?v=a34011b790" />
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="하이퍼세븐 처음 화면"><img src="assets/brand/hyperseven.svg" alt="HyperSeven" width="165" height="24" /></a>
+      <nav aria-label="주 메뉴">
+        <a href="office.html">오피스</a>
+        <a href="cad.html">캐드</a>
+        <a href="cad-manual.html" aria-current="page">매뉴얼</a>
+        <a href="notes.html">업데이트</a>
+        <a class="nav-support sponsor-only" href="support.html" aria-label="응원하기"><span aria-hidden="true">♥</span> 응원하기</a>
+        <a class="nav-cta" href="cad.html#download">다운로드</a>
+      </nav>
+      <details class="lang"><summary aria-label="언어 바꾸기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z" /></svg><span>한국어</span></summary><div class="lang-list"><a href="cad-quick.html" hreflang="ko" lang="ko" data-l="ko" aria-current="true">한국어</a><a href="en/cad-quick.html" hreflang="en" lang="en" data-l="en">English</a><a href="ja/index.html" hreflang="ja" lang="ja" data-l="ja">日本語</a></div></details>
+    </div>
+  </header>
+
+<!-- 이 쪽은 캐드 저장소의 scripts/manual/build.py 가 docs/manual/ 에서 만든다. 여기서 고치지 않는다. -->
+  <main>
+    <div class="wrap doc-head">
+      <div class="kicker blue">퀵매뉴얼 · 하이퍼세븐 캐드</div>
+      <h1>10분 만에 둘러보기</h1>
+      <p>처음 열기부터 AI 와 함께 짓기까지, 먼저 알아 둘 것만 한 쪽에 모았습니다. 이름은 앱에 보이는 그대로 적었습니다. 따라 하며 배우려면 <a href="cad-manual.html">매뉴얼</a>, 도구를 모두 보려면 <a href="cad-features.html">기능 모두 보기</a>로 갑니다.</p>
+    </div>
+
+    <div class="wrap doc">
+      <nav class="toc" aria-label="퀵매뉴얼 목차">
+        <details open>
+          <summary>목차</summary>
+          <div class="grp">시작</div>
+          <a href="#get">받기와 첫 화면</a>
+          <a href="#screen">화면 한 장</a>
+          <a href="#find">찾기 — ⌘K</a>
+          <div class="grp">만들기</div>
+          <a href="#workspaces">작업 공간과 한 모델</a>
+          <a href="#disciplines">구조 · 설비 · 전기 · 소방</a>
+          <a href="#after">설계 다음의 일</a>
+          <div class="grp">함께</div>
+          <a href="#ai">AI 와 함께</a>
+          <a href="#history">요소 이력</a>
+          <a href="#files">열고 내보내는 형식</a>
+          <div class="grp">도움</div>
+          <a href="#keys">단축키</a>
+          <a href="#more">더 보기</a>
+        </details>
+      </nav>
+
+      <article class="manual">
+        <section>
+          <h2 id="get">받기와 첫 화면</h2>
+          <ul>
+            <li><b>맥</b> — <a href="cad.html#download">내려받기</a>에서 .dmg 를 받아 열고, <b>HyperSeven CAD</b> 를 <b>응용 프로그램</b> 폴더로 끌어 놓습니다. Apple Silicon 맥과 인텔 맥에서 돌아갑니다.</li>
+            <li><b>윈도우</b> — <b>윈도우용 다운로드</b>로 받은 .zip의 압축을 풀고 <b>supercad.exe</b> 를 엽니다. 그 아래 <b>Microsoft Store</b>를 누르면 스토어에서 설치합니다. 윈도우 10 · 11 (64비트)에서 돌아갑니다.</li>
+          </ul>
+          <p>처음 열면 시작 화면이 <b>무엇을 하시나요?</b> 하나를 묻습니다. <b>2D 도면</b> · <b>3D 모델</b> · <b>곡면 모델</b> · <b>건축 설계</b> · <b>처음입니다</b> 가운데 고르면 작업 공간 · 도구 · 단축키가 함께 맞춰지고, 새 문서 · 예제 · 받은 파일 열기가 위에 놓입니다. <b>나중에</b>를 누르면 3D 모델링으로 시작합니다.</p>
+          <figure><div class="window dark"><img src="assets/manual/cad/ko/start.webp" loading="lazy" width="1600" height="1012" alt="‘무엇을 하시나요?’ 물음과 시작하기 목록이 있는 시작 화면"></div><figcaption>시작 화면. 위에서 답을 고르고, 아래에서 빈 문서나 예제를 엽니다.</figcaption></figure>
+          <p>맥에서는 1.4.0 부터 앱이 새 버전을 뒤에서 받아 두었다가, 확인하면 바꿔 넣고 다시 엽니다. 1.4.0 자체는 전처럼 받아서 설치합니다. 윈도우는 Microsoft Store 가 새 버전으로 올립니다.</p>
+        </section>
+
+        <section>
+          <h2 id="screen">화면 한 장</h2>
+          <figure><div class="window dark"><img src="assets/manual/cad/ko/screen.webp" loading="lazy" width="1600" height="1012" alt="예제 ‘중정 주택’을 연 화면. 왼쪽 도구 줄과 탐색기, 가운데 3D 뷰, 오른쪽 패널, 아래 명령줄"></div><figcaption>예제 ‘중정 주택’에서 벽 하나를 선택한 화면.</figcaption></figure>
+          <ul>
+            <li><b>위 막대</b> — 파일 · 되돌리기 · 작업 공간 · 찾기 · AI · 패널 버튼을 중심으로 줄였습니다. 파일 이름을 누르면 파일 메뉴가 열립니다.</li>
+            <li><b>왼쪽 도구 줄</b> — 지금 작업 공간의 도구입니다. 오른쪽 가장자리를 끌어 ‘아이콘만’과 ‘이름 함께’ 사이를 오갑니다. 그 옆의 <b>탐색기</b>는 모델을 공간 · 종류 · 구성으로 보여 주고, <b>뷰·시트</b>에서 뷰 · 시트 · 모듈을 엽니다.</li>
+            <li><b>가운데 뷰</b> — 3D · 평면 · 단면 · 시트가 탭으로 열립니다. 모듈도 같은 자리에 탭으로 열립니다.</li>
+            <li><b>오른쪽 패널</b> — 위의 탭으로 속성 · 표시 · 데이터 · 협업 · 하이퍼 AI · 자동화를 오갑니다. 아무것도 선택하지 않으면 맨 위에 <b>할 일</b>이 모이고, 요소 하나를 선택하면 그 값과 맨 아래의 <b>이력</b>이 나옵니다.</li>
+            <li><b>명령줄</b> — 화면 아래 한 줄입니다. 어디서든 글자를 치면 여기로 들어가고, 명령이 묻는 말과 옵션이 여기에 보입니다.</li>
+            <li><b>제안 카드</b> — AI · 자동화 · 모듈이 낸 제안과 BIM 변환은 뷰 아래 가운데의 카드 하나로 옵니다. <b>수락</b> · <b>거부</b>도 그 카드에서 합니다.</li>
+          </ul>
+          <p>오른쪽 패널을 닫으면 하는 중인 일만 뷰 왼쪽 아래에 카드로 남습니다. <kbd>⌘0</kbd>(<kbd>Ctrl+0</kbd>)은 틀을 모두 숨기고 뷰만 봅니다.</p>
+        </section>
+
+        <section>
+          <h2 id="find">찾기 — ⌘K</h2>
+          <p><kbd>⌘K</kbd>(윈도우 <kbd>Ctrl+K</kbd>)나 위 막대의 <b>찾기</b>를 누르고 아는 이름을 칩니다. 한국어 · 영문 · 초성 · 줄임말로 찾고, <kbd>Enter</kbd> 를 누르면 시작합니다. 찾는 칸 아래에 보기 넷이 있습니다.</p>
+          <ul>
+            <li><b>찾기</b> — 명령 · 도구 · 모듈을 이름으로 찾습니다.</li>
+            <li><b>모든 도구</b> — 지금 작업 공간의 도구 묶음입니다.</li>
+            <li><b>기능 지도</b> — 모든 작업 공간의 도구를 한 창에서 봅니다. <a href="cad-features.html">기능 모두 보기</a>와 같은 차례입니다.</li>
+            <li><b>다른 프로그램 이름</b> — 다른 프로그램에서 쓰던 이름(Push/Pull · Offset · Loft · Wall 같은)으로 이곳의 기능을 찾습니다.</li>
+          </ul>
+          <figure><div class="window dark"><img src="assets/manual/cad/ko/palette.webp" loading="lazy" width="1164" height="1022" alt="찾기 창에 ‘치수’를 친 화면. 치수 명령들이 줄지어 나오고 첫 줄에 설명이 붙어 있다"></div><figcaption>‘치수’를 친 찾기. ↑↓ 로 고르고 Enter 로 시작합니다.</figcaption></figure>
+          <p>명령줄에서도 됩니다. 다른 CAD 에서 쓰던 명령 이름(<kbd>LINE</kbd> · <kbd>OFFSET</kbd> · <kbd>PUSHPULL</kbd> · <kbd>WALL</kbd>)이나 한글 이름(<b>벽</b> · <b>문</b> · <b>창</b>)을 치고 <kbd>Enter</kbd> 를 누릅니다. 명령이 도는 동안 <kbd>F1</kbd> 을 누르면 그 명령의 쓰는 법이 나옵니다.</p>
+        </section>
+
+        <section>
+          <h2 id="workspaces">작업 공간과 한 모델</h2>
+          <p>작업 공간은 따로 도는 프로그램이 아니라 도구 묶음입니다. 모델은 하나이고, 어디서 만들든 같은 모델에 쌓입니다. 2D 만으로, 3D 먼저, BIM 먼저, 섞어서 — 어느 길로 시작해도 같은 파일에서 이어집니다.</p>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>작업 공간</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td><a href="cad-features.html#ws-draft">2D 제도</a></td><td>선·원·치수로 평면 도면을 그립니다. 종이에 자를 대고 그리듯이 (DWG·DXF)</td></tr>
+                <tr><td><a href="cad-features.html#ws-model">3D 모델링</a></td><td>면을 그리고 밀고 당겨 입체를 빠르게 만듭니다 (SKP)</td></tr>
+                <tr><td><a href="cad-features.html#ws-surface">곡면 모델링</a></td><td>곡선을 긋고 곡면으로 이어 매끄럽고 정밀한 형태를 만듭니다 (3DM·STEP)</td></tr>
+                <tr><td><a href="cad-features.html#ws-bim">BIM 설계</a></td><td>BIM은 건물 정보 모델입니다. 선이 아니라 벽·문·창·바닥 같은 부품으로 건물을 짓습니다. 평면·단면·수량표가 자동으로 따라옵니다 (IFC·RVT)</td></tr>
+                <tr><td><a href="cad-features.html#ws-render">렌더</a></td><td>만든 모델에 재질과 빛을 입혀 사진 같은 이미지를 만듭니다</td></tr>
+                <tr><td><a href="cad-features.html#ws-node">노드 트리</a></td><td>숫자와 규칙을 상자(노드)로 놓고 선으로 이어 형태를 만듭니다. AI에게 말로 시켜 노드 트리를 짜게 할 수도 있습니다. 숫자를 바꾸면 형태가 따라 바뀐다 (GH 가져오기)</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <figure><div class="window dark"><img src="assets/manual/cad/ko/q-atlas.webp" loading="lazy" width="1600" height="1012" alt="찾기 창의 기능 지도 보기. 작업 공간마다 도구 묶음이 한 창에 펼쳐져 있다"></div><figcaption>기능 지도. 모든 작업 공간의 도구를 한 창에서 봅니다.</figcaption></figure>
+          <p>3D 로 만든 덩어리는 <b>BIM으로 변환</b>(<kbd>TOBIM</kbd>)으로 층 · 벽 · 바닥 · 지붕이 되고, 원본은 매스 레이어로 옮겨 갑니다. 2D 도면 위에 벽을 세우고, 그 모델에서 평면 · 단면 · 시트를 뽑는 것도 같은 파일 안의 일입니다.</p>
+        </section>
+
+        <section>
+          <h2 id="disciplines">구조 · 설비 · 전기 · 소방</h2>
+          <p>협력 분야의 요소도 건축 요소와 같은 모델에 놓습니다. 도구는 <b>BIM 설계</b> 작업 공간에 있고, 명령줄에 명령 이름을 쳐도 됩니다.</p>
+          <ul>
+            <li><b>구조</b> — <b>독립기초</b> <kbd>FOOTING</kbd> · <b>줄기초</b> <kbd>WALLFOUNDATION</kbd> · <b>구조 기둥</b> <kbd>STRUCTCOLUMN</kbd> · <b>가새</b> <kbd>BRACE</kbd> · <b>트러스</b> <kbd>TRUSS</kbd> · <b>철근</b> <kbd>REBAR</kbd> · <b>면 철근</b> <kbd>AREAREBAR</kbd> · <b>강재 접합</b> <kbd>STRUCTCONNECTION</kbd></li>
+            <li><b>설비</b> — <b>덕트</b> <kbd>DUCT</kbd> · <b>배관</b> <kbd>PIPE</kbd> · <b>디퓨저</b> <kbd>AIRTERMINAL</kbd> · <b>기계 기기</b> <kbd>MECHEQUIP</kbd> · <b>위생 기구</b> <kbd>PLUMBINGFIX</kbd>. 덕트와 배관은 경로를 짚어 놓고 크기 · 높이 · 계통을 정합니다.</li>
+            <li><b>전기</b> — <b>전선관</b> <kbd>CONDUIT</kbd> · <b>케이블 트레이</b> <kbd>CABLETRAY</kbd> · <b>조명 기구</b> <kbd>LIGHTFIX</kbd> · <b>전기 기기</b> <kbd>ELECEQUIP</kbd> · <b>콘센트·스위치</b> <kbd>ELECDEVICE</kbd> · <b>분전반 일람표</b> <kbd>PANELSCHEDULE</kbd></li>
+            <li><b>소방</b> — <b>스프링클러</b> <kbd>SPRINKLER</kbd>. 층마다의 보행거리와 직통계단의 수 · 사이 거리는 <b>피난</b> 모듈이 조문에 대어 봅니다.</li>
+          </ul>
+          <p><b>해석·하중</b> 묶음은 해석 모델을 뽑고 하중 · 하중 조합 · 지지 조건을 모델에 적어 두는 도구입니다. 부재 크기를 정하는 구조 계산(해석)은 이 앱에서 하지 않습니다.</p>
+          <p>IFC 로 내보내면 이 요소들이 제 분류로 나갑니다: 기초 IfcFooting, 철근 IfcReinforcingBar, 덕트 IfcDuctSegment, 배관 IfcPipeSegment, 전선관 · 케이블 트레이 IfcCableCarrierSegment, 스프링클러 IfcFireSuppressionTerminal, 조명 기구 IfcLightFixture.</p>
+        </section>
+
+        <section>
+          <h2 id="after">설계 다음의 일</h2>
+          <p>기획에서 운영까지의 일 열두 가지가 모듈로 들어 있습니다. 모듈은 같은 모델을 읽어 표로 보여 줍니다. 탐색기 <b>뷰·시트</b>의 <b>모듈</b> 묶음이나 찾기(<kbd>⌘K</kbd>)에서 이름으로 열면 가운데 탭으로 열립니다. 처음에는 모두 켜져 있고, 그 묶음 끝의 <b>켜고 끄기…</b>에서 끕니다.</p>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>단계</th><th>모듈</th></tr></thead>
+              <tbody>
+                <tr><td>기획</td><td>요구</td></tr>
+                <tr><td>설계</td><td>변경 영향 · 도면 발행 · 피난</td></tr>
+                <tr><td>견적</td><td>물량 · 내역 · 공정표</td></tr>
+                <tr><td>시공</td><td>현장 · 자재</td></tr>
+                <tr><td>준공</td><td>확인 · 인계</td></tr>
+                <tr><td>운영</td><td>운영</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <figure><div class="window dark"><img src="assets/manual/cad/ko/q-module.webp" loading="lazy" width="1600" height="1012" alt="물량 모듈 탭을 ‘모델 함께 보기’로 연 화면. 위에 3D 모델, 아래에 물량 표가 있다"></div><figcaption>물량 모듈을 모델과 함께 본 화면. 표의 줄을 누르면 그 요소를 고릅니다.</figcaption></figure>
+          <ul>
+            <li><b>모델 함께 보기</b> — 모듈 탭의 머리에서 누르면 모델은 위, 표는 아래로 나눠 봅니다. 모델에서 요소를 고르면 표가 그 줄로 가고, 표의 줄을 누르면 그 요소를 고릅니다.</li>
+            <li><b>색으로 보기</b> — 뷰 위의 <b>색으로 보기</b>에서 모듈을 고르면 그 모듈이 본 것(바뀜 · 어긋남 · 끝남)이 모델에 색으로 입혀집니다.</li>
+            <li>모듈이 모델을 고치자고 할 때는 AI 의 제안처럼 뷰 아래 가운데의 제안 카드로 옵니다.</li>
+          </ul>
+          <p>모듈마다 하는 일은 <a href="cad-features.html#modules">기능 모두 보기</a>에 있습니다.</p>
+        </section>
+
+        <section>
+          <h2 id="ai">AI 와 함께</h2>
+          <p>AI 는 두 길로 씁니다. 어느 길이든 AI 는 사람과 같은 명령으로 일하고, 만든 것은 보라색 제안으로 남아 사람이 <b>수락</b>하거나 <b>거부</b>합니다. 이미 있는 것을 고치거나 지운 것도 제안이고, 거부하면 그 전 그대로 돌아옵니다.</p>
+          <ul>
+            <li><b>하이퍼 AI</b> — 앱 안의 AI 창입니다. 위 막대의 AI 버튼으로 열고, 로그인하면 맨 위 <b>내 AI 키</b> 카드에서 Claude · GPT · Gemini 가운데 하나의 API 키를 넣습니다. 키는 이 컴퓨터의 열쇠고리(맥 키체인 · 윈도우 자격 증명 관리자)에 두고, 요청은 그 키로 그 AI 회사에 바로 갑니다.</li>
+            <li><b>바깥 AI</b> — Claude 데스크톱 · Claude Code · Codex 같은 에이전트를 연결 도구(MCP)로 붙입니다. 앱 안에 MCP 서버가 들어 있어 하이퍼 AI 창의 연결 단추로 붙이고, 로그인도 API 키도 없이 씁니다.</li>
+          </ul>
+          <figure><div class="window dark"><img src="assets/manual/cad/ko/ai-key.webp" loading="lazy" width="1184" height="800" alt="로그인한 뒤의 하이퍼 AI 창. 맨 위 내 AI 키 카드에 Claude · GPT · Gemini 고르기, 두 줄 키 칸, 붙여넣기 · 저장 버튼이 있다"></div><figcaption>로그인한 뒤. 내 AI 키 카드에 키를 넣습니다.</figcaption></figure>
+          <p>바깥 AI 가 앱에서 일하는 동안에는 창 위 띠에 누가 무엇을 하는지 보입니다. <b>화면 따라가기</b>로 AI 가 짓는 곳을 따라 보고, <b>중지</b>로 그 AI 의 다음 요청을 막습니다. 사람이 화면을 만지면 잠시 뷰를 움직이지 않습니다.</p>
+          <figure><div class="window dark shot-ex"><span class="shot-tag">예시 장면</span><img src="assets/manual/cad/ko/ai-proposal.webp" loading="lazy" width="1600" height="1012" alt="옥상에 태양광 패널을 놓아 달라는 말에 AI 가 패널 104장을 보라색 제안으로 놓은 화면. 뷰 아래 가운데의 제안 카드에 수락과 거부 버튼이 있다"></div><figcaption>말로 시키면 결과가 보라색 제안으로 남습니다. 미리 짠 대화로 찍은 예시 장면입니다.</figcaption></figure>
+          <p>AI 답은 틀릴 수 있으니 확인하고 수락합니다. 붙이는 법은 <a href="cad-manual.html#agents">매뉴얼의 AI 에이전트 연결</a>에 있습니다.</p>
+        </section>
+
+        <section>
+          <h2 id="history">요소 이력</h2>
+          <p>요소 하나를 고르면 오른쪽 패널 맨 아래 <b>이력</b>에서 그 요소에 있었던 일을 새것부터 봅니다.</p>
+          <ul>
+            <li>생긴 때와 마지막 변경</li>
+            <li>이번에 파일을 연 뒤 바꾼 것 — 언제, 누가(사람 · AI · 자동화 · 모듈)</li>
+            <li>고정한 값</li>
+            <li>확인 · 현장 · 운영 · 공정표 같은 모듈의 기록. 줄을 누르면 그 모듈 탭이 열립니다.</li>
+          </ul>
+          <p>AI 도 같은 이력을 봅니다. 이번에 연 뒤 바꾼 것은 파일에 저장되지 않고, 파일에는 요소마다 마지막 변경만 남습니다.</p>
+        </section>
+
+        <section>
+          <h2 id="files">열고 내보내는 형식</h2>
+          <p>파일을 창에 끌어다 놓거나 <span class="menu">파일 › 열기…</span>(<kbd>⌘O</kbd>, 윈도우 <kbd>Ctrl+O</kbd>)로 엽니다. 다른 형식의 파일을 열면 무엇을 읽었는지 카드 한 장으로 알려 줍니다.</p>
+          <h3>여는 형식</h3>
+          <div class="fmts"><span class="fmt">IFC</span><span class="fmt">DWG</span><span class="fmt">DXF</span><span class="fmt">PDF</span><span class="fmt">gbXML</span><span class="fmt">RVT</span><span class="fmt">RFA</span><span class="fmt">3DM</span><span class="fmt">SKP</span><span class="fmt">STEP<small>step · stp</small></span><span class="fmt">FBX</span><span class="fmt">USD<small>usd · usda · usdc · usdz</small></span><span class="fmt">OBJ</span><span class="fmt">STL</span><span class="fmt">PLY</span><span class="fmt">glTF<small>gltf · glb</small></span><span class="fmt">DAE</span><span class="fmt">IGES<small>igs · iges</small></span><span class="fmt">3DS</span><span class="fmt">WMF</span></div>
+          <h3>내보내는 형식</h3>
+          <div class="fmts"><span class="fmt">IFC</span><span class="fmt">DXF</span><span class="fmt">DWG</span><span class="fmt">SKP</span><span class="fmt">3DM</span><span class="fmt">STEP</span><span class="fmt">IGES<small>igs</small></span><span class="fmt">3DS</span><span class="fmt">WMF</span><span class="fmt">EPS</span><span class="fmt">SAT</span><span class="fmt">DXX</span><span class="fmt">FBX</span><span class="fmt">USD<small>usda</small></span><span class="fmt">DAE</span><span class="fmt">OBJ</span><span class="fmt">STL</span><span class="fmt">PLY</span><span class="fmt">glTF<small>glb</small></span></div>
+          <p>문서는 설계 소스(.sdz) 한 파일에 담기고, DWG · DXF 는 그 형식 그대로 저장합니다. 다른 형식으로는 <span class="menu">파일 › 내보내기…</span>(<kbd>⇧⌘E</kbd>)로 넘기고, 도면은 <span class="menu">파일 › 출력…</span>(<kbd>⌘P</kbd>)에서 PDF 로 냅니다. IFC 나 RVT 를 열면 제안 카드가 BIM 으로 바꿀지 묻고, 바꾸면 벽 · 바닥 · 기둥 같은 요소가 되어 이 앱의 도구로 고칩니다.</p>
+        </section>
+
+        <section>
+          <h2 id="keys">단축키</h2>
+          <p>어느 키·마우스 방식에서나 같은 키입니다. 맥 키를 먼저, 윈도우 키를 괄호에 적었습니다. 모두는 <a href="cad-manual.html#keys">매뉴얼의 단축키</a>에 있습니다.</p>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>기능</th><th>키</th></tr></thead>
+              <tbody>
+                <tr><td>찾기</td><td><kbd>⌘K</kbd> (<kbd>Ctrl+K</kbd>)</td></tr>
+                <tr><td>명령 도움말</td><td><kbd>F1</kbd></td></tr>
+                <tr><td>새로 만들기 · 열기</td><td><kbd>⌘N</kbd> · <kbd>⌘O</kbd> (<kbd>Ctrl+N</kbd> · <kbd>Ctrl+O</kbd>)</td></tr>
+                <tr><td>저장 · 다른 이름으로 저장</td><td><kbd>⌘S</kbd> · <kbd>⇧⌘S</kbd> (<kbd>Ctrl+S</kbd> · <kbd>Ctrl+Shift+S</kbd>)</td></tr>
+                <tr><td>내보내기 · 출력</td><td><kbd>⇧⌘E</kbd> · <kbd>⌘P</kbd> (<kbd>Ctrl+Shift+E</kbd> · <kbd>Ctrl+P</kbd>)</td></tr>
+                <tr><td>되돌리기</td><td><kbd>⌘Z</kbd> (<kbd>Ctrl+Z</kbd>)</td></tr>
+                <tr><td>설정</td><td><kbd>⌘,</kbd> (<kbd>Ctrl+,</kbd>)</td></tr>
+                <tr><td>집중 모드</td><td><kbd>⌘0</kbd> (<kbd>Ctrl+0</kbd>)</td></tr>
+                <tr><td>문제 알리기</td><td><kbd>⌘⇧F</kbd> (<kbd>Ctrl+Shift+F</kbd>)</td></tr>
+                <tr><td>확정 · 한 단계 뒤로</td><td><kbd>Enter</kbd> · <kbd>Esc</kbd></td></tr>
+                <tr><td>3D 에서 돌려 보기 · 이동</td><td>오른쪽 끌기 · <kbd>Shift</kbd> + 오른쪽 끌기</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section>
+          <h2 id="more">더 보기</h2>
+          <div class="g-index"><div><b>이어서 읽기</b><a href="cad-manual.html">매뉴얼 — 네 가지 길 따라 하기</a><a href="cad-features.html">기능 모두 보기 — 작업 공간마다의 도구</a></div></div>
+          <p>쓰는 중에 막히면 <kbd>F1</kbd>, 이름을 모르면 <kbd>⌘K</kbd>(<kbd>Ctrl+K</kbd>)를 누릅니다.</p>
+          <p class="tm">AutoCAD · Revit · DWG · FBX 는 Autodesk, SketchUp 은 Trimble, Rhino · Grasshopper 는 Robert McNeel &amp; Associates, Archicad 는 Graphisoft 의 상표입니다. 하이퍼세븐 캐드는 이 회사들과 제휴 관계가 없습니다.</p>
+        </section>
+      </article>
+    </div>
+  </main>
+
+
+  <footer>
+    <div class="wrap">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/brand/hyperseven.svg" alt="HyperSeven" width="151" height="22" /></a>
+        <p class="tagline">글짓기부터 집짓기까지.</p>
+        <p class="social"><span>소식</span><a href="https://x.com/hypersevenlabs" target="_blank" rel="noopener">X</a><a href="https://www.instagram.com/hypersevenlabs/" target="_blank" rel="noopener">Instagram</a><a href="https://www.threads.com/@hypersevenlabs" target="_blank" rel="noopener">Threads</a><a href="https://www.youtube.com/@hypersevenlabs" target="_blank" rel="noopener">YouTube</a></p>
+        <p class="legal">본 제품은 한글과컴퓨터의 한글 문서 파일(.hwp) 공개 문서를 참고하여 개발하였습니다. ‘한글’과 ‘HWP’는 한글과컴퓨터의 상표입니다.</p>
+        <p class="legal">히스테리시스 · 대표 신인수 · 사업자등록번호 729-75-00526 · 경기도 용인시 수지구 동천로178번길 22, 301호</p>
+        <p class="legal">© 2026 히스테리시스 (HYSTERESIS) · 하이퍼세븐은 히스테리시스의 제품입니다.</p>
+      </div>
+      <div class="cols">
+        <div>
+          <h4>도구</h4>
+          <ul>
+            <li><a href="office.html">하이퍼세븐 오피스</a></li>
+            <li><a href="cad.html">하이퍼세븐 캐드</a></li><li><a href="references.html">레퍼런스 갤러리</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>지원</h4>
+          <ul>
+            <li><a href="cad-manual.html">매뉴얼</a></li>
+            <li><a href="notes.html">업데이트 내역</a></li>
+            <li><a href="office.html#faq">자주 묻는 질문</a></li>
+            <li><a href="llms.txt">AI 에이전트용 안내</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>문의</h4>
+          <ul>
+            <li><a href="business.html">함께 일하기</a></li>
+            <li><a data-contact href="https://github.com/dongyoun/sejong/issues">GitHub에 남기기</a></li>
+            <li class="mail-only"><a data-email href="#">이메일로 연락하기</a></li>
+            <li class="sponsor-only"><a href="support.html">응원하기</a></li>
+            <li><a href="terms.html">이용약관</a></li>
+            <li><a href="privacy.html">개인정보 처리방침</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/site.js?v=2b4cea6221" data-root=""></script>
+</body>
+</html>
