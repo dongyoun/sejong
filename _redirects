@@ -34,3 +34,8 @@
 /privacy-2026-12-03.html /privacy 302
 /en/privacy-2026-12-03 /en/privacy 302
 /en/privacy-2026-12-03.html /en/privacy 302
+# 12-08 머리 메뉴 '매뉴얼' → '기능 보기'(features.html, 사용자 "매뉴얼이라고 하지 말고 기능 보기 등으로") — 옛 매뉴얼 첫 쪽 주소는 새 쪽으로
+/manuals /features 301
+/manuals.html /features 301
+/en/manuals /en/features 301
+/en/manuals.html /en/features 301

@@ -1,57 +1,57 @@
 {
   "product": "sejong",
-  "version": "3.5.11",
-  "date": "2026-12-08",
+  "version": "3.5.12",
+  "date": "2026-12-09",
   "minVersion": "0.0.0",
   "page": "https://hyperseven.pages.dev",
-  "notes": "첨삭을 AI로 반영할 때 그은 자리만 정확히 고칩니다.\n- 한 글자에 줄을 그으면, 문단에 같은 글자가 여럿이어도 그은 그 글자만 지웁니다.\n- AI가 반영한 첨삭만 정리하고, 남은 첨삭은 그대로 둡니다.\n- 반영한 편집을 저장하지 않고 닫으면, 다시 열 때 첨삭도 그대로 돌아옵니다.\n- 문제 알림은 긴 오류 글도 곧바로 정리하고, 예전 판에서 쌓인 기록도 같은 기준으로 다듬어 보냅니다.",
+  "notes": "다음 판부터는 '지금 업데이트' 한 번이면 새 판으로 바뀝니다.\n- 앱이 새 판을 미리 받아 두었다가, '지금 업데이트'를 누르면 바꿔 넣고 다시 엽니다. 다운로드 폴더에 남은 설치 파일은 휴지통으로 옮길지 한 번 묻습니다.\n- 셈터: 엑셀에서 늘 보이게 둔 메모가 그 자리에 보입니다. 메모 상자는 끌어 옮기고, 빠른 메뉴의 '메모 모두 보이기'로 한꺼번에 봅니다.\n- 셈터: 증명사진 같은 그림을 넣습니다. 입력 › 그림…, 붙여 넣기, 끌어 놓기 모두 됩니다. 모서리를 끌면 비율을 지키며 크기가 바뀝니다.\n- 표 칸 안의 그림도 '글 앞으로'로 두고 자유롭게 끌어 옮깁니다.\n- 서명 그림을 누르자마자 첫 끌기에 움직입니다.\n- 다른 창에서 돌아오면 바로 이어서 칩니다.\n- Calibri·Cambria를 쓴 워드·엑셀 문서가 원본과 더 비슷하게 보입니다. 글자 폭이 같은 무료 글꼴을 함께 넣었습니다.\n- 없는 글꼴 알림은 닫으면 같은 글꼴로 다시 뜨지 않습니다.",
   "mac": {
     "arm64": {
       "dmg": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.11/HyperSeven-Office-3.5.11-arm64.dmg",
-        "size": 150220692,
-        "sha256": "ccac24e632d31cc902b210df397fb70040b9f6b68a60a8e9aabc0a36bb5c6ada"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.12/HyperSeven-Office-3.5.12-arm64.dmg",
+        "size": 151581360,
+        "sha256": "de634301d5b8bd34ce64617560edb5b9e3a5165e3405f56b0e4076e0e06d55d8"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.11/HyperSeven-Office-3.5.11-arm64.zip",
-        "size": 144386349,
-        "sha256": "f2dbcd219190fb7cb92dcdab18724bdaa88851e7b9d61dbee23245327d1b1556"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.12/HyperSeven-Office-3.5.12-arm64.zip",
+        "size": 145695464,
+        "sha256": "5d617baee99a3ae58f2948573567ab5df98f8065b725c05e8c3eca908b99ae02"
       }
     },
     "x64": {
       "dmg": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.11/HyperSeven-Office-3.5.11-x64.dmg",
-        "size": 157752457,
-        "sha256": "6a2e4303c193036aaefbc6a40776aad5de8df30a3c5832853f5c8d268b20b838"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.12/HyperSeven-Office-3.5.12-x64.dmg",
+        "size": 159154853,
+        "sha256": "7c8faf225283e62255e5273ed74fecbe1a403aac0a5ede43cc365b7a11a9205d"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.11/HyperSeven-Office-3.5.11-x64.zip",
-        "size": 151957904,
-        "sha256": "b49fcce6dd6dbdc12828bca4b3842ad4e01f0fc72c0615695f11e6fbb75c7be1"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.12/HyperSeven-Office-3.5.12-x64.zip",
+        "size": 153266999,
+        "sha256": "30d205eeefeecd180a916ba3990d86c62b8ff4d2de9512d3c0316c236f6e304a"
       }
     }
   },
   "win": {
     "x64": {
       "exe": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.11/HyperSeven-Office-3.5.11-win-x64.exe",
-        "size": 124509917,
-        "sha256": "7e4f7ba18661e224af94a888a768682bc30815237fb4ff849cb11a8f05694c89"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.12/HyperSeven-Office-3.5.12-win-x64.exe",
+        "size": 125553447,
+        "sha256": "e3f8961a9e18b0bf014ef59afb360547966862da65f3c475a328b55264a656bb"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.11/HyperSeven-Office-3.5.11-win-x64.zip",
-        "size": 161575108,
-        "sha256": "bc683917e67fb42aaee7b013a2413fde1656cfe1d801b37c1231d23ed6cd4c8b"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.12/HyperSeven-Office-3.5.12-win-x64.zip",
+        "size": 162883031,
+        "sha256": "d9f74bdf015001535d7fa10197b920f32bfe49ea078dec36f046277030edf155"
       }
     }
   },
   "bundle": {
-    "version": "3.5.11",
-    "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.11/HyperSeven-Office-bundle-3.5.11.zip",
-    "size": 5323436,
-    "sha256": "ad489fb30ee4836b617c94a6277f126e9bfdc09c9d4edc78729b3bfc74154582",
+    "version": "3.5.12",
+    "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.12/HyperSeven-Office-bundle-3.5.12.zip",
+    "size": 5331821,
+    "sha256": "4f4b9dcb23b935d58148598b5aefd95224e0303f3366c751ee08e64c3ebe6743",
     "shellMin": "3.2.0",
-    "notes": "첨삭을 AI로 반영할 때 그은 자리만 정확히 고칩니다.\n- 한 글자에 줄을 그으면, 문단에 같은 글자가 여럿이어도 그은 그 글자만 지웁니다.\n- AI가 반영한 첨삭만 정리하고, 남은 첨삭은 그대로 둡니다.\n- 반영한 편집을 저장하지 않고 닫으면, 다시 열 때 첨삭도 그대로 돌아옵니다.\n- 문제 알림은 긴 오류 글도 곧바로 정리하고, 예전 판에서 쌓인 기록도 같은 기준으로 다듬어 보냅니다."
+    "notes": "다음 판부터는 '지금 업데이트' 한 번이면 새 판으로 바뀝니다.\n- 앱이 새 판을 미리 받아 두었다가, '지금 업데이트'를 누르면 바꿔 넣고 다시 엽니다. 다운로드 폴더에 남은 설치 파일은 휴지통으로 옮길지 한 번 묻습니다.\n- 셈터: 엑셀에서 늘 보이게 둔 메모가 그 자리에 보입니다. 메모 상자는 끌어 옮기고, 빠른 메뉴의 '메모 모두 보이기'로 한꺼번에 봅니다.\n- 셈터: 증명사진 같은 그림을 넣습니다. 입력 › 그림…, 붙여 넣기, 끌어 놓기 모두 됩니다. 모서리를 끌면 비율을 지키며 크기가 바뀝니다.\n- 표 칸 안의 그림도 '글 앞으로'로 두고 자유롭게 끌어 옮깁니다.\n- 서명 그림을 누르자마자 첫 끌기에 움직입니다.\n- 다른 창에서 돌아오면 바로 이어서 칩니다.\n- Calibri·Cambria를 쓴 워드·엑셀 문서가 원본과 더 비슷하게 보입니다. 글자 폭이 같은 무료 글꼴을 함께 넣었습니다.\n- 없는 글꼴 알림은 닫으면 같은 글꼴로 다시 뜨지 않습니다."
   },
   "config": {
     "flags": {},
@@ -60,5 +60,5 @@
       "report": "https://hyperseven.pages.dev/api/report"
     }
   },
-  "sig": "Zlo6VRw9rpUUgoDeGQnMK2VXVfxYQMl/Mp36IWkneRngt4pntl3yYCTVkwVm8XYe8HtY3mb5r1J5snO72nA9Dw=="
+  "sig": "q2K0F0OK7NUDnesgQ3PV2Ket3SgfiHsgreJVLyvGmY9a/OWNYIIQPcvaoFJQEkSd+P8BxeFk7ZrnlmHczOOGDw=="
 }

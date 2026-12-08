@@ -1,43 +1,43 @@
 {
   "product": "hyperseven-cad",
-  "version": "1.4.0",
-  "date": "2026-12-07",
+  "version": "1.5.0",
+  "date": "2026-12-09",
   "minVersion": "0.0.0",
-  "page": "https://github.com/dongyoun/hyperseven-cad/releases/tag/v1.4.0",
-  "notes": "하이퍼세븐 캐드 1.4.0: 물량 · 내역 · 공정표 · 현장 · 확인 · 인계 · 운영 같은 설계 다음의 일을 같은 모델에서 하는 첫 버전입니다. 위 막대와 할 일 · 제안 · 설정을 한 곳으로 모아 화면은 가벼워졌고, 고른 요소의 이력을 오른쪽 패널에서 봅니다. AI는 내 Claude · GPT · Gemini 키로 쓰고, 맥판은 다음 버전부터 스스로 업데이트합니다. 자세한 내용은 내려받기 쪽에 있습니다.",
+  "page": "https://github.com/dongyoun/hyperseven-cad/releases/tag/v1.5.0",
+  "notes": "하이퍼세븐 캐드 1.5.0: 문 16가지 · 창 13가지 · 계단 · 난간 · 가구 44가지를 그림으로 골라 놓고 크기를 바꿉니다. 계단은 학교 · 공동주택 같은 치수 기준을 골라 참고 경고로 봅니다. 처음 쓰는 사람이 헤매던 곳을 고쳤고, 따라 하기가 한 번 열립니다. AI 창에 한글 · 워드 · PDF 문서를 끌어 놓고 물을 수 있고, AI가 만든 것을 받는 방법을 세 단계로 고릅니다. 맥에서 1.4.0을 쓰고 있다면 앱 안에서 업데이트됩니다.",
   "mac": {
     "arm64": {
       "dmg": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.4.0/HyperSeven-CAD-1.4.0-arm64.dmg",
-        "size": 86547028,
-        "sha256": "039ff9b8f0641659eb45881db061a7f17c38bf3f4b052a91e0264ad97e32c440"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.5.0/HyperSeven-CAD-1.5.0-arm64.dmg",
+        "size": 87710182,
+        "sha256": "80738f1b924e5441313f38e7e6df60fc40977f69a753fca6cd38ad5d87339369"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.4.0/HyperSeven-CAD-1.4.0-arm64.zip",
-        "size": 78698720,
-        "sha256": "8871842ed7abca5d14ad09db048faebc8b4f1d08c185f043e42665d20d4587a3"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.5.0/HyperSeven-CAD-1.5.0-arm64.zip",
+        "size": 79789371,
+        "sha256": "a5c2051d00c2bbfae244805536fa0261b1ca83b9d8602a234a3fc7bd6d64bd5d"
       }
     },
     "x64": {
       "dmg": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.4.0/HyperSeven-CAD-1.4.0-x64.dmg",
-        "size": 100754155,
-        "sha256": "26954838e7aa518a41e1c01c273c5175489feb231ebbe30e821fabbb6e216039"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.5.0/HyperSeven-CAD-1.5.0-x64.dmg",
+        "size": 102586437,
+        "sha256": "d4ad5eb6b52f6697f578b4e321fff0c2cab0faec91b6bc0f2129e2aecf59da1f"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.4.0/HyperSeven-CAD-1.4.0-x64.zip",
-        "size": 90454812,
-        "sha256": "836aa85302842fb78c2bbba6e30cf5f95ddd60a8b55a0e726507f4f31c353ce1"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.5.0/HyperSeven-CAD-1.5.0-x64.zip",
+        "size": 91532414,
+        "sha256": "652db71e9227e8f9be74ad0fa2a8b1a8931674833c5a1ce7b049b864c5b81ab0"
       }
     }
   },
-  "notes_en": "HyperSeven CAD 1.4.0: the first version where the work after design, such as quantities, estimates, schedule, site, verification, handover and operation, happens on the same model. The top bar, to-dos, proposals and settings are each gathered in one place, so the screen is lighter, and the right panel shows the history of the selected element. AI runs on your own Claude, GPT or Gemini key, and the Mac app updates itself from the next version on. See the download page for details.",
+  "notes_en": "HyperSeven CAD 1.5.0: pick 16 doors, 13 windows, stairs, railings and 44 furniture objects by picture, place them and change their size. Stairs can be checked against dimension standards such as schools or apartments, as reference warnings. Places where first-time users got lost are fixed, and a walkthrough opens once. Drop Hangul, Word or PDF documents on the AI window to ask about them, and choose one of three ways to take what the AI makes. On Mac, 1.4.0 updates to this version inside the app.",
   "win": {
     "x64": {
       "zip": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.4.0/HyperSeven-CAD-1.4.0-win-x64.zip",
-        "size": 99162833,
-        "sha256": "74f72347c1ec6a8ba39d55c5d1f31552362d597e69da2885bc99857aaf6e61b9"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.5.0/HyperSeven-CAD-1.5.0-win-x64.zip",
+        "size": 100814385,
+        "sha256": "9f8c6b3fbd33630f3dfde87a32a5fea601463d3a64a52363fd78c10fcf2a2c9b"
       }
     }
   }

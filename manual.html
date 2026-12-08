@@ -25,7 +25,7 @@
   <link rel="icon" href="assets/brand/icon-labs.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-  <link rel="stylesheet" href="assets/style.css?v=a34011b790" />
+  <link rel="stylesheet" href="assets/style.css?v=701002dfc0" />
 </head>
 <body>
   <header class="top">
@@ -34,7 +34,7 @@
       <nav aria-label="주 메뉴">
         <a href="office.html">오피스</a>
         <a href="cad.html">캐드</a>
-        <a href="manuals.html" aria-current="page">매뉴얼</a>
+        <a href="features.html" aria-current="page">기능 보기</a>
         <a href="notes.html">업데이트</a>
         <a class="nav-support sponsor-only" href="support.html" aria-label="응원하기"><span aria-hidden="true">♥</span> 응원하기</a>
         <a class="nav-cta" href="office.html#download">다운로드</a>
@@ -109,8 +109,11 @@
           <p class="exe-only">윈도우에서 “Windows의 PC 보호” 창이 뜨면 <b>추가 정보 → 실행</b>을 누릅니다. 아직 코드 서명 인증서가 없어서 뜨는 창입니다.</p>
           <p>맥에서 인터넷에서 받은 앱을 열지 묻는 창이 나오면 <b>열기</b>를 누릅니다.</p>
           <h3>업데이트</h3>
-          <p>앱을 켜면 곧바로, 그 뒤로는 6시간마다 새 버전이 있는지 확인합니다. 새 버전이 있으면 ‘새 버전’ 창이 뜨고 상태 표시줄에도 표시됩니다. 창에서 <b>내려받기 페이지 열기</b>, <b>나중에</b>, <b>이 판은 건너뛰기</b> 가운데 고릅니다.</p>
+          <p>앱을 켜면 곧바로, 그 뒤로는 6시간마다 새 버전이 있는지 확인합니다. 새 버전이 있으면 앱이 미리 받아 두고 ‘새 버전’ 창을 띄우며, 상태 표시줄에도 표시합니다. <b>지금 업데이트</b>를 누르면 저장할 문서를 물은 뒤 새 판으로 바꿔 넣고 다시 엽니다. <b>나중에</b>나 <b>이 판은 건너뛰기</b>도 고를 수 있습니다.</p>
           <ul>
+            <li>다운로드 폴더에 예전에 받은 설치 파일이 남아 있으면, 휴지통으로 옮길지 한 번 묻습니다.</li>
+            <li>Microsoft Store에서 설치한 앱처럼 스스로 바꿀 수 없는 설치에서는 <b>내려받기 페이지 열기</b>가 대신 나옵니다.</li>
+            <li>3.5.11 이하를 쓰고 있다면 3.5.12를 한 번 직접 설치합니다. 그다음 판부터는 앱이 스스로 바꿉니다.</li>
             <li>설치 파일을 다시 받지 않아도 되는 고침은 ‘새 기능’ 창으로 알립니다. <b>지금 다시 시작</b>하거나 다음에 켤 때 적용됩니다.</li>
             <li>꼭 고쳐야 하는 문제가 있을 때만 닫을 수 없는 업데이트 창이 뜹니다. 이때는 <b>저장하고 종료</b>로 문서를 지킨 뒤 새 버전을 받습니다.</li>
             <li>직접 확인하려면 맥 앱 메뉴의 <span class="menu ui">HyperSeven Office › 새 버전 확인…</span> 또는 <span class="menu">도구 › 새 버전 확인…</span>을 고릅니다.</li>
@@ -476,7 +479,7 @@
           <ul>
             <li>글꼴 상자에서 글꼴마다 그 모양으로 보며 고릅니다. 이 문서의 글꼴, 최근 쓴 글꼴, 한글·워드 글꼴, 이 컴퓨터의 모든 글꼴을 이름이나 초성으로 찾습니다.</li>
             <li>글꼴 파일(.ttf·.otf)을 창에 끌어다 놓거나 <span class="menu">도구 › 글꼴 추가…</span>로 더합니다. <span class="menu">도구 › 글꼴 관리…</span>에서 글꼴 폴더를 열고 빼냅니다.</li>
-            <li>나눔고딕·나눔명조·Pretendard·송명이 함께 들어 있습니다.</li>
+            <li>나눔고딕·나눔명조·Pretendard·송명이 함께 들어 있습니다. Calibri·Cambria 자리에는 글자 폭이 같은 Carlito·Caladea가 들어갑니다.</li>
             <li>문서에 쓴 글꼴이 없으면 비슷한 글꼴로 보이되, 줄 바꿈은 원래 글꼴의 글자 폭대로 맞춥니다. 한글이 설치된 맥이면 함초롬체 같은 한글 글꼴을 함께 씁니다.</li>
           </ul>
         </section>
@@ -685,7 +688,7 @@ hyperseven apply 문서.hwp 명령.json -o 결과.hwp     # --dry로 미리 보�
         <div>
           <h4>지원</h4>
           <ul>
-            <li><a href="manuals.html">매뉴얼</a></li>
+            <li><a href="features.html">기능 보기</a></li>
             <li><a href="notes.html">업데이트 내역</a></li>
             <li><a href="office.html#faq">자주 묻는 질문</a></li>
             <li><a href="llms.txt">AI 에이전트용 안내</a></li>
