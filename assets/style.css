@@ -123,7 +123,8 @@ code {
   align-items: center;
   flex: none;
 }
-.brand img {
+.brand img,
+.brand svg {
   height: 24px;
   width: auto;
 }
@@ -693,7 +694,8 @@ footer .wrap {
   grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
   gap: 56px;
 }
-footer .brand img {
+footer .brand img,
+footer .brand svg {
   height: 22px;
 }
 footer .tagline {
@@ -801,7 +803,8 @@ footer .cols a:hover {
     gap: 6px 12px;
     padding: 12px 0 8px;
   }
-  .brand img {
+  .brand img,
+  .brand svg {
     height: 21px;
   }
   .top nav {
@@ -1733,7 +1736,8 @@ h4 {
 .top .wrap {
   height: 64px;
 }
-.brand img {
+.brand img,
+.brand svg {
   height: 22px;
 }
 .top nav a {
