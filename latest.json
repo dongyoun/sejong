@@ -1,57 +1,57 @@
 {
   "product": "sejong",
-  "version": "3.5.12",
-  "date": "2026-12-09",
+  "version": "3.5.13",
+  "date": "2026-12-11",
   "minVersion": "0.0.0",
   "page": "https://hyperseven.pages.dev",
-  "notes": "다음 판부터는 '지금 업데이트' 한 번이면 새 판으로 바뀝니다.\n- 앱이 새 판을 미리 받아 두었다가, '지금 업데이트'를 누르면 바꿔 넣고 다시 엽니다. 다운로드 폴더에 남은 설치 파일은 휴지통으로 옮길지 한 번 묻습니다.\n- 셈터: 엑셀에서 늘 보이게 둔 메모가 그 자리에 보입니다. 메모 상자는 끌어 옮기고, 빠른 메뉴의 '메모 모두 보이기'로 한꺼번에 봅니다.\n- 셈터: 증명사진 같은 그림을 넣습니다. 입력 › 그림…, 붙여 넣기, 끌어 놓기 모두 됩니다. 모서리를 끌면 비율을 지키며 크기가 바뀝니다.\n- 표 칸 안의 그림도 '글 앞으로'로 두고 자유롭게 끌어 옮깁니다.\n- 서명 그림을 누르자마자 첫 끌기에 움직입니다.\n- 다른 창에서 돌아오면 바로 이어서 칩니다.\n- Calibri·Cambria를 쓴 워드·엑셀 문서가 원본과 더 비슷하게 보입니다. 글자 폭이 같은 무료 글꼴을 함께 넣었습니다.\n- 없는 글꼴 알림은 닫으면 같은 글꼴로 다시 뜨지 않습니다.",
+  "notes": "맥 Finder에서 한글 파일을 스페이스바로 미리 봅니다.\n- HWP·HWPX 파일을 고르고 스페이스바를 누르면 내용이 보이고, 아이콘에도 첫 쪽이 보입니다.\n- 파일을 두 번 눌러 열면 앱이 켜지는 동안에도 그 문서가 바로 열립니다.\n- 다른 탭에 다녀와도 문서가 보던 쪽과 커서 자리 그대로 있습니다.\n- 표와 셈터에서 한글을 치고 ↓·Tab을 누르면 한 칸씩 움직입니다.\n- 다른 이름으로 저장하면 지금 문서가 있는 폴더에서 시작합니다.\n- 글자 서식을 바꾼 HWP 문서를 여러 번 저장해도 서식이 그대로 남습니다.\n- 메일 머지·문서 비교로 만든 문서는 닫을 때 저장할지 묻습니다.\n- 하이퍼 AI 창을 닫으면 곧바로 본문에 이어서 칩니다.\n- 셈터: 행·열을 넣어도 차트가 같은 데이터를 그립니다.\n- 셈터·발표 탭에서 새 문서 단축키(맥 ⌘N, 윈도우 Alt+N)는 새 시트·새 발표를 만듭니다.\n- 조판 부호는 글자를 가리지 않게 여백에 표시합니다.\n- Word로 저장하면 꼬리말과 쪽 번호가 같은 줄에 놓입니다.\n- 형식을 바꿔 저장할 때 빠지는 표·그림 수도 미리 알려 줍니다.\n- 정보 창과 메뉴 막대에 새 하이퍼세븐 로고가 들어갔습니다.",
   "mac": {
     "arm64": {
       "dmg": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.12/HyperSeven-Office-3.5.12-arm64.dmg",
-        "size": 151581360,
-        "sha256": "de634301d5b8bd34ce64617560edb5b9e3a5165e3405f56b0e4076e0e06d55d8"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.13/HyperSeven-Office-3.5.13-arm64.dmg",
+        "size": 151800337,
+        "sha256": "455d981722cd50ce2eb6545e07ac57eef1985ec791ed602716e19873071790ca"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.12/HyperSeven-Office-3.5.12-arm64.zip",
-        "size": 145695464,
-        "sha256": "5d617baee99a3ae58f2948573567ab5df98f8065b725c05e8c3eca908b99ae02"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.13/HyperSeven-Office-3.5.13-arm64.zip",
+        "size": 145891215,
+        "sha256": "51d3d2999ddaf28c7ad1cea67393ebbb83904724ae81ab5dff8f7acf6935c4f9"
       }
     },
     "x64": {
       "dmg": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.12/HyperSeven-Office-3.5.12-x64.dmg",
-        "size": 159154853,
-        "sha256": "7c8faf225283e62255e5273ed74fecbe1a403aac0a5ede43cc365b7a11a9205d"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.13/HyperSeven-Office-3.5.13-x64.dmg",
+        "size": 159374636,
+        "sha256": "abfd238d4cc46c8b7a11c17de612b91d3c2f089f14a28a394cc2538855c54ab3"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.12/HyperSeven-Office-3.5.12-x64.zip",
-        "size": 153266999,
-        "sha256": "30d205eeefeecd180a916ba3990d86c62b8ff4d2de9512d3c0316c236f6e304a"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.13/HyperSeven-Office-3.5.13-x64.zip",
+        "size": 153462766,
+        "sha256": "4a977c0d0e33664be95e735ae27f4cb93eea728f6ab0b9b07e72d29b23db16e2"
       }
     }
   },
   "win": {
     "x64": {
       "exe": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.12/HyperSeven-Office-3.5.12-win-x64.exe",
-        "size": 125553447,
-        "sha256": "e3f8961a9e18b0bf014ef59afb360547966862da65f3c475a328b55264a656bb"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.13/HyperSeven-Office-3.5.13-win-x64.exe",
+        "size": 125566441,
+        "sha256": "7b54df6b764f111cd38e25c91bc7cf9d822404986b3c5a0c36e459fb4e09cd24"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.12/HyperSeven-Office-3.5.12-win-x64.zip",
-        "size": 162883031,
-        "sha256": "d9f74bdf015001535d7fa10197b920f32bfe49ea078dec36f046277030edf155"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.13/HyperSeven-Office-3.5.13-win-x64.zip",
+        "size": 162903548,
+        "sha256": "4c002e42f95c830325b282d09d4f282da8ccfc46e095fde005eb9953839d3d15"
       }
     }
   },
   "bundle": {
-    "version": "3.5.12",
-    "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.12/HyperSeven-Office-bundle-3.5.12.zip",
-    "size": 5331821,
-    "sha256": "4f4b9dcb23b935d58148598b5aefd95224e0303f3366c751ee08e64c3ebe6743",
+    "version": "3.5.13",
+    "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.13/HyperSeven-Office-bundle-3.5.13.zip",
+    "size": 5343669,
+    "sha256": "22d7bf5ad3f9bb715dccb1b57a6ebf70d6033d03181fcc863709bf76de90cb79",
     "shellMin": "3.2.0",
-    "notes": "다음 판부터는 '지금 업데이트' 한 번이면 새 판으로 바뀝니다.\n- 앱이 새 판을 미리 받아 두었다가, '지금 업데이트'를 누르면 바꿔 넣고 다시 엽니다. 다운로드 폴더에 남은 설치 파일은 휴지통으로 옮길지 한 번 묻습니다.\n- 셈터: 엑셀에서 늘 보이게 둔 메모가 그 자리에 보입니다. 메모 상자는 끌어 옮기고, 빠른 메뉴의 '메모 모두 보이기'로 한꺼번에 봅니다.\n- 셈터: 증명사진 같은 그림을 넣습니다. 입력 › 그림…, 붙여 넣기, 끌어 놓기 모두 됩니다. 모서리를 끌면 비율을 지키며 크기가 바뀝니다.\n- 표 칸 안의 그림도 '글 앞으로'로 두고 자유롭게 끌어 옮깁니다.\n- 서명 그림을 누르자마자 첫 끌기에 움직입니다.\n- 다른 창에서 돌아오면 바로 이어서 칩니다.\n- Calibri·Cambria를 쓴 워드·엑셀 문서가 원본과 더 비슷하게 보입니다. 글자 폭이 같은 무료 글꼴을 함께 넣었습니다.\n- 없는 글꼴 알림은 닫으면 같은 글꼴로 다시 뜨지 않습니다."
+    "notes": "맥 Finder에서 한글 파일을 스페이스바로 미리 봅니다.\n- HWP·HWPX 파일을 고르고 스페이스바를 누르면 내용이 보이고, 아이콘에도 첫 쪽이 보입니다.\n- 파일을 두 번 눌러 열면 앱이 켜지는 동안에도 그 문서가 바로 열립니다.\n- 다른 탭에 다녀와도 문서가 보던 쪽과 커서 자리 그대로 있습니다.\n- 표와 셈터에서 한글을 치고 ↓·Tab을 누르면 한 칸씩 움직입니다.\n- 다른 이름으로 저장하면 지금 문서가 있는 폴더에서 시작합니다.\n- 글자 서식을 바꾼 HWP 문서를 여러 번 저장해도 서식이 그대로 남습니다.\n- 메일 머지·문서 비교로 만든 문서는 닫을 때 저장할지 묻습니다.\n- 하이퍼 AI 창을 닫으면 곧바로 본문에 이어서 칩니다.\n- 셈터: 행·열을 넣어도 차트가 같은 데이터를 그립니다.\n- 셈터·발표 탭에서 새 문서 단축키(맥 ⌘N, 윈도우 Alt+N)는 새 시트·새 발표를 만듭니다.\n- 조판 부호는 글자를 가리지 않게 여백에 표시합니다.\n- Word로 저장하면 꼬리말과 쪽 번호가 같은 줄에 놓입니다.\n- 형식을 바꿔 저장할 때 빠지는 표·그림 수도 미리 알려 줍니다.\n- 정보 창과 메뉴 막대에 새 하이퍼세븐 로고가 들어갔습니다."
   },
   "config": {
     "flags": {},
@@ -60,5 +60,5 @@
       "report": "https://hyperseven.pages.dev/api/report"
     }
   },
-  "sig": "q2K0F0OK7NUDnesgQ3PV2Ket3SgfiHsgreJVLyvGmY9a/OWNYIIQPcvaoFJQEkSd+P8BxeFk7ZrnlmHczOOGDw=="
+  "sig": "rTjaRGLxeKqpDIWswS27MD0PY0TAWtzDr4HGfE7XjpHzWRflRU1nEwwGR0bmC5fFn4xrw7FpYoHZ/cqJdYpqAg=="
 }
