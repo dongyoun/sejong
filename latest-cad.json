@@ -1,43 +1,43 @@
 {
   "product": "hyperseven-cad",
-  "version": "1.5.1",
-  "date": "2026-12-11",
+  "version": "1.6.0",
+  "date": "2026-12-12",
   "minVersion": "0.0.0",
-  "page": "https://github.com/dongyoun/hyperseven-cad/releases/tag/v1.5.1",
-  "notes": "하이퍼세븐 캐드 1.5.1: 저장 · 내보내기 창에서 형식마다 3D 형상 · 도면 · 레이어 · 재질 · BIM 정보 · 설계 작업을 담는지 보이고, 빠지는 것은 '형식의 한계'인지 '아직 지원 안 함'인지 까닭과 함께 알립니다. '모든 형식 견주기'로 형식 열둘의 호환 표를 봅니다. 고친 DWG가 저장되지 않던 것, 2004 이후 DWG의 솔리드가 돌아 놓이던 것, 우리 IFC를 다시 열면 벽이 길어지던 것을 고쳤고, 매스를 두 번 BIM으로 바꾸면 벽이 겹치던 것을 막았습니다. 경사 지붕 · 슬래브의 두께 재는 방향을 고르고, AI가 프로젝트 폴더 밖이나 있던 파일을 바꾸려 하면 묻습니다. 맥은 앱 안에서 업데이트됩니다.",
-  "notes_en": "HyperSeven CAD 1.5.1: the save and export window shows whether each format holds 3D shape, drawings, layers, materials, BIM data and design work, and marks anything left out as a format limit or not supported yet, with the reason. \"Compare all formats\" compares twelve formats. Fixed: edited DWG files that would not save, rotated solids in newer DWG files, and longer walls when reopening our own IFC; converting a mass twice no longer doubles walls. Sloped roofs and slabs choose how thickness is measured, and the AI asks before changing files outside the project. Mac updates inside the app.",
+  "page": "https://github.com/dongyoun/hyperseven-cad/releases/tag/v1.6.0",
+  "notes": "하이퍼세븐 캐드 1.6.0: 렌더가 Hošek–Wilkie 하늘, PBR Neutral 색, 들어오는 빛에 맞춘 자동 노출(EV 보정)로 BIM 마감과 실제 빛을 읽는 첫 장을 냅니다. 땅은 진입층 바닥 아래에 깔고, '눈높이 제안'으로 사람 눈높이 시점을 받으며, 렌더를 잠시 멈추고 돌리는 동안은 가볍게 봅니다. 연구소의 작은 새 '세븐'이 가끔 날아와 도움말 한 줄을 알려 주고, 상태 막대의 새집으로 들어가고 나옵니다(설정에서 끕니다). 위층에 묶인 벽 · 기둥 · 계단 높이는 '층고 묶임' 단추로 묶고 풉니다. 맥은 앱 안에서 업데이트됩니다.",
+  "notes_en": "HyperSeven CAD 1.6.0: rendering reads BIM finishes and real light with the Hošek–Wilkie sky, PBR Neutral color and automatic exposure from incoming light (with EV compensation). The ground sits below the entrance floor, \"Eye-level view\" offers a human-height view, and you can pause a render and orbit lightly. Seven, the lab's little bird, sometimes flies in with a one-line tip and goes in and out of its house in the status bar (turn it off in Settings). Wall, column and stair heights tied to the level above are tied and released with \"Tied to floor\". Mac updates inside the app.",
   "mac": {
     "arm64": {
       "dmg": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.5.1/HyperSeven-CAD-1.5.1-arm64.dmg",
-        "size": 88605717,
-        "sha256": "9836ba4824a628d0098a064b233cdd813fac966209a564746bf998ea75ca07e4"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.6.0/HyperSeven-CAD-1.6.0-arm64.dmg",
+        "size": 88192810,
+        "sha256": "b5929da4a15d96943a858957e9898d092488a9850224a2fb89f194f16bd2b7c7"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.5.1/HyperSeven-CAD-1.5.1-arm64.zip",
-        "size": 80071840,
-        "sha256": "3b15c2a9f7c336e42604d1e5e421aa954d68bc400b48116a4d91213fbaf60c83"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.6.0/HyperSeven-CAD-1.6.0-arm64.zip",
+        "size": 80278165,
+        "sha256": "00b29a49a797fd9dfd172f2c478ae7354402593b75748a986717451cea3af0c8"
       }
     },
     "x64": {
       "dmg": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.5.1/HyperSeven-CAD-1.5.1-x64.dmg",
-        "size": 101589959,
-        "sha256": "fa8f615891a2d7e43c2460c23788577cd5b4a022c9af5f0b254abb502aa62d36"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.6.0/HyperSeven-CAD-1.6.0-x64.dmg",
+        "size": 103190319,
+        "sha256": "39bba3eec71b5d82090856a8c5de01894a4af9306017bccf60c7be9c8f4bb0af"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.5.1/HyperSeven-CAD-1.5.1-x64.zip",
-        "size": 91302571,
-        "sha256": "46b3f0cb4f3034a3bc71ecf3300d5c5ff4198f2a8e72752d1a2249b5a5e9f87d"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.6.0/HyperSeven-CAD-1.6.0-x64.zip",
+        "size": 92242477,
+        "sha256": "71e6eac51e25454f73544ff29f70e89b629e6a935f662c029bec766edb56048c"
       }
     }
   },
   "win": {
     "x64": {
       "zip": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.5.1/HyperSeven-CAD-1.5.1-win-x64.zip",
-        "size": 101457957,
-        "sha256": "5761b63bd2ed4c5f02b0e49e83e82d8cceb701ded7c965f4e2c4cbc54eae959a"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.6.0/HyperSeven-CAD-1.6.0-win-x64.zip",
+        "size": 99978716,
+        "sha256": "d3e0f74d69bf4725916a7f88bf2d77b63a6aaf61e78a9074855941748b40b49f"
       }
     }
   }
