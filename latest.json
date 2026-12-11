@@ -1,57 +1,57 @@
 {
   "product": "sejong",
-  "version": "3.5.13",
+  "version": "3.5.14",
   "date": "2026-12-11",
   "minVersion": "0.0.0",
   "page": "https://hyperseven.pages.dev",
-  "notes": "맥 Finder에서 한글 파일을 스페이스바로 미리 봅니다.\n- HWP·HWPX 파일을 고르고 스페이스바를 누르면 내용이 보이고, 아이콘에도 첫 쪽이 보입니다.\n- 파일을 두 번 눌러 열면 앱이 켜지는 동안에도 그 문서가 바로 열립니다.\n- 다른 탭에 다녀와도 문서가 보던 쪽과 커서 자리 그대로 있습니다.\n- 표와 셈터에서 한글을 치고 ↓·Tab을 누르면 한 칸씩 움직입니다.\n- 다른 이름으로 저장하면 지금 문서가 있는 폴더에서 시작합니다.\n- 글자 서식을 바꾼 HWP 문서를 여러 번 저장해도 서식이 그대로 남습니다.\n- 메일 머지·문서 비교로 만든 문서는 닫을 때 저장할지 묻습니다.\n- 하이퍼 AI 창을 닫으면 곧바로 본문에 이어서 칩니다.\n- 셈터: 행·열을 넣어도 차트가 같은 데이터를 그립니다.\n- 셈터·발표 탭에서 새 문서 단축키(맥 ⌘N, 윈도우 Alt+N)는 새 시트·새 발표를 만듭니다.\n- 조판 부호는 글자를 가리지 않게 여백에 표시합니다.\n- Word로 저장하면 꼬리말과 쪽 번호가 같은 줄에 놓입니다.\n- 형식을 바꿔 저장할 때 빠지는 표·그림 수도 미리 알려 줍니다.\n- 정보 창과 메뉴 막대에 새 하이퍼세븐 로고가 들어갔습니다.",
+  "notes": "연구소의 작은 새 세븐이 가끔 날아와 도움말을 한 줄씩 알려 줍니다.\n- 세븐을 누르면 다음 도움말이 나옵니다. 잡아 끌어 원하는 자리에 앉힐 수도 있습니다.\n- 오른쪽 단추로 '오늘은 그만'이나 '며칠 쉬게 하기'를 고릅니다. 글을 치는 동안에는 조용히 기다립니다.\n- 환경 설정 › 보기의 '세븐 보이기'로 켜고 끕니다.\n- 문서 비교: 표 칸의 글이 바뀌면 고친 칸 한 줄로 보이고, HWPX 두 판을 비교한 결과도 HWPX로 열립니다.",
   "mac": {
     "arm64": {
       "dmg": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.13/HyperSeven-Office-3.5.13-arm64.dmg",
-        "size": 151800337,
-        "sha256": "455d981722cd50ce2eb6545e07ac57eef1985ec791ed602716e19873071790ca"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.14/HyperSeven-Office-3.5.14-arm64.dmg",
+        "size": 152039811,
+        "sha256": "c39edb74c13ee306ab07652a5a69b090cff38166c1f417e4ebb80e18b9054fae"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.13/HyperSeven-Office-3.5.13-arm64.zip",
-        "size": 145891215,
-        "sha256": "51d3d2999ddaf28c7ad1cea67393ebbb83904724ae81ab5dff8f7acf6935c4f9"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.14/HyperSeven-Office-3.5.14-arm64.zip",
+        "size": 146149690,
+        "sha256": "ee424814a8b222d196a7f88b2c0a78e0e9c0c306c790add472c01f71feacc4e5"
       }
     },
     "x64": {
       "dmg": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.13/HyperSeven-Office-3.5.13-x64.dmg",
-        "size": 159374636,
-        "sha256": "abfd238d4cc46c8b7a11c17de612b91d3c2f089f14a28a394cc2538855c54ab3"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.14/HyperSeven-Office-3.5.14-x64.dmg",
+        "size": 159642272,
+        "sha256": "e510b5dd6455c9ab46151d61e143becb9f24b41a5f9b50d3904aabed6b1970de"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.13/HyperSeven-Office-3.5.13-x64.zip",
-        "size": 153462766,
-        "sha256": "4a977c0d0e33664be95e735ae27f4cb93eea728f6ab0b9b07e72d29b23db16e2"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.14/HyperSeven-Office-3.5.14-x64.zip",
+        "size": 153721240,
+        "sha256": "a67c5b881f2be6f479b37ba8566b6f73f9d21a98bb652b2aad574bea00644bfe"
       }
     }
   },
   "win": {
     "x64": {
       "exe": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.13/HyperSeven-Office-3.5.13-win-x64.exe",
-        "size": 125566441,
-        "sha256": "7b54df6b764f111cd38e25c91bc7cf9d822404986b3c5a0c36e459fb4e09cd24"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.14/HyperSeven-Office-3.5.14-win-x64.exe",
+        "size": 125801015,
+        "sha256": "12369d11156eab34bc14443e4930f93e33f3caadc0cc924e9120f5e18bbf6172"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.13/HyperSeven-Office-3.5.13-win-x64.zip",
-        "size": 162903548,
-        "sha256": "4c002e42f95c830325b282d09d4f282da8ccfc46e095fde005eb9953839d3d15"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.14/HyperSeven-Office-3.5.14-win-x64.zip",
+        "size": 163161997,
+        "sha256": "2240383d2c2459c82e268e19c4cb0167e74aff32db267587d5b4795bcf1d1ec1"
       }
     }
   },
   "bundle": {
-    "version": "3.5.13",
-    "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.13/HyperSeven-Office-bundle-3.5.13.zip",
-    "size": 5343669,
-    "sha256": "22d7bf5ad3f9bb715dccb1b57a6ebf70d6033d03181fcc863709bf76de90cb79",
+    "version": "3.5.14",
+    "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.14/HyperSeven-Office-bundle-3.5.14.zip",
+    "size": 5595359,
+    "sha256": "1062dbf9db3156d215ddeb54e2f946a1de1e00ce6fd47c940d39e55f414318b2",
     "shellMin": "3.2.0",
-    "notes": "맥 Finder에서 한글 파일을 스페이스바로 미리 봅니다.\n- HWP·HWPX 파일을 고르고 스페이스바를 누르면 내용이 보이고, 아이콘에도 첫 쪽이 보입니다.\n- 파일을 두 번 눌러 열면 앱이 켜지는 동안에도 그 문서가 바로 열립니다.\n- 다른 탭에 다녀와도 문서가 보던 쪽과 커서 자리 그대로 있습니다.\n- 표와 셈터에서 한글을 치고 ↓·Tab을 누르면 한 칸씩 움직입니다.\n- 다른 이름으로 저장하면 지금 문서가 있는 폴더에서 시작합니다.\n- 글자 서식을 바꾼 HWP 문서를 여러 번 저장해도 서식이 그대로 남습니다.\n- 메일 머지·문서 비교로 만든 문서는 닫을 때 저장할지 묻습니다.\n- 하이퍼 AI 창을 닫으면 곧바로 본문에 이어서 칩니다.\n- 셈터: 행·열을 넣어도 차트가 같은 데이터를 그립니다.\n- 셈터·발표 탭에서 새 문서 단축키(맥 ⌘N, 윈도우 Alt+N)는 새 시트·새 발표를 만듭니다.\n- 조판 부호는 글자를 가리지 않게 여백에 표시합니다.\n- Word로 저장하면 꼬리말과 쪽 번호가 같은 줄에 놓입니다.\n- 형식을 바꿔 저장할 때 빠지는 표·그림 수도 미리 알려 줍니다.\n- 정보 창과 메뉴 막대에 새 하이퍼세븐 로고가 들어갔습니다."
+    "notes": "연구소의 작은 새 세븐이 가끔 날아와 도움말을 한 줄씩 알려 줍니다.\n- 세븐을 누르면 다음 도움말이 나옵니다. 잡아 끌어 원하는 자리에 앉힐 수도 있습니다.\n- 오른쪽 단추로 '오늘은 그만'이나 '며칠 쉬게 하기'를 고릅니다. 글을 치는 동안에는 조용히 기다립니다.\n- 환경 설정 › 보기의 '세븐 보이기'로 켜고 끕니다.\n- 문서 비교: 표 칸의 글이 바뀌면 고친 칸 한 줄로 보이고, HWPX 두 판을 비교한 결과도 HWPX로 열립니다."
   },
   "config": {
     "flags": {},
@@ -60,5 +60,5 @@
       "report": "https://hyperseven.pages.dev/api/report"
     }
   },
-  "sig": "rTjaRGLxeKqpDIWswS27MD0PY0TAWtzDr4HGfE7XjpHzWRflRU1nEwwGR0bmC5fFn4xrw7FpYoHZ/cqJdYpqAg=="
+  "sig": "aqFgBwvnfsFjFuSEB+Ex4NwU3PIwHjeEpC/BP2xhQtIkYw53N2y/VkByWJYoOQ5OFDryxMrIznkqf23tBvTUDQ=="
 }
