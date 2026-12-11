@@ -3761,3 +3761,70 @@ a.ftile:focus-visible b {
     padding-bottom: 64px;
   }
 }
+
+/* 마스코트 세븐 (2026-12-11 사용자 말씀 — 첫 화면 카드 위에 앉기 · 바닥 이메일 줄 · 404 졸기) */
+.plates {
+  position: relative;
+}
+.seven-perch {
+  position: absolute;
+  z-index: 2;
+  top: -74px;
+  left: calc(50% - 12px - 96px);
+  width: 76px;
+  height: 76px;
+  animation: seven-hop 2.6s ease-in-out infinite;
+}
+.seven-perch img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  transition: opacity 0.15s;
+}
+.seven-perch .t,
+.seven-perch:hover .s {
+  opacity: 0;
+}
+.seven-perch:hover .t {
+  opacity: 1;
+}
+@keyframes seven-hop {
+  0%, 84%, 100% { transform: translateY(0); }
+  90% { transform: translateY(-5px); }
+  95% { transform: translateY(0); }
+}
+footer .seven-mail {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 18px;
+  font-size: 13.5px;
+  color: var(--text);
+}
+footer .seven-mail img {
+  flex: none;
+  width: 44px;
+  height: 44px;
+}
+footer .seven-mail a {
+  font-weight: 600;
+  color: var(--text);
+}
+.seven-404 {
+  display: block;
+  width: 120px;
+  height: 120px;
+  margin: 0 0 10px -10px;
+}
+@media (max-width: 960px) {
+  .seven-perch {
+    left: auto;
+    right: 36px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .seven-perch {
+    animation: none;
+  }
+}
