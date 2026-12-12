@@ -1,57 +1,57 @@
 {
   "product": "sejong",
-  "version": "3.5.14",
-  "date": "2026-12-11",
+  "version": "3.5.15",
+  "date": "2026-12-12",
   "minVersion": "0.0.0",
   "page": "https://hyperseven.pages.dev",
-  "notes": "연구소의 작은 새 세븐이 가끔 날아와 도움말을 한 줄씩 알려 줍니다.\n- 세븐을 누르면 다음 도움말이 나옵니다. 잡아 끌어 원하는 자리에 앉힐 수도 있습니다.\n- 오른쪽 단추로 '오늘은 그만'이나 '며칠 쉬게 하기'를 고릅니다. 글을 치는 동안에는 조용히 기다립니다.\n- 환경 설정 › 보기의 '세븐 보이기'로 켜고 끕니다.\n- 문서 비교: 표 칸의 글이 바뀌면 고친 칸 한 줄로 보이고, HWPX 두 판을 비교한 결과도 HWPX로 열립니다.",
+  "notes": "발표에서 차트를 넣고 표 스타일을 골라 꾸밉니다.\n- 발표: 입력 › 차트…에서 값을 적으면 차트가 들어갑니다. 차트를 두 번 누르면 값을 다시 고치고, 파워포인트에서도 '데이터 편집'으로 이어서 고칩니다.\n- 발표: 표 스타일 23가지를 미리 보며 고릅니다. 머리글 행·줄무늬 행 같은 옵션도 함께 정합니다.\n- 발표: 표 마지막 칸에서 Tab을 누르면 새 줄이 생기고, 표·그림은 빈 내용 자리에 맞춰 들어갑니다. 도형 여럿의 간격도 같게 맞춥니다.\n- 글 표: 셀 블록에서 Shift+←·→는 한글처럼 고른 셀만 넓히고 줄입니다. 표 폭은 그대로입니다.\n- 셈터: 파일 › 쪽 설정…에서 용지 방향·한 쪽에 맞추기·여백·반복할 행·쪽 번호를 정하고, 몇 쪽으로 인쇄될지 바로 봅니다.\n- 셈터: 조건부 서식의 색과 데이터 막대가 인쇄·PDF에도 그대로 찍힙니다.\n- 셈터: 날짜·금액을 치거나 채우면 열이 알맞게 넓어지고, 합계는 금액 형식을 따릅니다. 날짜끼리 빼면 날 수가 나옵니다.\n- 셈터: 빈 열까지 골라 자동 합계를 누르면 줄마다 합계가 들어갑니다.\n- 문단 번호 모양에 '제1조 ①'(계약서·규정)이, 문자표에 ☑·✓ 같은 체크 기호가 더해졌습니다.\n- 문서 끝의 표에서 ↓를 누르면 표 아래로 이어 씁니다.\n- 발표자 메모, 시트 이름 바꾸기, 유효성 알림 등 여러 곳이 더 매끄러워졌습니다.",
   "mac": {
     "arm64": {
       "dmg": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.14/HyperSeven-Office-3.5.14-arm64.dmg",
-        "size": 152039811,
-        "sha256": "c39edb74c13ee306ab07652a5a69b090cff38166c1f417e4ebb80e18b9054fae"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.15/HyperSeven-Office-3.5.15-arm64.dmg",
+        "size": 152057733,
+        "sha256": "4f94b8f3f88011b8e9e1cadb11c7eb1f6ac01b2e21f7fcba859f694821b0af2f"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.14/HyperSeven-Office-3.5.14-arm64.zip",
-        "size": 146149690,
-        "sha256": "ee424814a8b222d196a7f88b2c0a78e0e9c0c306c790add472c01f71feacc4e5"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.15/HyperSeven-Office-3.5.15-arm64.zip",
+        "size": 146168090,
+        "sha256": "a6351a3ce1b5f51274914ca077f92f9816a6d413bd24fb44da038c7484ae8615"
       }
     },
     "x64": {
       "dmg": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.14/HyperSeven-Office-3.5.14-x64.dmg",
-        "size": 159642272,
-        "sha256": "e510b5dd6455c9ab46151d61e143becb9f24b41a5f9b50d3904aabed6b1970de"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.15/HyperSeven-Office-3.5.15-x64.dmg",
+        "size": 159659121,
+        "sha256": "fc07edc09c44675db26061f75b488a22e19e8087d88a59abad44998b576fb9c0"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.14/HyperSeven-Office-3.5.14-x64.zip",
-        "size": 153721240,
-        "sha256": "a67c5b881f2be6f479b37ba8566b6f73f9d21a98bb652b2aad574bea00644bfe"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.15/HyperSeven-Office-3.5.15-x64.zip",
+        "size": 153739628,
+        "sha256": "42aea4d58776c0c8b3c2e37c5449aa2053e09892d3daf1bd3f04c42939544b99"
       }
     }
   },
   "win": {
     "x64": {
       "exe": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.14/HyperSeven-Office-3.5.14-win-x64.exe",
-        "size": 125801015,
-        "sha256": "12369d11156eab34bc14443e4930f93e33f3caadc0cc924e9120f5e18bbf6172"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.15/HyperSeven-Office-3.5.15-win-x64.exe",
+        "size": 125820100,
+        "sha256": "82e4bc96142e5019ac7875b1689563a4184f8b4014ec4e17a4cb04eaf0794ed6"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.14/HyperSeven-Office-3.5.14-win-x64.zip",
-        "size": 163161997,
-        "sha256": "2240383d2c2459c82e268e19c4cb0167e74aff32db267587d5b4795bcf1d1ec1"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.15/HyperSeven-Office-3.5.15-win-x64.zip",
+        "size": 163180441,
+        "sha256": "f525aae34cc56df071005e355784962fe98aac8449c767e285164794de3633a8"
       }
     }
   },
   "bundle": {
-    "version": "3.5.14",
-    "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.14/HyperSeven-Office-bundle-3.5.14.zip",
-    "size": 5595359,
-    "sha256": "1062dbf9db3156d215ddeb54e2f946a1de1e00ce6fd47c940d39e55f414318b2",
+    "version": "3.5.15",
+    "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.15/HyperSeven-Office-bundle-3.5.15.zip",
+    "size": 5611225,
+    "sha256": "13acfd88ece888dcc9ae0eadf47ccb06ed1c701baece45da2bf60984efa8b923",
     "shellMin": "3.2.0",
-    "notes": "연구소의 작은 새 세븐이 가끔 날아와 도움말을 한 줄씩 알려 줍니다.\n- 세븐을 누르면 다음 도움말이 나옵니다. 잡아 끌어 원하는 자리에 앉힐 수도 있습니다.\n- 오른쪽 단추로 '오늘은 그만'이나 '며칠 쉬게 하기'를 고릅니다. 글을 치는 동안에는 조용히 기다립니다.\n- 환경 설정 › 보기의 '세븐 보이기'로 켜고 끕니다.\n- 문서 비교: 표 칸의 글이 바뀌면 고친 칸 한 줄로 보이고, HWPX 두 판을 비교한 결과도 HWPX로 열립니다."
+    "notes": "발표에서 차트를 넣고 표 스타일을 골라 꾸밉니다.\n- 발표: 입력 › 차트…에서 값을 적으면 차트가 들어갑니다. 차트를 두 번 누르면 값을 다시 고치고, 파워포인트에서도 '데이터 편집'으로 이어서 고칩니다.\n- 발표: 표 스타일 23가지를 미리 보며 고릅니다. 머리글 행·줄무늬 행 같은 옵션도 함께 정합니다.\n- 발표: 표 마지막 칸에서 Tab을 누르면 새 줄이 생기고, 표·그림은 빈 내용 자리에 맞춰 들어갑니다. 도형 여럿의 간격도 같게 맞춥니다.\n- 글 표: 셀 블록에서 Shift+←·→는 한글처럼 고른 셀만 넓히고 줄입니다. 표 폭은 그대로입니다.\n- 셈터: 파일 › 쪽 설정…에서 용지 방향·한 쪽에 맞추기·여백·반복할 행·쪽 번호를 정하고, 몇 쪽으로 인쇄될지 바로 봅니다.\n- 셈터: 조건부 서식의 색과 데이터 막대가 인쇄·PDF에도 그대로 찍힙니다.\n- 셈터: 날짜·금액을 치거나 채우면 열이 알맞게 넓어지고, 합계는 금액 형식을 따릅니다. 날짜끼리 빼면 날 수가 나옵니다.\n- 셈터: 빈 열까지 골라 자동 합계를 누르면 줄마다 합계가 들어갑니다.\n- 문단 번호 모양에 '제1조 ①'(계약서·규정)이, 문자표에 ☑·✓ 같은 체크 기호가 더해졌습니다.\n- 문서 끝의 표에서 ↓를 누르면 표 아래로 이어 씁니다.\n- 발표자 메모, 시트 이름 바꾸기, 유효성 알림 등 여러 곳이 더 매끄러워졌습니다."
   },
   "config": {
     "flags": {},
@@ -60,5 +60,5 @@
       "report": "https://hyperseven.pages.dev/api/report"
     }
   },
-  "sig": "aqFgBwvnfsFjFuSEB+Ex4NwU3PIwHjeEpC/BP2xhQtIkYw53N2y/VkByWJYoOQ5OFDryxMrIznkqf23tBvTUDQ=="
+  "sig": "Fl3FxfYqHZW7YRjGAr/UpZOP0KxCDXvxY6cLBIPoj2P5zd24Ba+b5ulBNrdODbc/YSK7/NP8+JkjZy28LfWLDA=="
 }
