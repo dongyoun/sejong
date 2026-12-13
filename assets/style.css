@@ -2961,10 +2961,6 @@ figcaption {
 .gallery figure {
   min-width: 0;
 }
-/* 줄 하나를 다 쓰는 그림 (캐드 쪽 판테온 안 등) */
-.gallery figure.wide {
-  grid-column: 1 / -1;
-}
 
 /* 캐드: 다섯 가지 작업 */
 .verbs {
