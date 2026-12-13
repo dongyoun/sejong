@@ -20,7 +20,7 @@
       last: (d) => `마지막 사용 ${d}`, since: (d) => `처음 로그인 ${d}`, joined: (d) => `${d}부터 함께했습니다`,
       open: '제품 보기', download: '내려받기',
       here: '이 브라우저', signout: '로그아웃', linkBtn: '잇기', unlink: '끊기', linkedAt: (d) => `${d}에 이음`,
-      unknownDevice: '이름 없는 기기', confirmUnlink: (p) => `${p} 로그인을 끊을까요? 다음부터 ${p}(으)로는 이 계정에 들어올 수 없습니다.`,
+      unknownDevice: '이름 없는 기기', confirmUnlink: (p) => `${p} 로그인을 끊을까요? 다음부터 ${p}(으)로는 이 계정에 들어올 수 없습니다.`, unlinkSame: (m) => `이 계정의 다른 로그인 방법에도 같은 메일(${m})이 있어서, 다음에 이 방법으로 로그인하면 그 메일로 다시 이 계정에 이어질 수 있습니다.`,
       confirmAll: '모든 기기에서 로그아웃할까요? 오피스·캐드에서도 다시 로그인해야 합니다.',
       st: { active: '사용 중', trialing: '체험 중', past_due: '결제 확인 중', paused: '멈춤', canceled: '해지됨', paid: '완료', refunded: '환불됨', revoked: '해지됨' }, until: (d) => `${d}까지`,
       seats: (n) => `${n}대`, serialNo: '시리얼',
@@ -41,7 +41,7 @@
       last: (d) => `Last used ${d}`, since: (d) => `First signed in ${d}`, joined: (d) => `Member since ${d}`,
       open: 'Product page', download: 'Download',
       here: 'This browser', signout: 'Sign out', linkBtn: 'Connect', unlink: 'Remove', linkedAt: (d) => `Connected ${d}`,
-      unknownDevice: 'Unnamed device', confirmUnlink: (p) => `Remove ${p} sign-in? You will no longer be able to open this account with ${p}.`,
+      unknownDevice: 'Unnamed device', confirmUnlink: (p) => `Remove ${p} sign-in? You will no longer be able to open this account with ${p}.`, unlinkSame: (m) => `Another sign-in method on this account uses the same email (${m}), so signing in with this method later may connect it to this account again through that email.`,
       confirmAll: 'Sign out on every device? You will need to sign in again in Office and CAD.',
       st: { active: 'Active', trialing: 'Trial', past_due: 'Payment pending', paused: 'Paused', canceled: 'Cancelled', paid: 'Paid', refunded: 'Refunded', revoked: 'Revoked' }, until: (d) => `until ${d}`,
       seats: (n) => `${n} device${n > 1 ? 's' : ''}`, serialNo: 'Serial',
@@ -62,7 +62,7 @@
       last: (d) => `最終利用 ${d}`, since: (d) => `初回ログイン ${d}`, joined: (d) => `${d} から利用`,
       open: '製品ページ', download: 'ダウンロード',
       here: 'このブラウザ', signout: 'ログアウト', linkBtn: 'つなぐ', unlink: '外す', linkedAt: (d) => `${d} につないだ`,
-      unknownDevice: '名前のない端末', confirmUnlink: (p) => `${p} のログインを外しますか？ 今後 ${p} ではこのアカウントに入れません。`,
+      unknownDevice: '名前のない端末', confirmUnlink: (p) => `${p} のログインを外しますか？ 今後 ${p} ではこのアカウントに入れません。`, unlinkSame: (m) => `このアカウントの別のログイン方法にも同じメール(${m})があるため、次にこの方法でログインすると、そのメールで再びこのアカウントにつながることがあります。`,
       confirmAll: 'すべての端末でログアウトしますか？ Office と CAD でももう一度ログインが必要です。',
       st: { active: '利用中', trialing: '体験中', past_due: '支払い確認中', paused: '停止中', canceled: '解約済み', paid: '完了', refunded: '返金済み', revoked: '無効' }, until: (d) => `${d} まで`,
       seats: (n) => `${n} 台`, serialNo: 'シリアル',
@@ -312,7 +312,10 @@
     root.classList.add('ready');
   }
   async function unlink(p, btn) {
-    if (!confirm(T.confirmUnlink(PNAME[p] || p))) return;
+    // 메일로 계정을 잇는 규칙(같은 확인된 메일 = 같은 계정) 때문에 다시 이어질 수 있으면 그것도 말한다
+    const mine = view.identities.find((i) => i.provider === p);
+    const same = mine && mine.email && view.identities.some((i) => i.provider !== p && i.email && i.email.toLowerCase() === mine.email.toLowerCase());
+    if (!confirm(T.confirmUnlink(PNAME[p] || p) + (same ? '\n\n' + T.unlinkSame(mine.email) : ''))) return;
     const r = await post('/api/web/unlink', { provider: p, user: view.user.id }, btn);
     if (r && r.status === 200) load();
   }
