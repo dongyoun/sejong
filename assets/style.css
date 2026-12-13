@@ -4374,6 +4374,14 @@ footer .seven-mail a {
   background: var(--ink);
   filter: brightness(1.25);
 }
+.acct-reauth {
+  display: grid;
+  gap: 8px;
+}
+.acct-reauth .acct-btn {
+  justify-content: center;
+  padding: 11px 14px;
+}
 /* 합칠 상대 계정 (계정 합치기 확인 창) */
 .acct-merge-who {
   display: grid;
