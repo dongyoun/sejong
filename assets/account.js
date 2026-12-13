@@ -11,7 +11,7 @@
       pApple: 'Apple', pGoogle: 'Google', pKakao: '카카오', pDev: '시험 계정',
       office: '하이퍼세븐 오피스', cad: '하이퍼세븐 캐드', web: '홈페이지',
       off: '지금은 로그인을 받지 않습니다. 잠시 뒤에 다시 와 주세요.',
-      err: { cancelled: '로그인을 취소했습니다.', provider: '로그인 서비스에서 문제가 생겼습니다. 잠시 뒤 다시 해 주세요.', verify: '로그인을 확인하지 못했습니다. 다시 해 주세요.', expired: '로그인 시간이 지났거나 다른 창에서 시작한 로그인입니다. 다시 해 주세요.', auth: '먼저 로그인해 주세요.', 'merge-conflict': '두 계정을 바로 합칠 수 없습니다. 이메일로 알려 주시면 함께 정리하겠습니다.', net: '서버에 닿지 못했습니다. 인터넷 연결을 확인하고 다시 해 주세요.', 'last-one': '마지막 남은 로그인 방법은 끊을 수 없습니다.' },
+      err: { cancelled: '로그인을 취소했습니다.', provider: '로그인 서비스에서 문제가 생겼습니다. 잠시 뒤 다시 해 주세요.', verify: '로그인을 확인하지 못했습니다. 다시 해 주세요.', expired: '로그인 시간이 지났거나 다른 창에서 시작한 로그인입니다. 다시 해 주세요.', auth: '먼저 로그인해 주세요.', 'merge-conflict': '두 계정을 바로 합칠 수 없습니다. 이메일로 알려 주시면 함께 정리하겠습니다.', 'merge-failed': '두 계정을 합치지 못했습니다. 잠시 뒤 다시 해 주세요.', net: '서버에 닿지 못했습니다. 인터넷 연결을 확인하고 다시 해 주세요.', 'last-one': '마지막 남은 로그인 방법은 끊을 수 없습니다.' },
       linked: (p) => `${p} 로그인을 이 계정에 이었습니다. 이제 어느 방법으로 로그인해도 같은 계정입니다.`,
       merged: (p) => `${p}(으)로 따로 쓰던 계정을 이 계정으로 합쳤습니다. 그 계정의 기기와 기록도 이제 여기서 봅니다.`,
       noName: '하이퍼세븐 사용자', noMail: '메일 없음',
@@ -23,13 +23,15 @@
       confirmAll: '모든 기기에서 로그아웃할까요? 오피스·캐드에서도 다시 로그인해야 합니다.',
       st: { active: '사용 중', trialing: '체험 중', past_due: '결제 확인 중', paused: '멈춤', canceled: '해지됨', paid: '완료', refunded: '환불됨', revoked: '해지됨' }, until: (d) => `${d}까지`,
       seats: (n) => `${n}대`, serialNo: '시리얼',
+      sw: { title: '앱에서 연 하이퍼세븐 계정', lead: '이 계정으로 홈페이지에 로그인합니다.', current: (w) => `지금 이 브라우저는 ${w}(으)로 로그인돼 있습니다. 계속하면 위 계정으로 바꿉니다.`, go: '이 계정으로 계속', cancel: '취소', expired: '앱에서 넘어온 시간이 지났습니다. 앱에서 다시 눌러 주세요.' },
+      mg: { title: '두 계정을 합칠까요?', lead: (p) => `방금 이은 ${p} 로그인은 따로 만든 다른 하이퍼세븐 계정에 이어져 있습니다.`, what: '합치면 그 계정의 로그인 방법·기기·사용 기록이 이 계정으로 옮겨 오고, 그 계정은 닫힙니다. 되돌릴 수 없습니다.', other: '합칠 계정', dev: (n) => `기기 ${n}대`, go: '이 계정으로 합치기', cancel: '합치지 않기', kept: (p) => `합치지 않았습니다. ${p} 로그인도 잇지 않았습니다.` },
     },
     en: {
       apple: 'Sign in with Apple', google: 'Sign in with Google', kakao: 'Login with Kakao', dev: 'Continue with a test account',
       pApple: 'Apple', pGoogle: 'Google', pKakao: 'Kakao', pDev: 'Test account',
       office: 'HyperSeven Office', cad: 'HyperSeven CAD', web: 'Website',
       off: 'Sign-in is not open right now. Please come back a little later.',
-      err: { cancelled: 'Sign-in was cancelled.', provider: 'The sign-in service had a problem. Please try again shortly.', verify: 'We could not verify the sign-in. Please try again.', expired: 'The sign-in timed out or was started in another window. Please try again.', auth: 'Please sign in first.', 'merge-conflict': 'These two accounts cannot be combined automatically. Email us and we will sort it out together.', net: 'Could not reach the server. Check your connection and try again.', 'last-one': 'You cannot remove your last sign-in method.' },
+      err: { cancelled: 'Sign-in was cancelled.', provider: 'The sign-in service had a problem. Please try again shortly.', verify: 'We could not verify the sign-in. Please try again.', expired: 'The sign-in timed out or was started in another window. Please try again.', auth: 'Please sign in first.', 'merge-conflict': 'These two accounts cannot be combined automatically. Email us and we will sort it out together.', 'merge-failed': 'The accounts could not be combined. Please try again shortly.', net: 'Could not reach the server. Check your connection and try again.', 'last-one': 'You cannot remove your last sign-in method.' },
       linked: (p) => `${p} is now connected to this account. Any of your sign-in methods opens the same account.`,
       merged: (p) => `The separate account you had with ${p} is now part of this one, with its devices and history.`,
       noName: 'HyperSeven user', noMail: 'No email',
@@ -41,13 +43,15 @@
       confirmAll: 'Sign out on every device? You will need to sign in again in Office and CAD.',
       st: { active: 'Active', trialing: 'Trial', past_due: 'Payment pending', paused: 'Paused', canceled: 'Cancelled', paid: 'Paid', refunded: 'Refunded', revoked: 'Revoked' }, until: (d) => `until ${d}`,
       seats: (n) => `${n} device${n > 1 ? 's' : ''}`, serialNo: 'Serial',
+      sw: { title: 'HyperSeven account opened from the app', lead: 'You will be signed in to the website with this account.', current: (w) => `This browser is signed in as ${w}. Continue to switch to the account above.`, go: 'Continue with this account', cancel: 'Cancel', expired: 'The link from the app has expired. Please press it again in the app.' },
+      mg: { title: 'Combine the two accounts?', lead: (p) => `The ${p} sign-in you just connected belongs to another HyperSeven account you created separately.`, what: 'Combining moves that account’s sign-in methods, devices and usage history into this one and closes it. This cannot be undone.', other: 'Account to combine', dev: (n) => `${n} device${n > 1 ? 's' : ''}`, go: 'Combine into this account', cancel: 'Don’t combine', kept: (p) => `Nothing was combined, and ${p} was not connected.` },
     },
     ja: {
       apple: 'Appleでサインイン', google: 'Googleでログイン', kakao: 'カカオログイン', dev: 'テストアカウントで続ける',
       pApple: 'Apple', pGoogle: 'Google', pKakao: 'カカオ', pDev: 'テストアカウント',
       office: 'HyperSeven Office', cad: 'HyperSeven CAD', web: 'ウェブサイト',
       off: 'ただいまログインを受け付けていません。しばらくしてからお試しください。',
-      err: { cancelled: 'ログインをキャンセルしました。', provider: 'ログインサービスで問題が起きました。しばらくしてからお試しください。', verify: 'ログインを確認できませんでした。もう一度お試しください。', expired: 'ログインの有効時間が過ぎたか、別のウィンドウで始めたログインです。もう一度お試しください。', auth: '先にログインしてください。', 'merge-conflict': 'この二つのアカウントは自動ではまとめられません。メールでご連絡ください。', net: 'サーバーに接続できませんでした。接続を確認してもう一度お試しください。', 'last-one': '最後のログイン方法は外せません。' },
+      err: { cancelled: 'ログインをキャンセルしました。', provider: 'ログインサービスで問題が起きました。しばらくしてからお試しください。', verify: 'ログインを確認できませんでした。もう一度お試しください。', expired: 'ログインの有効時間が過ぎたか、別のウィンドウで始めたログインです。もう一度お試しください。', auth: '先にログインしてください。', 'merge-conflict': 'この二つのアカウントは自動ではまとめられません。メールでご連絡ください。', 'merge-failed': 'アカウントをまとめられませんでした。しばらくしてからお試しください。', net: 'サーバーに接続できませんでした。接続を確認してもう一度お試しください。', 'last-one': '最後のログイン方法は外せません。' },
       linked: (p) => `${p} をこのアカウントにつなぎました。どの方法でログインしても同じアカウントです。`,
       merged: (p) => `${p} で別に使っていたアカウントをこのアカウントにまとめました。端末と履歴もここで見られます。`,
       noName: 'HyperSeven ユーザー', noMail: 'メールなし',
@@ -59,6 +63,8 @@
       confirmAll: 'すべての端末でログアウトしますか？ Office と CAD でももう一度ログインが必要です。',
       st: { active: '利用中', trialing: '体験中', past_due: '支払い確認中', paused: '停止中', canceled: '解約済み', paid: '完了', refunded: '返金済み', revoked: '無効' }, until: (d) => `${d} まで`,
       seats: (n) => `${n} 台`, serialNo: 'シリアル',
+      sw: { title: 'アプリから開いた HyperSeven アカウント', lead: 'このアカウントでウェブサイトにログインします。', current: (w) => `このブラウザは今 ${w} でログインしています。続けると上のアカウントに切り替わります。`, go: 'このアカウントで続ける', cancel: 'キャンセル', expired: 'アプリからのリンクの有効時間が過ぎました。アプリでもう一度押してください。' },
+      mg: { title: '二つのアカウントをまとめますか？', lead: (p) => `いまつないだ ${p} のログインは、別に作った HyperSeven アカウントにつながっています。`, what: 'まとめると、そのアカウントのログイン方法・端末・利用履歴がこのアカウントに移り、そのアカウントは閉じます。元に戻せません。', other: 'まとめるアカウント', dev: (n) => `端末 ${n} 台`, go: 'このアカウントにまとめる', cancel: 'まとめない', kept: (p) => `まとめませんでした。${p} のログインもつないでいません。` },
     },
   }[LANG];
   const PNAME = { apple: T.pApple, google: T.pGoogle, kakao: T.pKakao, dev: T.pDev, naver: 'NAVER' };
@@ -107,8 +113,44 @@
     if (err) cleanUrl();
     const btns = $('[data-signin-btns]');
     for (const a of btns.querySelectorAll('a[data-provider]')) a.href = startUrl(a.dataset.provider, { next, from });
+    // 앱의 '계정 관리'에서 넘어왔으면: 어느 계정으로 들어가는지 보이고 묻는다 (/api/web/switch)
+    const switching = q.get('switch') === '1';
+    if (switching) cleanUrl();
+    const ask = switching ? api('/api/web/switch') : Promise.resolve(null);
+    ask.then((sw) => {
+      if (sw && sw.status === 200) return showSwitch(sw.j);
+      if (sw) say(msg, T.err[sw.j.error] && sw.j.error !== 'expired' ? T.err[sw.j.error] : T.sw.expired);
+      return normal(!switching);
+    });
+    function showSwitch(j) {
+      const who = (a) => [a.name, a.email].filter(Boolean).join(' · ') || T.noName;
+      const goBtn = h('button', { type: 'button', class: 'signin-btn go' }, T.sw.go);
+      const no = h('button', { type: 'button', class: 'signin-link' }, T.sw.cancel);
+      const card = h('div', { class: 'signin-switch' }, h('b', null, T.sw.title), h('p', { class: 'signin-who' }, who(j.account)), h('p', null, T.sw.lead), j.current ? h('p', { class: 'signin-warn' }, T.sw.current(who(j.current))) : null, goBtn, no);
+      btns.hidden = true;
+      btns.after(card);
+      root.classList.add('ready');
+      goBtn.addEventListener('click', async () => {
+        goBtn.disabled = no.disabled = true;
+        const r = await api('/api/web/switch', { go: true });
+        if (r.status === 200 && r.j.switched) return location.replace(r.j.next || next);
+        card.remove();
+        btns.hidden = false;
+        say(msg, r.status === 0 ? T.err.net : T.sw.expired);
+        normal(false);
+      });
+      no.addEventListener('click', async () => {
+        goBtn.disabled = no.disabled = true;
+        await api('/api/web/switch', { cancel: true });
+        card.remove();
+        btns.hidden = false;
+        normal(false);
+      });
+    }
+    function normal(autoNext) {
     api('/api/web/me').then(({ status, j }) => {
-      if (status === 200) return location.replace(next);
+      if (status === 200 && autoNext) return location.replace(next);
+      if (status === 200) return root.classList.add('ready');
       const list = (j.detail && j.detail.providers) || [];
       if (status === 0) return say(msg, T.err.net);
       // 서버가 켠 방법만 보인다 (시험 서버의 'dev' 는 단추를 새로 만든다)
@@ -117,6 +159,7 @@
       if (!list.length) say(msg, T.off);
       root.classList.add('ready');
     });
+    }
     return;
   }
 
@@ -265,10 +308,46 @@
     if (r && r.status === 200) location.replace(PRE + '/?deleted=1');
   });
 
+  // 방금 이은 로그인 방법이 다른 계정에 이어져 있으면: 그 계정을 보이고 합칠지 묻는다 (/api/web/merge)
+  async function askMerge() {
+    const { status, j } = await api('/api/web/merge');
+    if (status !== 200) return;
+    const p = PNAME[j.provider] || j.provider;
+    const o = j.other;
+    const prods = (o.products || []).filter((x) => x.devices).map((x) => `${T[x.app] || x.app} ${T.mg.dev(x.devices)}`);
+    const goBtn = h('button', { type: 'button', class: 'acct-btn fill' }, T.mg.go);
+    const no = h('button', { type: 'button', class: 'acct-btn' }, T.mg.cancel);
+    const d = h(
+      'dialog',
+      { class: 'acct-dialog' },
+      h('h2', null, T.mg.title),
+      h('p', null, T.mg.lead(p)),
+      h('div', { class: 'acct-merge-who' }, h('span', null, T.mg.other), h('b', null, o.name || o.email || T.noName), h('span', null, [o.email && o.email !== o.name ? o.email : '', o.created ? T.joined(date(o.created)) : ''].filter(Boolean).join(' · ')), prods.length ? h('span', null, prods.join(' · ')) : null),
+      h('p', null, T.mg.what),
+      h('div', { class: 'acct-dialog-btns' }, no, goBtn),
+    );
+    document.body.append(d);
+    d.showModal();
+    goBtn.addEventListener('click', async () => {
+      goBtn.disabled = no.disabled = true;
+      const r = await post('/api/web/merge', { confirm: 'merge' });
+      d.close();
+      if (r && r.status === 200 && r.j.merged) say(msg, T.merged(p), true);
+      load();
+    });
+    no.addEventListener('click', async () => {
+      goBtn.disabled = no.disabled = true;
+      await post('/api/web/merge', { cancel: true });
+      d.close();
+      say(msg, T.mg.kept(p), true);
+    });
+  }
+
   const err = q.get('error');
   const linked = q.get('linked');
+  const merge = q.get('merge') === '1';
   if (err) say(msg, T.err[err] || T.err.provider);
-  else if (linked) say(msg, (q.get('merged') === '1' ? T.merged : T.linked)(PNAME[linked] || linked), true);
-  if (err || linked) cleanUrl();
-  load();
+  else if (linked) say(msg, T.linked(PNAME[linked] || linked), true);
+  if (err || linked || merge) cleanUrl();
+  load().then(() => merge && askMerge());
 })();

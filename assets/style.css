@@ -4365,6 +4365,83 @@ footer .seven-mail a {
   gap: 10px;
   margin-top: 22px;
 }
+.acct-btn.fill {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: #fff;
+}
+.acct-btn.fill:hover {
+  background: var(--ink);
+  filter: brightness(1.25);
+}
+/* 합칠 상대 계정 (계정 합치기 확인 창) */
+.acct-merge-who {
+  display: grid;
+  gap: 2px;
+  margin: 0 0 16px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: var(--soft);
+  font-size: 14px;
+  color: var(--muted);
+}
+.acct-merge-who b {
+  font-size: 16px;
+  color: var(--ink);
+}
+/* 앱에서 넘어온 계정으로 계속할지 묻는 칸 (로그인 쪽) */
+.signin-btns[hidden] {
+  display: none;
+}
+.signin-switch {
+  display: grid;
+  gap: 10px;
+  text-align: left;
+}
+.signin-switch > b {
+  font-size: 13px;
+  color: var(--muted);
+  font-weight: 600;
+}
+.signin-switch p {
+  margin: 0;
+  font-size: 14.5px;
+  color: var(--muted);
+}
+.signin-switch .signin-who {
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: var(--soft);
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--ink);
+}
+.signin-switch .signin-warn {
+  color: #9a5b00;
+}
+.signin-btn.go {
+  border: 0;
+  background: var(--ink);
+  color: #fff;
+  font: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.signin-btn.go:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+.signin-link {
+  justify-self: center;
+  border: 0;
+  background: none;
+  padding: 6px 10px;
+  font: inherit;
+  font-size: 14px;
+  color: var(--muted);
+  cursor: pointer;
+}
 @media (max-width: 640px) {
   .signin {
     padding: 36px 0 72px;
