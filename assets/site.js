@@ -24,6 +24,15 @@ try {
     navigator.sendBeacon('/api/pv?p=' + encodeURIComponent(location.pathname) + '&n=' + fromOutside + (PV_S ? '&' + PV_S : ''));
   }
 } catch (e) {}
+// 머리 막대 계정 단추: 이 브라우저가 홈페이지에 로그인해 있으면(hs_in 쿠키, 비밀 아님) '로그인' 대신 '내 계정'으로 (2026-12-13)
+try {
+  if (/(?:^|;\s*)hs_in=1(?:;|$)/.test(document.cookie))
+    for (const a of document.querySelectorAll('.acct-link[data-in-href]')) {
+      a.setAttribute('href', a.dataset.inHref);
+      const s = a.querySelector('span');
+      if (s) s.textContent = a.dataset.inLabel;
+    }
+} catch (e) {}
 const T = {
   ko: { prep: '내려받기 준비 중', win: '윈도우 10·11', notesBelow: '이 버전의 업데이트 내역은 아래에서 봅니다.', notesNone: '업데이트 내역은 아래에서 봅니다.' },
   en: { prep: 'Getting the download ready', win: 'Windows 10/11', notesBelow: 'See the full release notes below.', notesNone: 'See the release notes below.' },
