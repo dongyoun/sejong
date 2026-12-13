@@ -11,6 +11,7 @@
       pApple: 'Apple', pGoogle: 'Google', pKakao: '카카오', pDev: '시험 계정',
       office: '하이퍼세븐 오피스', cad: '하이퍼세븐 캐드', web: '홈페이지',
       off: '지금은 로그인을 받지 않습니다. 잠시 뒤에 다시 와 주세요.',
+      fromApp: (w) => `이 브라우저는 ${w} 계정으로 로그인돼 있습니다. 앱과 같은 계정인지 확인해 주세요. 다르면 로그아웃한 뒤 앱에서 쓰는 방법으로 로그인하세요.`, toAcct: '이 계정의 내 계정 보기',
       err: { cancelled: '로그인을 취소했습니다.', provider: '로그인 서비스에서 문제가 생겼습니다. 잠시 뒤 다시 해 주세요.', verify: '로그인을 확인하지 못했습니다. 다시 해 주세요.', expired: '로그인 시간이 지났거나 다른 창에서 시작한 로그인입니다. 다시 해 주세요.', auth: '먼저 로그인해 주세요.', 'merge-conflict': '두 계정을 바로 합칠 수 없습니다. 이메일로 알려 주시면 함께 정리하겠습니다.', 'merge-failed': '두 계정을 합치지 못했습니다. 잠시 뒤 다시 해 주세요.', net: '서버에 닿지 못했습니다. 인터넷 연결을 확인하고 다시 해 주세요.', changed: '다른 탭에서 계정이 바뀌었습니다. 쪽을 새로 읽었으니 다시 확인해 주세요.', reauth: '로그인 방법을 이으려면 먼저 이 계정으로 다시 로그인해 주세요.', 'reauth-other': '다른 계정의 로그인이라 아무것도 바꾸지 않았습니다. 이 계정에 이어진 방법으로 다시 로그인해 주세요.', 'last-one': '마지막 남은 로그인 방법은 끊을 수 없습니다.' },
       linked: (p) => `${p} 로그인을 이 계정에 이었습니다. 이제 어느 방법으로 로그인해도 같은 계정입니다.`,
       merged: (p) => `${p}(으)로 따로 쓰던 계정을 이 계정으로 합쳤습니다. 그 계정의 기록은 이제 여기서 보고, 그 계정으로 로그인해 있던 기기는 로그아웃했습니다.`,
@@ -32,6 +33,7 @@
       pApple: 'Apple', pGoogle: 'Google', pKakao: 'Kakao', pDev: 'Test account',
       office: 'HyperSeven Office', cad: 'HyperSeven CAD', web: 'Website',
       off: 'Sign-in is not open right now. Please come back a little later.',
+      fromApp: (w) => `This browser is signed in as ${w}. Check that this is the same account as in the app. If not, sign out and sign in with the method you use in the app.`, toAcct: 'Open this account',
       err: { cancelled: 'Sign-in was cancelled.', provider: 'The sign-in service had a problem. Please try again shortly.', verify: 'We could not verify the sign-in. Please try again.', expired: 'The sign-in timed out or was started in another window. Please try again.', auth: 'Please sign in first.', 'merge-conflict': 'These two accounts cannot be combined automatically. Email us and we will sort it out together.', 'merge-failed': 'The accounts could not be combined. Please try again shortly.', net: 'Could not reach the server. Check your connection and try again.', changed: 'The account changed in another tab. This page has been reloaded, so please check again.', reauth: 'To add a sign-in method, sign in to this account again first.', 'reauth-other': 'That sign-in belongs to a different account, so nothing changed. Sign in again with a method linked to this account.', 'last-one': 'You cannot remove your last sign-in method.' },
       linked: (p) => `${p} is now connected to this account. Any of your sign-in methods opens the same account.`,
       merged: (p) => `The separate account you had with ${p} is now part of this one. Its history is here now, and devices that were signed in to it have been signed out.`,
@@ -53,6 +55,7 @@
       pApple: 'Apple', pGoogle: 'Google', pKakao: 'カカオ', pDev: 'テストアカウント',
       office: 'HyperSeven Office', cad: 'HyperSeven CAD', web: 'ウェブサイト',
       off: 'ただいまログインを受け付けていません。しばらくしてからお試しください。',
+      fromApp: (w) => `このブラウザは ${w} でログインしています。アプリと同じアカウントか確かめてください。違う場合はログアウトして、アプリで使う方法でログインしてください。`, toAcct: 'このアカウントを開く',
       err: { cancelled: 'ログインをキャンセルしました。', provider: 'ログインサービスで問題が起きました。しばらくしてからお試しください。', verify: 'ログインを確認できませんでした。もう一度お試しください。', expired: 'ログインの有効時間が過ぎたか、別のウィンドウで始めたログインです。もう一度お試しください。', auth: '先にログインしてください。', 'merge-conflict': 'この二つのアカウントは自動ではまとめられません。メールでご連絡ください。', 'merge-failed': 'アカウントをまとめられませんでした。しばらくしてからお試しください。', net: 'サーバーに接続できませんでした。接続を確認してもう一度お試しください。', changed: '別のタブでアカウントが変わりました。ページを読み込み直したので、もう一度確認してください。', reauth: 'ログイン方法をつなぐには、まずこのアカウントにもう一度ログインしてください。', 'reauth-other': '別のアカウントのログインだったため、何も変えていません。このアカウントにつながった方法でもう一度ログインしてください。', 'last-one': '最後のログイン方法は外せません。' },
       linked: (p) => `${p} をこのアカウントにつなぎました。どの方法でログインしても同じアカウントです。`,
       merged: (p) => `${p} で別に使っていたアカウントをこのアカウントにまとめました。履歴はここで見られます。そのアカウントでログインしていた端末はログアウトしました。`,
@@ -71,7 +74,8 @@
     },
   }[LANG];
   const PNAME = { apple: T.pApple, google: T.pGoogle, kakao: T.pKakao, dev: T.pDev, naver: 'NAVER' };
-  const ORDER = ['apple', 'google', 'kakao', 'dev'];
+  // 로그인 수단 순서: 앱과 같게 — 한국어는 카카오 먼저, 그 밖은 Apple·Google·카카오 (12-13 로그인 통일)
+  const ORDER = LANG === 'ko' ? ['kakao', 'apple', 'google', 'dev'] : ['apple', 'google', 'kakao', 'dev'];
   const date = (s) => (s ? new Intl.DateTimeFormat(LOCALE, { year: 'numeric', month: 'short', day: 'numeric' }).format(new Date(s * 1000)) : '');
   const $ = (sel) => document.querySelector(sel);
   /** 작은 DOM 만들기: 글은 모두 textContent */
@@ -105,6 +109,22 @@
   const cleanUrl = () => history.replaceState(null, '', location.pathname);
   const root = document.querySelector('[data-acct-page]');
   if (!root) return;
+
+  // ───────── 앱 로그인을 마친 쪽 (/signed-in?app=office|cad&r=ok|no|retry) ─────────
+  // 앱의 127.0.0.1 받는 곳이 code 를 받은 뒤 브라우저를 여기로 보낸다 — 주소에 code·토큰은 없다 (12-13 로그인 통일)
+  if (root.dataset.acctPage === 'signed-in') {
+    const APP = { office: { ko: '하이퍼세븐 오피스', en: 'HyperSeven Office', ja: 'HyperSeven Office' }, cad: { ko: '하이퍼세븐 캐드', en: 'HyperSeven CAD', ja: 'HyperSeven CAD' } };
+    // '성공'은 앱이 토큰을 받아 저장한 뒤에 앱이 알린다 — 이 쪽은 '브라우저 쪽을 마쳤다'만 말한다 (주소만으로 열 수 있으니, 아스트라 6차 리뷰)
+    const r = ['ok', 'no', 'retry'].includes(q.get('r')) ? q.get('r') : 'neutral';
+    const name = (APP[q.get('app')] || {})[LANG];
+    if (r === 'ok' && !name) return; // 앱 이름을 모르면 그냥 '앱으로 돌아가세요'
+    if (name && LANG === 'ko') root.querySelectorAll('[data-app]').forEach((x) => x.nextSibling && (x.nextSibling.textContent = x.nextSibling.textContent.replace(/^으로/, '로'))); // 오피스·캐드는 받침 없음
+    root.querySelectorAll('[data-done]').forEach((d) => (d.hidden = d.dataset.done !== r));
+    if (name) root.querySelectorAll('[data-app]').forEach((x) => (x.textContent = name));
+    cleanUrl();
+    setTimeout(() => window.close(), 1500); // 스크립트가 연 창이 아니면 브라우저가 무시한다
+    return;
+  }
 
   // ───────── 로그인 쪽 ─────────
   if (root.dataset.acctPage === 'login') {
@@ -160,8 +180,17 @@
       btns.hidden = false;
       normal(false);
     }
+    // 앱이 '계정 관리'를 열지 못해 대신 연 로그인 쪽(?from=app): 이 브라우저가 이미 다른 웹 계정이면 저절로 넘어가지 않고 그 계정을 보인다 (아스트라 6차 리뷰)
+    const fromApp = q.get('from') === 'app';
     function normal(autoNext) {
     api('/api/web/me').then(({ status, j }) => {
+      if (status === 200 && fromApp) {
+        const u = (j && j.user) || {};
+        say(msg, T.fromApp([u.name, u.email].filter(Boolean).join(' · ') || T.noName));
+        btns.hidden = true;
+        msg.after(h('a', { class: 'signin-btn go', href: next }, T.toAcct));
+        return root.classList.add('ready');
+      }
       if (status === 200 && autoNext) return location.replace(next);
       if (status === 200) return root.classList.add('ready');
       const list = (j.detail && j.detail.providers) || [];

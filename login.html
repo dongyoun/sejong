@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <script>(function(){var o={"dongyoun.github.io":7,"hyperseven.pages.dev":0};if(location.host in o)location.replace("https://hypersevenlabs.com"+location.pathname.slice(o[location.host])+location.search+location.hash)})()</script>
-  <script>(function(){try{if(["dongyoun.github.io","hyperseven.pages.dev"].indexOf(location.host)>=0)return;try{localStorage.removeItem('hs.site.lang')}catch(e){}var a={"en":"en/login.html","ja":"ja/login.html"},s='';try{s=sessionStorage.getItem('hs.site.lang')||''}catch(e){}if(s==='ko'||/bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent))return;var w=a[s]?s:'';if(!w){var ls=[].concat(navigator.languages&&navigator.languages.length?[].slice.call(navigator.languages):[navigator.language||'']).map(function(x){return String(x).slice(0,2).toLowerCase()}),tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}if(ls.indexOf('ko')>=0||tz==='Asia/Seoul')return;for(var i=0;i<ls.length&&!w;i++)if(a[ls[i]])w=ls[i];if(!w)w=tz==='Asia/Tokyo'&&a.ja?'ja':'en'}if(a[w])location.replace(a[w]+location.search+location.hash)}catch(e){}})()</script>
+  
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="light" />
   <meta name="theme-color" content="#ffffff" />
@@ -50,9 +50,9 @@
         <p class="signin-sub">계정 하나로 오피스와 캐드를 쓰고,<br />여기서 계정과 기기를 관리합니다.</p>
         <p class="signin-msg" data-acct-msg role="status" hidden></p>
         <div class="signin-btns" data-signin-btns>
+          <a class="signin-btn kakao" data-provider="kakao" href="/api/web/start?provider=kakao&amp;next=/account&amp;from=/login">카카오 로그인</a>
           <a class="signin-btn apple" data-provider="apple" href="/api/web/start?provider=apple&amp;next=/account&amp;from=/login">Apple로 로그인</a>
           <a class="signin-btn google" data-provider="google" href="/api/web/start?provider=google&amp;next=/account&amp;from=/login">Google 계정으로 로그인</a>
-          <a class="signin-btn kakao" data-provider="kakao" href="/api/web/start?provider=kakao&amp;next=/account&amp;from=/login">카카오 로그인</a>
         </div>
         <p class="signin-foot">처음이면 로그인할 때 계정이 만들어집니다. 오피스나 캐드에서 쓰던 로그인 방법을 고르면 같은 계정으로 들어갑니다.</p>
         <p class="signin-legal">로그인하면 <a href="terms.html">이용약관</a>과 <a href="privacy.html">개인정보 처리방침</a>을 따릅니다.</p>
@@ -64,7 +64,7 @@
       </ul>
     </div>
   </main>
-  <script src="assets/account.js?v=8c627eda30" defer></script>
+  <script src="assets/account.js?v=06d5f1149c" defer></script>
 
 
   <footer>
