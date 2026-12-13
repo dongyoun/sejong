@@ -1,43 +1,43 @@
 {
   "product": "hyperseven-cad",
-  "version": "1.6.1",
-  "date": "2026-12-13",
+  "version": "1.7.0",
+  "date": "2026-12-14",
   "minVersion": "0.0.0",
-  "page": "https://github.com/dongyoun/hyperseven-cad/releases/tag/v1.6.1",
-  "notes": "하이퍼세븐 캐드 1.6.1: 새 기능 없이 버그와 쓰기 불편한 곳을 고친 버전입니다. 화면의 한국어를 실무 용어로 바꿨습니다(클릭 · 입력 · 지정 · 오프셋 · 세그먼트 수 · 레이어). AutoCAD 처럼 개수 물음은 범위를 보고 다시 묻고, 그립을 클릭해 옮기고, 명령 중에 FROM · TT · <45 를 씁니다. SketchUp 값 칸에 절대 · 상대 좌표와 12s · 500r 을 입력하고, 밀기 · 당기기에 0 을 넣으면 이유를 말하고 다시 묻습니다. Rhino 방식에서는 Line · Offset · Trim 등을 Rhino 차례로 묻습니다. 보 · 난간 · 샤프트 · 천창 같은 BIM 고침과 복사 · 배열 속도(1000개 1초 → 9 ms)도 담았습니다. 맥은 앱 안에서 업데이트됩니다.",
-  "notes_en": "HyperSeven CAD 1.6.1: A bug-fix release with no new features. Korean screen text now uses standard CAD terms. As in AutoCAD, count prompts check the range and ask again, grips can be clicked and moved, and FROM, TT and <45 work inside commands. The SketchUp value box takes absolute and relative coordinates, 12s and 500r, and Push/Pull says why and asks again after 0. In the Rhino workspace, Line, Offset, Trim and others ask in Rhino's order. Also BIM fixes for beams, railings, shafts and skylights, and faster copies and arrays (1000 items 1 s → 9 ms). Mac updates inside the app.",
+  "page": "https://github.com/dongyoun/hyperseven-cad/releases/tag/v1.7.0",
+  "notes": "하이퍼세븐 계정의 로그인을 오피스 · 캐드 · 홈페이지에서 하나로 맞춘 버전입니다. 계정 창의 계정 관리를 클릭하면 홈페이지 내 계정이 로그인된 채로 열리고, 기기 · 로그인 방법 · 계정을 거기서 관리합니다. 이름 아래에 이어진 로그인 방법이 보이고, 로그인을 마치면 앱이 알려 줍니다. 홈페이지에서 이 기기를 로그아웃하면 앱도 바로 로그인 전으로 돌아가고, 계정 지우기는 확인한 그 계정만 지웁니다. 빈 일람표를 놓은 시트가 흰 화면이 되던 것, 렌더 잡음 제거의 테, 예제 모음 창이 느리던 것도 고쳤습니다.",
+  "notes_en": "Signing in to your HyperSeven account now works the same way in Office, CAD and on the website. Manage account in the account window opens your account on the website already signed in, where you manage devices, sign-in methods and the account. Your sign-in methods show under your name, and the app tells you when you are signed in. Signing this device out on the website returns the app to signed-out right away, and deleting the account removes only the account you confirmed. Also fixed: sheets turning white with an empty schedule, a fringe from render denoising and a slow samples window.",
   "mac": {
     "arm64": {
       "dmg": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.6.1/HyperSeven-CAD-1.6.1-arm64.dmg",
-        "size": 88753387,
-        "sha256": "4407719d3047cd29dbd7f44e5b0190b6a13b909511ae8548bdf133db06e9cec2"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.7.0/HyperSeven-CAD-1.7.0-arm64.dmg",
+        "size": 88397170,
+        "sha256": "267fe5598b23c6a6bbc36d062783d0eb5699234466f8c723bfb4a7902697028d"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.6.1/HyperSeven-CAD-1.6.1-arm64.zip",
-        "size": 80766848,
-        "sha256": "76fa693193ebea57479c28b0f88b86dc5d774191eceea55aabc52a7f398f82d1"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.7.0/HyperSeven-CAD-1.7.0-arm64.zip",
+        "size": 80370204,
+        "sha256": "0c916b4627816d53abdac80b3a8d3cb55fd01aec8d81c33476c9e693f2c8afd5"
       }
     },
     "x64": {
       "dmg": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.6.1/HyperSeven-CAD-1.6.1-x64.dmg",
-        "size": 102584574,
-        "sha256": "03bb7e6d8226ef0760baf01dfcfd1e9f02b67ccce289464d668dee1c98d095ad"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.7.0/HyperSeven-CAD-1.7.0-x64.dmg",
+        "size": 103230560,
+        "sha256": "cc68273f07b86033f81ca2f36707178ae7351cb201f43a4a59452d47ee8d83f1"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.6.1/HyperSeven-CAD-1.6.1-x64.zip",
-        "size": 92640165,
-        "sha256": "671c712751ee7abe44b69783a59f39bb9cbc850e7b7312415b205fa4667f209f"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.7.0/HyperSeven-CAD-1.7.0-x64.zip",
+        "size": 92761126,
+        "sha256": "12428952c8c34df22897b01a950e7973dc880e87499fb5f8107c595eb19639b9"
       }
     }
   },
   "win": {
     "x64": {
       "zip": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.6.1/HyperSeven-CAD-1.6.1-win-x64.zip",
-        "size": 102007773,
-        "sha256": "65df30442004bc63df574af8b4ca31fd44d4632673e43c189f347af26b3f765f"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.7.0/HyperSeven-CAD-1.7.0-win-x64.zip",
+        "size": 102303648,
+        "sha256": "9f7adb8d9f8101ab0b4a4f4bfedbee247d323d0182da14da398c750160a39057"
       }
     }
   }
