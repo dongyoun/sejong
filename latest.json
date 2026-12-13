@@ -1,57 +1,57 @@
 {
   "product": "sejong",
-  "version": "3.5.15",
-  "date": "2026-12-12",
+  "version": "3.5.16",
+  "date": "2026-12-14",
   "minVersion": "0.0.0",
   "page": "https://hyperseven.pages.dev",
-  "notes": "발표에서 차트를 넣고 표 스타일을 골라 꾸밉니다.\n- 발표: 입력 › 차트…에서 값을 적으면 차트가 들어갑니다. 차트를 두 번 누르면 값을 다시 고치고, 파워포인트에서도 '데이터 편집'으로 이어서 고칩니다.\n- 발표: 표 스타일 23가지를 미리 보며 고릅니다. 머리글 행·줄무늬 행 같은 옵션도 함께 정합니다.\n- 발표: 표 마지막 칸에서 Tab을 누르면 새 줄이 생기고, 표·그림은 빈 내용 자리에 맞춰 들어갑니다. 도형 여럿의 간격도 같게 맞춥니다.\n- 글 표: 셀 블록에서 Shift+←·→는 한글처럼 고른 셀만 넓히고 줄입니다. 표 폭은 그대로입니다.\n- 셈터: 파일 › 쪽 설정…에서 용지 방향·한 쪽에 맞추기·여백·반복할 행·쪽 번호를 정하고, 몇 쪽으로 인쇄될지 바로 봅니다.\n- 셈터: 조건부 서식의 색과 데이터 막대가 인쇄·PDF에도 그대로 찍힙니다.\n- 셈터: 날짜·금액을 치거나 채우면 열이 알맞게 넓어지고, 합계는 금액 형식을 따릅니다. 날짜끼리 빼면 날 수가 나옵니다.\n- 셈터: 빈 열까지 골라 자동 합계를 누르면 줄마다 합계가 들어갑니다.\n- 문단 번호 모양에 '제1조 ①'(계약서·규정)이, 문자표에 ☑·✓ 같은 체크 기호가 더해졌습니다.\n- 문서 끝의 표에서 ↓를 누르면 표 아래로 이어 씁니다.\n- 발표자 메모, 시트 이름 바꾸기, 유효성 알림 등 여러 곳이 더 매끄러워졌습니다.",
+  "notes": "하이퍼세븐 계정을 오피스·캐드·홈페이지에서 똑같이 씁니다.\n- 계정 창의 '계정 관리'를 누르면 홈페이지의 내 계정이 열려 기기·로그인 방법·계정을 한곳에서 관리합니다.\n- 계정 창에 이어 둔 로그인 방법(카카오·Google 등)이 보입니다.\n- 로그인 화면이 앱의 언어(한국어·영어)로 나오고, 로그인을 마치면 앱이 바로 알려 줍니다.\n- 홈페이지에서 바꾼 계정 정보가 앱으로 돌아오면 곧바로 보입니다.\n- 내 API 키는 계정마다 따로 둡니다. 한 컴퓨터를 여럿이 써도 각자의 키로 씁니다.\n- 한글 표에서 줄을 넣으면 합친 칸이 함께 늘고 표 아래 굵은 선이 새 끝 줄로 갑니다.\n- 밖의 AI(MCP)가 한글 표의 줄·칸을 넣고 지우며, 두 문서를 비교해 바뀐 곳을 알려 줍니다.\n- HY중고딕으로 쓴 문서의 글자 폭이 한컴오피스와 더 가깝게 맞습니다.",
   "mac": {
     "arm64": {
       "dmg": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.15/HyperSeven-Office-3.5.15-arm64.dmg",
-        "size": 152057733,
-        "sha256": "4f94b8f3f88011b8e9e1cadb11c7eb1f6ac01b2e21f7fcba859f694821b0af2f"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.16/HyperSeven-Office-3.5.16-arm64.dmg",
+        "size": 152164345,
+        "sha256": "b081125524d4dd5fe876fe6448fc985f4ca5a91526d548c4506ef83571a58be9"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.15/HyperSeven-Office-3.5.15-arm64.zip",
-        "size": 146168090,
-        "sha256": "a6351a3ce1b5f51274914ca077f92f9816a6d413bd24fb44da038c7484ae8615"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.16/HyperSeven-Office-3.5.16-arm64.zip",
+        "size": 146256529,
+        "sha256": "35fc6122fc011ddcac6fd7599f5dfc5be21e7038567167a5d21a3640a9e6ae5e"
       }
     },
     "x64": {
       "dmg": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.15/HyperSeven-Office-3.5.15-x64.dmg",
-        "size": 159659121,
-        "sha256": "fc07edc09c44675db26061f75b488a22e19e8087d88a59abad44998b576fb9c0"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.16/HyperSeven-Office-3.5.16-x64.dmg",
+        "size": 159761627,
+        "sha256": "d181b262f926ad91794c2513ac5d7b5b884b657a3dc7179bbf4a415d1d683849"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.15/HyperSeven-Office-3.5.15-x64.zip",
-        "size": 153739628,
-        "sha256": "42aea4d58776c0c8b3c2e37c5449aa2053e09892d3daf1bd3f04c42939544b99"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.16/HyperSeven-Office-3.5.16-x64.zip",
+        "size": 153828047,
+        "sha256": "efab4e1c007a2552059b4f3e155f2c2537966101c46374de7739ef1f9a24fee8"
       }
     }
   },
   "win": {
     "x64": {
       "exe": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.15/HyperSeven-Office-3.5.15-win-x64.exe",
-        "size": 125820100,
-        "sha256": "82e4bc96142e5019ac7875b1689563a4184f8b4014ec4e17a4cb04eaf0794ed6"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.16/HyperSeven-Office-3.5.16-win-x64.exe",
+        "size": 125892054,
+        "sha256": "ed0c71b367d46da5b2853716fabb967b6060844e3f229a5190ba311344b8278a"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.15/HyperSeven-Office-3.5.15-win-x64.zip",
-        "size": 163180441,
-        "sha256": "f525aae34cc56df071005e355784962fe98aac8449c767e285164794de3633a8"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.16/HyperSeven-Office-3.5.16-win-x64.zip",
+        "size": 163268826,
+        "sha256": "e516af33a9d2ea4fe59420ac416d93b8830ddfb7a24c141bbd51c96bba1eeb64"
       }
     }
   },
   "bundle": {
-    "version": "3.5.15",
-    "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.15/HyperSeven-Office-bundle-3.5.15.zip",
-    "size": 5611225,
-    "sha256": "13acfd88ece888dcc9ae0eadf47ccb06ed1c701baece45da2bf60984efa8b923",
+    "version": "3.5.16",
+    "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.16/HyperSeven-Office-bundle-3.5.16.zip",
+    "size": 5618508,
+    "sha256": "26169f804fcb256e89cb42d5cbb24fec733b8266667c34e585b2012f86139698",
     "shellMin": "3.2.0",
-    "notes": "발표에서 차트를 넣고 표 스타일을 골라 꾸밉니다.\n- 발표: 입력 › 차트…에서 값을 적으면 차트가 들어갑니다. 차트를 두 번 누르면 값을 다시 고치고, 파워포인트에서도 '데이터 편집'으로 이어서 고칩니다.\n- 발표: 표 스타일 23가지를 미리 보며 고릅니다. 머리글 행·줄무늬 행 같은 옵션도 함께 정합니다.\n- 발표: 표 마지막 칸에서 Tab을 누르면 새 줄이 생기고, 표·그림은 빈 내용 자리에 맞춰 들어갑니다. 도형 여럿의 간격도 같게 맞춥니다.\n- 글 표: 셀 블록에서 Shift+←·→는 한글처럼 고른 셀만 넓히고 줄입니다. 표 폭은 그대로입니다.\n- 셈터: 파일 › 쪽 설정…에서 용지 방향·한 쪽에 맞추기·여백·반복할 행·쪽 번호를 정하고, 몇 쪽으로 인쇄될지 바로 봅니다.\n- 셈터: 조건부 서식의 색과 데이터 막대가 인쇄·PDF에도 그대로 찍힙니다.\n- 셈터: 날짜·금액을 치거나 채우면 열이 알맞게 넓어지고, 합계는 금액 형식을 따릅니다. 날짜끼리 빼면 날 수가 나옵니다.\n- 셈터: 빈 열까지 골라 자동 합계를 누르면 줄마다 합계가 들어갑니다.\n- 문단 번호 모양에 '제1조 ①'(계약서·규정)이, 문자표에 ☑·✓ 같은 체크 기호가 더해졌습니다.\n- 문서 끝의 표에서 ↓를 누르면 표 아래로 이어 씁니다.\n- 발표자 메모, 시트 이름 바꾸기, 유효성 알림 등 여러 곳이 더 매끄러워졌습니다."
+    "notes": "하이퍼세븐 계정을 오피스·캐드·홈페이지에서 똑같이 씁니다.\n- 계정 창의 '계정 관리'를 누르면 홈페이지의 내 계정이 열려 기기·로그인 방법·계정을 한곳에서 관리합니다.\n- 계정 창에 이어 둔 로그인 방법(카카오·Google 등)이 보입니다.\n- 로그인 화면이 앱의 언어(한국어·영어)로 나오고, 로그인을 마치면 앱이 바로 알려 줍니다.\n- 홈페이지에서 바꾼 계정 정보가 앱으로 돌아오면 곧바로 보입니다.\n- 내 API 키는 계정마다 따로 둡니다. 한 컴퓨터를 여럿이 써도 각자의 키로 씁니다.\n- 한글 표에서 줄을 넣으면 합친 칸이 함께 늘고 표 아래 굵은 선이 새 끝 줄로 갑니다.\n- 밖의 AI(MCP)가 한글 표의 줄·칸을 넣고 지우며, 두 문서를 비교해 바뀐 곳을 알려 줍니다.\n- HY중고딕으로 쓴 문서의 글자 폭이 한컴오피스와 더 가깝게 맞습니다."
   },
   "config": {
     "flags": {},
@@ -60,5 +60,5 @@
       "report": "https://hyperseven.pages.dev/api/report"
     }
   },
-  "sig": "Fl3FxfYqHZW7YRjGAr/UpZOP0KxCDXvxY6cLBIPoj2P5zd24Ba+b5ulBNrdODbc/YSK7/NP8+JkjZy28LfWLDA=="
+  "sig": "XjvTdLmzu0jj94gKygWJnSp0W2nheSRWBLyLjf5KrjUw2hkoon9UuIIIennhwsfjZaDQjXP0yyYtDKHUVJEaDQ=="
 }
