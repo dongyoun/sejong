@@ -175,8 +175,10 @@ document.querySelectorAll('.lang-list a[data-l]').forEach((a) =>
       el.textContent = f ? f.sha256 : '—';
     });
     const notes = $('[data-notes]');
-    if (notes && !newest.notes) notes.replaceChildren(Object.assign(document.createElement('p'), { className: 'muted', textContent: T.notesBelow }));
-    if (notes && newest.notes) {
+    // 같은 버전의 번역은 빌드 결과를 유지한다. 안내문이 앞선 경우에만 새 원문을 채운다.
+    const refresh = notes && (!notes.childElementCount || notes.dataset.version !== newest.version);
+    if (refresh && !newest.notes) notes.replaceChildren(Object.assign(document.createElement('p'), { className: 'muted', textContent: T.notesBelow }));
+    if (refresh && newest.notes) {
       const items = newest.notes.split('\n').map((l) => l.trim()).filter(Boolean);
       const ul = document.createElement('ul');
       for (const line of items) {
@@ -198,7 +200,7 @@ document.querySelectorAll('.lang-list a[data-l]').forEach((a) =>
     all('[data-dl-meta]').forEach((el) => (el.textContent = el.dataset.dlMeta === 'store' ? 'Microsoft Store' : T.prep));
     all('[data-dl]').forEach((el) => el.classList.add('disabled'));
     const notes = $('[data-notes]');
-    if (notes) notes.replaceChildren(Object.assign(document.createElement('p'), { className: 'muted', textContent: T.notesNone }));
+    if (notes && !notes.childElementCount) notes.replaceChildren(Object.assign(document.createElement('p'), { className: 'muted', textContent: T.notesNone }));
   }
   try {
     const s = await (await fetch(ROOT + 'site.json', { cache: 'no-store' })).json();

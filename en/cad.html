@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-store data-sponsor data-mail>
+<html lang="en" data-store data-sponsor data-mail data-page>
 <head>
   <meta charset="utf-8" />
   <script>(function(){var o={"dongyoun.github.io":7,"hyperseven.pages.dev":0};if(location.host in o)location.replace("https://hypersevenlabs.com"+location.pathname.slice(o[location.host])+location.search+location.hash)})()</script>
@@ -7,11 +7,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="light" />
   <meta name="theme-color" content="#ffffff" />
-  <title>HyperSeven CAD — From drawings to BIM, on one model</title>
-  <meta name="description" content="DWG, SKP, 3DM, RVT and IFC files on one model. Get HyperSeven CAD 1.7.0, an architectural design tool whose drawing, modeling, BIM and sheet tools are all free." />
+  <title>HyperSeven CAD — Draft, model and build in one CAD app</title>
+  <meta name="description" content="Draw a wall in plan and see it in 3D. Drawings and schedules update as you change the BIM model." />
   <meta property="og:site_name" content="HyperSeven" />
-  <meta property="og:title" content="HyperSeven CAD — From drawings to BIM, on one model" />
-  <meta property="og:description" content="DWG, SKP, 3DM, RVT and IFC files on one model. Get HyperSeven CAD 1.7.0, an architectural design tool whose drawing, modeling, BIM and sheet tools are all free." />
+  <meta property="og:title" content="HyperSeven CAD — Draft, model and build in one CAD app" />
+  <meta property="og:description" content="Draw a wall in plan and see it in 3D. Drawings and schedules update as you change the BIM model." />
   <meta property="og:image" content="https://hypersevenlabs.com/assets/og-en.png" />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="en_US" />
@@ -26,7 +26,9 @@
   <link rel="icon" href="../assets/brand/icon-labs.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-  <link rel="stylesheet" href="../assets/style.css?v=e91caa3d9c" />
+  <link rel="stylesheet" href="../assets/style.css?v=a6dc8b9095" />
+  <link rel="stylesheet" href="../assets/home/home.css?v=ff765214b4" />
+  <link rel="stylesheet" href="../assets/home/pages.css?v=9db152edbd" />
   <style>.hs7-pre [data-hs7] .hs7-stem{opacity:0}</style>
   <script>document.documentElement.classList.add('hs7-pre');setTimeout(function(){document.documentElement.classList.remove('hs7-pre')},2500)</script>
 </head>
@@ -38,21 +40,194 @@
         <a href="office.html">Office</a>
         <a href="cad.html" aria-current="page">CAD</a>
         <a href="features.html">Features</a>
-        
+        <a href="notes.html">Updates</a>
         <a class="nav-support sponsor-only" href="support.html" aria-label="Support"><span aria-hidden="true">♥</span> Support</a>
         
       </nav>
-      <details class="lang"><summary aria-label="Change language"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z" /></svg><span>English</span></summary><div class="lang-list"><a href="../cad.html" hreflang="ko" lang="ko" data-l="ko">한국어</a><a href="../en/cad.html" hreflang="en" lang="en" data-l="en" aria-current="true">English</a><a href="../ja/cad.html" hreflang="ja" lang="ja" data-l="ja">日本語</a></div></details><a class="acct-link" href="login.html" data-in-href="account.html" data-in-label="Account"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8.5" r="3.8"/><path d="M4.8 20c1.4-3.6 4-5.4 7.2-5.4s5.8 1.8 7.2 5.4"/></svg><span>Sign in</span></a>
+      <details class="lang"><summary aria-label="Change language"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z" /></svg><span>English</span></summary><div class="lang-list"><a href="../cad.html" hreflang="ko" lang="ko" data-l="ko">한국어</a><a href="../en/cad.html" hreflang="en" lang="en" data-l="en" aria-current="true">English</a><a href="../ja/cad.html" hreflang="ja" lang="ja" data-l="ja">日本語</a></div></details><a class="acct-link" href="login.html" data-in-href="account.html" data-in-label="Account"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8.5" r="3.8"/><path d="M4.8 20c1.4-3.6 4-5.4 7.2-5.4s5.8 1.8 7.2 5.4"/></svg><span>Sign in</span></a><button class="motion" type="button" hidden aria-label="Pause animation" data-pause="Pause animation" data-play="Play animation">
+  <svg class="ic" viewBox="0 0 32 32" aria-hidden="true">
+    <circle cx="16" cy="16" r="14.5"/>
+    <path class="pause" d="M13.5 10v12m5-12v12"/>
+    <path class="play" d="M13 10.5v11l8-5.5z"/>
+  </svg>
+</button>
+
     </div>
   </header>
 
 <main>
-    <section class="phero cad" id="download">
-      <div class="wrap">
-        <div class="ptitle"><img src="../assets/brand/icon-cad.svg" alt="" width="60" height="60" /><div><b>HyperSeven CAD</b><span>Drawings · 3D · Surfaces · Nodes · BIM</span></div><span class="tag">1.7.0</span></div>
-        <h1>From drawings to BIM,<br /> on one model.</h1>
-        <p class="lead">Work that bounced between DWG, SKP, 3DM and IFC files now continues in one window. Every feature is free.</p>
-        <div class="get">
+    <section class="liquid hero" id="download">
+      <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0">
+    <!-- Same two folds as site/assets/brand/hyperseven-mark*.svg. Static fallback. -->
+  <linearGradient id="glaze" x2=".28" y2="1">
+    <stop stop-color="white" stop-opacity=".9"/><stop offset=".14" stop-color="white" stop-opacity=".18"/>
+    <stop offset=".52" stop-color="white" stop-opacity=".48"/><stop offset=".8" stop-color="white" stop-opacity="0"/>
+    <stop offset="1" stop-color="white" stop-opacity=".58"/>
+  </linearGradient>
+  <symbol id="jelly" viewBox="-9 -8 88 88">
+    <path d="M0 0H58L50.36 18H0Z" fill="var(--lit)"/>
+    <path d="M58 0L69.91 18L48.69 68H29.14Z" fill="var(--fold)"/>
+    <path d="M0 0H58L50.36 18H0Z M58 0L69.91 18L48.69 68H29.14Z" fill="url(#glaze)" stroke="white" stroke-opacity=".7"/>
+  </symbol>
+  <!-- home-v5의 작업 그림. 형식명은 그림과 분리해 아래 목록에만 표시한다. -->
+  <linearGradient id="sheet" x1=".2" x2=".8" y2="1">
+    <stop stop-color="var(--white)"/><stop offset=".34" stop-color="#fff3e9"/><stop offset=".46" stop-color="white"/><stop offset="1" stop-color="var(--red-pale)"/>
+  </linearGradient>
+  <linearGradient id="orange" x1=".2" x2=".8" y2="1">
+    <stop stop-color="var(--red-pale)"/><stop offset=".35" stop-color="var(--red-light)"/><stop offset=".74" stop-color="var(--red)"/><stop offset="1" stop-color="var(--red-light)"/>
+  </linearGradient>
+  <linearGradient id="blue" x1=".2" x2=".8" y2="1">
+    <stop stop-color="var(--blue-pale)"/><stop offset=".35" stop-color="var(--blue-light)"/><stop offset=".74" stop-color="var(--blue)"/><stop offset="1" stop-color="var(--blue-light)"/>
+  </linearGradient>
+  <linearGradient id="mint" x1=".2" x2=".8" y2="1">
+    <stop stop-color="var(--mint-pale)"/><stop offset=".35" stop-color="var(--mint-light)"/><stop offset=".74" stop-color="var(--mint)"/><stop offset="1" stop-color="var(--mint-light)"/>
+  </linearGradient>
+  <linearGradient id="metal" x1=".25" x2=".85" y2=".75">
+    <stop stop-color="var(--mint-line)"/><stop offset=".19" stop-color="var(--white)"/><stop offset=".48" stop-color="var(--chrome-light)"/><stop offset=".52" stop-color="var(--chrome)"/><stop offset=".85" stop-color="var(--white)"/><stop offset="1" stop-color="var(--mint-line)"/>
+  </linearGradient>
+  <radialGradient id="sphere" cx=".32" cy=".21" r=".84">
+    <stop stop-color="var(--white)"/><stop offset=".09" stop-color="var(--blue-soft)"/><stop offset=".35" stop-color="var(--blue-light)"/><stop offset=".72" stop-color="var(--blue)"/><stop offset=".91" stop-color="var(--blue-deep)"/><stop offset="1" stop-color="var(--blue-light)"/>
+  </radialGradient>
+  <symbol id="letter" viewBox="0 0 72 72">
+    <g transform="rotate(-6 36 36)">
+      <path fill="var(--red)" d="M12 13q0-4 4-4h36l6 7v47q0 4-4 4H16q-4 0-4-4Z"/>
+      <path fill="url(#sheet)" stroke="var(--red-line)" d="M15 8q0-3 3-3h27l13 13v42q0 3-3 3H18q-3 0-3-3Z"/>
+      <path fill="var(--red-light)" d="M45 5v10q0 3 3 3h10Z"/>
+      <path fill="var(--red)" d="M23 16h15v4H23z"/>
+      <path stroke="var(--red-shade)" d="M23 26h27m-27 5h23m-23 5h27M23 54h21"/>
+      <path fill="var(--red-pale)" d="M23 40h27v10H23z"/>
+      <path stroke="var(--red)" fill="none" d="M23 40h27v10H23zm0 5h27m-17-5v10"/>
+    </g>
+  </symbol>
+  <symbol id="report" viewBox="0 0 72 72">
+    <g transform="rotate(6 36 36)">
+      <rect x="10" y="10" width="44" height="56" rx="4" fill="var(--red-soft)" stroke="var(--red-light)"/>
+      <rect x="15" y="5" width="46" height="57" rx="4" fill="url(#sheet)" stroke="var(--red-line)"/>
+      <path fill="url(#orange)" d="M21 13h34v16H21z"/>
+      <circle cx="48" cy="18" r="3" fill="var(--red-pale)"/>
+      <path fill="var(--red-soft)" d="m21 25 6-5 6 4 5-5 11 10H21z"/>
+      <path stroke="var(--red-deep)" d="M21 36h23"/>
+      <path stroke="var(--red-shade)" d="M21 43h34m-34 5h30m-30 5h22"/>
+    </g>
+  </symbol>
+  <symbol id="pdf" viewBox="0 0 72 72">
+    <path fill="url(#sheet)" stroke="var(--red-line)" d="M14 9q0-4 4-4h25l15 15v42q0 4-4 4H18q-4 0-4-4Z"/>
+    <path fill="var(--red-soft)" d="M43 5v11q0 4 4 4h11Z"/>
+    <path stroke="var(--red-line)" d="M22 17h13M22 23h16m-16 6h26M22 57h26"/>
+    <path fill="url(#orange)" d="M38 23h14v34l-7-6-7 6z"/>
+    <path stroke="var(--red)" stroke-width="3" stroke-linecap="round" fill="none" d="m18 48 4-8 5 5 5-10"/>
+  </symbol>
+  <symbol id="calc" viewBox="0 0 72 72">
+    <g transform="rotate(-4 36 36)">
+      <rect x="5" y="12" width="60" height="47" rx="4" fill="url(#sheet)" stroke="var(--red-line)"/>
+      <path d="M5 22v-6q0-4 4-4h52q4 0 4 4v6" fill="url(#orange)"/>
+      <path stroke="var(--red-line)" d="M5 31h60M5 40h60M5 49h60M17 22v37m16-37v37m16-37v37"/>
+      <path stroke="var(--white)" d="M9 17h4m3 0h3"/>
+      <path d="M18 32h14v7H18z" fill="var(--red-pale)" stroke="var(--red)"/>
+      <path d="M32 62V49h8v13Z" fill="var(--amber)"/><path d="M44 62V40h8v22Z" fill="var(--red-light)"/><path d="M56 62V30h8v32Z" fill="var(--red)"/>
+      <path stroke="var(--red-ink)" d="M30 62h37"/>
+    </g>
+  </symbol>
+  <symbol id="talk" viewBox="0 0 72 72">
+    <path d="M36 43v16m-13 6 13-6 13 6" stroke="var(--red-ink)" stroke-linecap="round" fill="none"/>
+    <rect x="7" y="12" width="58" height="40" rx="4" fill="url(#sheet)" stroke="var(--red-line)"/>
+    <path d="M6 12h60M8 52h56" stroke="url(#orange)" stroke-linecap="round"/>
+    <path fill="var(--red)" d="M27 21a12 12 0 1 0 12 12H27z"/>
+    <path fill="var(--amber)" d="M30 18a12 12 0 0 1 12 12H30z"/>
+    <path stroke="var(--red-shade)" d="M45 27h13m-13 6h13m-13 6h9"/>
+  </symbol>
+
+  <!-- 도면과 모델 -->
+  <pattern id="grid" width="7" height="7" patternUnits="userSpaceOnUse">
+    <path d="M0 7V0h7" stroke="var(--blue-line)" fill="none"/>
+  </pattern>
+  <symbol id="work-plan" viewBox="0 0 72 72">
+    <g transform="rotate(-10 36 36)">
+      <rect x="7" y="12" width="58" height="48" rx="4" fill="var(--blue-pale)" stroke="var(--blue-light)"/>
+      <rect x="7" y="12" width="58" height="48" fill="url(#grid)"/>
+      <path stroke="var(--blue-ink)" d="M30 51H16V21h39v30H39M16 37h10m6 0h12V21m0 16v7m0 7v-3" fill="none"/>
+      <path stroke="var(--blue-ink)" d="M39 51v-9a9 9 0 0 0-9 9M12 16h47m-43-2v5m39-5v5M25 37v-7a7 7 0 0 1 7 7" fill="none"/>
+      <path d="M4 61V13q0-4 5-4t5 4v48" fill="var(--blue-soft)" stroke="var(--blue-shade)"/>
+      <ellipse cx="9" cy="61" rx="5" ry="3" fill="var(--blue-ink)"/>
+      <path d="M7 15v41" stroke="var(--white)"/>
+    </g>
+  </symbol>
+  <g id="block" stroke="var(--blue-pale)" stroke-linejoin="round">
+    <path fill="var(--blue-soft)" d="m0 0 16-8 16 8-16 8Z"/>
+    <path fill="url(#blue)" d="m0 0 16 8v18L0 18Z"/>
+    <path fill="var(--blue-ink)" d="M32 0 16 8v18l16-8Z"/>
+  </g>
+  <symbol id="solid" viewBox="0 0 72 72">
+    <use href="#block" x="4" y="32"/><use href="#block" x="36" y="32"/>
+    <use href="#block" x="20" y="40"/><use href="#block" x="20" y="16"/>
+  </symbol>
+  <symbol id="surface" viewBox="0 0 72 72">
+    <path d="M4 25C30 25 19-2 49 10L68 46C36 34 48 61 21 60Z" fill="url(#blue)"/>
+    <g stroke="var(--blue-line)" fill="none">
+      <path d="M4 25C30 25 19-2 49 10M7 32C33 32 23 5 53 17M11 39C37 39 27 12 57 24M14 46C40 46 30 19 61 31M18 53C44 53 34 26 65 38M21 60C48 61 36 34 68 46"/>
+      <path d="M4 25 21 60M14 23l17 35M22 17l18 35M27 11l19 36M34 8l19 36M41 7l19 36M49 10l19 36"/>
+    </g>
+    <path fill="none" stroke="var(--blue)" d="M4 25C30 25 19-2 49 10L68 46C36 34 48 61 21 60Z"/>
+    <g fill="var(--blue-pale)" stroke="var(--blue-ink)"><circle cx="4" cy="25" r="2.6"/><circle cx="21" cy="60" r="2.6"/><circle cx="49" cy="10" r="2.6"/><circle cx="68" cy="46" r="2.6"/></g>
+  </symbol>
+  <g id="storey" stroke-linejoin="round">
+    <path fill="var(--blue-light)" d="M9 2 37 14v11L9 13Z"/>
+    <path fill="var(--blue-ink)" d="M37 14 63 2v11L37 25Z"/>
+    <path fill="none" stroke="var(--blue-pale)" d="M11 2v12m8-9v12m9-8v12m9-8v12m8-16v12m8-16v12m8-15v12"/>
+    <path fill="var(--blue-pale)" stroke="var(--blue-ink)" d="M5 1 36-12 67 1 37 15Z"/>
+    <path fill="var(--blue-soft)" d="m16 1 20-8 19 8-19 9Z"/>
+  </g>
+  <symbol id="bim" viewBox="0 0 72 72">
+    <path fill="var(--blue-deep)" d="m5 50 32 14 30-14v4L37 68 5 54Z"/>
+    <use href="#storey" y="49"/><use href="#storey" y="37"/><use href="#storey" y="25"/>
+    <path fill="var(--blue-shade)" d="m5 14 32 14 30-14v3L37 31 5 17Z"/>
+    <path fill="var(--blue-line)" stroke="var(--blue-shade)" d="M5 14 36 2l31 12-30 14Z"/>
+    <path fill="var(--blue-light)" d="m24 12 11-5 12 5-11 5Z"/>
+  </symbol>
+  <pattern id="tiles" width="20" height="20" patternUnits="userSpaceOnUse">
+    <path d="M0 0h20v20H0z" fill="var(--blue-line)"/><path d="M0 0h10v10H0ZM10 10h10v10H10z" fill="var(--blue-shade)"/>
+  </pattern>
+  <symbol id="render" viewBox="0 0 72 72">
+    <path transform="matrix(.8 .36 -.8 .36 36 37)" fill="url(#tiles)" stroke="var(--blue-ink)" d="M0 0h40v40H0z"/>
+    <ellipse cx="40" cy="51" rx="20" ry="5.4" fill="var(--blue-deep)" opacity=".6"/>
+    <circle cx="34" cy="31" r="23" fill="url(#sphere)"/>
+    <path d="m20 20 5-5 3 1-4 6z" fill="var(--white)" opacity=".84"/>
+  </symbol>
+  <symbol id="nodes" viewBox="0 0 72 72">
+    <path stroke="var(--blue)" fill="none" d="M23 19C44 19 25 31 47 31M23 54C44 54 26 42 47 42"/>
+    <g stroke="var(--blue-ink)" fill="var(--blue-pale)">
+      <rect x="3" y="8" width="22" height="21" rx="4"/><rect x="3" y="43" width="22" height="21" rx="4"/><rect x="46" y="20" width="23" height="32" rx="4"/>
+    </g>
+    <path stroke="var(--blue-light)" d="M8 17h11M8 22h8M8 52h11M8 57h8M52 30h12m-12 6h12m-12 6h8"/>
+    <path fill="var(--blue-ink)" d="M5 8h18v4H5zm0 35h18v4H5zm43-23h19v4H48z"/>
+    <g fill="var(--blue-deep)"><circle cx="25" cy="19" r="2.8"/><circle cx="25" cy="54" r="2.8"/><circle cx="46" cy="31" r="2.8"/><circle cx="46" cy="42" r="2.8"/></g>
+  </symbol>
+
+</svg>
+<canvas id="light" aria-hidden="true"></canvas>
+
+      <div class="wrap spread">
+        <div class="pitch">
+          <p class="apex"><span class="source" aria-hidden="true"></span>Hyper AI</p>
+          <h1>Draft, model and build<br> in one CAD app</h1>
+          <p>Draw a wall in plan and see it in 3D. Drawings and schedules update as you change the BIM model.</p>
+        </div>
+        <div class="app cad">
+  <svg class="object" aria-hidden="true"><use href="#jelly"/></svg>
+  <div class="identity">
+    <p class="plate-name">HyperSeven CAD</p>
+    <ul>
+      <li><svg class="art" aria-hidden="true"><use href="#work-plan"/></svg><span>Plans</span></li>
+          <li><svg class="art" aria-hidden="true"><use href="#solid"/></svg><span>3D</span></li>
+          <li><svg class="art" aria-hidden="true"><use href="#surface"/></svg><span>Surfaces</span></li>
+          <li><svg class="art" aria-hidden="true"><use href="#nodes"/></svg><span>Nodes</span></li>
+          <li><svg class="art" aria-hidden="true"><use href="#bim"/></svg><span>BIM</span></li>
+          <li><svg class="art" aria-hidden="true"><use href="#render"/></svg><span>Render</span></li>
+    </ul>
+  </div>
+</div>
+
+        <div class="actions">
           <div class="get-btns">
             <div class="get-os" data-os="win">
               <a class="btn os" href="https://apps.microsoft.com/detail/9N3V14L2F5MW" target="_blank" rel="noopener">
@@ -69,22 +244,21 @@
               <a class="get-alt" href="https://github.com/dongyoun/hyperseven-cad/releases/download/v1.7.0/HyperSeven-CAD-1.7.0-x64.dmg">Intel Mac</a>
             </div>
           </div>
-          <p class="get-note">Free · <a href="features.html">Features</a> · <a href="https://github.com/dongyoun/hyperseven-cad/releases">Earlier versions</a></p>
+          <p class="get-note"><a href="features.html">Features</a> · <a href="https://github.com/dongyoun/hyperseven-cad/releases">Earlier versions</a></p>
         </div>
-        <p class="draft">Tell us what gets in your way with <kbd>⌘⇧F</kbd> (<kbd>Ctrl+Shift+F</kbd> on Windows) in the app.</p>
-      </div>
-      <div class="hero-plate">
-        <figure class="wrap">
-          <div class="window dark"><img src="../assets/shots/cad-museum-en.webp" alt="Colonnade museum — columns on a plinth under a thin roof slab, a reflecting pool and trees in sunlight" width="1600" height="1000" fetchpriority="high" /></div>
-          <figcaption>Colonnade museum, a sample model made with HyperSeven CAD. Open it from “Browse samples” on the start screen.</figcaption>
-        </figure>
       </div>
     </section>
+    <div class="hero-plate">
+      <figure class="wrap">
+          <div class="window dark"><img src="../assets/shots/cad-museum-en.webp" alt="Colonnade museum — columns on a plinth under a thin roof slab, a reflecting pool and trees in sunlight" width="1600" height="1000" fetchpriority="high" /></div>
+          <figcaption>Colonnade museum, a sample model made with HyperSeven CAD. Open it from “Browse samples” on the start screen.</figcaption>
+      </figure>
+    </div>
     <section class="sec" id="ai-cad">
       <div class="wrap">
         <div class="sec-head">
-          <h2>The CAD that<br /> speaks AI</h2>
-          <p>Draw, build, and edit by talking. AI proposes; you decide. Hyper AI runs on your own AI key (Claude, GPT or Gemini) after you sign in, and API usage is billed directly by that AI company.</p>
+          <h2>Describe a change and review it in 3D</h2>
+          <p>Sign in and add your API key. Describe an edit by voice, type it or mark it in red. Hyper AI shows the proposed changes in purple.</p>
         </div>
         <!-- 캐드 번호 그림: 첫 화면(bridge)과 캐드 쪽이 같이 쓴다 -->
 <div class="anno-pane">
@@ -121,53 +295,54 @@
         <div class="asks"><span class="asks-h">Just ask</span><span class="ask">“Lay out south-facing solar panels on the roof”</span><span class="ask">“A 12×8 m two-story house with a large south window”</span><span class="ask">“Give me massing options for this site”</span><span class="ask">“Read the brief and list the requirements”</span></div>
       </div>
       <div class="wrap split">
-          <div class="card"><div class="kicker blue">New</div><h3>Design automation cards</h3><p>Templates of work for AI, linked as cards. The Site, Regulations, Check, To BIM and Drawing set cards calculate right away, and Regulations show the ordinance or statutory limits with their source. Mass options and reading the brief are done by Hyper AI or your own AI connected over MCP. Check and To BIM also pick up a mass you draw yourself. Add a site address and the brief (design guidelines, scope of work) and the “Read the brief” card lists the requirements with page and clause.</p></div>
+          <div class="card"><div class="kicker blue">New</div><h3>Design automation cards</h3><p>Connect cards for site and zoning checks, massing, BIM and drawing sets. Review sources for local limits and check your own masses. Hyper AI or an MCP agent can propose alternatives and organize brief requirements by page and clause.</p></div>
           <div class="card"><div class="kicker blue">New</div><h3>Design with AI</h3><p>Instruct by text, voice or red pen; results stay as purple proposals until you accept them. Before you connect a key, the AI panel shows what it does in one line and how to connect.</p></div>
-          <div class="card"><div class="kicker blue">New</div><h3>AI render</h3><p>Turns the current view into a photo-like image that keeps its form. Choose ComfyUI (on this computer), Stability AI or OpenAI (your key), or a custom API.</p></div>
+          <div class="card"><div class="kicker blue">New</div><h3>AI render</h3><p>Keep the shape of the current view in a photorealistic render. Use a local model, your API key or a custom API.</p></div>
           <div class="card"><div class="kicker blue">New</div><h3>Node trees</h3><p>Node trees the AI builds open right away for you to keep editing. Repeating forms stay as nodes to reuse.</p></div>
       </div>
+      <div class="wrap"><p class="note"><small>Hyper AI supports Claude, GPT and Gemini.<br>Connect agents including Claude Desktop, Codex and Claude Code.<br>AI rendering works with ComfyUI locally or with a Stability AI or OpenAI key.</small></p></div>
     </section>
 
     <section class="sec soft">
       <div class="wrap">
         <div class="sec-head">
-          <h2>Five ways to work, one model</h2>
-          <p>Work that bounced between several programs, now on one screen — with familiar command names and shortcuts.</p>
+          <h2>From a floor plan to BIM</h2>
+          <p>Use familiar commands and shortcuts to draw a face, pull it into 3D and place walls and floors.</p>
         </div>
         <div class="verbs">
   <div class="verb">
     <div class="art"><svg viewBox="0 0 160 120" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="34" y="24" width="92" height="64" fill="#fff" /><path d="M80 24v28M80 70v18" /><path d="M80 52a18 18 0 0 1 18 18H80" stroke-width="1.5" /><path d="M100 22v4M116 22v4M100 24h16" stroke-width="1.5" /><path d="M34 102h92M34 97v10M126 97v10" stroke-width="1.5" /></svg></div>
-    <div class="txt"><b>Draw</b><span class="what">2D drafting</span><p>Command line and aliases, snaps, dimensions, hatches and blocks.</p><p class="like">Similar to · <b>AutoCAD</b></p></div>
+    <div class="txt"><b>Draw</b><span class="what">2D drafting</span><p>Command line and aliases, snaps, dimensions, hatches and blocks.</p><p class="like">Open and save AutoCAD (DWG)</p></div>
   </div>
   <div class="verb">
     <div class="art"><svg viewBox="0 0 160 120" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M44 56 80 38l36 18-36 18z" fill="currentColor" fill-opacity=".16" /><path d="M44 56v30l36 18 36-18V56" fill="#fff" /><path d="M80 74v30" /><path d="M44 56 80 38l36 18-36 18z" /><path d="M80 52V12M71 21l9-9 9 9" /></svg></div>
-    <div class="txt"><b>Raise</b><span class="what">3D modeling</span><p>Push and pull faces into masses, and group repeats into components.</p><p class="like">Similar to · <b>SketchUp</b></p></div>
+    <div class="txt"><b>Raise</b><span class="what">3D modeling</span><p>Push and pull faces into masses, and group repeats into components.</p><p class="like">Open and save SketchUp (SKP)</p></div>
   </div>
   <div class="verb">
     <div class="art"><svg viewBox="0 0 160 120" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 88c26-30 50 14 76-12s42-8 50-18" /><path d="M24 72c26-30 50 14 76-12s40-8 48-18" stroke-opacity=".55" /><path d="M30 56c26-30 50 14 76-12s38-8 46-18" stroke-opacity=".3" /><path d="M18 88 30 56M144 58l8-32" stroke-opacity=".45" /><path d="M18 30l38 12 38-24 40 14" stroke-dasharray="3 4" stroke-width="1.5" /><rect x="15" y="27" width="6" height="6" fill="#fff" stroke-width="1.5" /><rect x="53" y="39" width="6" height="6" fill="#fff" stroke-width="1.5" /><rect x="91" y="15" width="6" height="6" fill="#fff" stroke-width="1.5" /><rect x="131" y="29" width="6" height="6" fill="#fff" stroke-width="1.5" /></svg></div>
-    <div class="txt"><b>Shape</b><span class="what">Freeform surfaces</span><p>Shape NURBS curves and surfaces by their control points; work with SubD and meshes.</p><p class="like">Similar to · <b>Rhino</b></p></div>
+    <div class="txt"><b>Shape</b><span class="what">Freeform surfaces</span><p>Shape NURBS curves and surfaces by their control points; work with SubD and meshes.</p><p class="like">Open and save Rhino (3DM)</p></div>
   </div>
   <div class="verb">
     <div class="art"><svg viewBox="0 0 160 120" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="14" y="20" width="44" height="28" rx="6" fill="#fff" /><rect x="14" y="72" width="44" height="28" rx="6" fill="#fff" /><rect x="102" y="44" width="44" height="32" rx="6" fill="currentColor" fill-opacity=".16" /><path d="M58 34c24 0 20 20 44 20M58 86c24 0 20-20 44-20" /><circle cx="58" cy="34" r="3" fill="currentColor" /><circle cx="58" cy="86" r="3" fill="currentColor" /><circle cx="102" cy="54" r="3" fill="currentColor" /><circle cx="102" cy="66" r="3" fill="currentColor" /><path d="M22 30h22M22 38h14M22 82h22M22 90h14M110 56h26M110 64h18" stroke-width="1.5" /></svg></div>
-    <div class="txt"><b>Wire</b><span class="what">Nodes · Parametric</span><p>Connect nodes to write the rules of a form, then change values to compare options.</p><p class="like">Similar to · <b>Grasshopper</b></p></div>
+    <div class="txt"><b>Wire</b><span class="what">Nodes · Parametric</span><p>Connect nodes to write the rules of a form, then change values to compare options.</p><p class="like">Import Grasshopper definitions (GH)</p></div>
   </div>
   <div class="verb">
     <div class="art"><svg viewBox="0 0 160 120" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M58 40 98 26l26 18-40 14z" fill="currentColor" fill-opacity=".16" /><path d="M34 58l24-18 26 18v38H34z" fill="#fff" /><path d="M84 58l40-14v38L84 96" fill="#fff" /><path d="M46 70h14v13H46zM96 68l16-6v13l-16 6z" /><path d="M14 96h132" stroke-dasharray="3 4" stroke-opacity=".5" /><path d="M60 76 74 102h30" stroke-width="1.5" stroke-dasharray="2 3" /><rect x="104" y="96" width="32" height="12" rx="6" fill="#fff" stroke-width="1.5" /><path d="M120 48 136 24h12" stroke-width="1.5" stroke-dasharray="2 3" /></svg></div>
-    <div class="txt"><b>Build</b><span class="what">BIM</span><p>Build with walls, doors, windows, slabs, roofs and stairs; plans, sections, elevations and schedules come from the model.</p><p class="like">Similar to · <b>Revit · Archicad</b></p></div>
+    <div class="txt"><b>Build</b><span class="what">BIM</span><p>Build with walls, doors, windows, slabs, roofs and stairs; plans, sections, elevations and schedules come from the model.</p><p class="like">Import Revit files (RVT, RFA)<br>Exchange IFC files with Archicad</p></div>
   </div>
 </div>
-<div class="onemodel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z" /><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5" /></svg>All five work on one model. A wall drawn in plan stands up in 3D and shows up in drawings and schedules.</div>
+<div class="onemodel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z" /><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5" /></svg>Draw a wall in plan and see it in 3D, on drawings and in schedules.</div>
 
         <p class="ref-more"><a href="features.html">All features at a glance <span aria-hidden="true">→</span></a> · <a href="cad-quick.html">10-minute walkthrough <span aria-hidden="true">→</span></a></p>
       </div>
     </section>
-<section class="sec" id="references"><div class="wrap"><div class="sec-head"><div class="kicker blue">References</div><h2>Buildings made in HyperSeven CAD</h2><p>3D views, drawings, schedules and IFC all come from the same model. Download a file and open it yourself.</p></div><div class="ref-cards"><a class="ref-card" href="references.html#ref-a2-corner-office"><div class="window dark"><div class="bar"><i></i><i></i><i></i></div><img src="../assets/reference/a2-corner-office/3d-wide-800.webp" srcset="../assets/reference/a2-corner-office/3d-wide-800.webp 800w, ../assets/reference/a2-corner-office/3d-wide.webp 1600w" sizes="(max-width: 640px) calc(100vw - 48px), 580px" width="1600" height="1012" alt="Corner Office — The corner seen from across the street, with the sun and shadows of 20 October at 10:30 am." loading="lazy" decoding="async" /></div><span><b>A2</b> Corner Office</span><span class="ref-tag">Actual HyperSeven CAD screen</span></a><a class="ref-card" href="references.html#ref-a3-light-library"><div class="window dark"><div class="bar"><i></i><i></i><i></i></div><img src="../assets/reference/a3-light-library/3d-1-800.webp" srcset="../assets/reference/a3-light-library/3d-1-800.webp 800w, ../assets/reference/a3-light-library/3d-1.webp 1600w" sizes="(max-width: 640px) calc(100vw - 48px), 580px" width="1600" height="1012" alt="Library of Light — The sawtooth end wall and north glazing from eye level in the park to the north-east, under the sun of 20 October at 10:30 am." loading="lazy" decoding="async" /></div><span><b>A3</b> Library of Light</span><span class="ref-tag">Actual HyperSeven CAD screen</span></a><a class="ref-card" href="references.html#ref-b1-shell-pavilion"><div class="window dark"><div class="bar"><i></i><i></i><i></i></div><img src="../assets/reference/b1-shell-pavilion/3d-wide-800.webp" srcset="../assets/reference/b1-shell-pavilion/3d-wide-800.webp 800w, ../assets/reference/b1-shell-pavilion/3d-wide.webp 1600w" sizes="(max-width: 640px) calc(100vw - 48px), 580px" width="1600" height="1012" alt="Shell Pavilion — The shell roof and kiosk at eye level from the lawn to the south-east, with the sun and shadows of 20 October at 10:30 am." loading="lazy" decoding="async" /></div><span><b>B1</b> Shell Pavilion</span><span class="ref-tag">Actual HyperSeven CAD screen</span></a><a class="ref-card" href="references.html#ref-b2-twisted-tower"><div class="window dark"><div class="bar"><i></i><i></i><i></i></div><img src="../assets/reference/b2-twisted-tower/3d-wide-800.webp" srcset="../assets/reference/b2-twisted-tower/3d-wide-800.webp 800w, ../assets/reference/b2-twisted-tower/3d-wide.webp 1600w" sizes="(max-width: 640px) calc(100vw - 48px), 580px" width="1600" height="1012" alt="Twisted Tower — The tower and plaza from 42 m up, above the neighbouring buildings to the south-east, with the sun and shadows of 20 October at 10:30 am." loading="lazy" decoding="async" /></div><span><b>B2</b> Twisted Tower</span><span class="ref-tag">Actual HyperSeven CAD screen</span></a></div><p class="ref-more"><a href="references.html">See the reference gallery <span aria-hidden="true">→</span></a></p></div></section>
+<section class="sec" id="references"><div class="wrap"><div class="sec-head"><div class="kicker blue">References</div><h2>Explore a building and its drawings</h2><p>Download the sample files to compare 3D views, drawings, schedules and IFC.</p></div><div class="ref-cards"><a class="ref-card" href="references.html#ref-a2-corner-office"><div class="window dark"><div class="bar"><i></i><i></i><i></i></div><img src="../assets/reference/a2-corner-office/3d-wide-800.webp" srcset="../assets/reference/a2-corner-office/3d-wide-800.webp 800w, ../assets/reference/a2-corner-office/3d-wide.webp 1600w" sizes="(max-width: 640px) calc(100vw - 48px), 580px" width="1600" height="1012" alt="Corner Office — The corner seen from across the street, with the sun and shadows of 20 October at 10:30 am." loading="lazy" decoding="async" /></div><span><b>A2</b> Corner Office</span><span class="ref-tag">Actual HyperSeven CAD screen</span></a><a class="ref-card" href="references.html#ref-a3-light-library"><div class="window dark"><div class="bar"><i></i><i></i><i></i></div><img src="../assets/reference/a3-light-library/3d-1-800.webp" srcset="../assets/reference/a3-light-library/3d-1-800.webp 800w, ../assets/reference/a3-light-library/3d-1.webp 1600w" sizes="(max-width: 640px) calc(100vw - 48px), 580px" width="1600" height="1012" alt="Library of Light — The sawtooth end wall and north glazing from eye level in the park to the north-east, under the sun of 20 October at 10:30 am." loading="lazy" decoding="async" /></div><span><b>A3</b> Library of Light</span><span class="ref-tag">Actual HyperSeven CAD screen</span></a><a class="ref-card" href="references.html#ref-b1-shell-pavilion"><div class="window dark"><div class="bar"><i></i><i></i><i></i></div><img src="../assets/reference/b1-shell-pavilion/3d-wide-800.webp" srcset="../assets/reference/b1-shell-pavilion/3d-wide-800.webp 800w, ../assets/reference/b1-shell-pavilion/3d-wide.webp 1600w" sizes="(max-width: 640px) calc(100vw - 48px), 580px" width="1600" height="1012" alt="Shell Pavilion — The shell roof and kiosk at eye level from the lawn to the south-east, with the sun and shadows of 20 October at 10:30 am." loading="lazy" decoding="async" /></div><span><b>B1</b> Shell Pavilion</span><span class="ref-tag">Actual HyperSeven CAD screen</span></a><a class="ref-card" href="references.html#ref-b2-twisted-tower"><div class="window dark"><div class="bar"><i></i><i></i><i></i></div><img src="../assets/reference/b2-twisted-tower/3d-wide-800.webp" srcset="../assets/reference/b2-twisted-tower/3d-wide-800.webp 800w, ../assets/reference/b2-twisted-tower/3d-wide.webp 1600w" sizes="(max-width: 640px) calc(100vw - 48px), 580px" width="1600" height="1012" alt="Twisted Tower — The tower and plaza from 42 m up, above the neighbouring buildings to the south-east, with the sun and shadows of 20 October at 10:30 am." loading="lazy" decoding="async" /></div><span><b>B2</b> Twisted Tower</span><span class="ref-tag">Actual HyperSeven CAD screen</span></a></div><p class="ref-more"><a href="references.html">See the reference gallery <span aria-hidden="true">→</span></a></p></div></section>
 
     <section class="sec soft" id="shots">
       <div class="wrap">
         <div class="sec-head">
-          <h2>Drawings come from the model</h2>
-          <p>Sixteen samples, seen in 3D and on drawing sheets. All were made with this tool; open them from “Browse samples” on the start screen.</p>
+          <h2>Drawings that follow the model</h2>
+          <p>Open Browse samples on the start screen to compare 3D models with their drawing sheets.</p>
         </div>
         <div class="gallery">
           <figure>
@@ -192,7 +367,7 @@
           </figure>
           <figure>
             <div class="window dark"><img src="../assets/shots/cad-freeform-en.webp" alt="A pavilion with a thin, gently undulating roof on slender columns over a glass room" loading="lazy" width="1600" height="1000" /></div>
-            <figcaption>Freeform roof pavilion. Free forms work too.</figcaption>
+            <figcaption>A pavilion with a freeform roof.</figcaption>
           </figure>
           <figure>
             <div class="window dark"><img src="../assets/shots/cad-wave-vault-en.webp" alt="Wave vault: one node graph makes the ribs and the roof skin." loading="lazy" width="1600" height="1000" /></div>
@@ -222,101 +397,11 @@
       </div>
     </section>
 
-    <section class="sec" id="new">
-      <div class="wrap">
-        <div class="sec-head">
-          <h2>New in 1.7</h2>
-          <p>1.7.0 makes signing in to your HyperSeven account work the same way in Office, CAD and on the website: one account, the same buttons and the same words. You manage your account and devices on the website.</p>
-        </div>
-      </div>
-      <div class="wrap split">
-        <div class="card"><div class="kicker blue">1.7.0</div><h3>One account for Office, CAD and the website</h3><p>Office, CAD and the website now sign you in with the same buttons and the same words. The sign-in pages open in the app’s screen language, and the app tells you when you are signed in, and when the account is new.</p></div>
-        <div class="card"><div class="kicker blue">Account</div><h3>Account and devices on the website</h3><p>“Manage account”, under your name and email in the account window, opens your account on the website already signed in. Devices, sign-in methods and the account are managed there, and your linked sign-in methods also show under your name in the app.</p></div>
-        <div class="card"><div class="kicker blue">Account</div><h3>Changes on the website reach the app</h3><p>If you sign this device out or merge accounts on the website, the app returns to signed-out on its next request and tells you once. When you come back to the app window it re-reads the account, so a new name or sign-in method shows right away.</p></div>
-        <div class="card"><div class="kicker blue">Account</div><h3>Deletes only the account you confirmed</h3><p>Deleting the account says what is removed, in the same words as Office, and deletes only the account you confirmed. If the device switched accounts in the meantime, nothing is deleted and the app tells you. Your own AI keys for that account are removed from this device too.</p></div>
-        <div class="card"><div class="kicker blue">Fixes</div><h3>White sheets, render fringes, a slow samples window</h3><p>An empty schedule (a model with no doors, windows or rooms yet) on a sheet no longer turns the whole sheet white, render denoising no longer leaves a colored fringe along edges, and the samples window no longer re-reads every sample each time it draws.</p></div>
-        <div class="card"><div class="kicker blue">Updates</div><h3>On Mac, updates inside the app</h3><p>If you are on 1.4.0 or later on Mac, the app downloads this version in the background and, once you confirm, swaps it in and reopens. On 1.3 or earlier, download and install it.</p></div>
-      </div>
-      <div class="wrap faq-list" style="margin-top: 28px; max-width: none">
-        <details>
-          <summary>New in 1.6</summary>
-          <div class="split">
-            <div class="card"><div class="kicker blue">1.6.1</div><h3>Standard CAD terms on screen</h3><p>Korean screen text now uses the terms people use at work: click, type, specify, offset, segment count, layer. Command names and shortcuts are unchanged.</p></div>
-            <div class="card"><div class="kicker blue">1.6.1</div><h3>The habits you already have</h3><p>As in AutoCAD, grips can be clicked and moved, and FROM, TT and &lt;45 work inside commands. The SketchUp value box takes absolute and relative coordinates, 12s and 500r, and the Rhino workspace asks for Line, Offset, Trim and others in Rhino’s order.</p></div>
-            <div class="card"><div class="kicker blue">1.6.1</div><h3>BIM fixes and faster arrays</h3><p>Fixes for beams, railings, shafts and skylights, and 1000 copies or array items went from 1 s to 9 ms. Count prompts check the range and ask again.</p></div>
-            <div class="card"><div class="kicker blue">Rendering</div><h3>A first image with the right sky and light</h3><p>The sky is now the Hošek–Wilkie sky model and tone mapping is PBR Neutral. The visible sky, the sky reflected in glass and the light on the scene come from the same sky, and exposure is set automatically from the light arriving in the scene. “Exposure compensation (EV)” makes it brighter or darker.</p></div>
-            <div class="card"><div class="kicker blue">Rendering</div><h3>Finishes, ground and eye level</h3><p>IFC finish layers are read, so a finish such as grass on a roof is drawn with a real-size pattern. The ground sits just below the entrance level floor, and “Eye-level view” offers a level view at human eye height.</p></div>
-            <div class="card"><div class="kicker blue">Rendering</div><h3>Pause, and orbit lightly</h3><p>Pause a render with “Pause” and pick up again with “Continue”. While the view moves, only a rough image is shown, so one move takes 3 ms (100 ms before).</p></div>
-            <div class="card"><div class="kicker blue">Seven</div><h3>Seven, the lab’s little bird</h3><p>Seven sometimes flies in and perches in a corner of the drawing area with a one-line tip for what you are doing. Click the little house at the end of the status bar and Seven goes in or comes out. It stays away while you type or have a window open, and you can turn it off in Settings.</p></div>
-            <div class="card"><div class="kicker blue">BIM</div><h3>Heights with “Tied to floor”</h3><p>For walls, columns, shafts and stairs tied to the level above, the height field shows the height the levels set. Release it with the “Tied to floor” button beside it to keep the current height as a number, and tie it back with the button in the same place.</p></div>
-          </div>
-        </details>
-        <details>
-          <summary>New in 1.5</summary>
-          <div class="split">
-            <div class="card"><div class="kicker blue">1.5.1</div><h3>Shows what each format holds</h3><p>In the save and export window, each format shows whether it holds 3D shape, drawings, layers, materials, BIM data and design work, and anything left out is marked as a format limit or not supported yet, with the reason. “Compare all formats” shows twelve formats side by side.</p></div>
-            <div class="card"><div class="kicker blue">1.5.1</div><h3>Received files stay as they were</h3><p>Fixed edited DWG files that would not save, rotated solids in DWG files from 2004 onward, drawings saved in plan opening at an angle, and walls growing longer when our own IFC is reopened.</p></div>
-            <div class="card"><div class="kicker blue">1.5.1</div><h3>Safer BIM and AI</h3><p>Converting the same mass to BIM twice no longer doubles the walls, and sloped roofs and slabs choose how thickness is measured. The AI asks first before writing outside the project folder or changing existing files.</p></div>
-            <div class="card"><div class="kicker blue">Library</div><h3>16 doors and 13 windows, picked by picture</h3><p>While the door, window or stair command runs, shape pictures appear at the top of the right panel, and clicking one places that shape. Choose refuge-space doors, three-panel linked doors, firefighter access windows, tilt-and-turn and balcony double windows, or type a shape name in ⌘K to start with it.</p></div>
-            <div class="card"><div class="kicker blue">Stairs and railings</div><h3>Stairs picked by plan picture</h3><p>Pick straight, L, switchback, U with winders or circular stairs by plan picture, and railings by use: wall handrail, stair railing, balcony railing or fence. Under the riser height you see the actual count and height, such as “17 risers at this height · actual 176 mm”.</p></div>
-            <div class="card"><div class="kicker blue">Stair standards</div><h3>Check against school or apartment standards</h3><p>Choose a stair’s “Dimension standard”, such as elementary school or apartment common stairs (Korean standards), to check riser, tread and clear width against it, along with landings, railing height, baluster gaps and window sill height. Anything outside appears in the warnings list as a reference, with the article and effective date.</p></div>
-            <div class="card"><div class="kicker blue">Furniture and fixtures</div><h3>44 furniture and fixture objects</h3><p>Dining sets, shoe cabinets, vanity basins, L-shaped sinks, dishwashers, washers, dryers and linear lights bring the count from 32 to 44. When you change the size, 3D and plan follow together.</p></div>
-            <div class="card"><div class="kicker blue">IFC</div><h3>IFC that keeps the shape</h3><p>IFC export writes the door operation, window partitioning, stair shape and the types of railings, ramps and skylights to match their shape. Exported doors and windows come back with the same shape, and elevations draw the opening direction of doors and windows.</p></div>
-            <div class="card"><div class="kicker blue">Easier</div><h3>Where first-time users got lost</h3><p>The first length you draw shows in two units, such as “12 m (12000 mm)”, and Esc while drawing walls ends only the current wall. One click inside closed walls fills the room with a floor, and clicking one face of a mass turns the whole mass into storeys, walls and floors.</p></div>
-            <div class="card"><div class="kicker blue">Walkthrough</div><h3>One walkthrough chapter on first launch</h3><p>Answer the one question on the first screen and a matching walkthrough chapter opens once (architectural design → one room, 2D drawing → one floor plan). Reopen a closed walkthrough from where you left it with “Walkthrough” in ⌘K.</p></div>
-            <div class="card"><div class="kicker blue">AI</div><h3>Three ways to take AI proposals</h3><p>Choose “Ask for each one”, “Ask only for important ones” or “Accept all automatically”. “Ask only for important ones” accepts new things and asks only about deletions, edits, newly exceeded code limits and changes to dimensions you entered. Anything accepted automatically comes back to the card with one ⌘Z.</p></div>
-            <div class="card"><div class="kicker blue">AI</div><h3>Drop in a document and ask</h3><p>Drop PDF, Hangul (HWP, HWPX), Word, Excel or PowerPoint documents on the AI window and ask about them. The text is extracted on this computer and phone numbers, emails and resident registration numbers are masked before sending; for long documents, the AI reads only the parts it needs.</p></div>
-            <div class="card"><div class="kicker blue">AI</div><h3>See the AI at work</h3><p>For work that takes several steps, the AI writes a plan first and a progress card shows which step it is on. You can add to the conversation while it works, and when it finishes while you use other apps, the Dock icon (the taskbar on Windows) bounces and a short sound plays.</p></div>
-            <div class="card"><div class="kicker blue">Feedback</div><h3>Feedback from one speech bubble</h3><p>Use the speech bubble at the right of the top bar (⌘⇧F, Ctrl+Shift+F on Windows) to send an improvement, a feature idea or a bug, and you get a reference number. A picture of the screen goes along only when you check it.</p></div>
-          </div>
-        </details>
-        <details>
-          <summary>New in 1.4</summary>
-          <div class="split">
-            <div class="card"><div class="kicker blue">Modules</div><h3>From briefing to operation, on one model</h3><p>Brief, Egress, Change impact, Drawing issue, Quantities, Estimate, Schedule, Site, Materials, Verification, Handover and Operation. Twelve kinds of work, from briefing to operation, come as modules. Open one by name from the "Modules" group in the explorer or with Find (⌘K, Ctrl+K on Windows); it opens as a center tab.</p></div>
-            <div class="card"><div class="kicker blue">Modules</div><h3>Table and model together</h3><p>Press "Show with model" in a module tab: the model above, the table below. Select an element in the model and the table moves to its row; click a row and its element is selected. Pick a module under "Show in color" above the view to color the model by what that module found — changed, mismatched, done.</p></div>
-            <div class="card"><div class="kicker blue">Quantities · Estimate</div><h3>Quantities from the model's geometry</h3><p>Concrete, formwork, finishes, doors and windows are measured from the model's geometry, with the formula kept on each row. Estimate puts material, labor and expense unit costs on them, and keeps the values people typed when the sheet goes out to Excel and comes back.</p></div>
-            <div class="card"><div class="kicker blue">Site · Verification · Handover</div><h3>Site records stay on the model</h3><p>Place photos and issues on the drawing, and record what was seen and measured for each element. Hand over checked assets and received documents as a handover package that opens without the app and as COBie, and see what changed after handover.</p></div>
-            <div class="card"><div class="kicker blue">Element history</div><h3>What happened to this wall?</h3><p>Select one element and "History" in the right panel shows, newest first, when it was created, changes since you opened the file (by a person, AI, automation or a module), fixed values, and records from Site, Verification, Operation and Schedule. Click a module record to open that module's tab. Changes since opening are not saved in the file; the file keeps each element's last change.</p></div>
-            <div class="card"><div class="kicker blue">Screen</div><h3>More work, a lighter screen</h3><p>The top bar is smaller and centers on file, undo, workspace, Find, AI and panel buttons. Things to do gather in one list in the right panel, and proposals from AI, automation and modules come to one card below the view. Eight separate settings windows now live inside one Settings window.</p></div>
-            <div class="card"><div class="kicker blue">Find</div><h3>One Find for everything</h3><p>One Find window (⌘K, Ctrl+K on Windows) finds commands, all tools, the feature map and names you know from other programs (LINE, PUSHPULL and the like).</p></div>
-            <div class="card"><div class="kicker blue">AI</div><h3>Hyper AI on your own key</h3><p>After signing in, enter an API key for Claude, GPT or Gemini in the "My AI keys" card of the AI window and pick a model that company offers you. The key is kept in this computer's credential store (Keychain on Mac, Credential Manager on Windows).</p></div>
-            <div class="card"><div class="kicker blue">AI</div><h3>See what outside AI is doing</h3><p>When an agent such as Claude Desktop or Codex works in the app, a band at the top of the window shows who is doing what. Use [Follow on screen] to watch where it builds and [Stop] to block its further requests. What AI makes is a proposal people accept or discard.</p></div>
-            <div class="card"><div class="kicker blue">AI render</div><h3>Keep the building as rendered</h3><p>Turn it on in the Render view and AI changes only the background and surroundings, leaving the building as rendered.</p></div>
-            <div class="card"><div class="kicker blue">Updates</div><h3>The Mac app updates itself</h3><p>Install 1.4.0 itself by downloading it as before. From the next version on, the Mac app downloads a new version in the background and, once you confirm, swaps it in and reopens. On Windows, the Microsoft Store updates the app.</p></div>
-          </div>
-        </details>
-        <details>
-          <summary>New in 1.3</summary>
-          <div class="split">
-            <div class="card"><div class="kicker blue">1.3.14</div><h3>Right areas, faster large buildings</h3><p>Fixed the cause of the app closing right at start on Windows laptops with both built-in and separate graphics. Room areas where a corridor wraps around a core, floor areas with openings, and quantities and costs in documents not in mm come out right, and you can move or copy just a door or window. See how your dimensions change before accepting an AI proposal, and edit large buildings with many walls quickly.</p></div>
-            <div class="card"><div class="kicker blue">1.3.13</div><h3>Drawing sets with schedules</h3><p>Make a drawing set now adds a sheet with the door and window schedule and the room schedule. Very large drawings show as much as the graphics card allows, and the app says so on screen when only part is shown. Faint text is easier to read, and the ‘If accepted’ floor area of an AI proposal is more accurate. Publishing and sheet PDFs in the app also tell you when a drawing runs past the title block.</p></div>
-            <div class="card"><div class="kicker blue">1.3.12</div><h3>Every AI change is a proposal</h3><p>When the AI edits, moves or deletes something that already exists, that is a purple proposal too, and discarding it puts everything back. Codex and Claude Code connect with one click in the AI panel. Elevation marks and schedules on sheets are drawn as picked, and when you export the drawing set PDF through the AI or the command line, it tells you if a drawing runs past the title block.</p></div>
-            <div class="card"><div class="kicker blue">1.3.11</div><h3>Door and window maker</h3><p>Pick from seven door and seven window styles to make doors and windows that follow their width and height, and apply them to the selected ones. Hidden items show in a bar under the view and in a list, where you bring them back one by one. The permit review adds the housing daylight plane and the distance between two blocks on one site, and Claude Desktop connects with one click.</p></div>
-            <div class="card"><div class="kicker blue">1.3.10</div><h3>Hyper AI, even without a key</h3><p>The app is free, and Hyper AI works with your own API key or without a key through an outside AI over MCP. The AI panel shows both ways at a glance, and one click on Copy connection settings connects Claude Desktop. Open several documents and switch between them, and build the zoning envelope cut by the north sunlight rule from just the site and the zone.</p></div>
-            <div class="card"><div class="kicker blue">1.3.9</div><h3>Roof surface area and finish schedules</h3><p>Roof schedules gain the roof surface area with slope and eaves, and material takeoffs and cost estimates count roofs by it. Rooms gain floor, wall and ceiling finish and base fields, so a room schedule becomes a finish schedule that also exports to IFC. The new Sun Direction node gives the sun’s azimuth and altitude for a date, time and location.</p></div>
-            <div class="card"><div class="kicker blue">1.3.5</div><h3>Dimension units</h3><p>Dimensions read in whole millimetres by default, as architects draw. Select a dimension and switch to one or two decimals, feet-inches or inches under Dimension units in the inspector, and every dimension in the document follows. DWG exports carry the dimension style, so the text stays the same when edited in AutoCAD, and STL, OBJ and PLY files without units ask for one when they open.</p></div>
-            <div class="card"><div class="kicker blue">1.3.4</div><h3>Opening files from other programs</h3><p>SketchUp text files and material-only files now open, and a file that cannot be read to the end is reported as such. A missing USD reference is named, and a missing DWG external reference shows only its name on the card. Hand-placed dimensions in a plan set to a scale such as 1:50 show at print size on screen, and in narrow windows the top-bar names get shorter so nothing overlaps.</p></div>
-            <div class="card"><div class="kicker blue">1.3.3</div><h3>Rotation axis and arrow keys</h3><p>When rotating in 3D, pick the rotation axis with the X, Y and Z axis chips in the command line. In Line, Move and Copy, lock to an axis with the arrow keys (→ X · ← Y · ↑ Z (3D) · ↓ release). Text attached to the model grows and shrinks with the model as you zoom in 3D.</p></div>
-            <div class="card"><div class="kicker blue">1.3.2</div><h3>Through a first-time user's eyes</h3><p>We built a house and a café all the way to printed drawings and IFC, and fixed 48 places where we got stuck. Changing a wall's thickness now updates its volume and the wall schedule, and windows and doors survive an IFC round trip. The permit review window and toolbars fit on laptop screens.</p></div>
-            <div class="card"><div class="kicker blue">1.3.1</div><h3>Report a problem</h3><p>Write a line in Help › Report a problem (⌘⇧F) and send it. It reaches the development team with a picture of the screen, and you get a report number. You can preview or leave out the picture before sending, and your drawing file is not sent. When it is fixed, the app tells you the next time you open it.</p></div>
-            <div class="card"><div class="kicker blue">1.3.0</div><h3>An easier start</h3><p>The start screen asks one question, “What are you here to do?” — 2D drawing, 3D models, surface models, architecture or I’m new. Your answer sets the workspace, tools and shortcuts together and puts a new document, a sample and opening a received file at the top.</p></div>
-            <div class="card"><div class="kicker blue">1.3.0</div><h3>10-minute walkthrough</h3><p>The in-app “10-minute walkthrough: my first house” points to the next place to click while you build walls, a door, windows, a floor, a roof, a room and a section. It opens only when you choose it from the start screen, Help or ⌘K.</p></div>
-            <div class="card"><div class="kicker blue">1.3.0</div><h3>What next</h3><p>With nothing selected, the inspector opens with “What next”. In a plan, draw walls, add a door or window, make a section, send this view to PDF or make a drawing set in one click.</p></div>
-            <div class="card"><div class="kicker blue">1.3.0</div><h3>This view to PDF, drawing sets</h3><p>Pick only paper and scale, and the plan, section, elevation or 3D view you are looking at goes onto a sheet and out as a PDF. “Make a drawing set” puts every level’s plan, four elevations and the sections at one scale into a single PDF.</p></div>
-            <div class="card"><div class="kicker blue">1.3.0</div><h3>Design automation, made accurate</h3><p>The Site, Regulations, Check, To BIM and Drawing set cards calculate right away. Regulations show the ordinance or statutory limits from the permit review settings (address and zoning) with their source; mass options and reading the brief are done by Hyper AI or your own AI connected over MCP.</p></div>
-            <div class="card"><div class="kicker blue">1.3.0</div><h3>Korean commands and laptop screens</h3><p>Korean command names such as ellipse and move also run with Space. On narrow laptop windows the explorer folds to give the canvas more room. Every command in ⌘K has a one-line description, and when AI calls a command wrongly it gets back the right shape and an example.</p></div>
-          </div>
-        </details>
-      </div>
-    </section>
-
     <section class="sec soft" id="plan">
       <div class="wrap">
         <div class="sec-head">
-          <h2>One model, from design<br /> to building operation</h2>
-          <p>Now (1.7.0): quantities, estimates, schedule, site, materials, verification, handover and operation happen on the same model as briefing and design. Structural elements (footings, columns, beams, rebar, steel) and mechanical, electrical and fire protection elements (ducts, pipes, cable trays, sprinklers, lighting) are built on the same model too and exported to IFC. For structure you can add the analytical model, supports and loads; the app does not run the analysis. AI works through the same commands people use, and what AI makes is a proposal people accept or discard.</p>
-          <p>Plan: we plan to carry this one model on into collaboration across structure, construction, construction management and building operation. We move forward steadily and keep developing.</p>
+          <h2>One model through handover and operations</h2>
+          <p>Link quantities, estimates, schedules, site records, materials, inspections, handover and operations to the model. Export structural and building services elements to IFC. Record the analytical model, supports and loads for structural analysis.</p>
         </div>
       </div>
     </section>
@@ -324,9 +409,9 @@
     <section class="sec" id="files">
       <div class="wrap duo">
         <div class="sec-head">
-          <h2>Any drawing,<br /> picked up where it left off</h2>
+          <h2>Drawing and model formats</h2>
           <p>Open the files you receive, keep working, and export to the format the other side uses or to open standards.</p>
-          <p class="cnote">Formats without a label both open and save.</p>
+          <p class="cnote">You can open and save each format unless it’s marked for import only.</p>
         </div>
         <div class="cbox cad">
           <dl class="crows">
@@ -347,7 +432,7 @@
         <div class="card">
           <div class="kicker blue">For everyone</div>
           <h3>The same CAD for students and firms</h3>
-          <p>Every feature is free — drawing, modeling, BIM, sheets, files and Hyper AI. Learn without worrying about licenses, and take the same tool into practice. Need features fitted to your firm? Tell us on <a href="business.html#custom">Work with us</a>.</p>
+          <p>Use the same drafting and BIM tools in class and in practice. <a href="business.html#custom">Contact us</a> about features for your firm.</p>
         </div>
         <div class="card">
           <div class="kicker blue">Shortcuts</div>
@@ -366,13 +451,103 @@
         </div>
       </div>
       <div class="wrap">
+        <p class="draft">Tell us what gets in your way with <kbd>⌘⇧F</kbd> (<kbd>Ctrl+Shift+F</kbd> on Windows) in the app.</p>
         <p class="tm">AutoCAD, Revit, DWG and FBX are trademarks of Autodesk, SketchUp of Trimble, Rhino and Grasshopper of Robert McNeel &amp; Associates, and Archicad of Graphisoft. HyperSeven CAD is not affiliated with these companies.</p>
+      </div>
+    </section>
+
+    <section class="sec" id="new">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>What’s new in 1.7</h2>
+          <p>Use the same account for Office and CAD. Manage sign-in methods and devices on the website.</p>
+        </div>
+      </div>
+      <div class="wrap split">
+        <div class="card"><div class="kicker blue">1.7.0</div><h3>One sign-in across Office, CAD and the web</h3><p>The same sign-in buttons appear everywhere. The sign-in screen follows the app’s language. CAD confirms when you sign in or create an account.</p></div>
+        <div class="card"><div class="kicker blue">Account</div><h3>Manage devices and sign-in methods</h3><p>See linked sign-in methods under your name. Choose Manage account to open the website already signed in and manage your account and devices.</p></div>
+        <div class="card"><div class="kicker blue">Account</div><h3>Changes appear when you return</h3><p>Return to CAD to see your updated name and sign-in methods. If you sign out a device or merge accounts online, CAD signs out on the next request and shows one notice.</p></div>
+        <div class="card"><div class="kicker blue">Account</div><h3>Confirm the account to delete</h3><p>Review what will be deleted in the same prompt as in Office. CAD also removes that account’s AI keys from this device. If you switch accounts during confirmation, CAD stops the deletion and alerts you.</p></div>
+        <div class="card"><div class="kicker blue">Fixes</div><h3>Clearer sheets and renders</h3><p>Sheets display correctly with empty schedules, and denoising preserves clean edges. The sample gallery loads faster by reusing files it has already read.</p></div>
+        <div class="card"><div class="kicker blue">Updates</div><h3>Update on Mac</h3><p>Starting with version 1.4.0, CAD downloads updates in the background. Confirm to install and restart CAD. For 1.3 and earlier, download and run the installer.</p></div>
+      </div>
+      <div class="wrap faq-list" style="margin-top: 28px; max-width: none">
+        <details>
+          <summary>New in 1.6</summary>
+          <div class="split">
+            <div class="card"><div class="kicker blue">1.6.1</div><h3>Standard CAD terms on screen</h3><p>Korean screen text now uses the terms people use at work: click, type, specify, offset, segment count, layer. Command names and shortcuts are unchanged.</p></div>
+            <div class="card"><div class="kicker blue">1.6.1</div><h3>Familiar commands and coordinates</h3><p><small>As in AutoCAD, grips can be clicked and moved, and FROM, TT and &lt;45 work inside commands. The SketchUp value box takes absolute and relative coordinates, 12s and 500r, and the Rhino workspace asks for Line, Offset, Trim and others in Rhino’s order.</small></p></div>
+            <div class="card"><div class="kicker blue">1.6.1</div><h3>BIM fixes and faster arrays</h3><p>Updated beams, railings, shafts and skylights. Copies and arrays run faster and prompts check the count range.</p></div>
+            <div class="card"><div class="kicker blue">Rendering</div><h3>A first image with the right sky and light</h3><p>The sky is now the Hošek–Wilkie sky model and tone mapping is PBR Neutral. The visible sky, the sky reflected in glass and the light on the scene come from the same sky, and exposure is set automatically from the light arriving in the scene. “Exposure compensation (EV)” makes it brighter or darker.</p></div>
+            <div class="card"><div class="kicker blue">Rendering</div><h3>Finishes, ground and eye level</h3><p>IFC finish layers are read, so a finish such as grass on a roof is drawn with a real-size pattern. The ground sits just below the entrance level floor, and “Eye-level view” offers a level view at human eye height.</p></div>
+            <div class="card"><div class="kicker blue">Rendering</div><h3>Pause, and orbit lightly</h3><p>Pause and resume a render. A lighter preview keeps the view responsive as you orbit.</p></div>
+            <div class="card"><div class="kicker blue">Seven</div><h3>Seven, the lab’s little bird</h3><p>Seven sometimes flies in and perches in a corner of the drawing area with a one-line tip for what you are doing. Click the little house at the end of the status bar and Seven goes in or comes out. It stays away while you type or have a window open, and you can turn it off in Settings.</p></div>
+            <div class="card"><div class="kicker blue">BIM</div><h3>Heights with “Tied to floor”</h3><p>For walls, columns, shafts and stairs tied to the level above, the height field shows the height the levels set. Release it with the “Tied to floor” button beside it to keep the current height as a number, and tie it back with the button in the same place.</p></div>
+          </div>
+        </details>
+        <details>
+          <summary>New in 1.5</summary>
+          <div class="split">
+            <div class="card"><div class="kicker blue">1.5.1</div><h3>Shows what each format holds</h3><p>In the save and export window, each format shows whether it holds 3D shape, drawings, layers, materials, BIM data and design work, and anything left out is marked as a format limit or not supported yet, with the reason. “Compare all formats” shows twelve formats side by side.</p></div>
+            <div class="card"><div class="kicker blue">1.5.1</div><h3>Received files stay as they were</h3><p>Fixed edited DWG files that would not save, rotated solids in DWG files from 2004 onward, drawings saved in plan opening at an angle, and walls growing longer when our own IFC is reopened.</p></div>
+            <div class="card"><div class="kicker blue">1.5.1</div><h3>Safer BIM and AI</h3><p>Converting the same mass to BIM twice no longer doubles the walls, and sloped roofs and slabs choose how thickness is measured. The AI asks first before writing outside the project folder or changing existing files.</p></div>
+            <div class="card"><div class="kicker blue">Library</div><h3>16 doors and 13 windows, picked by picture</h3><p>While the door, window or stair command runs, shape pictures appear at the top of the right panel, and clicking one places that shape. Choose refuge-space doors, three-panel linked doors, firefighter access windows, tilt-and-turn and balcony double windows, or type a shape name in ⌘K to start with it.</p></div>
+            <div class="card"><div class="kicker blue">Stairs and railings</div><h3>Stairs picked by plan picture</h3><p>Pick straight, L, switchback, U with winders or circular stairs by plan picture, and railings by use: wall handrail, stair railing, balcony railing or fence. Under the riser height you see the actual count and height, such as “17 risers at this height · actual 176 mm”.</p></div>
+            <div class="card"><div class="kicker blue">Stair standards</div><h3>Check against school or apartment standards</h3><p>Choose a stair’s “Dimension standard”, such as elementary school or apartment common stairs (Korean standards), to check riser, tread and clear width against it, along with landings, railing height, baluster gaps and window sill height. Anything outside appears in the warnings list as a reference, with the article and effective date.</p></div>
+            <div class="card"><div class="kicker blue">Furniture and fixtures</div><h3>44 furniture and fixture objects</h3><p>Dining sets, shoe cabinets, vanity basins, L-shaped sinks, dishwashers, washers, dryers and linear lights bring the count from 32 to 44. When you change the size, 3D and plan follow together.</p></div>
+            <div class="card"><div class="kicker blue">IFC</div><h3>IFC that keeps the shape</h3><p>IFC export writes the door operation, window partitioning, stair shape and the types of railings, ramps and skylights to match their shape. Exported doors and windows come back with the same shape, and elevations draw the opening direction of doors and windows.</p></div>
+            <div class="card"><div class="kicker blue">Easier</div><h3>Where first-time users got lost</h3><p>The first length you draw shows in two units, such as “12 m (12000 mm)”, and Esc while drawing walls ends only the current wall. One click inside closed walls fills the room with a floor, and clicking one face of a mass turns the whole mass into storeys, walls and floors.</p></div>
+            <div class="card"><div class="kicker blue">Walkthrough</div><h3>One walkthrough chapter on first launch</h3><p>Answer the one question on the first screen and a matching walkthrough chapter opens once (architectural design → one room, 2D drawing → one floor plan). Reopen a closed walkthrough from where you left it with “Walkthrough” in ⌘K.</p></div>
+            <div class="card"><div class="kicker blue">AI</div><h3>Three ways to take AI proposals</h3><p>Choose “Ask for each one”, “Ask only for important ones” or “Accept all automatically”. “Ask only for important ones” accepts new things and asks only about deletions, edits, newly exceeded code limits and changes to dimensions you entered. Anything accepted automatically comes back to the card with one ⌘Z.</p></div>
+            <div class="card"><div class="kicker blue">AI</div><h3>Drop in a document and ask</h3><p>Drop PDF, HWP, HWPX, DOCX, XLSX or PPTX files on the AI window and ask about them. The text is extracted on this computer and phone numbers, emails and resident registration numbers are masked before sending; for long documents, the AI reads only the parts it needs.</p></div>
+            <div class="card"><div class="kicker blue">AI</div><h3>See the AI at work</h3><p>For work that takes several steps, the AI writes a plan first and a progress card shows which step it is on. You can add to the conversation while it works, and when it finishes while you use other apps, the Dock icon (the taskbar on Windows) bounces and a short sound plays.</p></div>
+            <div class="card"><div class="kicker blue">Feedback</div><h3>Feedback from one speech bubble</h3><p>Use the speech bubble at the right of the top bar (⌘⇧F, Ctrl+Shift+F on Windows) to send an improvement, a feature idea or a bug, and you get a reference number. A picture of the screen goes along only when you check it.</p></div>
+          </div>
+        </details>
+        <details>
+          <summary>New in 1.4</summary>
+          <div class="split">
+            <div class="card"><div class="kicker blue">Modules</div><h3>From briefing to operation, on one model</h3><p>Brief, Egress, Change impact, Drawing issue, Quantities, Estimate, Schedule, Site, Materials, Verification, Handover and Operation. Twelve kinds of work, from briefing to operation, come as modules. Open one by name from the "Modules" group in the explorer or with Find (⌘K, Ctrl+K on Windows); it opens as a center tab.</p></div>
+            <div class="card"><div class="kicker blue">Modules</div><h3>Table and model together</h3><p>Press "Show with model" in a module tab: the model above, the table below. Select an element in the model and the table moves to its row; click a row and its element is selected. Pick a module under "Show in color" above the view to color the model by what that module found — changed, mismatched, done.</p></div>
+            <div class="card"><div class="kicker blue">Quantities · Estimate</div><h3>Quantities from the model's geometry</h3><p>Concrete, formwork, finishes, doors and windows are measured from the model's geometry, with the formula kept on each row. Estimate puts material, labor and expense unit costs on them, and preserves your entries when you export and reimport an XLSX file.</p></div>
+            <div class="card"><div class="kicker blue">Site · Verification · Handover</div><h3>Site records stay on the model</h3><p>Place photos and issues on the drawing, and record what was seen and measured for each element. Hand over checked assets and received documents as a handover package that opens without the app and as COBie, and see what changed after handover.</p></div>
+            <div class="card"><div class="kicker blue">Element history</div><h3>What happened to this wall?</h3><p>Select one element and "History" in the right panel shows, newest first, when it was created, changes since you opened the file (by a person, AI, automation or a module), fixed values, and records from Site, Verification, Operation and Schedule. Click a module record to open that module's tab. Changes since opening are not saved in the file; the file keeps each element's last change.</p></div>
+            <div class="card"><div class="kicker blue">Screen</div><h3>More work, a lighter screen</h3><p>The top bar is smaller and centers on file, undo, workspace, Find, AI and panel buttons. Things to do gather in one list in the right panel, and proposals from AI, automation and modules come to one card below the view. Eight separate settings windows now live inside one Settings window.</p></div>
+            <div class="card"><div class="kicker blue">Find</div><h3>One Find for everything</h3><p>One Find window (⌘K, Ctrl+K on Windows) finds commands, all tools, the feature map and names you know from other programs (LINE, PUSHPULL and the like).</p></div>
+            <div class="card"><div class="kicker blue">AI</div><h3>Hyper AI on your own key</h3><p>After signing in, enter your API key in the "My AI keys" card of the AI window and pick a model that company offers you. The key is kept in this computer's credential store (Keychain on Mac, Credential Manager on Windows).</p></div>
+            <div class="card"><div class="kicker blue">AI</div><h3>See what outside AI is doing</h3><p>When an external agent works in the app, a band at the top of the window shows who is doing what. Use [Follow on screen] to watch where it builds and [Stop] to block its further requests. What AI makes is a proposal people accept or discard.</p></div>
+            <div class="card"><div class="kicker blue">AI render</div><h3>Keep the building as rendered</h3><p>Turn it on in the Render view and AI changes only the background and surroundings, leaving the building as rendered.</p></div>
+            <div class="card"><div class="kicker blue">Updates</div><h3>The Mac app updates itself</h3><p>Install 1.4.0 itself by downloading it as before. From the next version on, the Mac app downloads a new version in the background and, once you confirm, swaps it in and reopens. On Windows, the Microsoft Store updates the app.</p></div>
+          </div>
+        </details>
+        <details>
+          <summary>New in 1.3</summary>
+          <div class="split">
+            <div class="card"><div class="kicker blue">1.3.14</div><h3>Right areas, faster large buildings</h3><p>Fixed the cause of the app closing right at start on Windows laptops with both built-in and separate graphics. Room areas where a corridor wraps around a core, floor areas with openings, and quantities and costs in documents not in mm come out right, and you can move or copy just a door or window. See how your dimensions change before accepting an AI proposal, and edit large buildings with many walls quickly.</p></div>
+            <div class="card"><div class="kicker blue">1.3.13</div><h3>Drawing sets with schedules</h3><p>Make a drawing set now adds a sheet with the door and window schedule and the room schedule. Very large drawings show as much as the graphics card allows, and the app says so on screen when only part is shown. Faint text is easier to read, and the ‘If accepted’ floor area of an AI proposal is more accurate. Publishing and sheet PDFs in the app also tell you when a drawing runs past the title block.</p></div>
+            <div class="card"><div class="kicker blue">1.3.12</div><h3>Every AI change is a proposal</h3><p>When the AI edits, moves or deletes something that already exists, that is a purple proposal too, and discarding it puts everything back. External agents connect with one click in the AI panel. Elevation marks and schedules on sheets are drawn as picked, and when you export the drawing set PDF through the AI or the command line, it tells you if a drawing runs past the title block.</p></div>
+            <div class="card"><div class="kicker blue">1.3.11</div><h3>Door and window maker</h3><p>Pick from seven door and seven window styles to make doors and windows that follow their width and height, and apply them to the selected ones. Hidden items show in a bar under the view and in a list, where you bring them back one by one. The permit review adds the housing daylight plane and the distance between two blocks on one site, and the desktop agent connects with one click.</p></div>
+            <div class="card"><div class="kicker blue">1.3.10</div><h3>Connect Hyper AI</h3><p>Use your API key or connect over MCP. Copy connection settings from the AI panel. Switch between open files and use the site and zoning district to model the maximum envelope under the north daylight rule.</p></div>
+            <div class="card"><div class="kicker blue">1.3.9</div><h3>Roof surface area and finish schedules</h3><p>Roof schedules gain the roof surface area with slope and eaves, and material takeoffs and cost estimates count roofs by it. Rooms gain floor, wall and ceiling finish and base fields, so a room schedule becomes a finish schedule that also exports to IFC. The new Sun Direction node gives the sun’s azimuth and altitude for a date, time and location.</p></div>
+            <div class="card"><div class="kicker blue">1.3.5</div><h3>Dimension units</h3><p>Dimensions read in whole millimetres by default, as architects draw. Select a dimension and switch to one or two decimals, feet-inches or inches under Dimension units in the inspector, and every dimension in the document follows. DWG exports carry the dimension style, so the text stays the same when edited again, and STL, OBJ and PLY files without units ask for one when they open.</p></div>
+            <div class="card"><div class="kicker blue">1.3.4</div><h3>File imports and references</h3><p>Open SKP files containing only text or materials. See read errors and missing USD or DWG reference names. Manual dimensions match print size at different scales, and toolbar labels shorten in narrow windows.</p></div>
+            <div class="card"><div class="kicker blue">1.3.3</div><h3>Rotation axis and arrow keys</h3><p>When rotating in 3D, pick the rotation axis with the X, Y and Z axis chips in the command line. In Line, Move and Copy, lock to an axis with the arrow keys (→ X · ← Y · ↑ Z (3D) · ↓ release). Text attached to the model grows and shrinks with the model as you zoom in 3D.</p></div>
+            <div class="card"><div class="kicker blue">1.3.2</div><h3>Wall schedules and IFC</h3><p>Wall thickness changes update volumes and schedules. Windows and doors stay in place after an IFC round trip. The permit review panel and toolbars fit laptop screens.</p></div>
+            <div class="card"><div class="kicker blue">1.3.1</div><h3>Report a problem</h3><p>Use Help › Report a Problem (⌘⇧F) to send a description and optional screenshot. Preview the image before sending, get a report number and see a notice when the fix is ready.</p></div>
+            <div class="card"><div class="kicker blue">1.3.0</div><h3>An easier start</h3><p>The start screen asks one question, “What are you here to do?” — 2D drawing, 3D models, surface models, architecture or I’m new. Your answer sets the workspace, tools and shortcuts together and puts a new document, a sample and opening a received file at the top.</p></div>
+            <div class="card"><div class="kicker blue">1.3.0</div><h3>10-minute walkthrough</h3><p>The in-app “10-minute walkthrough: my first house” points to the next place to click while you build walls, a door, windows, a floor, a roof, a room and a section. It opens only when you choose it from the start screen, Help or ⌘K.</p></div>
+            <div class="card"><div class="kicker blue">1.3.0</div><h3>What next</h3><p>With nothing selected, the inspector opens with “What next”. In a plan, draw walls, add a door or window, make a section, send this view to PDF or make a drawing set in one click.</p></div>
+            <div class="card"><div class="kicker blue">1.3.0</div><h3>This view to PDF, drawing sets</h3><p>Pick only paper and scale, and the plan, section, elevation or 3D view you are looking at goes onto a sheet and out as a PDF. “Make a drawing set” puts every level’s plan, four elevations and the sections at one scale into a single PDF.</p></div>
+            <div class="card"><div class="kicker blue">1.3.0</div><h3>Design automation, made accurate</h3><p>The Site, Regulations, Check, To BIM and Drawing set cards calculate right away. Regulations show the ordinance or statutory limits from the permit review settings (address and zoning) with their source; mass options and reading the brief are done by Hyper AI or your own AI connected over MCP.</p></div>
+            <div class="card"><div class="kicker blue">1.3.0</div><h3>Korean commands and laptop screens</h3><p>Korean command names such as ellipse and move also run with Space. On narrow laptop windows the explorer folds to give the canvas more room. Every command in ⌘K has a one-line description, and when AI calls a command wrongly it gets back the right shape and an example.</p></div>
+          </div>
+        </details>
       </div>
     </section>
   </main>
 
 
-  <footer>
+  <footer id="footer">
     <div class="wrap">
       <div>
         <a class="brand" href="index.html"><svg class="logo" role="img" aria-label="HyperSeven CAD" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 859.05 94.2" width="859.05" height="94.2" data-hs7="still"><g class="hs7" transform="translate(0 0) scale(1.03975)" data-front="#111318" data-back="#2747F0"><path class="hs7-front" d="M0 0L58 0L50.36 18L0 18Z" fill="#111318"/><path class="hs7-stem" d="M58 0L69.91 18L48.69 68L29.14 68Z" fill="#2747F0"/></g><path transform="translate(84.29 70.7)" fill="#111318" d="M5.37 0H21.97V-28.61H50.39V0H66.99V-70.7H50.39V-42.19H21.97V-70.7H5.37Z M84.01 19.92C96.41 19.92 102.46 13.87 105.39 5.18L125.51 -53.03H108.13L98.07 -14.94H97.48L87.42 -53.03H70.24L89.09 1.86L88.5 3.52C87.03 7.03 84.98 7.32 82.25 7.32C80.3 7.32 77.95 7.32 75.8 7.13V19.63C77.95 19.82 80.88 19.92 84.01 19.92Z M128.86 19.92H145.36V-8.59H145.75C147.8 -3.81 152.49 0.78 160.69 0.78C172.41 0.78 181.89 -8.5 181.89 -26.46C181.89 -45.12 171.93 -53.71 160.69 -53.71C152.3 -53.71 147.71 -48.73 145.75 -43.95H145.17V-53.03H128.86ZM144.97 -26.56C144.97 -35.35 148.68 -40.82 155.03 -40.82C161.48 -40.82 164.99 -35.16 164.99 -26.56C164.99 -17.77 161.48 -12.11 155.03 -12.11C148.68 -12.11 144.97 -17.77 144.97 -26.56Z M213.48 0.98C227.25 0.98 236.34 -5.66 238.29 -16.02H222.96C221.59 -12.89 218.27 -10.94 213.78 -10.94C207.14 -10.94 202.94 -15.33 202.94 -22.17V-22.46H238.48V-26.66C238.48 -44.24 227.74 -53.71 212.9 -53.71C196.98 -53.71 186.73 -42.68 186.73 -26.27C186.73 -9.38 196.88 0.98 213.48 0.98ZM202.94 -32.13C203.18 -37.65 207.43 -41.8 213.29 -41.8C218.95 -41.8 223.05 -37.79 223.15 -32.13Z M245.18 0H261.68V-29C261.68 -35.35 266.18 -39.65 272.33 -39.65C274.38 -39.65 277.31 -39.36 278.87 -38.87V-53.22C277.5 -53.52 275.75 -53.81 274.18 -53.81C268.32 -53.81 263.64 -50.39 261.68 -43.46H261.2V-53.03H245.18Z M321.79 -49.71H337.81C337.61 -62.79 327.16 -71.68 310.86 -71.68C294.84 -71.68 283.22 -62.89 283.32 -49.8C283.32 -39.16 290.74 -33.11 302.95 -30.27L310.37 -28.52C318.18 -26.76 321.79 -24.61 321.89 -20.51C321.79 -16.02 317.59 -12.89 310.56 -12.89C302.95 -12.89 297.87 -16.41 297.48 -23.24H281.46C281.75 -7.03 293.18 0.98 310.76 0.98C328.34 0.98 338.69 -7.13 338.79 -20.51C338.69 -31.84 330.78 -38.57 317.2 -41.6L311.05 -43.07C304.7 -44.43 300.41 -46.58 300.5 -50.98C300.6 -54.98 304.02 -57.91 310.76 -57.91C317.59 -57.91 321.4 -54.88 321.79 -49.71Z M369.59 0.98C383.36 0.98 392.44 -5.66 394.39 -16.02H379.06C377.69 -12.89 374.37 -10.94 369.88 -10.94C363.24 -10.94 359.04 -15.33 359.04 -22.17V-22.46H394.59V-26.66C394.59 -44.24 383.85 -53.71 369 -53.71C353.09 -53.71 342.83 -42.68 342.83 -26.27C342.83 -9.38 352.99 0.98 369.59 0.98ZM359.04 -32.13C359.29 -37.65 363.53 -41.8 369.39 -41.8C375.06 -41.8 379.16 -37.79 379.26 -32.13Z M451.16 -53.03H433.78L423.82 -16.21H423.23L413.17 -53.03H395.89L414.05 0H432.9Z M479.21 0.98C492.98 0.98 502.07 -5.66 504.02 -16.02H488.69C487.32 -12.89 484 -10.94 479.51 -10.94C472.87 -10.94 468.67 -15.33 468.67 -22.17V-22.46H504.21V-26.66C504.21 -44.24 493.47 -53.71 478.63 -53.71C462.71 -53.71 452.46 -42.68 452.46 -26.27C452.46 -9.38 462.61 0.98 479.21 0.98ZM468.67 -32.13C468.91 -37.65 473.16 -41.8 479.02 -41.8C484.68 -41.8 488.78 -37.79 488.88 -32.13Z M527.41 -30.37C527.41 -36.52 531.03 -40.23 536.5 -40.23C541.96 -40.23 545.19 -36.62 545.19 -30.66V0H561.59V-33.79C561.69 -45.8 554.37 -53.71 543.23 -53.71C535.42 -53.71 529.56 -49.8 527.12 -43.36H526.54V-53.03H510.91V0H527.41Z"/><path transform="translate(665.61 70.7)" fill="#111318" d="M57.13 -48.54H64.16C61.72 -61.91 50.98 -71.68 36.04 -71.68C18.07 -71.68 5.27 -57.52 5.27 -35.35C5.27 -13.18 18.07 0.98 36.04 0.98C50.98 0.98 61.82 -8.98 64.16 -22.17H57.13C55.18 -12.5 46.78 -5.57 36.04 -5.57C22.75 -5.57 12.11 -16.02 12.11 -35.35C12.11 -54.69 22.75 -65.14 36.04 -65.14C46.78 -65.14 55.18 -58.2 57.13 -48.54Z M77.33 0 84.75 -21H114.14L121.56 0H128.89L103.2 -70.7H95.68L70 0ZM86.99 -27.15 99.2 -61.72H99.69L111.99 -27.15Z M159.94 0C181.23 0 193.43 -13.28 193.43 -35.55C193.43 -57.52 181.42 -70.7 161.11 -70.7H138.94V0ZM145.88 -6.25V-64.45H160.72C177.71 -64.45 186.6 -53.61 186.6 -35.55C186.7 -17.29 177.52 -6.25 159.55 -6.25Z"/></svg></a>
@@ -395,7 +570,7 @@
           <h4>Help</h4>
           <ul>
             <li><a href="features.html">Features</a></li>
-            <li><a href="../notes.html">Release notes (Korean)</a></li>
+            <li><a href="notes.html">Release notes</a></li>
             <li><a href="office.html#faq">FAQ</a></li>
             <li><a href="../llms.txt">Guide for AI agents</a></li>
           </ul>
@@ -414,8 +589,9 @@
       </div>
     </div>
   </footer>
-  <script src="../assets/site.js?v=17014c7409" data-root="../"></script>
-  <script src="../assets/brand/hs7.js?v=e91caa3d9c" defer></script>
-  <script src="../assets/seven.js?v=462602d61c" defer></script>
+  <script src="../assets/site.js?v=0fc2617fae" data-root="../"></script>
+  <script src="../assets/brand/hs7.js?v=53fdd6db13" defer></script>
+  <script defer src="../assets/home/light.js?v=cd020197bf"></script>
+  <script defer src="../assets/home/home.js?v=263f9aaa4d"></script>
 </body>
 </html>

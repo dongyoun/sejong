@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ja" data-store data-sponsor data-mail>
+<html lang="ja" data-store data-sponsor data-mail data-page>
 <head>
   <meta charset="utf-8" />
   <script>(function(){var o={"dongyoun.github.io":7,"hyperseven.pages.dev":0};if(location.host in o)location.replace("https://hypersevenlabs.com"+location.pathname.slice(o[location.host])+location.search+location.hash)})()</script>
@@ -7,11 +7,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="light" />
   <meta name="theme-color" content="#ffffff" />
-  <title>HyperSeven CAD — 図面からBIMまで、ひとつのモデルで</title>
-  <meta name="description" content="DWG・SKP・3DM・RVT・IFCのファイルを、ひとつのモデルで。作図・モデリング・BIM・図面がすべて無料の建築設計ツール、HyperSeven CAD 1.7.0をお使いください。" />
+  <title>HyperSeven CAD — 作図からBIMまでひとつのアプリで</title>
+  <meta name="description" content="平面図に描いた壁を3Dで確認。モデルの変更は図面や集計表にも反映されます。" />
   <meta property="og:site_name" content="HyperSeven" />
-  <meta property="og:title" content="HyperSeven CAD — 図面からBIMまで、ひとつのモデルで" />
-  <meta property="og:description" content="DWG・SKP・3DM・RVT・IFCのファイルを、ひとつのモデルで。作図・モデリング・BIM・図面がすべて無料の建築設計ツール、HyperSeven CAD 1.7.0をお使いください。" />
+  <meta property="og:title" content="HyperSeven CAD — 作図からBIMまでひとつのアプリで" />
+  <meta property="og:description" content="平面図に描いた壁を3Dで確認。モデルの変更は図面や集計表にも反映されます。" />
   <meta property="og:image" content="https://hypersevenlabs.com/assets/og-ja.png" />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="ja_JP" />
@@ -26,7 +26,9 @@
   <link rel="icon" href="../assets/brand/icon-labs.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-  <link rel="stylesheet" href="../assets/style.css?v=e91caa3d9c" />
+  <link rel="stylesheet" href="../assets/style.css?v=a6dc8b9095" />
+  <link rel="stylesheet" href="../assets/home/home.css?v=ff765214b4" />
+  <link rel="stylesheet" href="../assets/home/pages.css?v=9db152edbd" />
   <style>.hs7-pre [data-hs7] .hs7-stem{opacity:0}</style>
   <script>document.documentElement.classList.add('hs7-pre');setTimeout(function(){document.documentElement.classList.remove('hs7-pre')},2500)</script>
 </head>
@@ -38,21 +40,194 @@
         <a href="office.html">Office</a>
         <a href="cad.html" aria-current="page">CAD</a>
         <a href="features.html">機能</a>
-        
+        <a href="notes.html">更新履歴</a>
         <a class="nav-support sponsor-only" href="support.html" aria-label="応援する"><span aria-hidden="true">♥</span> 応援する</a>
         
       </nav>
-      <details class="lang"><summary aria-label="言語を切り替える"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z" /></svg><span>日本語</span></summary><div class="lang-list"><a href="../cad.html" hreflang="ko" lang="ko" data-l="ko">한국어</a><a href="../en/cad.html" hreflang="en" lang="en" data-l="en">English</a><a href="../ja/cad.html" hreflang="ja" lang="ja" data-l="ja" aria-current="true">日本語</a></div></details><a class="acct-link" href="login.html" data-in-href="account.html" data-in-label="アカウント"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8.5" r="3.8"/><path d="M4.8 20c1.4-3.6 4-5.4 7.2-5.4s5.8 1.8 7.2 5.4"/></svg><span>ログイン</span></a>
+      <details class="lang"><summary aria-label="言語を切り替える"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z" /></svg><span>日本語</span></summary><div class="lang-list"><a href="../cad.html" hreflang="ko" lang="ko" data-l="ko">한국어</a><a href="../en/cad.html" hreflang="en" lang="en" data-l="en">English</a><a href="../ja/cad.html" hreflang="ja" lang="ja" data-l="ja" aria-current="true">日本語</a></div></details><a class="acct-link" href="login.html" data-in-href="account.html" data-in-label="アカウント"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8.5" r="3.8"/><path d="M4.8 20c1.4-3.6 4-5.4 7.2-5.4s5.8 1.8 7.2 5.4"/></svg><span>ログイン</span></a><button class="motion" type="button" hidden aria-label="アニメーションを一時停止" data-pause="アニメーションを一時停止" data-play="アニメーションを再生">
+  <svg class="ic" viewBox="0 0 32 32" aria-hidden="true">
+    <circle cx="16" cy="16" r="14.5"/>
+    <path class="pause" d="M13.5 10v12m5-12v12"/>
+    <path class="play" d="M13 10.5v11l8-5.5z"/>
+  </svg>
+</button>
+
     </div>
   </header>
 
 <main>
-    <section class="phero cad" id="download">
-      <div class="wrap">
-        <div class="ptitle"><img src="../assets/brand/icon-cad.svg" alt="" width="60" height="60" /><div><b>HyperSeven CAD</b><span>図面 · 3D · 曲面 · ノード · BIM</span></div><span class="tag">1.7.0</span></div>
-        <h1>図面からBIMまで、<br />ひとつのモデルで。</h1>
-        <p class="lead">DWG・SKP・3DM・IFCのファイルを行き来していた作業を、ひとつの画面で続けられます。すべての機能を無料で使えます。</p>
-        <div class="get">
+    <section class="liquid hero" id="download">
+      <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0">
+    <!-- Same two folds as site/assets/brand/hyperseven-mark*.svg. Static fallback. -->
+  <linearGradient id="glaze" x2=".28" y2="1">
+    <stop stop-color="white" stop-opacity=".9"/><stop offset=".14" stop-color="white" stop-opacity=".18"/>
+    <stop offset=".52" stop-color="white" stop-opacity=".48"/><stop offset=".8" stop-color="white" stop-opacity="0"/>
+    <stop offset="1" stop-color="white" stop-opacity=".58"/>
+  </linearGradient>
+  <symbol id="jelly" viewBox="-9 -8 88 88">
+    <path d="M0 0H58L50.36 18H0Z" fill="var(--lit)"/>
+    <path d="M58 0L69.91 18L48.69 68H29.14Z" fill="var(--fold)"/>
+    <path d="M0 0H58L50.36 18H0Z M58 0L69.91 18L48.69 68H29.14Z" fill="url(#glaze)" stroke="white" stroke-opacity=".7"/>
+  </symbol>
+  <!-- home-v5의 작업 그림. 형식명은 그림과 분리해 아래 목록에만 표시한다. -->
+  <linearGradient id="sheet" x1=".2" x2=".8" y2="1">
+    <stop stop-color="var(--white)"/><stop offset=".34" stop-color="#fff3e9"/><stop offset=".46" stop-color="white"/><stop offset="1" stop-color="var(--red-pale)"/>
+  </linearGradient>
+  <linearGradient id="orange" x1=".2" x2=".8" y2="1">
+    <stop stop-color="var(--red-pale)"/><stop offset=".35" stop-color="var(--red-light)"/><stop offset=".74" stop-color="var(--red)"/><stop offset="1" stop-color="var(--red-light)"/>
+  </linearGradient>
+  <linearGradient id="blue" x1=".2" x2=".8" y2="1">
+    <stop stop-color="var(--blue-pale)"/><stop offset=".35" stop-color="var(--blue-light)"/><stop offset=".74" stop-color="var(--blue)"/><stop offset="1" stop-color="var(--blue-light)"/>
+  </linearGradient>
+  <linearGradient id="mint" x1=".2" x2=".8" y2="1">
+    <stop stop-color="var(--mint-pale)"/><stop offset=".35" stop-color="var(--mint-light)"/><stop offset=".74" stop-color="var(--mint)"/><stop offset="1" stop-color="var(--mint-light)"/>
+  </linearGradient>
+  <linearGradient id="metal" x1=".25" x2=".85" y2=".75">
+    <stop stop-color="var(--mint-line)"/><stop offset=".19" stop-color="var(--white)"/><stop offset=".48" stop-color="var(--chrome-light)"/><stop offset=".52" stop-color="var(--chrome)"/><stop offset=".85" stop-color="var(--white)"/><stop offset="1" stop-color="var(--mint-line)"/>
+  </linearGradient>
+  <radialGradient id="sphere" cx=".32" cy=".21" r=".84">
+    <stop stop-color="var(--white)"/><stop offset=".09" stop-color="var(--blue-soft)"/><stop offset=".35" stop-color="var(--blue-light)"/><stop offset=".72" stop-color="var(--blue)"/><stop offset=".91" stop-color="var(--blue-deep)"/><stop offset="1" stop-color="var(--blue-light)"/>
+  </radialGradient>
+  <symbol id="letter" viewBox="0 0 72 72">
+    <g transform="rotate(-6 36 36)">
+      <path fill="var(--red)" d="M12 13q0-4 4-4h36l6 7v47q0 4-4 4H16q-4 0-4-4Z"/>
+      <path fill="url(#sheet)" stroke="var(--red-line)" d="M15 8q0-3 3-3h27l13 13v42q0 3-3 3H18q-3 0-3-3Z"/>
+      <path fill="var(--red-light)" d="M45 5v10q0 3 3 3h10Z"/>
+      <path fill="var(--red)" d="M23 16h15v4H23z"/>
+      <path stroke="var(--red-shade)" d="M23 26h27m-27 5h23m-23 5h27M23 54h21"/>
+      <path fill="var(--red-pale)" d="M23 40h27v10H23z"/>
+      <path stroke="var(--red)" fill="none" d="M23 40h27v10H23zm0 5h27m-17-5v10"/>
+    </g>
+  </symbol>
+  <symbol id="report" viewBox="0 0 72 72">
+    <g transform="rotate(6 36 36)">
+      <rect x="10" y="10" width="44" height="56" rx="4" fill="var(--red-soft)" stroke="var(--red-light)"/>
+      <rect x="15" y="5" width="46" height="57" rx="4" fill="url(#sheet)" stroke="var(--red-line)"/>
+      <path fill="url(#orange)" d="M21 13h34v16H21z"/>
+      <circle cx="48" cy="18" r="3" fill="var(--red-pale)"/>
+      <path fill="var(--red-soft)" d="m21 25 6-5 6 4 5-5 11 10H21z"/>
+      <path stroke="var(--red-deep)" d="M21 36h23"/>
+      <path stroke="var(--red-shade)" d="M21 43h34m-34 5h30m-30 5h22"/>
+    </g>
+  </symbol>
+  <symbol id="pdf" viewBox="0 0 72 72">
+    <path fill="url(#sheet)" stroke="var(--red-line)" d="M14 9q0-4 4-4h25l15 15v42q0 4-4 4H18q-4 0-4-4Z"/>
+    <path fill="var(--red-soft)" d="M43 5v11q0 4 4 4h11Z"/>
+    <path stroke="var(--red-line)" d="M22 17h13M22 23h16m-16 6h26M22 57h26"/>
+    <path fill="url(#orange)" d="M38 23h14v34l-7-6-7 6z"/>
+    <path stroke="var(--red)" stroke-width="3" stroke-linecap="round" fill="none" d="m18 48 4-8 5 5 5-10"/>
+  </symbol>
+  <symbol id="calc" viewBox="0 0 72 72">
+    <g transform="rotate(-4 36 36)">
+      <rect x="5" y="12" width="60" height="47" rx="4" fill="url(#sheet)" stroke="var(--red-line)"/>
+      <path d="M5 22v-6q0-4 4-4h52q4 0 4 4v6" fill="url(#orange)"/>
+      <path stroke="var(--red-line)" d="M5 31h60M5 40h60M5 49h60M17 22v37m16-37v37m16-37v37"/>
+      <path stroke="var(--white)" d="M9 17h4m3 0h3"/>
+      <path d="M18 32h14v7H18z" fill="var(--red-pale)" stroke="var(--red)"/>
+      <path d="M32 62V49h8v13Z" fill="var(--amber)"/><path d="M44 62V40h8v22Z" fill="var(--red-light)"/><path d="M56 62V30h8v32Z" fill="var(--red)"/>
+      <path stroke="var(--red-ink)" d="M30 62h37"/>
+    </g>
+  </symbol>
+  <symbol id="talk" viewBox="0 0 72 72">
+    <path d="M36 43v16m-13 6 13-6 13 6" stroke="var(--red-ink)" stroke-linecap="round" fill="none"/>
+    <rect x="7" y="12" width="58" height="40" rx="4" fill="url(#sheet)" stroke="var(--red-line)"/>
+    <path d="M6 12h60M8 52h56" stroke="url(#orange)" stroke-linecap="round"/>
+    <path fill="var(--red)" d="M27 21a12 12 0 1 0 12 12H27z"/>
+    <path fill="var(--amber)" d="M30 18a12 12 0 0 1 12 12H30z"/>
+    <path stroke="var(--red-shade)" d="M45 27h13m-13 6h13m-13 6h9"/>
+  </symbol>
+
+  <!-- 도면과 모델 -->
+  <pattern id="grid" width="7" height="7" patternUnits="userSpaceOnUse">
+    <path d="M0 7V0h7" stroke="var(--blue-line)" fill="none"/>
+  </pattern>
+  <symbol id="work-plan" viewBox="0 0 72 72">
+    <g transform="rotate(-10 36 36)">
+      <rect x="7" y="12" width="58" height="48" rx="4" fill="var(--blue-pale)" stroke="var(--blue-light)"/>
+      <rect x="7" y="12" width="58" height="48" fill="url(#grid)"/>
+      <path stroke="var(--blue-ink)" d="M30 51H16V21h39v30H39M16 37h10m6 0h12V21m0 16v7m0 7v-3" fill="none"/>
+      <path stroke="var(--blue-ink)" d="M39 51v-9a9 9 0 0 0-9 9M12 16h47m-43-2v5m39-5v5M25 37v-7a7 7 0 0 1 7 7" fill="none"/>
+      <path d="M4 61V13q0-4 5-4t5 4v48" fill="var(--blue-soft)" stroke="var(--blue-shade)"/>
+      <ellipse cx="9" cy="61" rx="5" ry="3" fill="var(--blue-ink)"/>
+      <path d="M7 15v41" stroke="var(--white)"/>
+    </g>
+  </symbol>
+  <g id="block" stroke="var(--blue-pale)" stroke-linejoin="round">
+    <path fill="var(--blue-soft)" d="m0 0 16-8 16 8-16 8Z"/>
+    <path fill="url(#blue)" d="m0 0 16 8v18L0 18Z"/>
+    <path fill="var(--blue-ink)" d="M32 0 16 8v18l16-8Z"/>
+  </g>
+  <symbol id="solid" viewBox="0 0 72 72">
+    <use href="#block" x="4" y="32"/><use href="#block" x="36" y="32"/>
+    <use href="#block" x="20" y="40"/><use href="#block" x="20" y="16"/>
+  </symbol>
+  <symbol id="surface" viewBox="0 0 72 72">
+    <path d="M4 25C30 25 19-2 49 10L68 46C36 34 48 61 21 60Z" fill="url(#blue)"/>
+    <g stroke="var(--blue-line)" fill="none">
+      <path d="M4 25C30 25 19-2 49 10M7 32C33 32 23 5 53 17M11 39C37 39 27 12 57 24M14 46C40 46 30 19 61 31M18 53C44 53 34 26 65 38M21 60C48 61 36 34 68 46"/>
+      <path d="M4 25 21 60M14 23l17 35M22 17l18 35M27 11l19 36M34 8l19 36M41 7l19 36M49 10l19 36"/>
+    </g>
+    <path fill="none" stroke="var(--blue)" d="M4 25C30 25 19-2 49 10L68 46C36 34 48 61 21 60Z"/>
+    <g fill="var(--blue-pale)" stroke="var(--blue-ink)"><circle cx="4" cy="25" r="2.6"/><circle cx="21" cy="60" r="2.6"/><circle cx="49" cy="10" r="2.6"/><circle cx="68" cy="46" r="2.6"/></g>
+  </symbol>
+  <g id="storey" stroke-linejoin="round">
+    <path fill="var(--blue-light)" d="M9 2 37 14v11L9 13Z"/>
+    <path fill="var(--blue-ink)" d="M37 14 63 2v11L37 25Z"/>
+    <path fill="none" stroke="var(--blue-pale)" d="M11 2v12m8-9v12m9-8v12m9-8v12m8-16v12m8-16v12m8-15v12"/>
+    <path fill="var(--blue-pale)" stroke="var(--blue-ink)" d="M5 1 36-12 67 1 37 15Z"/>
+    <path fill="var(--blue-soft)" d="m16 1 20-8 19 8-19 9Z"/>
+  </g>
+  <symbol id="bim" viewBox="0 0 72 72">
+    <path fill="var(--blue-deep)" d="m5 50 32 14 30-14v4L37 68 5 54Z"/>
+    <use href="#storey" y="49"/><use href="#storey" y="37"/><use href="#storey" y="25"/>
+    <path fill="var(--blue-shade)" d="m5 14 32 14 30-14v3L37 31 5 17Z"/>
+    <path fill="var(--blue-line)" stroke="var(--blue-shade)" d="M5 14 36 2l31 12-30 14Z"/>
+    <path fill="var(--blue-light)" d="m24 12 11-5 12 5-11 5Z"/>
+  </symbol>
+  <pattern id="tiles" width="20" height="20" patternUnits="userSpaceOnUse">
+    <path d="M0 0h20v20H0z" fill="var(--blue-line)"/><path d="M0 0h10v10H0ZM10 10h10v10H10z" fill="var(--blue-shade)"/>
+  </pattern>
+  <symbol id="render" viewBox="0 0 72 72">
+    <path transform="matrix(.8 .36 -.8 .36 36 37)" fill="url(#tiles)" stroke="var(--blue-ink)" d="M0 0h40v40H0z"/>
+    <ellipse cx="40" cy="51" rx="20" ry="5.4" fill="var(--blue-deep)" opacity=".6"/>
+    <circle cx="34" cy="31" r="23" fill="url(#sphere)"/>
+    <path d="m20 20 5-5 3 1-4 6z" fill="var(--white)" opacity=".84"/>
+  </symbol>
+  <symbol id="nodes" viewBox="0 0 72 72">
+    <path stroke="var(--blue)" fill="none" d="M23 19C44 19 25 31 47 31M23 54C44 54 26 42 47 42"/>
+    <g stroke="var(--blue-ink)" fill="var(--blue-pale)">
+      <rect x="3" y="8" width="22" height="21" rx="4"/><rect x="3" y="43" width="22" height="21" rx="4"/><rect x="46" y="20" width="23" height="32" rx="4"/>
+    </g>
+    <path stroke="var(--blue-light)" d="M8 17h11M8 22h8M8 52h11M8 57h8M52 30h12m-12 6h12m-12 6h8"/>
+    <path fill="var(--blue-ink)" d="M5 8h18v4H5zm0 35h18v4H5zm43-23h19v4H48z"/>
+    <g fill="var(--blue-deep)"><circle cx="25" cy="19" r="2.8"/><circle cx="25" cy="54" r="2.8"/><circle cx="46" cy="31" r="2.8"/><circle cx="46" cy="42" r="2.8"/></g>
+  </symbol>
+
+</svg>
+<canvas id="light" aria-hidden="true"></canvas>
+
+      <div class="wrap spread">
+        <div class="pitch">
+          <p class="apex"><span class="source" aria-hidden="true"></span>Hyper AI</p>
+          <h1>作図からBIMまで<br>ひとつのアプリで</h1>
+          <p>平面図に描いた壁を3Dで確認。モデルの変更は図面や集計表にも反映されます。</p>
+        </div>
+        <div class="app cad">
+  <svg class="object" aria-hidden="true"><use href="#jelly"/></svg>
+  <div class="identity">
+    <p class="plate-name">HyperSeven CAD</p>
+    <ul>
+      <li><svg class="art" aria-hidden="true"><use href="#work-plan"/></svg><span>図面</span></li>
+          <li><svg class="art" aria-hidden="true"><use href="#solid"/></svg><span>3D</span></li>
+          <li><svg class="art" aria-hidden="true"><use href="#surface"/></svg><span>曲面</span></li>
+          <li><svg class="art" aria-hidden="true"><use href="#nodes"/></svg><span>ノード</span></li>
+          <li><svg class="art" aria-hidden="true"><use href="#bim"/></svg><span>BIM</span></li>
+          <li><svg class="art" aria-hidden="true"><use href="#render"/></svg><span>レンダー</span></li>
+    </ul>
+  </div>
+</div>
+
+        <div class="actions">
           <div class="get-btns">
             <div class="get-os" data-os="win">
               <a class="btn os" href="https://apps.microsoft.com/detail/9N3V14L2F5MW" target="_blank" rel="noopener">
@@ -69,22 +244,21 @@
               <a class="get-alt" href="https://github.com/dongyoun/hyperseven-cad/releases/download/v1.7.0/HyperSeven-CAD-1.7.0-x64.dmg">Intel Mac版</a>
             </div>
           </div>
-          <p class="get-note">無料 · <a href="features.html">機能</a> · <a href="https://github.com/dongyoun/hyperseven-cad/releases">過去のバージョン</a></p>
+          <p class="get-note"><a href="features.html">機能</a> · <a href="https://github.com/dongyoun/hyperseven-cad/releases">過去のバージョン</a></p>
         </div>
-        <p class="draft">使いにくい点は、アプリの <kbd>⌘⇧F</kbd>（Windowsは<kbd>Ctrl+Shift+F</kbd>）からお知らせください。</p>
-      </div>
-      <div class="hero-plate">
-        <figure class="wrap">
-          <div class="window dark"><img src="../assets/shots/cad-museum-en.webp" alt="列柱の美術館 — 基壇の上の列柱と薄い屋根スラブ、水盤と木々、日差しと影" width="1600" height="1000" fetchpriority="high" /></div>
-          <figcaption>列柱の美術館。HyperSeven CADでつくったサンプルモデルで、スタート画面の「サンプルを見る」から開けます。</figcaption>
-        </figure>
       </div>
     </section>
+    <div class="hero-plate">
+      <figure class="wrap">
+          <div class="window dark"><img src="../assets/shots/cad-museum-en.webp" alt="列柱の美術館 — 基壇の上の列柱と薄い屋根スラブ、水盤と木々、日差しと影" width="1600" height="1000" fetchpriority="high" /></div>
+          <figcaption>列柱の美術館。HyperSeven CADでつくったサンプルモデルで、スタート画面の「サンプルを見る」から開けます。</figcaption>
+      </figure>
+    </div>
     <section class="sec" id="ai-cad">
       <div class="wrap">
         <div class="sec-head">
-          <h2>AIと話が通じる、<br />新しいCAD</h2>
-          <p>描いて、建てて、言葉で直す。AIが提案し、決めるのは人です。Hyper AIはログインして自分のAIキー(Claude・GPT・Gemini)をつないで使い、APIの利用料はそのAI会社に直接支払います。</p>
+          <h2>言葉で指示して設計案を確認</h2>
+          <p>ログインしてAPIキーを登録。音声や文字、赤ペンで指示すると、Hyper AIが変更案を紫色で表示します。</p>
         </div>
         <!-- 캐드 번호 그림: 첫 화면(bridge)과 캐드 쪽이 같이 쓴다 -->
 <div class="anno-pane">
@@ -121,53 +295,54 @@
         <div class="asks"><span class="asks-h">こう頼みます</span><span class="ask">「屋上に南向きの太陽光パネルを並べて」</span><span class="ask">「12×8 mの2階建て住宅、南に大きな窓」</span><span class="ask">「この敷地にマス案をつくって」</span><span class="ask">「設計要項を読んで要求事項をまとめて」</span></div>
       </div>
       <div class="wrap split">
-          <div class="card"><div class="kicker blue">新機能</div><h3>設計自動化カード</h3><p>AIに任せる業務をカードでつないだテンプレートです。敷地・法規条件・チェック・BIMへ・図面セットのカードはその場で計算し、法規条件は条例・法定上限を出典つきで示します。マス案と要項の読み込みは、Hyper AIかMCPでつないだ自分のAIが担当します。自分で描いたマスも、チェックとBIMが引き継ぎます。敷地の住所と設計要項などの資料を入れると、「要項を読む」カードが要求事項をページ・条項つきでまとめます。</p></div>
+          <div class="card"><div class="kicker blue">新機能</div><h3>設計自動化カード</h3><p>敷地と法規の確認からマスの検証、BIM、図面セットまでカードをつなぎます。条例や上限値の出典を確認でき、自作のマスも使えます。Hyper AIやMCPで接続したAIが代替案を出し、要件をページや条項ごとに整理します。</p></div>
           <div class="card"><div class="kicker blue">新機能</div><h3>AIと一緒に設計</h3><p>文字・音声・赤ペンで指示すると、結果は紫の提案として残り、人が承認します。キーをつなぐ前は、AIパネルにできることの一行説明とつなぎ方が表示されます。</p></div>
-          <div class="card"><div class="kicker blue">新機能</div><h3>AIレンダー</h3><p>いまのビューの形のまま、写真のような画像をつくります。ComfyUI（このコンピューター）、Stability AI・OpenAI（自分のキー）、カスタムAPIから選べます。</p></div>
+          <div class="card"><div class="kicker blue">新機能</div><h3>AIレンダー</h3><p>現在のビューの形を保って写真のように描画します。ローカルモデル、APIキー、カスタムAPIから選べます。</p></div>
           <div class="card"><div class="kicker blue">新機能</div><h3>ノードツリー</h3><p>AIが組んだノードツリーがすぐ開き、人が続けて直せます。繰り返す形はノードとして残し、また使えます。</p></div>
       </div>
+      <div class="wrap"><p class="note"><small>Hyper AIはClaude、GPT、Geminiに対応。<br>Claude Desktop、Codex、Claude Codeと連携できます。<br>AIレンダーはローカルのComfyUI、またはStability AI、OpenAIのAPIキーに対応。</small></p></div>
     </section>
 
     <section class="sec soft">
       <div class="wrap">
         <div class="sec-head">
-          <h2>5つの作業を、ひとつのモデルで</h2>
-          <p>いくつものソフトを行き来していた作業を、ひとつの画面で。使い慣れたコマンド名とショートカットもそのままです。</p>
+          <h2>平面図からBIMへ</h2>
+          <p>使い慣れたコマンドやショートカットで面を描き、立体にして壁や床を配置できます。</p>
         </div>
         <div class="verbs">
   <div class="verb">
     <div class="art"><svg viewBox="0 0 160 120" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="34" y="24" width="92" height="64" fill="#fff" /><path d="M80 24v28M80 70v18" /><path d="M80 52a18 18 0 0 1 18 18H80" stroke-width="1.5" /><path d="M100 22v4M116 22v4M100 24h16" stroke-width="1.5" /><path d="M34 102h92M34 97v10M126 97v10" stroke-width="1.5" /></svg></div>
-    <div class="txt"><b>描く</b><span class="what">2D製図</span><p>コマンドラインとエイリアス、スナップ、寸法・ハッチ・ブロックで図面を引きます。</p><p class="like">近いツール · <b>AutoCAD</b></p></div>
+    <div class="txt"><b>描く</b><span class="what">2D製図</span><p>コマンドラインとエイリアス、スナップ、寸法・ハッチ・ブロックで図面を引きます。</p><p class="like">AutoCAD (DWG) の読み込み・保存</p></div>
   </div>
   <div class="verb">
     <div class="art"><svg viewBox="0 0 160 120" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M44 56 80 38l36 18-36 18z" fill="currentColor" fill-opacity=".16" /><path d="M44 56v30l36 18 36-18V56" fill="#fff" /><path d="M80 74v30" /><path d="M44 56 80 38l36 18-36 18z" /><path d="M80 52V12M71 21l9-9 9 9" /></svg></div>
-    <div class="txt"><b>立ち上げる</b><span class="what">3Dモデリング</span><p>面を押し出してマスを立ち上げ、繰り返すものはコンポーネントにまとめます。</p><p class="like">近いツール · <b>SketchUp</b></p></div>
+    <div class="txt"><b>立ち上げる</b><span class="what">3Dモデリング</span><p>面を押し出してマスを立ち上げ、繰り返すものはコンポーネントにまとめます。</p><p class="like">SketchUp (SKP) の読み込み・保存</p></div>
   </div>
   <div class="verb">
     <div class="art"><svg viewBox="0 0 160 120" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 88c26-30 50 14 76-12s42-8 50-18" /><path d="M24 72c26-30 50 14 76-12s40-8 48-18" stroke-opacity=".55" /><path d="M30 56c26-30 50 14 76-12s38-8 46-18" stroke-opacity=".3" /><path d="M18 88 30 56M144 58l8-32" stroke-opacity=".45" /><path d="M18 30l38 12 38-24 40 14" stroke-dasharray="3 4" stroke-width="1.5" /><rect x="15" y="27" width="6" height="6" fill="#fff" stroke-width="1.5" /><rect x="53" y="39" width="6" height="6" fill="#fff" stroke-width="1.5" /><rect x="91" y="15" width="6" height="6" fill="#fff" stroke-width="1.5" /><rect x="131" y="29" width="6" height="6" fill="#fff" stroke-width="1.5" /></svg></div>
-    <div class="txt"><b>整える</b><span class="what">自由曲面</span><p>NURBSの曲線と曲面を制御点で整え、SubDやメッシュも扱います。</p><p class="like">近いツール · <b>Rhino</b></p></div>
+    <div class="txt"><b>整える</b><span class="what">自由曲面</span><p>NURBSの曲線と曲面を制御点で整え、SubDやメッシュも扱います。</p><p class="like">Rhino (3DM) の読み込み・保存</p></div>
   </div>
   <div class="verb">
     <div class="art"><svg viewBox="0 0 160 120" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="14" y="20" width="44" height="28" rx="6" fill="#fff" /><rect x="14" y="72" width="44" height="28" rx="6" fill="#fff" /><rect x="102" y="44" width="44" height="32" rx="6" fill="currentColor" fill-opacity=".16" /><path d="M58 34c24 0 20 20 44 20M58 86c24 0 20-20 44-20" /><circle cx="58" cy="34" r="3" fill="currentColor" /><circle cx="58" cy="86" r="3" fill="currentColor" /><circle cx="102" cy="54" r="3" fill="currentColor" /><circle cx="102" cy="66" r="3" fill="currentColor" /><path d="M22 30h22M22 38h14M22 82h22M22 90h14M110 56h26M110 64h18" stroke-width="1.5" /></svg></div>
-    <div class="txt"><b>組む</b><span class="what">ノード · パラメトリック</span><p>ノードをつないで形のルールを組み、値を変えながら案を比べます。</p><p class="like">近いツール · <b>Grasshopper</b></p></div>
+    <div class="txt"><b>組む</b><span class="what">ノード · パラメトリック</span><p>ノードをつないで形のルールを組み、値を変えながら案を比べます。</p><p class="like">Grasshopper定義（GH）の読み込み</p></div>
   </div>
   <div class="verb">
     <div class="art"><svg viewBox="0 0 160 120" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M58 40 98 26l26 18-40 14z" fill="currentColor" fill-opacity=".16" /><path d="M34 58l24-18 26 18v38H34z" fill="#fff" /><path d="M84 58l40-14v38L84 96" fill="#fff" /><path d="M46 70h14v13H46zM96 68l16-6v13l-16 6z" /><path d="M14 96h132" stroke-dasharray="3 4" stroke-opacity=".5" /><path d="M60 76 74 102h30" stroke-width="1.5" stroke-dasharray="2 3" /><rect x="104" y="96" width="32" height="12" rx="6" fill="#fff" stroke-width="1.5" /><path d="M120 48 136 24h12" stroke-width="1.5" stroke-dasharray="2 3" /></svg></div>
-    <div class="txt"><b>建てる</b><span class="what">BIM</span><p>壁・ドア・窓・スラブ・屋根・階段で建て、平面・断面・立面と集計表をモデルから出します。</p><p class="like">近いツール · <b>Revit · Archicad</b></p></div>
+    <div class="txt"><b>建てる</b><span class="what">BIM</span><p>壁・ドア・窓・スラブ・屋根・階段で建て、平面・断面・立面と集計表をモデルから出します。</p><p class="like">Revit（RVT・RFA）の読み込み<br>ArchicadとのIFC連携</p></div>
   </div>
 </div>
-<div class="onemodel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z" /><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5" /></svg>5つの作業は、すべてひとつのモデルの上でつながります。平面に引いた壁が3Dで立ち上がり、図面や集計表にもそのまま出てきます。</div>
+<div class="onemodel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z" /><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5" /></svg>平面図に描いた壁を、3Dでも図面や集計表でも確認できます。</div>
 
         <p class="ref-more"><a href="features.html">機能をひと目で <span aria-hidden="true">→</span></a> · <a href="../en/cad-quick.html">10分ウォークスルー（英語） <span aria-hidden="true">→</span></a></p>
       </div>
     </section>
-<section class="sec" id="references"><div class="wrap"><div class="sec-head"><div class="kicker blue">リファレンス</div><h2>HyperSeven CAD でつくった建物</h2><p>3D・図面・一覧表・IFC が同じモデルから出てきます。ファイルをダウンロードして、実際に開いてみてください。</p></div><div class="ref-cards"><a class="ref-card" href="references.html#ref-a2-corner-office"><div class="window dark"><div class="bar"><i></i><i></i><i></i></div><img src="../assets/reference/a2-corner-office/3d-wide-800.webp" srcset="../assets/reference/a2-corner-office/3d-wide-800.webp 800w, ../assets/reference/a2-corner-office/3d-wide.webp 1600w" sizes="(max-width: 640px) calc(100vw - 48px), 580px" width="1600" height="1012" alt="角地のオフィス — 通りの向かいの歩道から見た角。10月20日午前10時30分の日差しと影。" loading="lazy" decoding="async" /></div><span><b>A2</b> 角地のオフィス</span><span class="ref-tag">HyperSeven CAD の実際の画面</span></a><a class="ref-card" href="references.html#ref-a3-light-library"><div class="window dark"><div class="bar"><i></i><i></i><i></i></div><img src="../assets/reference/a3-light-library/3d-1-800.webp" srcset="../assets/reference/a3-light-library/3d-1-800.webp 800w, ../assets/reference/a3-light-library/3d-1.webp 1600w" sizes="(max-width: 640px) calc(100vw - 48px), 580px" width="1600" height="1012" alt="光の図書館 — 北東の公園から目の高さで見た、のこぎり形の妻壁と北側の立てたガラス。10月20日午前10時30分の日差し。" loading="lazy" decoding="async" /></div><span><b>A3</b> 光の図書館</span><span class="ref-tag">HyperSeven CAD の実際の画面</span></a><a class="ref-card" href="references.html#ref-b1-shell-pavilion"><div class="window dark"><div class="bar"><i></i><i></i><i></i></div><img src="../assets/reference/b1-shell-pavilion/3d-wide-800.webp" srcset="../assets/reference/b1-shell-pavilion/3d-wide-800.webp 800w, ../assets/reference/b1-shell-pavilion/3d-wide.webp 1600w" sizes="(max-width: 640px) calc(100vw - 48px), 580px" width="1600" height="1012" alt="シェル・パビリオン — 南東の芝生から目の高さで見たシェル屋根と売店。10月20日午前10時30分の日差しと影。" loading="lazy" decoding="async" /></div><span><b>B1</b> シェル・パビリオン</span><span class="ref-tag">HyperSeven CAD の実際の画面</span></a><a class="ref-card" href="references.html#ref-b2-twisted-tower"><div class="window dark"><div class="bar"><i></i><i></i><i></i></div><img src="../assets/reference/b2-twisted-tower/3d-wide-800.webp" srcset="../assets/reference/b2-twisted-tower/3d-wide-800.webp 800w, ../assets/reference/b2-twisted-tower/3d-wide.webp 1600w" sizes="(max-width: 640px) calc(100vw - 48px), 580px" width="1600" height="1012" alt="ねじれたタワー — 南東の隣のビルの上、高さ42 mから見たタワーと広場。10月20日午前10時30分の日差しと影。" loading="lazy" decoding="async" /></div><span><b>B2</b> ねじれたタワー</span><span class="ref-tag">HyperSeven CAD の実際の画面</span></a></div><p class="ref-more"><a href="references.html">リファレンスギャラリーを見る <span aria-hidden="true">→</span></a></p></div></section>
+<section class="sec" id="references"><div class="wrap"><div class="sec-head"><div class="kicker blue">リファレンス</div><h2>モデルと図面を見比べる</h2><p>サンプルをダウンロードして、3D表示、図面、集計表、IFCを確認できます。</p></div><div class="ref-cards"><a class="ref-card" href="references.html#ref-a2-corner-office"><div class="window dark"><div class="bar"><i></i><i></i><i></i></div><img src="../assets/reference/a2-corner-office/3d-wide-800.webp" srcset="../assets/reference/a2-corner-office/3d-wide-800.webp 800w, ../assets/reference/a2-corner-office/3d-wide.webp 1600w" sizes="(max-width: 640px) calc(100vw - 48px), 580px" width="1600" height="1012" alt="角地のオフィス — 通りの向かいの歩道から見た角。10月20日午前10時30分の日差しと影。" loading="lazy" decoding="async" /></div><span><b>A2</b> 角地のオフィス</span><span class="ref-tag">HyperSeven CAD の実際の画面</span></a><a class="ref-card" href="references.html#ref-a3-light-library"><div class="window dark"><div class="bar"><i></i><i></i><i></i></div><img src="../assets/reference/a3-light-library/3d-1-800.webp" srcset="../assets/reference/a3-light-library/3d-1-800.webp 800w, ../assets/reference/a3-light-library/3d-1.webp 1600w" sizes="(max-width: 640px) calc(100vw - 48px), 580px" width="1600" height="1012" alt="光の図書館 — 北東の公園から目の高さで見た、のこぎり形の妻壁と北側の立てたガラス。10月20日午前10時30分の日差し。" loading="lazy" decoding="async" /></div><span><b>A3</b> 光の図書館</span><span class="ref-tag">HyperSeven CAD の実際の画面</span></a><a class="ref-card" href="references.html#ref-b1-shell-pavilion"><div class="window dark"><div class="bar"><i></i><i></i><i></i></div><img src="../assets/reference/b1-shell-pavilion/3d-wide-800.webp" srcset="../assets/reference/b1-shell-pavilion/3d-wide-800.webp 800w, ../assets/reference/b1-shell-pavilion/3d-wide.webp 1600w" sizes="(max-width: 640px) calc(100vw - 48px), 580px" width="1600" height="1012" alt="シェル・パビリオン — 南東の芝生から目の高さで見たシェル屋根と売店。10月20日午前10時30分の日差しと影。" loading="lazy" decoding="async" /></div><span><b>B1</b> シェル・パビリオン</span><span class="ref-tag">HyperSeven CAD の実際の画面</span></a><a class="ref-card" href="references.html#ref-b2-twisted-tower"><div class="window dark"><div class="bar"><i></i><i></i><i></i></div><img src="../assets/reference/b2-twisted-tower/3d-wide-800.webp" srcset="../assets/reference/b2-twisted-tower/3d-wide-800.webp 800w, ../assets/reference/b2-twisted-tower/3d-wide.webp 1600w" sizes="(max-width: 640px) calc(100vw - 48px), 580px" width="1600" height="1012" alt="ねじれたタワー — 南東の隣のビルの上、高さ42 mから見たタワーと広場。10月20日午前10時30分の日差しと影。" loading="lazy" decoding="async" /></div><span><b>B2</b> ねじれたタワー</span><span class="ref-tag">HyperSeven CAD の実際の画面</span></a></div><p class="ref-more"><a href="references.html">リファレンスギャラリーを見る <span aria-hidden="true">→</span></a></p></div></section>
 
     <section class="sec soft" id="shots">
       <div class="wrap">
         <div class="sec-head">
-          <h2>図面はモデルから生まれる</h2>
-          <p>16点のサンプルで見る、3Dと図面シート。どれもこのツールでつくったモデルで、スタート画面の「サンプルを見る」から開けます。</p>
+          <h2>モデルの変更を図面に反映</h2>
+          <p>スタート画面の「サンプルを見る」から建物を開き、3Dモデルと図面シートを見比べてください。</p>
         </div>
         <div class="gallery">
           <figure>
@@ -222,101 +397,11 @@
       </div>
     </section>
 
-    <section class="sec" id="new">
-      <div class="wrap">
-        <div class="sec-head">
-          <h2>1.7で新しくなったところ</h2>
-          <p>1.7.0は、HyperSevenアカウントのログインをオフィス・CAD・ホームページでひとつにそろえたバージョンです。同じアカウント、同じボタン、同じ言葉でログインし、アカウントと機器はホームページで管理します。</p>
-        </div>
-      </div>
-      <div class="wrap split">
-        <div class="card"><div class="kicker blue">1.7.0</div><h3>オフィス・CAD・ホームページでひとつのアカウント</h3><p>オフィス・CAD・ホームページで、同じボタンと同じ言葉でログインします。ログイン画面はアプリの表示言語で開き、ログインが済んだことはアプリが知らせます。新しく作ったアカウントならそう知らせます。</p></div>
-        <div class="card"><div class="kicker blue">アカウント</div><h3>アカウントと機器はホームページで</h3><p>アカウント画面の名前・メールの下の「アカウント管理」をクリックすると、ホームページのマイアカウントがログインしたまま開きます。機器・ログイン方法・アカウントはそこで管理し、つながっているログイン方法はアプリの名前の下にも表示されます。</p></div>
-        <div class="card"><div class="kicker blue">アカウント</div><h3>ホームページでの変更がアプリにも届きます</h3><p>ホームページでこの機器をログアウトしたりアカウントを統合したりすると、アプリは次のリクエストでログイン前に戻り、一度だけ知らせます。アプリのウィンドウに戻るとアカウントを読み直すので、変わった名前・ログイン方法がすぐ表示されます。</p></div>
-        <div class="card"><div class="kicker blue">アカウント</div><h3>確認したアカウントだけを削除</h3><p>アカウントの削除では、何が消えるかをオフィスと同じ文で尋ね、確認したそのアカウントだけを削除します。その間に別のアカウントになっていれば、削除せずに知らせます。削除したアカウントの自分のAIキーもこの機器から消します。</p></div>
-        <div class="card"><div class="kicker blue">修正</div><h3>白いシート、レンダリングの縁、遅いサンプル集</h3><p>空の一覧表（建具・部屋がまだないモデル）を置いたシートが真っ白になる問題、レンダリングのノイズ除去が境界に補色の縁を残す問題、サンプル集のウィンドウが描くたびにすべてのサンプルを読み直して遅くなる問題を直しました。</p></div>
-        <div class="card"><div class="kicker blue">アップデート</div><h3>Macはアプリの中でアップデート</h3><p>Macで1.4.0以降を使っていれば、アプリがこのバージョンを裏で受け取っておき、確認すると入れ替えて開き直します。1.3以前なら、ダウンロードしてインストールします。</p></div>
-      </div>
-      <div class="wrap faq-list" style="margin-top: 28px; max-width: none">
-        <details>
-          <summary>1.6で新しくなったところ</summary>
-          <div class="split">
-            <div class="card"><div class="kicker blue">1.6.1</div><h3>画面は実務の用語で</h3><p>韓国語の画面表示を実務で使う用語に改めました（クリック・入力・指定・オフセット・セグメント数・レイヤー）。コマンド名とショートカットはそのままです。</p></div>
-            <div class="card"><div class="kicker blue">1.6.1</div><h3>使い慣れた手順のまま</h3><p>AutoCADのようにグリップをクリックして動かし、コマンドの途中でFROM・TT・&lt;45が使えます。SketchUpの値ボックスに絶対・相対座標と12s・500rを入力でき、RhinoモードではLine・Offset・TrimなどをRhinoの順序で尋ねます。</p></div>
-            <div class="card"><div class="kicker blue">1.6.1</div><h3>BIMの修正と速い配列</h3><p>梁・手すり・シャフト・天窓を直し、コピー・配列1000個に1秒かかっていたのを9 msに短縮しました。個数を尋ねる箇所は範囲を確かめて聞き直します。</p></div>
-            <div class="card"><div class="kicker blue">レンダリング</div><h3>空と光が合う最初の1枚</h3><p>空をHošek–Wilkie空モデルに、トーンマッピングをPBR Neutralに変えました。見える空・ガラスに映る空・シーンを照らす光が同じ空から来て、入ってくる光から露出を自動で合わせます。「露出補正（EV）」で明るく・暗くできます。</p></div>
-            <div class="card"><div class="kicker blue">レンダリング</div><h3>仕上げ層と地面、目の高さ</h3><p>IFCの仕上げ層を読み、屋上の芝のような仕上げを実寸の模様で描きます。地面はエントランス階の床のすぐ下に敷き、「目の高さを提案」で人の目の高さから水平に見た視点を受け取れます。</p></div>
-            <div class="card"><div class="kicker blue">レンダリング</div><h3>止めて、軽く回す</h3><p>レンダリング画面の「一時停止」で止め、「続ける」で再開します。視点を回している間は粗い絵だけを見せるので、1回の移動が3 msで済みます（以前は100 ms）。</p></div>
-            <div class="card"><div class="kicker blue">セブン</div><h3>研究所の小さな鳥、セブン</h3><p>ときどき飛んできて作図領域の隅にとまり、いまの作業に合ったヒントを1行教えてくれます。ステータスバーの端の小さな家を押すと出入りします。文字を入力しているときやウィンドウが開いているときは出てこず、設定でオフにできます。</p></div>
-            <div class="card"><div class="kicker blue">BIM</div><h3>高さは「階高に連動」ボタンで</h3><p>上の階に結ばれた壁・柱・シャフト・階段の高さ欄は、階が決めた高さを表示します。横の「階高に連動」ボタンでほどくと今の高さのまま数値に変わり、同じ場所のボタンでまた結びます。</p></div>
-          </div>
-        </details>
-        <details>
-          <summary>1.5で新しくなったところ</summary>
-          <div class="split">
-            <div class="card"><div class="kicker blue">1.5.1</div><h3>形式が保てるものを表示</h3><p>保存・書き出しの画面で、形式ごとに3D形状・図面・レイヤー・材質・BIM情報・設計作業を保てるかを表示し、抜けるものは「形式の限界」か「未対応」かを理由とともに示します。「すべての形式を比べる」で12形式の互換表を見られます。</p></div>
-            <div class="card"><div class="kicker blue">1.5.1</div><h3>受け取ったファイルはそのまま</h3><p>編集したDWGが保存できなかった問題、2004以降のDWGのソリッドが回転して置かれる問題、平面で保存した図面が斜めに開く問題、書き出したIFCを開き直すと壁が長くなる問題を直しました。</p></div>
-            <div class="card"><div class="kicker blue">1.5.1</div><h3>BIMとAIをより安全に</h3><p>同じマスを2回BIMに変換しても壁が重ならず、勾配屋根・スラブは厚みの測り方を選べます。AIがプロジェクトフォルダの外や既存のファイルを変えようとすると、先に確認します。</p></div>
-            <div class="card"><div class="kicker blue">ライブラリ</div><h3>ドア16種・窓13種を絵で選ぶ</h3><p>ドア・窓・階段のコマンド中は右パネルの一番上に形の絵が出て、押すとその形で置かれます。防火ドア・3枚連動引戸・ドレーキップ窓・バルコニー二重窓まで選べ、⌘Kに形の名前を打ってもその形で始まります。</p></div>
-            <div class="card"><div class="kicker blue">階段・手すり</div><h3>階段は平面の絵で選ぶ</h3><p>直階段・L字・折り返し・U字回り・円形の階段を平面の絵で選び、手すりは壁手すり・階段手すり・バルコニー手すり・フェンスから選びます。蹴上げの下に「この高さで17段・実際176 mm」のように実際の段数と高さが出ます。</p></div>
-            <div class="card"><div class="kicker blue">階段の基準</div><h3>学校・共同住宅などの寸法基準で</h3><p>階段の「寸法基準」（小学校・共同住宅の共用階段など、韓国の基準）を選ぶと、蹴上げ・踏面・有効幅をその基準で確かめ、踊り場・手すりの高さと間隔・窓台の高さも見ます。外れると、警告一覧に条文・施行日とともに参考として出ます。</p></div>
-            <div class="card"><div class="kicker blue">家具・設備</div><h3>家具・設備が44種に</h3><p>ダイニングセット・下駄箱・洗面化粧台・L字キッチン・食洗機・洗濯機・乾燥機・ライン照明が加わり、32種から44種になりました。大きさを変えると3Dと平面が一緒に変わります。</p></div>
-            <div class="card"><div class="kicker blue">IFC</div><h3>形どおりに書き出すIFC</h3><p>ドアの開き方、窓の割り付け、階段の形、手すり・スロープ・天窓の種類を形どおりに書き出します。書き出したドア・窓を読み直すと同じ形に戻り、立面図にはドア・窓の開き方向の記号が描かれます。</p></div>
-            <div class="card"><div class="kicker blue">もっと簡単に</div><h3>はじめての人が迷っていたところ</h3><p>最初に描く長さを「12 m (12000 mm)」のように2つの単位で表示し、壁を描く途中でEscを押すと描いていた壁だけが終わります。閉じた壁の内側を一度押すと床ができ、マスの面をひとつ押すだけでマス全体が階・壁・床になります。</p></div>
-            <div class="card"><div class="kicker blue">ウォークスルー</div><h3>はじめて開くとウォークスルーが1章</h3><p>最初の画面の質問ひとつに答えると、その仕事に合うウォークスルーが1章だけ一度開きます（建築設計 → 部屋ひとつ、2D図面 → 平面1枚）。閉じたウォークスルーは⌘Kからその続きで開き直せます。</p></div>
-            <div class="card"><div class="kicker blue">AI</div><h3>AIの提案を受け取る3つの方法</h3><p>「ひとつずつ確認」「重要なものだけ確認」「すべて自動で受け取る」から選びます。「重要なものだけ確認」は新しく作ったものは受け取り、削除・修正・法規の上限を新たに超えるもの・自分で入れた寸法を変えるものだけを確認します。自動で受け取ったものも⌘Zひとつでカードに戻ります。</p></div>
-            <div class="card"><div class="kicker blue">AI</div><h3>文書をドロップして質問</h3><p>PDF・ハングル（HWP・HWPX）・Word・Excel・PowerPointの文書をAIウィンドウにドロップして、一緒に質問できます。テキストはこのコンピューターで取り出し、電話番号・メール・住民登録番号の形を伏せてから送ります。長い文書は、AIが必要な部分だけを探して読みます。</p></div>
-            <div class="card"><div class="kicker blue">AI</div><h3>働くAIが見える</h3><p>何段階もかかる仕事は、AIがまず計画を書き、進行カードに何段階目かが出ます。作業中にも言葉を足せ、ほかのアプリを使っている間に作業が終わると、Dock（Windowsはタスクバー）のアイコンと短い音で知らせます。</p></div>
-            <div class="card"><div class="kicker blue">ご意見</div><h3>吹き出しひとつでご意見を</h3><p>上のバーの右にある吹き出し（⌘⇧F、WindowsはCtrl+Shift+F）から、改善点・機能の提案・不具合を書いて送ると受付番号が出ます。画面の画像は、チェックしたときだけ一緒に送られます。</p></div>
-          </div>
-        </details>
-        <details>
-          <summary>1.4で新しくなったところ</summary>
-          <div class="split">
-            <div class="card"><div class="kicker blue">モジュール</div><h3>企画から運用まで、同じモデルで</h3><p>要件・避難・変更の影響・図面の発行・数量・内訳・工程表・現場・資材・確認・引き渡し・運用。企画から運用までの12の仕事がモジュールとして入りました。エクスプローラーの「モジュール」グループや検索（⌘K、WindowsはCtrl+K）で名前から開くと、中央のタブで開きます。</p></div>
-            <div class="card"><div class="kicker blue">モジュール</div><h3>表とモデルをいっしょに</h3><p>モジュールのタブで「モデルと一緒に見る」を押すと、モデルが上、表が下に並びます。モデルで要素を選ぶと表がその行へ移り、行を押すとその行の要素が選ばれます。ビュー上の「色で見る」でモジュールを選ぶと、そのモジュールが見たもの（変更・不一致・完了）がモデルに色で表示されます。</p></div>
-            <div class="card"><div class="kicker blue">数量・内訳</div><h3>モデルの形から測る数量</h3><p>コンクリート・型枠・仕上げ・建具をモデルの形から測り、行ごとに式を残します。内訳では材料費・労務費・経費の単価を付け、Excelに出して戻しても人が書いた値を守ります。</p></div>
-            <div class="card"><div class="kicker blue">現場・確認・引き渡し</div><h3>現場の記録がモデルに残ります</h3><p>図面の上で位置を指して写真と直す箇所を残し、見て測ったものを要素ごとに記録します。確認した資産と受け取った書類は、アプリなしで開ける引き渡しパッケージとCOBieで渡し、渡したあとに変わったことも分かります。</p></div>
-            <div class="card"><div class="kicker blue">要素の履歴</div><h3>この壁に何があったか</h3><p>要素をひとつ選ぶと、右パネルの「履歴」に、作られた時、今回開いてからの変更（人・AI・自動化・モジュール）、固定した値、現場・確認・運用・工程表の記録が新しい順に表示されます。モジュールの記録行を押すとそのモジュールのタブが開きます。今回開いてからの変更はファイルに保存されず、ファイルには要素ごとの最後の変更が残ります。</p></div>
-            <div class="card"><div class="kicker blue">画面</div><h3>仕事は増えて、画面は軽く</h3><p>上のバーはファイル・元に戻す・作業スペース・検索・AI・パネルを中心に小さくしました。やることは右パネルの一か所に、AI・自動化・モジュールの提案はビュー下のカードひとつに届きます。別々に開いていた設定ウィンドウ8つは、設定ウィンドウひとつにまとまりました。</p></div>
-            <div class="card"><div class="kicker blue">検索</div><h3>検索ひとつで</h3><p>コマンド・すべての道具・機能マップ・ほかのソフトで使っていた名前（LINE、PUSHPULLなど）を、検索ウィンドウ（⌘K、WindowsはCtrl+K）ひとつで探します。</p></div>
-            <div class="card"><div class="kicker blue">AI</div><h3>自分のキーで使うHyper AI</h3><p>ログインしたあと、AIウィンドウの「自分のAIキー」にClaude・GPT・GeminiのいずれかのAPIキーを入れると、その会社で使えるモデルを選んで使えます。キーはこのコンピュータの資格情報（Macはキーチェーン、Windowsは資格情報マネージャー）に保管します。</p></div>
-            <div class="card"><div class="kicker blue">AI</div><h3>外のAIの作業が見えます</h3><p>Claude DesktopやCodexのようなエージェントがアプリで作業すると、ウィンドウ上の帯に誰が何をしているかが表示されます。［画面を追う］でAIが作っている場所を追い、［停止］でそのAIの次の要求を止めます。AIが作ったものは、人が受け入れるか破棄する提案です。</p></div>
-            <div class="card"><div class="kicker blue">AIレンダー</div><h3>建物はそのままに</h3><p>レンダービューで「建物はそのままにする」をオンにすると、AIは背景と周囲だけを変え、建物の部分はレンダーのまま残します。</p></div>
-            <div class="card"><div class="kicker blue">アップデート</div><h3>Macでは自分でアップデート</h3><p>1.4.0はこれまでどおりダウンロードしてインストールします。次のバージョンからは、Macアプリが新しいバージョンを裏で受け取っておき、確認すると入れ替えて開き直します。WindowsはMicrosoft Storeがアップデートします。</p></div>
-          </div>
-        </details>
-        <details>
-          <summary>1.3で新しくなったところ</summary>
-          <div class="split">
-            <div class="card"><div class="kicker blue">1.3.14</div><h3>面積は正しく、大きな建物は速く</h3><p>内蔵と外付けのグラフィックスを両方持つWindowsノートPCで、起動直後に終了していた原因を修正しました。廊下がコアを囲む平面の室面積、開口のある床の面積、mm以外の文書の数量と金額が正しく出るようになり、ドアや窓だけを選んで移動・コピーできます。AI提案を受け入れる前に変わる寸法を確認でき、壁の多い大きな建物でも速く編集できます。</p></div>
-            <div class="card"><div class="kicker blue">1.3.13</div><h3>図面セットに一覧表も</h3><p>「図面セットをつくる」に建具・室の一覧表シートが加わりました。とても大きな図面はグラフィックカードが許す範囲まで表示し、一部だけを表示するときは画面でお知らせします。薄い文字が読みやすくなり、AI提案の受け入れ後の面積がより正確になりました。アプリで発行したりシートPDFを書き出したりするときも、図面が図枠からはみ出すとお知らせします。</p></div>
-            <div class="card"><div class="kicker blue">1.3.12</div><h3>AIの変更はすべて提案</h3><p>AIが既存のものを修正・移動・削除した内容も紫色の提案として残り、破棄すれば元に戻ります。CodexとClaude CodeはAIパネルからワンクリックで接続できます。シートの立面記号と一覧表は選んだとおりに描かれ、AIやコマンドラインで図面集PDFを書き出すとき、図面が図枠からはみ出すとお知らせします。</p></div>
-            <div class="card"><div class="kicker blue">1.3.11</div><h3>ドア・窓メーカー</h3><p>ドア7種・窓7種の形から選んで、幅と高さに合わせて変わるドアと窓を作り、選んだドア・窓にそのまま使えます。非表示にしたものはビュー下の帯と一覧に表示され、ひとつずつ表示に戻せます。法規チェックに共同住宅の採光斜線と同じ敷地の2棟間の距離が加わり、Claude Desktopはワンクリックでつながります。</p></div>
-            <div class="card"><div class="kicker blue">1.3.10</div><h3>キーなしでも使えるHyper AI</h3><p>アプリは無料で、Hyper AIは自分のAPIキーで、またはキーなしで外部のAI（MCP）から使えます。AIパネルに二つの方法がひと目で表示され、［接続設定をコピー］ひとつでClaude Desktopにつながります。複数の文書を同時に開いて切り替え、敷地と用途地域だけで北側日照で削られた法定最大ボリュームを作れます。</p></div>
-            <div class="card"><div class="kicker blue">1.3.9</div><h3>屋根面積と仕上表</h3><p>屋根の集計表に勾配・軒を含めた屋根面積が加わり、材料集計と内訳も屋根をこの面積で数えます。室に床・壁・天井の仕上げと幅木の欄が加わり、室の集計表が仕上表になってIFCにも出ます。ノードグラフの「太陽の方向」ノードは、日付・時刻・位置から太陽の方位と高度を出します。</p></div>
-            <div class="card"><div class="kicker blue">1.3.5</div><h3>寸法の単位</h3><p>寸法は建築の慣習どおり、mm・小数なしが基本です。寸法を選ぶとインスペクターの「寸法単位」で小数1〜2桁、フィート・インチ、インチに切り替えられ、文書の寸法がまとめて変わります。DWGに書き出すと寸法スタイルも一緒に出るので、AutoCADで編集しても同じ文字のまま。単位のないSTL・OBJ・PLYは、開くときに単位を選びます。</p></div>
-            <div class="card"><div class="kicker blue">1.3.4</div><h3>他のソフトのファイルを開く</h3><p>SketchUpの文字入りファイルと材料だけのファイルを読み込み、最後まで読めなかったファイルはその旨をお知らせします。見つからないUSD参照はファイル名で、DWGの外部参照はカードに名前だけ表示します。平面タブを1:50のように変えても手で入れた寸法が画面上で出力と同じ大きさになり、狭いウィンドウでは上部バーの名前が短くなって重なりません。</p></div>
-            <div class="card"><div class="kicker blue">1.3.3</div><h3>回転軸と矢印キー</h3><p>3Dで回転するとき、下のコマンドラインのX軸・Y軸・Z軸チップで回転軸を選びます。線・移動・コピーでは、矢印キーで基準軸に固定します（→ X · ← Y · ↑ Z（3D） · ↓ 解除）。3Dでズームアウトしても、モデルに付いた文字がモデルと一緒に大きく・小さくなります。</p></div>
-            <div class="card"><div class="kicker blue">1.3.2</div><h3>はじめて使う人の目で</h3><p>住宅とカフェを図面出力・IFCまで実際につくり、つまずいた48か所を直しました。壁の厚さを変えると体積と壁リストも変わり、IFCに書き出して開き直しても窓とドアが残ります。ノートパソコンの画面でも、建築確認チェックのパネルとツールバーが切れません。</p></div>
-            <div class="card"><div class="kicker blue">1.3.1</div><h3>問題を報告</h3><p>ヘルプ › 問題を報告（⌘⇧F）に一行書いて送ると、画面の画像と一緒に開発チームに届き、報告番号が出ます。画像は送る前に確認して外せます。図面ファイルは送りません。修正されると、次にアプリを開いたときにお知らせします。</p></div>
-            <div class="card"><div class="kicker blue">1.3.0</div><h3>はじめやすく</h3><p>スタート画面は「何をしますか？」のひとつだけを聞きます。2D図面・3Dモデル・曲面モデル・建築設計・はじめて、から選ぶと、作業スペース・ツール・ショートカットがまとめて合わせられ、新規文書・サンプル・受け取ったファイルを開くが一番上に並びます。</p></div>
-            <div class="card"><div class="kicker blue">1.3.0</div><h3>10分チュートリアル</h3><p>アプリ内の「10分チュートリアル：自分の家をひとつ」が、次に押す場所を示しながら、壁・ドア・窓・床・屋根・部屋・断面まで一緒に建てます。スタート画面・ヘルプ・⌘Kから選んだときだけ開きます。</p></div>
-            <div class="card"><div class="kicker blue">1.3.0</div><h3>次にすること</h3><p>何も選んでいないとき、インスペクターの一番上に「次にすること」が出ます。平面では、壁を描く・ドアを入れる・窓を入れる・断面をつくる・このビューをPDFに・図面セットをつくるをワンクリックで始められます。</p></div>
-            <div class="card"><div class="kicker blue">1.3.0</div><h3>このビューをPDFに、図面セット</h3><p>用紙と縮尺を選ぶだけで、いま見ている平面・断面・立面・3Dをシートに置いてPDFにします。「図面セットをつくる」は、階ごとの平面、4面の立面、断面を同じ縮尺で1枚ずつ並べ、ひとつのPDFにまとめます。</p></div>
-            <div class="card"><div class="kicker blue">1.3.0</div><h3>設計自動化をより正確に</h3><p>敷地・法規条件・チェック・BIMへ・図面セットのカードはその場で計算します。法規条件は建築確認チェックの設定（住所・用途地域）にある条例・法定上限を出典つきで示し、マス案と要項の読み込みはHyper AIかMCPでつないだ自分のAIが担当します。</p></div>
-            <div class="card"><div class="kicker blue">1.3.0</div><h3>韓国語コマンドとノートPCの画面</h3><p>韓国語のコマンド名はSpaceでも実行できます。幅の狭いノートPCではエクスプローラーをたたんでキャンバスを広げます。⌘Kのすべてのコマンドにひとこと説明がつき、AIがコマンドを誤って呼ぶと、正しい形と例を返します。</p></div>
-          </div>
-        </details>
-      </div>
-    </section>
-
     <section class="sec soft" id="plan">
       <div class="wrap">
         <div class="sec-head">
-          <h2><span style="display:inline-block">設計でつくった</span><span style="display:inline-block">ひとつのモデルを、</span><br />建物の運用まで</h2>
-          <p>いま（1.7.0）：企画・設計に加えて、数量・内訳・工程表・現場・資材・確認・引き渡し・運用を同じモデルで行います。構造（基礎・柱・梁・鉄筋・鋼材）と設備・電気・消防（ダクト・配管・ケーブルラック・スプリンクラー・照明）の要素も同じモデルに作り、IFCで書き出します。構造は解析モデル・支持条件・荷重まで入れられますが、解析は行いません。AIは人と同じコマンドで作業し、AIが作ったものは人が受け入れるか破棄する提案です。</p>
-          <p>計画：このひとつのモデルを、構造・施工・建設マネジメント・建物運用の協業まで使い続けるプラットフォームへ進めていく計画です。着実に進みます。これからも開発を続けます。</p>
+          <h2>設計から運用まで同じモデルで</h2>
+          <p>数量や見積もり、工程表、現場記録、資材、検査、引き渡し、運用情報をモデルに関連付けます。構造・設備・電気・消防の要素をIFCに出力し、構造解析用のモデルや支持条件、荷重を記録できます。</p>
         </div>
       </div>
     </section>
@@ -324,9 +409,9 @@
     <section class="sec" id="files">
       <div class="wrap duo">
         <div class="sec-head">
-          <h2>どこから来た図面も、<br />そのまま続きから</h2>
+          <h2>図面・モデルの対応形式</h2>
           <p>受け取ったファイルを開いて作業を続け、相手が使う形式やオープン標準で書き出します。</p>
-          <p class="cnote">ラベルのない形式は、開くことも保存することもできます。</p>
+          <p class="cnote">各形式で読み込みと保存ができます。読み込みや取り込み専用の形式には印が付いています。</p>
         </div>
         <div class="cbox cad">
           <dl class="crows">
@@ -347,7 +432,7 @@
         <div class="card">
           <div class="kicker blue">みんなに</div>
           <h3>学生にも、設計事務所にも、同じCADを</h3>
-          <p>作図・モデリング・BIM・図面・ファイル、Hyper AIまで、すべての機能が無料です。ライセンスを気にせず学び、同じ道具でそのまま実務へ。事務所に合わせた機能は<a href="business.html#custom">協業・ご相談</a>からお知らせください。</p>
+          <p>授業で使った製図やBIMの機能を実務でも使えます。事務所に合わせた機能は<a href="business.html#custom">協業・ご相談</a>からお問い合わせください。</p>
         </div>
         <div class="card">
           <div class="kicker blue">ショートカット</div>
@@ -366,13 +451,103 @@
         </div>
       </div>
       <div class="wrap">
+        <p class="draft">使いにくい点は、アプリの <kbd>⌘⇧F</kbd>（Windowsは<kbd>Ctrl+Shift+F</kbd>）からお知らせください。</p>
         <p class="tm">AutoCAD・Revit・DWG・FBXはAutodesk、SketchUpはTrimble、RhinoおよびGrasshopperはRobert McNeel &amp; Associates、ArchicadはGraphisoftの商標です。HyperSeven CADはこれらの企業と提携関係にありません。</p>
+      </div>
+    </section>
+
+    <section class="sec" id="new">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>1.7の更新内容</h2>
+          <p>OfficeとCADに同じアカウントでログイン。ログイン方法や端末はウェブサイトで管理できます。</p>
+        </div>
+      </div>
+      <div class="wrap split">
+        <div class="card"><div class="kicker blue">1.7.0</div><h3>OfficeとCADで共通のログイン画面</h3><p>Office、CAD、ウェブサイトで同じボタンからログインできます。画面にはアプリの表示言語が使われ、ログインや新規登録が完了するとアプリに通知が届きます。</p></div>
+        <div class="card"><div class="kicker blue">アカウント</div><h3>端末とログイン方法の管理</h3><p>名前の下に連携済みのログイン方法が表示されます。「アカウント管理」を選ぶとログインした状態でウェブサイトが開き、端末やアカウントを管理できます。</p></div>
+        <div class="card"><div class="kicker blue">アカウント</div><h3>アプリに戻ると変更を反映</h3><p>アプリに戻ると新しい名前やログイン方法が表示されます。ウェブサイトで端末をログアウトしたりアカウントを統合したりすると、次の通信時にアプリもログアウトし、一度だけ通知します。</p></div>
+        <div class="card"><div class="kicker blue">アカウント</div><h3>削除するアカウントの確認</h3><p>Officeと同じ画面で削除の対象を確認します。端末に保存した該当アカウントのAIキーも削除します。確認中にアカウントが切り替わると、削除を中止してお知らせします。</p></div>
+        <div class="card"><div class="kicker blue">修正</div><h3>シートとレンダリングの改善</h3><p>空の一覧表を置いたシートも正しく表示されます。ノイズ除去後の輪郭の色ずれを解消し、サンプル集の再読み込みを減らして表示を速くしました。</p></div>
+        <div class="card"><div class="kicker blue">アップデート</div><h3>Macでのアップデート</h3><p>Mac版1.4.0以降は新しいバージョンを自動でダウンロードします。確認すると更新後にアプリが再起動します。1.3以前はインストーラーをダウンロードして実行してください。</p></div>
+      </div>
+      <div class="wrap faq-list" style="margin-top: 28px; max-width: none">
+        <details>
+          <summary>1.6で新しくなったところ</summary>
+          <div class="split">
+            <div class="card"><div class="kicker blue">1.6.1</div><h3>画面は実務の用語で</h3><p>韓国語の画面表示を実務で使う用語に改めました（クリック・入力・指定・オフセット・セグメント数・レイヤー）。コマンド名とショートカットはそのままです。</p></div>
+            <div class="card"><div class="kicker blue">1.6.1</div><h3>使い慣れた手順のまま</h3><p><small>AutoCADのようにグリップをクリックして動かし、コマンドの途中でFROM・TT・&lt;45が使えます。SketchUpの値ボックスに絶対・相対座標と12s・500rを入力でき、RhinoモードではLine・Offset・TrimなどをRhinoの順序で尋ねます。</small></p></div>
+            <div class="card"><div class="kicker blue">1.6.1</div><h3>BIMの修正と速い配列</h3><p>梁、手すり、シャフト、天窓を修正。コピーと配列を高速化し、入力した個数の範囲を確認します。</p></div>
+            <div class="card"><div class="kicker blue">レンダリング</div><h3>空と光が合う最初の1枚</h3><p>空をHošek–Wilkie空モデルに、トーンマッピングをPBR Neutralに変えました。見える空・ガラスに映る空・シーンを照らす光が同じ空から来て、入ってくる光から露出を自動で合わせます。「露出補正（EV）」で明るく・暗くできます。</p></div>
+            <div class="card"><div class="kicker blue">レンダリング</div><h3>仕上げ層と地面、目の高さ</h3><p>IFCの仕上げ層を読み、屋上の芝のような仕上げを実寸の模様で描きます。地面はエントランス階の床のすぐ下に敷き、「目の高さを提案」で人の目の高さから水平に見た視点を受け取れます。</p></div>
+            <div class="card"><div class="kicker blue">レンダリング</div><h3>止めて、軽く回す</h3><p>レンダリングを一時停止して再開できます。視点を動かす間は簡易プレビューに切り替わります。</p></div>
+            <div class="card"><div class="kicker blue">セブン</div><h3>研究所の小さな鳥、セブン</h3><p>ときどき飛んできて作図領域の隅にとまり、いまの作業に合ったヒントを1行教えてくれます。ステータスバーの端の小さな家を押すと出入りします。文字を入力しているときやウィンドウが開いているときは出てこず、設定でオフにできます。</p></div>
+            <div class="card"><div class="kicker blue">BIM</div><h3>高さは「階高に連動」ボタンで</h3><p>上の階に結ばれた壁・柱・シャフト・階段の高さ欄は、階が決めた高さを表示します。横の「階高に連動」ボタンでほどくと今の高さのまま数値に変わり、同じ場所のボタンでまた結びます。</p></div>
+          </div>
+        </details>
+        <details>
+          <summary>1.5で新しくなったところ</summary>
+          <div class="split">
+            <div class="card"><div class="kicker blue">1.5.1</div><h3>形式が保てるものを表示</h3><p>保存・書き出しの画面で、形式ごとに3D形状・図面・レイヤー・材質・BIM情報・設計作業を保てるかを表示し、抜けるものは「形式の限界」か「未対応」かを理由とともに示します。「すべての形式を比べる」で12形式の互換表を見られます。</p></div>
+            <div class="card"><div class="kicker blue">1.5.1</div><h3>受け取ったファイルはそのまま</h3><p>編集したDWGが保存できなかった問題、2004以降のDWGのソリッドが回転して置かれる問題、平面で保存した図面が斜めに開く問題、書き出したIFCを開き直すと壁が長くなる問題を直しました。</p></div>
+            <div class="card"><div class="kicker blue">1.5.1</div><h3>BIMとAIをより安全に</h3><p>同じマスを2回BIMに変換しても壁が重ならず、勾配屋根・スラブは厚みの測り方を選べます。AIがプロジェクトフォルダの外や既存のファイルを変えようとすると、先に確認します。</p></div>
+            <div class="card"><div class="kicker blue">ライブラリ</div><h3>ドア16種・窓13種を絵で選ぶ</h3><p>ドア・窓・階段のコマンド中は右パネルの一番上に形の絵が出て、押すとその形で置かれます。防火ドア・3枚連動引戸・ドレーキップ窓・バルコニー二重窓まで選べ、⌘Kに形の名前を打ってもその形で始まります。</p></div>
+            <div class="card"><div class="kicker blue">階段・手すり</div><h3>階段は平面の絵で選ぶ</h3><p>直階段・L字・折り返し・U字回り・円形の階段を平面の絵で選び、手すりは壁手すり・階段手すり・バルコニー手すり・フェンスから選びます。蹴上げの下に「この高さで17段・実際176 mm」のように実際の段数と高さが出ます。</p></div>
+            <div class="card"><div class="kicker blue">階段の基準</div><h3>学校・共同住宅などの寸法基準で</h3><p>階段の「寸法基準」（小学校・共同住宅の共用階段など、韓国の基準）を選ぶと、蹴上げ・踏面・有効幅をその基準で確かめ、踊り場・手すりの高さと間隔・窓台の高さも見ます。外れると、警告一覧に条文・施行日とともに表示されます。</p></div>
+            <div class="card"><div class="kicker blue">家具・設備</div><h3>家具・設備が44種に</h3><p>ダイニングセット・下駄箱・洗面化粧台・L字キッチン・食洗機・洗濯機・乾燥機・ライン照明が加わり、32種から44種になりました。大きさを変えると3Dと平面が一緒に変わります。</p></div>
+            <div class="card"><div class="kicker blue">IFC</div><h3>形どおりに書き出すIFC</h3><p>ドアの開き方、窓の割り付け、階段の形、手すり・スロープ・天窓の種類を形どおりに書き出します。書き出したドア・窓を読み直すと同じ形に戻り、立面図にはドア・窓の開き方向の記号が描かれます。</p></div>
+            <div class="card"><div class="kicker blue">もっと簡単に</div><h3>はじめての人が迷っていたところ</h3><p>最初に描く長さを「12 m (12000 mm)」のように2つの単位で表示し、壁を描く途中でEscを押すと描いていた壁だけが終わります。閉じた壁の内側を一度押すと床ができ、マスの面をひとつ押すだけでマス全体が階・壁・床になります。</p></div>
+            <div class="card"><div class="kicker blue">ウォークスルー</div><h3>はじめて開くとウォークスルーが1章</h3><p>最初の画面の質問ひとつに答えると、その仕事に合うウォークスルーが1章だけ一度開きます（建築設計 → 部屋ひとつ、2D図面 → 平面1枚）。閉じたウォークスルーは⌘Kからその続きで開き直せます。</p></div>
+            <div class="card"><div class="kicker blue">AI</div><h3>AIの提案を受け取る3つの方法</h3><p>「ひとつずつ確認」「重要なものだけ確認」「すべて自動で受け取る」から選びます。「重要なものだけ確認」は新しく作ったものは受け取り、削除・修正・法規の上限を新たに超えるもの・自分で入れた寸法を変えるものだけを確認します。自動で受け取ったものも⌘Zひとつでカードに戻ります。</p></div>
+            <div class="card"><div class="kicker blue">AI</div><h3>文書をドロップして質問</h3><p>PDF・HWP・HWPX・DOCX・XLSX・PPTXファイルをAIウィンドウにドロップして、一緒に質問できます。テキストはこのコンピューターで取り出し、電話番号・メール・住民登録番号の形を伏せてから送ります。長い文書は、AIが必要な部分だけを探して読みます。</p></div>
+            <div class="card"><div class="kicker blue">AI</div><h3>働くAIが見える</h3><p>何段階もかかる仕事は、AIがまず計画を書き、進行カードに何段階目かが出ます。作業中にも言葉を足せ、ほかのアプリを使っている間に作業が終わると、Dock（Windowsはタスクバー）のアイコンと短い音で知らせます。</p></div>
+            <div class="card"><div class="kicker blue">ご意見</div><h3>吹き出しひとつでご意見を</h3><p>上のバーの右にある吹き出し（⌘⇧F、WindowsはCtrl+Shift+F）から、改善点・機能の提案・不具合を書いて送ると受付番号が出ます。画面の画像は、チェックしたときだけ一緒に送られます。</p></div>
+          </div>
+        </details>
+        <details>
+          <summary>1.4で新しくなったところ</summary>
+          <div class="split">
+            <div class="card"><div class="kicker blue">モジュール</div><h3>企画から運用まで、同じモデルで</h3><p>要件・避難・変更の影響・図面の発行・数量・内訳・工程表・現場・資材・確認・引き渡し・運用。企画から運用までの12の仕事がモジュールとして入りました。エクスプローラーの「モジュール」グループや検索（⌘K、WindowsはCtrl+K）で名前から開くと、中央のタブで開きます。</p></div>
+            <div class="card"><div class="kicker blue">モジュール</div><h3>表とモデルをいっしょに</h3><p>モジュールのタブで「モデルと一緒に見る」を押すと、モデルが上、表が下に並びます。モデルで要素を選ぶと表がその行へ移り、行を押すとその行の要素が選ばれます。ビュー上の「色で見る」でモジュールを選ぶと、そのモジュールが見たもの（変更・不一致・完了）がモデルに色で表示されます。</p></div>
+            <div class="card"><div class="kicker blue">数量・内訳</div><h3>モデルの形から測る数量</h3><p>コンクリート・型枠・仕上げ・建具をモデルの形から測り、行ごとに式を残します。内訳では材料費・労務費・経費の単価を付け、XLSXで書き出して再度読み込んでも、入力値を保持します。</p></div>
+            <div class="card"><div class="kicker blue">現場・確認・引き渡し</div><h3>現場の記録がモデルに残ります</h3><p>図面の上で位置を指して写真と直す箇所を残し、見て測ったものを要素ごとに記録します。確認した資産と受け取った書類は、アプリなしで開ける引き渡しパッケージとCOBieで渡し、渡したあとに変わったことも分かります。</p></div>
+            <div class="card"><div class="kicker blue">要素の履歴</div><h3>この壁に何があったか</h3><p>要素をひとつ選ぶと、右パネルの「履歴」に、作られた時、今回開いてからの変更（人・AI・自動化・モジュール）、固定した値、現場・確認・運用・工程表の記録が新しい順に表示されます。モジュールの記録行を押すとそのモジュールのタブが開きます。今回開いてからの変更はファイルに保存されず、ファイルには要素ごとの最後の変更が残ります。</p></div>
+            <div class="card"><div class="kicker blue">画面</div><h3>仕事は増えて、画面は軽く</h3><p>上のバーはファイル・元に戻す・作業スペース・検索・AI・パネルを中心に小さくしました。やることは右パネルの一か所に、AI・自動化・モジュールの提案はビュー下のカードひとつに届きます。別々に開いていた設定ウィンドウ8つは、設定ウィンドウひとつにまとまりました。</p></div>
+            <div class="card"><div class="kicker blue">検索</div><h3>検索ひとつで</h3><p>コマンド・すべての道具・機能マップ・ほかのソフトで使っていた名前（LINE、PUSHPULLなど）を、検索ウィンドウ（⌘K、WindowsはCtrl+K）ひとつで探します。</p></div>
+            <div class="card"><div class="kicker blue">AI</div><h3>自分のキーで使うHyper AI</h3><p>ログインしたあと、AIウィンドウの「自分のAIキー」に使用するAIのAPIキーを入れると、その会社で使えるモデルを選んで使えます。キーはこのコンピュータの資格情報（Macはキーチェーン、Windowsは資格情報マネージャー）に保管します。</p></div>
+            <div class="card"><div class="kicker blue">AI</div><h3>外のAIの作業が見えます</h3><p>外部エージェントがアプリで作業すると、ウィンドウ上の帯に誰が何をしているかが表示されます。［画面を追う］でAIが作っている場所を追い、［停止］でそのAIの次の要求を止めます。AIが作ったものは、人が受け入れるか破棄する提案です。</p></div>
+            <div class="card"><div class="kicker blue">AIレンダー</div><h3>建物はそのままに</h3><p>レンダービューで「建物はそのままにする」をオンにすると、AIは背景と周囲だけを変え、建物の部分はレンダーのまま残します。</p></div>
+            <div class="card"><div class="kicker blue">アップデート</div><h3>Macでは自分でアップデート</h3><p>1.4.0はこれまでどおりダウンロードしてインストールします。次のバージョンからは、Macアプリが新しいバージョンを裏で受け取っておき、確認すると入れ替えて開き直します。WindowsはMicrosoft Storeがアップデートします。</p></div>
+          </div>
+        </details>
+        <details>
+          <summary>1.3で新しくなったところ</summary>
+          <div class="split">
+            <div class="card"><div class="kicker blue">1.3.14</div><h3>面積は正しく、大きな建物は速く</h3><p>内蔵と外付けのグラフィックスを両方持つWindowsノートPCで、起動直後に終了していた原因を修正しました。廊下がコアを囲む平面の室面積、開口のある床の面積、mm以外の文書の数量と金額が正しく出るようになり、ドアや窓だけを選んで移動・コピーできます。AI提案を受け入れる前に変わる寸法を確認でき、壁の多い大きな建物でも速く編集できます。</p></div>
+            <div class="card"><div class="kicker blue">1.3.13</div><h3>図面セットに一覧表も</h3><p>「図面セットをつくる」に建具・室の一覧表シートが加わりました。とても大きな図面はグラフィックカードが許す範囲まで表示し、一部だけを表示するときは画面でお知らせします。薄い文字が読みやすくなり、AI提案の受け入れ後の面積がより正確になりました。アプリで発行したりシートPDFを書き出したりするときも、図面が図枠からはみ出すとお知らせします。</p></div>
+            <div class="card"><div class="kicker blue">1.3.12</div><h3>AIの変更はすべて提案</h3><p>AIが既存のものを修正・移動・削除した内容も紫色の提案として残り、破棄すれば元に戻ります。AIエージェントはAIパネルからワンクリックで接続できます。シートの立面記号と一覧表は選んだとおりに描かれ、AIやコマンドラインで図面集PDFを書き出すとき、図面が図枠からはみ出すとお知らせします。</p></div>
+            <div class="card"><div class="kicker blue">1.3.11</div><h3>ドア・窓メーカー</h3><p>ドア7種・窓7種の形から選んで、幅と高さに合わせて変わるドアと窓を作り、選んだドア・窓にそのまま使えます。非表示にしたものはビュー下の帯と一覧に表示され、ひとつずつ表示に戻せます。法規チェックに共同住宅の採光斜線と同じ敷地の2棟間の距離が加わり、外部AIはワンクリックでつながります。</p></div>
+            <div class="card"><div class="kicker blue">1.3.10</div><h3>Hyper AIの接続方法</h3><p>APIキーかMCPで接続できます。AIパネルから接続設定をコピーし、複数の文書を切り替えて作業できます。敷地と用途地域から北側斜線を反映した最大ボリュームを作成します。</p></div>
+            <div class="card"><div class="kicker blue">1.3.9</div><h3>屋根面積と仕上表</h3><p>屋根の集計表に勾配・軒を含めた屋根面積が加わり、材料集計と内訳も屋根をこの面積で数えます。室に床・壁・天井の仕上げと幅木の欄が加わり、室の集計表が仕上表になってIFCにも出ます。ノードグラフの「太陽の方向」ノードは、日付・時刻・位置から太陽の方位と高度を出します。</p></div>
+            <div class="card"><div class="kicker blue">1.3.5</div><h3>寸法の単位</h3><p>寸法は建築の慣習どおり、mm・小数なしが基本です。寸法を選ぶとインスペクターの「寸法単位」で小数1〜2桁、フィート・インチ、インチに切り替えられ、文書の寸法がまとめて変わります。DWGに書き出すと寸法スタイルも一緒に出るので、再編集しても同じ文字のまま。単位のないSTL・OBJ・PLYは、開くときに単位を選びます。</p></div>
+            <div class="card"><div class="kicker blue">1.3.4</div><h3>読み込みと外部参照</h3><p>文字や素材だけのSKPも開けます。読み込みエラーや欠落したUSD・DWG参照名を通知します。縮尺を変えても手入力の寸法は印刷サイズで表示し、狭い画面ではメニュー名を短縮します。</p></div>
+            <div class="card"><div class="kicker blue">1.3.3</div><h3>回転軸と矢印キー</h3><p>3Dで回転するとき、下のコマンドラインのX軸・Y軸・Z軸チップで回転軸を選びます。線・移動・コピーでは、矢印キーで基準軸に固定します（→ X · ← Y · ↑ Z（3D） · ↓ 解除）。3Dでズームアウトしても、モデルに付いた文字がモデルと一緒に大きく・小さくなります。</p></div>
+            <div class="card"><div class="kicker blue">1.3.2</div><h3>壁の集計表とIFC</h3><p>壁厚の変更を体積と集計表に反映。IFCを開き直しても窓とドアが残り、ノートパソコンの画面に確認申請のパネルとツールバーが収まります。</p></div>
+            <div class="card"><div class="kicker blue">1.3.1</div><h3>問題を報告</h3><p>「ヘルプ › 問題を報告」（⌘⇧F）から説明と選んだ画像だけを送信。画像は事前に確認できます。受付番号が発行され、修正後はアプリでお知らせします。</p></div>
+            <div class="card"><div class="kicker blue">1.3.0</div><h3>はじめやすく</h3><p>スタート画面は「何をしますか？」のひとつだけを聞きます。2D図面・3Dモデル・曲面モデル・建築設計・はじめて、から選ぶと、作業スペース・ツール・ショートカットがまとめて合わせられ、新規文書・サンプル・受け取ったファイルを開くが一番上に並びます。</p></div>
+            <div class="card"><div class="kicker blue">1.3.0</div><h3>10分チュートリアル</h3><p>アプリ内の「10分チュートリアル：自分の家をひとつ」が、次に押す場所を示しながら、壁・ドア・窓・床・屋根・部屋・断面まで一緒に建てます。スタート画面・ヘルプ・⌘Kから選んだときだけ開きます。</p></div>
+            <div class="card"><div class="kicker blue">1.3.0</div><h3>次にすること</h3><p>何も選んでいないとき、インスペクターの一番上に「次にすること」が出ます。平面では、壁を描く・ドアを入れる・窓を入れる・断面をつくる・このビューをPDFに・図面セットをつくるをワンクリックで始められます。</p></div>
+            <div class="card"><div class="kicker blue">1.3.0</div><h3>このビューをPDFに、図面セット</h3><p>用紙と縮尺を選ぶだけで、いま見ている平面・断面・立面・3Dをシートに置いてPDFにします。「図面セットをつくる」は、階ごとの平面、4面の立面、断面を同じ縮尺で1枚ずつ並べ、ひとつのPDFにまとめます。</p></div>
+            <div class="card"><div class="kicker blue">1.3.0</div><h3>設計自動化をより正確に</h3><p>敷地・法規条件・チェック・BIMへ・図面セットのカードはその場で計算します。法規条件は建築確認チェックの設定（住所・用途地域）にある条例・法定上限を出典つきで示し、マス案と要項の読み込みはHyper AIかMCPでつないだ自分のAIが担当します。</p></div>
+            <div class="card"><div class="kicker blue">1.3.0</div><h3>韓国語コマンドとノートPCの画面</h3><p>韓国語のコマンド名はSpaceでも実行できます。幅の狭いノートPCではエクスプローラーをたたんでキャンバスを広げます。⌘Kのすべてのコマンドにひとこと説明がつき、AIがコマンドを誤って呼ぶと、正しい形と例を返します。</p></div>
+          </div>
+        </details>
       </div>
     </section>
   </main>
 
 
-  <footer>
+  <footer id="footer">
     <div class="wrap">
       <div>
         <a class="brand" href="index.html"><svg class="logo" role="img" aria-label="HyperSeven CAD" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 859.05 94.2" width="859.05" height="94.2" data-hs7="still"><g class="hs7" transform="translate(0 0) scale(1.03975)" data-front="#111318" data-back="#2747F0"><path class="hs7-front" d="M0 0L58 0L50.36 18L0 18Z" fill="#111318"/><path class="hs7-stem" d="M58 0L69.91 18L48.69 68L29.14 68Z" fill="#2747F0"/></g><path transform="translate(84.29 70.7)" fill="#111318" d="M5.37 0H21.97V-28.61H50.39V0H66.99V-70.7H50.39V-42.19H21.97V-70.7H5.37Z M84.01 19.92C96.41 19.92 102.46 13.87 105.39 5.18L125.51 -53.03H108.13L98.07 -14.94H97.48L87.42 -53.03H70.24L89.09 1.86L88.5 3.52C87.03 7.03 84.98 7.32 82.25 7.32C80.3 7.32 77.95 7.32 75.8 7.13V19.63C77.95 19.82 80.88 19.92 84.01 19.92Z M128.86 19.92H145.36V-8.59H145.75C147.8 -3.81 152.49 0.78 160.69 0.78C172.41 0.78 181.89 -8.5 181.89 -26.46C181.89 -45.12 171.93 -53.71 160.69 -53.71C152.3 -53.71 147.71 -48.73 145.75 -43.95H145.17V-53.03H128.86ZM144.97 -26.56C144.97 -35.35 148.68 -40.82 155.03 -40.82C161.48 -40.82 164.99 -35.16 164.99 -26.56C164.99 -17.77 161.48 -12.11 155.03 -12.11C148.68 -12.11 144.97 -17.77 144.97 -26.56Z M213.48 0.98C227.25 0.98 236.34 -5.66 238.29 -16.02H222.96C221.59 -12.89 218.27 -10.94 213.78 -10.94C207.14 -10.94 202.94 -15.33 202.94 -22.17V-22.46H238.48V-26.66C238.48 -44.24 227.74 -53.71 212.9 -53.71C196.98 -53.71 186.73 -42.68 186.73 -26.27C186.73 -9.38 196.88 0.98 213.48 0.98ZM202.94 -32.13C203.18 -37.65 207.43 -41.8 213.29 -41.8C218.95 -41.8 223.05 -37.79 223.15 -32.13Z M245.18 0H261.68V-29C261.68 -35.35 266.18 -39.65 272.33 -39.65C274.38 -39.65 277.31 -39.36 278.87 -38.87V-53.22C277.5 -53.52 275.75 -53.81 274.18 -53.81C268.32 -53.81 263.64 -50.39 261.68 -43.46H261.2V-53.03H245.18Z M321.79 -49.71H337.81C337.61 -62.79 327.16 -71.68 310.86 -71.68C294.84 -71.68 283.22 -62.89 283.32 -49.8C283.32 -39.16 290.74 -33.11 302.95 -30.27L310.37 -28.52C318.18 -26.76 321.79 -24.61 321.89 -20.51C321.79 -16.02 317.59 -12.89 310.56 -12.89C302.95 -12.89 297.87 -16.41 297.48 -23.24H281.46C281.75 -7.03 293.18 0.98 310.76 0.98C328.34 0.98 338.69 -7.13 338.79 -20.51C338.69 -31.84 330.78 -38.57 317.2 -41.6L311.05 -43.07C304.7 -44.43 300.41 -46.58 300.5 -50.98C300.6 -54.98 304.02 -57.91 310.76 -57.91C317.59 -57.91 321.4 -54.88 321.79 -49.71Z M369.59 0.98C383.36 0.98 392.44 -5.66 394.39 -16.02H379.06C377.69 -12.89 374.37 -10.94 369.88 -10.94C363.24 -10.94 359.04 -15.33 359.04 -22.17V-22.46H394.59V-26.66C394.59 -44.24 383.85 -53.71 369 -53.71C353.09 -53.71 342.83 -42.68 342.83 -26.27C342.83 -9.38 352.99 0.98 369.59 0.98ZM359.04 -32.13C359.29 -37.65 363.53 -41.8 369.39 -41.8C375.06 -41.8 379.16 -37.79 379.26 -32.13Z M451.16 -53.03H433.78L423.82 -16.21H423.23L413.17 -53.03H395.89L414.05 0H432.9Z M479.21 0.98C492.98 0.98 502.07 -5.66 504.02 -16.02H488.69C487.32 -12.89 484 -10.94 479.51 -10.94C472.87 -10.94 468.67 -15.33 468.67 -22.17V-22.46H504.21V-26.66C504.21 -44.24 493.47 -53.71 478.63 -53.71C462.71 -53.71 452.46 -42.68 452.46 -26.27C452.46 -9.38 462.61 0.98 479.21 0.98ZM468.67 -32.13C468.91 -37.65 473.16 -41.8 479.02 -41.8C484.68 -41.8 488.78 -37.79 488.88 -32.13Z M527.41 -30.37C527.41 -36.52 531.03 -40.23 536.5 -40.23C541.96 -40.23 545.19 -36.62 545.19 -30.66V0H561.59V-33.79C561.69 -45.8 554.37 -53.71 543.23 -53.71C535.42 -53.71 529.56 -49.8 527.12 -43.36H526.54V-53.03H510.91V0H527.41Z"/><path transform="translate(665.61 70.7)" fill="#111318" d="M57.13 -48.54H64.16C61.72 -61.91 50.98 -71.68 36.04 -71.68C18.07 -71.68 5.27 -57.52 5.27 -35.35C5.27 -13.18 18.07 0.98 36.04 0.98C50.98 0.98 61.82 -8.98 64.16 -22.17H57.13C55.18 -12.5 46.78 -5.57 36.04 -5.57C22.75 -5.57 12.11 -16.02 12.11 -35.35C12.11 -54.69 22.75 -65.14 36.04 -65.14C46.78 -65.14 55.18 -58.2 57.13 -48.54Z M77.33 0 84.75 -21H114.14L121.56 0H128.89L103.2 -70.7H95.68L70 0ZM86.99 -27.15 99.2 -61.72H99.69L111.99 -27.15Z M159.94 0C181.23 0 193.43 -13.28 193.43 -35.55C193.43 -57.52 181.42 -70.7 161.11 -70.7H138.94V0ZM145.88 -6.25V-64.45H160.72C177.71 -64.45 186.6 -53.61 186.6 -35.55C186.7 -17.29 177.52 -6.25 159.55 -6.25Z"/></svg></a>
@@ -395,7 +570,7 @@
           <h4>ヘルプ</h4>
           <ul>
             <li><a href="features.html">機能</a></li>
-            <li><a href="../notes.html">更新履歴（韓国語）</a></li>
+            <li><a href="notes.html">更新履歴</a></li>
             <li><a href="office.html#faq">よくある質問</a></li>
             <li><a href="../llms.txt">AIエージェント向けガイド</a></li>
           </ul>
@@ -414,8 +589,9 @@
       </div>
     </div>
   </footer>
-  <script src="../assets/site.js?v=17014c7409" data-root="../"></script>
-  <script src="../assets/brand/hs7.js?v=e91caa3d9c" defer></script>
-  <script src="../assets/seven.js?v=462602d61c" defer></script>
+  <script src="../assets/site.js?v=0fc2617fae" data-root="../"></script>
+  <script src="../assets/brand/hs7.js?v=53fdd6db13" defer></script>
+  <script defer src="../assets/home/light.js?v=cd020197bf"></script>
+  <script defer src="../assets/home/home.js?v=263f9aaa4d"></script>
 </body>
 </html>

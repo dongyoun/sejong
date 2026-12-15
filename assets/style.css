@@ -1,16 +1,16 @@
 /* 하이퍼세븐 랩스 — 밝은 테마 하나. 색 이름: 먹(ink) · 주(ver, 오피스) · 청(blue, 캐드)
    시스템이 어두운 모드여도 바꾸지 않는다 (color-scheme: light). */
 :root {
-  /* 2026-12-08 개편: 흰 바탕 · 먹(ink) 글 · 옅은 돌색(soft) 띠 · 주(ver)는 브랜드 표시에만 조금. 청(blue)은 캐드 아이콘의 색 */
-  --ink: #111318;
-  --text: #2b2e35;
-  --muted: #5b5f68;
+  /* 흰 바탕, 따뜻한 먹색과 주홍. 청색은 캐드 아이콘에 쓴다. */
+  --ink: #21191a;
+  --text: #362b29;
+  --muted: #655956;
   --faint: #8b8f97;
   --line: #e2e2dd;
   --line-soft: #ecece8;
   --line-strong: #c9c9c3;
   --bg: #ffffff;
-  --soft: #f5f5f2;
+  --soft: #faf6f2;
   --ver: #f2481d;
   --ver-ink: #c13a12;
   --ver-soft: #fdf2ee;
@@ -97,87 +97,117 @@ code {
   font-size: 14px;
 }
 
-/* 머리 막대 */
+/* 공통 유리 막대. 작은 화면에서는 계정과 언어를 첫 줄에 고정한다. */
+:root { --top-height: 68px }
 .top {
   position: sticky;
   top: 0;
   z-index: 50;
-  background: rgba(255, 255, 255, 0.84);
-  -webkit-backdrop-filter: saturate(1.8) blur(16px);
-  backdrop-filter: saturate(1.8) blur(16px);
-  border-bottom: 1px solid transparent;
-  transition: border-color 0.2s;
+  height: var(--top-height);
+  background: rgb(255 250 245 / .84);
+  -webkit-backdrop-filter: blur(22px) saturate(150%);
+  backdrop-filter: blur(22px) saturate(150%);
+  box-shadow: inset 0 -1px rgb(117 48 36 / .1);
+}
+[data-home] .top:not(.stuck) {
+  background: rgb(255 249 238 / .74);
+  box-shadow: inset 0 -1px rgb(255 255 255 / .56);
 }
 .top.stuck {
-  border-bottom-color: var(--line);
+  background: rgb(255 252 247 / .92);
+  box-shadow: inset 0 -1px rgb(117 48 36 / .12), 0 6px 24px -14px #72311e42;
 }
 .top .wrap {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 24px;
-  height: 68px;
+  height: 100%;
+  width: min(1380px, 92%);
+  gap: clamp(6px, 1.2vw, 22px);
 }
-.brand {
+.brand { display: inline-flex; align-items: center }
+.brand :is(img, svg) { height: 22px; width: auto }
+.top .brand { flex: none; margin-right: auto }
+.top nav { display: flex; align-items: center; gap: 2px }
+.top a, .lang summary, .top .motion {
+  min-height: 44px;
+  min-width: 44px;
   display: inline-flex;
   align-items: center;
-  flex: none;
-}
-.brand img,
-.brand svg {
-  height: 24px;
-  width: auto;
-}
-.top nav {
-  display: flex;
-  align-items: center;
-  gap: 2px;
-}
-.top nav a {
-  padding: 8px 12px;
-  border-radius: 10px;
-  font-size: 15px;
-  font-weight: 500;
-  color: var(--text);
+  justify-content: center;
+  gap: 6px;
+  line-height: 1.25;
   text-decoration: none;
+  color: var(--ink);
   white-space: nowrap;
-  transition: background 0.15s, color 0.15s;
+  border-radius: 14px;
 }
-.top nav a:hover {
-  background: var(--soft);
-  color: var(--ink);
-}
-.top nav a[aria-current='page'] {
-  color: var(--ink);
-  font-weight: 700;
-}
-.top nav .nav-cta {
-  margin-left: 8px;
-  padding: 8px 16px;
-  background: var(--ink);
-  color: #fff;
+.top nav a { padding: 8px clamp(8px, .8vw, 14px); font-size: 15px; font-weight: 530 }
+.top nav a[aria-current] { font-weight: 710 }
+.top nav .nav-support, .top .acct-link {
+  background: rgb(255 255 255 / .56);
+  box-shadow: inset 0 0 0 1px rgb(117 48 36 / .13);
+  padding-inline: 14px;
   font-weight: 600;
 }
-.top nav .nav-cta:hover {
-  background: #262a33;
-  color: #fff;
+.top .nav-support span, .heart { color: var(--ver) }
+.top .acct-link { font-size: 14px }
+.acct-link svg { width: 17px; height: 17px }
+.lang { position: relative; flex: none }
+.lang summary { padding: 8px; font-size: 14px; font-weight: 520; list-style: none; cursor: pointer }
+.lang summary::-webkit-details-marker { display: none }
+.lang summary svg { width: 17px; height: 17px }
+.lang:not([open]) .lang-list { display: none }
+.lang-list {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 6px);
+  display: grid;
+  min-width: 150px;
+  padding: 6px;
+  background: #fffdf9;
+  border: 1px solid var(--line);
+  border-radius: 17px;
+  box-shadow: var(--shadow-lg);
 }
-/* 응원하기 — 따뜻한 분홍 (서포터 팩·커피·비트코인으로 이어지는 support.html) */
-.top nav .nav-support {
-  margin-left: 6px;
-  padding: 8px 14px;
-  background: linear-gradient(135deg, #ff8fb1, #ffb37a);
-  color: #4a1424;
-  font-weight: 700;
+.lang-list a { padding-inline: 12px; justify-content: start; font-size: 14px }
+.lang-list a[aria-current], .acct-link[aria-current] { font-weight: 700; background: var(--ver-soft) }
+.top .motion { border: 0; padding: 0; background: transparent; cursor: pointer }
+.top .motion[hidden] { display: none }
+.top .motion svg { width: 26px; height: 26px }
+.top :is(nav a, .acct-link, summary, .motion, .lang-list a):hover, .lang[open] summary {
+  background: rgb(242 72 29 / .1);
 }
-.top nav .nav-support span {
-  color: #c2185b;
+@media (max-width: 960px) {
+  :root { --top-height: 98px }
+  html { scroll-padding-top: 110px }
+  .top .wrap { flex-wrap: wrap; align-content: center; gap: 0 6px }
+  .top nav { order: 1; width: 100%; justify-content: space-between }
+  .top nav a { padding-inline: 8px; font-size: 14px }
+  .top .brand :is(img, svg) { height: 20px }
 }
-.top nav .nav-support:hover {
-  filter: brightness(1.04);
-  background: linear-gradient(135deg, #ff8fb1, #ffb37a);
-  color: #4a1424;
+@media (max-width: 600px) {
+  .top .wrap { gap: 0 2px }
+  .top .brand :is(img, svg) { height: clamp(15px, 4.9vw, 20px) }
+  .top nav a, .top nav .nav-support, .top .acct-link { padding-inline: 6px }
+  .top .acct-link { border-radius: 50% }
+  .top .acct-link span, .lang summary span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
 }
+@media (max-width: 420px) {
+  .top nav a { font-size: 13px; padding-inline: 3px }
+  .top nav .nav-support { gap: 3px }
+}
+@media (max-width: 359px) {
+  .top .brand :is(img,svg) { height: 15px }
+  .top nav .nav-support { font-size: 0; gap: 0 }
+  .top nav .nav-support span { font-size: 16px }
+}
+
 .btn.yellow {
   background: #ffdd55;
   color: #3a2a00;
@@ -683,78 +713,52 @@ kbd {
 
 /* 바닥글 */
 footer {
-  padding: 64px 0 72px;
-  border-top: 1px solid var(--line);
-  background: #fff;
-  font-size: 14.5px;
-  color: var(--muted);
+  background: #fffaf6;
+  color: #67483f;
+  border-top: 1px solid #9c64492b;
+  padding-block: clamp(32px, 4vw, 64px);
+  font-size: 14px;
+  letter-spacing: -.018em;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
 }
+[data-home] footer { border: 0; padding-top: 0 }
 footer .wrap {
+  width: min(1280px, 88.4%);
   display: grid;
-  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
-  gap: 56px;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(24px, 4vw, 64px);
 }
-footer .brand img,
-footer .brand svg {
-  height: 22px;
-}
-footer .tagline {
-  margin-top: 14px;
-  font-weight: 600;
-  color: var(--ink);
-}
-footer .social {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 6px 16px;
-  margin-top: 14px;
-}
-footer .social span {
-  font-size: 13px;
-}
-footer .social a {
-  color: var(--text);
-  font-weight: 600;
+footer a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  min-width: 44px;
+  line-height: 1.35;
   text-decoration: none;
 }
-footer .social a:hover {
-  color: var(--ink);
-  text-decoration: underline;
-  text-underline-offset: 3px;
+footer a:hover { text-decoration: underline; text-underline-offset: 4px }
+footer .brand svg { height: 21px }
+footer .tagline, footer h4, footer .social { color: var(--ink); font-weight: 590 }
+footer .tagline { font-size: 16px }
+footer .social { display: flex; align-items: center; flex-wrap: wrap; gap: 0 16px; margin-top: 12px }
+footer .social a { justify-content: center }
+footer .legal, footer .home-tm { font-size: 13px; text-wrap: pretty }
+footer .legal { margin-top: 12px }
+footer h4 { margin-bottom: 12px; font-size: 14px }
+footer .cols { display: grid; grid-template-columns: 1fr 1fr 1.2fr; gap: 12px }
+footer ul { padding: 0; list-style: none }
+footer .home-tm { grid-column: 1/-1; border-top: 1px solid #9c64492b; padding-top: 24px }
+@media (max-width: 1099px) {
+  footer .wrap { grid-template-columns: minmax(0, 1fr); gap: 32px }
 }
-footer .legal {
-  margin-top: 12px;
-  font-size: 13px;
-  line-height: 1.7;
-}
-footer .legal a {
-  color: var(--text);
-}
-footer .cols {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 24px;
-}
-footer h4 {
-  margin-bottom: 12px;
-  font-size: 13px;
-  font-weight: 700;
-}
-footer ul {
-  display: grid;
-  gap: 9px;
-  padding: 0;
-  list-style: none;
-}
-footer .cols a {
-  color: var(--text);
-  text-decoration: none;
-}
-footer .cols a:hover {
-  color: var(--ink);
-  text-decoration: underline;
-  text-underline-offset: 3px;
+@media (max-width: 699px) {
+  footer .wrap { width: 91.8% }
+  footer .social { gap: 0 10px }
+  footer .cols { gap: 8px; grid-template-columns: repeat(2, minmax(0, 1fr)) }
+  footer .cols > :last-child { grid-column: 1/-1 }
+  footer .cols > :last-child ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 8px }
+  footer .cols .mail-only { grid-column: 1/-1 }
 }
 
 /* 좁은 화면 */
@@ -784,11 +788,6 @@ footer .cols a:hover {
   .toc details[open] summary {
     margin-bottom: 8px;
   }
-  footer .wrap {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 36px;
-  }
-
 }
 @media (max-width: 640px) {
   body {
@@ -796,35 +795,6 @@ footer .cols a:hover {
   }
   .wrap {
     width: calc(100% - 32px);
-  }
-  .top .wrap {
-    flex-wrap: wrap;
-    height: auto;
-    gap: 6px 12px;
-    padding: 12px 0 8px;
-  }
-  .brand img,
-  .brand svg {
-    height: 21px;
-  }
-  .top nav {
-    width: 100%;
-    overflow-x: auto;
-    scrollbar-width: none;
-  }
-  .top nav::-webkit-scrollbar {
-    display: none;
-  }
-  .top nav a {
-    padding: 6px 10px;
-    font-size: 14px;
-  }
-  .top nav a:first-child {
-    padding-left: 0;
-  }
-  .top nav .nav-cta {
-    margin-left: auto;
-    padding: 6px 12px;
   }
   .sec {
     padding: 72px 0;
@@ -839,10 +809,6 @@ footer .cols a:hover {
   .manual td:first-child {
     white-space: normal;
   }
-  footer .cols {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
 }
 
 /* ── 2026-11-06 개편: 언어 고르기 · 플랫폼 판 · 같은 경험 · AI 예시 · 캐드 다섯 손 · 파일 부채 ── */
@@ -852,77 +818,6 @@ body:lang(ja) {
   word-break: normal;
   line-break: strict;
 }
-.top nav {
-  margin-left: auto;
-}
-.lang {
-  position: relative;
-  flex: none;
-}
-.lang summary {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 8px 10px;
-  border-radius: 10px;
-  font-size: 14px;
-  font-weight: 500;
-  color: var(--text);
-  list-style: none;
-  cursor: pointer;
-}
-.lang summary::-webkit-details-marker {
-  display: none;
-}
-.lang summary:hover,
-.lang[open] summary {
-  background: var(--soft);
-}
-.lang summary svg {
-  width: 16px;
-  height: 16px;
-}
-.lang-list {
-  position: absolute;
-  top: calc(100% + 6px);
-  right: 0;
-  z-index: 60;
-  display: grid;
-  min-width: 150px;
-  padding: 6px;
-  border-radius: 12px;
-  background: #fff;
-  border: 1px solid var(--line);
-  box-shadow: var(--shadow);
-}
-.lang-list a {
-  padding: 7px 10px;
-  border-radius: 8px;
-  font-size: 14px;
-  color: var(--text);
-  text-decoration: none;
-}
-.lang-list a:hover {
-  background: var(--soft);
-}
-.lang-list a[aria-current] {
-  font-weight: 700;
-  color: var(--ink);
-}
-
-/* 오피스: 파일 부채 */
-@media (max-width: 640px) {
-  .top .lang {
-    order: 2;
-    margin-left: auto;
-  }
-  .top nav {
-    order: 3;
-    margin-left: 0;
-  }
-
-}
-
 /* 스토어 공개 전후: site.json 의 msStore 가 있으면 <html data-store> — 스토어 단추·글을 보이고, 없으면 .exe 단추·글 */
 html:not([data-store]) .store-only,
 html[data-store] .exe-only {
@@ -1060,32 +955,6 @@ html[data-store] .exe-only {
   .hero-fmts .fmt {
     padding: 4px 9px;
     font-size: 12px;
-  }
-
-}
-
-/* 머리 막대: 641~860px 에서 언어 단추가 화면 밖으로 밀리던 것 — 폰처럼 메뉴를 둘째 줄로 */
-@media (min-width: 641px) and (max-width: 860px) {
-  .top .wrap {
-    flex-wrap: wrap;
-    height: auto;
-    gap: 6px 12px;
-    padding: 12px 0 8px;
-  }
-  .top .lang {
-    order: 2;
-    margin-left: auto;
-  }
-  .top nav {
-    order: 3;
-    width: 100%;
-    margin-left: 0;
-  }
-  .top nav a:first-child {
-    padding-left: 0;
-  }
-  .top nav .nav-cta {
-    margin-left: auto;
   }
 
 }
@@ -1285,19 +1154,6 @@ footer [data-email] {
   .shot-tag {
     top: 34px;
     font-size: 10.5px;
-  }
-
-}
-
-/* 좁은 화면 머리 줄 (2026-11-11): 분홍 응원 단추가 내려받기 단추를 밀어내지 않게 ♥ 만 남긴다 (이름은 aria-label 로) */
-@media (max-width: 640px) {
-  .top nav .nav-support {
-    margin-left: 2px;
-    padding: 6px 11px;
-    font-size: 0;
-  }
-  .top nav .nav-support span {
-    font-size: 15px;
   }
 
 }
@@ -1723,81 +1579,13 @@ h4 {
   background: #ffe1d6;
 }
 
-/* 머리 막대: 흰 바탕에 가는 선 하나 */
-.top {
-  background: #fff;
-  -webkit-backdrop-filter: none;
-  backdrop-filter: none;
-  border-bottom: 1px solid var(--line);
-}
-.top.stuck {
-  border-bottom-color: var(--line);
-}
-.top .wrap {
-  height: 64px;
-}
-.brand img,
-.brand svg {
-  height: 22px;
-}
-.top nav a {
-  padding: 8px 12px;
-  border-radius: 8px;
-  font-size: 15px;
-  font-weight: 500;
-  color: var(--text);
-}
-.top nav a:hover {
-  background: var(--soft);
-  color: var(--ink);
-}
-.top nav a[aria-current='page'] {
-  color: var(--ink);
-  font-weight: 700;
-}
-.top nav .nav-cta {
-  margin-left: 10px;
-  padding: 8px 16px;
-  border-radius: 8px;
-  background: var(--ink);
-  color: #fff;
-  font-weight: 600;
-}
-.top nav .nav-cta:hover {
-  background: #2b2e36;
-  color: #fff;
-}
-/* 응원하기: 늘 보이는 단추는 그대로, 분홍 띠 대신 차분한 테두리 단추 */
-.top nav .nav-support,
-.top nav .nav-support:hover {
-  margin-left: 6px;
-  padding: 7px 13px;
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  background: #fff;
-  color: var(--ink);
-  font-weight: 600;
-  filter: none;
-}
-.top nav .nav-support:hover {
-  background: var(--soft);
-  border-color: var(--line-strong);
-}
-.top nav .nav-support span,
-.heart {
-  color: var(--ver);
-}
-.lang summary {
-  border-radius: 8px;
-}
-
 /* 단추 */
 .btn {
   gap: 10px;
   min-height: 48px;
   padding: 12px 22px;
   border: 1px solid var(--ink);
-  border-radius: 10px;
+  border-radius: 13px;
   background: var(--ink);
   color: #fff;
   font-size: 16px;
@@ -3286,28 +3074,6 @@ figcaption {
   margin-top: 20px;
 }
 
-/* 바닥글: 옅은 돌색 */
-footer {
-  padding: 72px 0 80px;
-  border-top: 1px solid var(--line);
-  background: var(--soft);
-  color: var(--muted);
-}
-footer h4 {
-  font-size: 14px;
-  color: var(--ink);
-}
-footer .legal {
-  font-size: 13px;
-  color: var(--muted);
-}
-footer .wrap {
-  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
-}
-footer .cols {
-  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1fr) minmax(0, 1.25fr);
-}
-
 /* 쪽 맨 끝의 상자가 바닥글에 붙지 않게 (함께 일하기 쪽의 메일 상자 등) */
 main > .wrap:last-child > :last-child {
   margin-bottom: 96px;
@@ -3389,9 +3155,6 @@ main > .wrap:last-child > :last-child {
   #faq .sec-head {
     margin-bottom: 32px;
   }
-  footer .wrap {
-    grid-template-columns: minmax(0, 1fr);
-  }
 }
 @media (max-width: 640px) {
   .wrap {
@@ -3400,31 +3163,6 @@ main > .wrap:last-child > :last-child {
   :lang(en) main h1 br,
   :lang(ja) main h1 br {
     display: none;
-  }
-  /* 머리 막대: 둘째 줄의 메뉴까지 흰 바탕 안에, 단추는 작게 */
-  .top .wrap {
-    height: auto;
-  }
-  .top nav a {
-    padding: 6px 8px;
-    font-size: 14px;
-  }
-  .top nav a:first-child {
-    padding-left: 0;
-  }
-  .top nav .nav-support,
-  .top nav .nav-support:hover {
-    margin-left: 2px;
-    padding: 5px 10px;
-    font-size: 0;
-  }
-  .top nav .nav-support span {
-    font-size: 14px;
-  }
-  .top nav .nav-cta {
-    margin-left: auto;
-    padding: 6px 12px;
-    white-space: nowrap;
   }
   .sec {
     padding: 80px 0;
@@ -3512,13 +3250,6 @@ main > .wrap:last-child > :last-child {
   }
   .tm {
     margin-top: 48px;
-  }
-  footer .cols {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-  /* 문의 칸은 전자우편 주소가 끊기지 않게 한 줄을 다 쓴다 */
-  footer .cols > :last-child {
-    grid-column: 1 / -1;
   }
   .board {
     padding: 16px;
@@ -3897,62 +3628,7 @@ footer .seven-mail a {
   }
 }
 
-/* ── 하이퍼세븐 계정: 머리 막대 단추 · 로그인 쪽 · 내 계정 쪽 (2026-12-13, assets/account.js) ── */
-.acct-link {
-  flex: none;
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 8px 12px;
-  border-radius: 10px;
-  font-size: 14px;
-  font-weight: 600;
-  color: var(--ink);
-  text-decoration: none;
-  white-space: nowrap;
-  border: 1px solid var(--line);
-  transition: background 0.15s, border-color 0.15s;
-}
-.acct-link:hover,
-.acct-link[aria-current] {
-  background: var(--soft);
-  border-color: var(--line-strong);
-}
-.acct-link svg {
-  width: 17px;
-  height: 17px;
-}
-@media (max-width: 860px) {
-  .top .acct-link {
-    order: 2;
-    padding: 6px 10px;
-  }
-}
-/* 폰: 메뉴 줄 오른쪽 끝에 동그란 아이콘만 (글은 화면 읽기 프로그램에만) — 언어 이름 길이와 상관없이 한 줄에 */
-@media (max-width: 640px) {
-  .top nav {
-    flex: 1 1 calc(100% - 46px);
-    width: auto;
-    min-width: 0;
-  }
-  .top .acct-link {
-    order: 4;
-    width: 34px;
-    height: 34px;
-    padding: 0;
-    justify-content: center;
-    border-radius: 50%;
-  }
-  .top .acct-link span {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip: rect(0 0 0 0);
-    white-space: nowrap;
-  }
-}
-
+/* 로그인과 내 계정 */
 .signin {
   padding: 72px 0 104px;
   background: linear-gradient(180deg, var(--soft) 0%, #fff 70%);

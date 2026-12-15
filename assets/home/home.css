@@ -1,0 +1,307 @@
+.liquid {
+  color-scheme: light;
+  --white: #fff;
+  --ivory: #fff6de;
+  --red: #f2481d;
+  --red-light: #ff8454;
+  --red-soft: #ffb17e;
+  --red-pale: #ffd6bd;
+  --red-line: #e18c68;
+  --red-ink: #a34c2c;
+  --red-shade: #b06547;
+  --red-deep: #753024;
+  --amber: #ffb252;
+  --blue: #2747f0;
+  --blue-light: #5ecbff;
+  --blue-soft: #a7c9ff;
+  --blue-pale: #eaf4ff;
+  --blue-line: #ccdeff;
+  --blue-ink: #284ac9;
+  --blue-shade: #5275e3;
+  --blue-deep: #1759d0;
+  --mint: #009573;
+  --mint-light: #2ed6a6;
+  --mint-soft: #65d4ad;
+  --mint-pale: #c8f3e1;
+  --mint-deep: #005d48;
+  --mint-ink: #006d58;
+  --mint-shade: #267363;
+  --mint-line: #85a99f;
+  --chrome: #adbfbb;
+  --chrome-light: #dceeea;
+  --r: 18px;
+  --ink: #29191a;
+  --sheet: rgb(255 250 245 / .59);
+  --milk: rgb(255 255 255 / .5);
+  --gap: clamp(16px, 1.55vw, 30px);
+  --pad: clamp(24px, 5.8vw, 140px);
+  --base: linear-gradient(165deg,#eb5216 5%,#e22949 32%,#d81758 44%,#ff7156 63%,#ffbc61 78%,#fff5bb);
+  margin-top: calc(-1 * var(--top-height));
+  color: var(--ink);
+  font-size: 16px;
+  font-weight: 450;
+  line-height: 1.4;
+  letter-spacing: -.025em;
+}
+.liquid :where(figure, dl, dd) { margin: 0 }
+.liquid figcaption { margin: 0; font: inherit; color: inherit }
+.liquid :is(h1, h2, h3, h4, b, strong) { color: inherit }
+.liquid img { max-width: none }
+.hero {
+  padding-top: var(--top-height);
+  isolation: isolate; position: relative; color: white;
+  background: var(--base);
+}
+.hero::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none; z-index: -2;
+  background: radial-gradient(100% 60% at 102% 1%, #ff90358f, transparent 72%),
+              radial-gradient(70% 42% at 12% 64%, #ffcd77ab, transparent 80%),
+              radial-gradient(70% 46% at 57% 90%, #fffddd99, transparent);
+}
+.liquid :where(a,button) {
+  color: inherit; text-decoration: none; font: inherit; letter-spacing: inherit;
+  display: inline-flex; align-items: center; justify-content: center;
+  touch-action: manipulation; cursor: pointer; border: 0; padding: 0; background: none;
+}
+.liquid :focus-visible { outline: 2px dashed currentColor; outline-offset: 3px }
+[hidden], .motion .play, .stopped .pause { display: none }
+.stopped .play { display: block }
+.symbols { position: absolute; width: 0; height: 0; overflow: hidden }
+#light {
+  position: absolute; inset: 0; z-index: -1; width: 100%; height: 100%;
+  pointer-events: none; visibility: hidden;
+}
+.live #light { visibility: visible }
+:where(.hero,.motion) .ic {
+  width: 32px; height: 32px; fill: none; stroke: currentColor;
+  stroke-width: 1.2; stroke-linejoin: round; stroke-linecap: round;
+}
+.liquid :where(a,button) { min-height: 44px; min-width: 44px }
+:where(.hero) .stage {
+  max-width: 1800px; margin: auto; padding: 0 var(--pad);
+  min-height: calc(100svh - var(--top-height));
+  display: flex; flex-direction: column;
+}
+.headline {
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  flex: 1; text-align: center; padding: clamp(12px,2svh,32px) 0 clamp(32px,5svh,80px);
+  font-weight: 410; font-size: clamp(22px,1.88vw,38px); letter-spacing: -.038em;
+  text-shadow: 0 2px 12px #99132647;
+}
+.apex, .app { border-radius: var(--r); background: var(--sheet); color: var(--ink) }
+.apex {
+  display: flex; align-items: center; padding: .27em 1.1em .27em .49em;
+  font-size: clamp(17px,1.42vw,23px); font-weight: 555; letter-spacing: -.032em;
+  text-shadow: none; border-radius: 40px;
+}
+.source {
+  width: 1.85em; height: 1.85em; margin-right: .35em; border-radius: 56% 44% 62% 38% / 60% 56% 44% 40%;
+  background: radial-gradient(circle at 32% 14%,#fff 1%,transparent 21%),
+    radial-gradient(circle at 52% 81%,#fffbc3,#ffb54b 23%,#ff5652 48%,#e20c49 62%,#fff 77%);
+}
+.live :is(.source,.object) { visibility: hidden }
+.live :is(.apex,.app) { background: transparent }
+.headline h1 {
+  font-size: clamp(52px,5.95vw,112px); font-weight: 340; line-height: 1.16;
+  letter-spacing: -.057em; margin: .22em 0 .115em;
+}
+.matrix {
+  display: inline-block; width: 1.09em; height: .82em; vertical-align: -.12em;
+  background: center / contain no-repeat;
+  color: transparent; text-shadow: none; line-height: 1;
+  filter: drop-shadow(0 0 .052em #fff7c4a1);
+}
+#ai-summary {
+  color: #60381e; text-align: center; font-size: clamp(15px,1.14vw,20px);
+  font-weight: 490; padding: clamp(18px,2.85svh,48px) 0 clamp(23px,3.4svh,56px);
+  text-wrap: balance;
+}
+#ai-summary span { white-space: nowrap }
+:where(.liquid) .office { --lit: #ff8159; --fold: #f2481d }
+:where(.liquid) .cad { --lit: #5b7bff; --fold: #2747f0 }
+.design { --lit: #00d69c; --fold: #009571 }
+.apps {
+  display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: var(--gap);
+  color: var(--ink);
+}
+.app {
+  --inner: clamp(14px,1.6vw,32px);
+  --get: clamp(72px,8.65svh,90px);
+  position: relative; text-align: center;
+  display: grid; grid-template-rows: 1fr auto auto; grid-template-columns: minmax(0,1fr); align-items: center;
+  padding: clamp(13px,2svh,28px) var(--inner) clamp(8px,1.14svh,20px);
+  height: clamp(366px,47.3svh,515px);
+}
+:where(.hero) .more {
+  position: absolute; right: calc(var(--inner) - 6px); top: calc(var(--inner) - 6px);
+  z-index: 2; color: inherit;
+}
+:where(.hero) .more[aria-expanded="true"] .ic { transform: rotate(45deg) }
+.object {
+  width: min(43%,15svh,172px); height: 100%; min-height: 0; justify-self: center;
+}
+.identity { margin: clamp(10px,1.8svh,22px) 0 clamp(16px,2.55svh,36px) }
+.app h2 {
+  font-size: clamp(26px,2.35vw,43px); font-weight: 500;
+  line-height: 1.2; letter-spacing: -.047em;
+}
+.identity p { font-size: clamp(14px,1.08vw,17px); text-wrap: pretty; margin-top: 10px }
+.app ul {
+  display: flex; align-items: start; justify-content: space-evenly; padding: 0;
+  list-style: none; margin-top: clamp(10px,1.55svh,20px); min-height: 5.55em;
+  font-size: clamp(11px,.88vw,15px); line-height: 1.18; letter-spacing: -.02em;
+  font-weight: 515; text-align: center;
+}
+.app li { display: grid; justify-items: center; gap: 3px; white-space: nowrap }
+:where(.liquid) .office li { min-width: 16% }
+.design li { min-width: 23% }
+:where(.liquid) .cad ul { justify-content: space-between; font-size: clamp(10px,.835vw,14px) }
+.app .art {
+  width: clamp(30px,min(2.75vw,4.6svh),50px); height: auto; aspect-ratio: 1;
+  stroke-width: 2; stroke-linejoin: round; pointer-events: none;
+}
+.format { display: block; font-size: .93em; font-weight: 455; opacity: .87 }
+.dot { display: none }
+.sr { position: absolute; clip-path: inset(50%); overflow: hidden; width: 1px; height: 1px }
+.gathering .app :is(.art,li > span) { opacity: 0 }
+.gathering .app .art { will-change: transform, opacity }
+.downloads {
+  display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px; align-self: end;
+}
+:where(.hero) .get, .waiting {
+  width: 100%; height: var(--get); border-radius: var(--r);
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 595; line-height: 1.26; letter-spacing: -.03em;
+  font-size: clamp(14px,1.055vw,19px); background: var(--milk);
+}
+:where(.hero) .get { gap: .42em; text-align: left; white-space: nowrap }
+:where(.hero) .get .ic { order: -1; width: 1.72em; height: 1.72em; flex: none; stroke-width: 1.4 }
+:where(.hero) .get small {
+  display: block; margin-top: .34em; font-size: max(11.5px,.79em);
+  font-weight: 445; letter-spacing: -.012em; opacity: .84;
+}
+.downloads > :first-child .get { background: white; color: #211716 }
+.alt {
+  width: 100%; min-height: 44px; font-size: clamp(13px,.98vw,17px);
+  font-weight: 475; opacity: .86;
+}
+.waiting { margin-bottom: 44px; font-weight: 510; align-self: end }
+.hero button:hover { opacity: .76 }
+.alt:hover { opacity: 1; text-decoration: underline; text-underline-offset: .24em }
+:where(.hero) .get:hover { background-color: rgb(255 255 255 / .76) }
+:where(.hero) .get:active { transform: scale(.98) }
+
+@media (prefers-reduced-motion: no-preference) {
+  :where(.hero) .more .ic, :where(.hero) .get { transition: transform .28s ease, background-color .3s ease }
+  :where(.hero) .get:hover { transform: translateY(-3px) }
+  :where(.hero) .get:active { transform: translateY(0) }
+}
+@media (max-width: 1250px) {
+  .liquid { --pad: 3.4vw }
+  .app { --inner: 14px }
+  .downloads { gap: 7px }
+  :where(.hero) .get { gap: 5px }
+  :where(.hero) .get .ic { width: 22px; height: 22px }
+}
+@media (min-width: 961px) and (max-width: 1199px) {
+  .app { --get: 88px }
+  :where(.hero) .get { flex-direction: column; text-align: center }
+}
+@media (min-width: 961px) {
+  .show-info .identity p { position: absolute; left: var(--inner); right: var(--inner); padding: 0 .7em }
+  .show-info ul { visibility: hidden }
+}
+@media (min-width: 961px) and (max-height: 800px) {
+  .headline { padding: 8px 0 24px; font-size: min(1.92vw,3.1svh) }
+  .headline h1 { font-size: min(5.95vw,9svh) }
+  .identity { margin: 7px 0 14px }
+  .app h2 { font-size: min(2.5vw,4.1svh) }
+  .app ul { margin-top: 9px; min-height: 64px }
+  #ai-summary { padding: 18px 0 }
+}
+@media (max-width: 960px) {
+  .liquid { --pad: 5vw; --gap: 14px }
+  .apps { grid-template-columns: minmax(0,1fr) }
+  :where(.hero) .stage { max-width: 750px }
+  .headline { padding: 24px 0 36px }
+  .headline h1 { font-size: min(7.9vw,60px) }
+  .app {
+    --mark: 88px; --get: 72px;
+    grid-template-columns: var(--mark) minmax(0,1fr); grid-template-rows: auto auto;
+    padding: 14px 20px 2px; height: auto; column-gap: 18px;
+  }
+  .identity { text-align: left; margin: 0; min-width: 0 }
+  .app h2 { font-size: 27px; padding-right: 34px }
+  .object { width: var(--mark); height: var(--mark) }
+  :where(.hero) .more { top: 8px; right: 9px }
+  .app ul { justify-content: start; gap: 3%; min-height: 0; margin-top: 6px; font-size: 13px }
+  :where(.liquid) .cad ul { font-size: 12px }
+  .app .art { width: 38px }
+  .downloads, .waiting { grid-column: 1 / -1; margin: 12px 0 0 }
+  :where(.hero) .get, .waiting { font-size: 16px }
+  :where(.hero) .get .ic { width: 26px; height: 26px }
+  .design { padding-bottom: 16px }
+  #ai-summary span { display: block }
+}
+@media (max-width: 600px) {
+  .liquid { --pad: 4.1vw; --gap: 10px }
+  :where(.hero,.motion) .ic { width: 26px; height: 26px }
+  .headline { padding: 7px 0 20px; font-size: min(4.39vw,22px) }
+  .apex { font-size: 14px }
+  .headline h1 { font-size: 8.9vw; font-weight: 375; margin: .29em 0 .14em }
+  .app {
+    --mark: min(15vw,76px); --get: clamp(55px,7.15svh,68px);
+    padding: 10px 3.1vw 0; column-gap: 2vw;
+  }
+  .app h2 { font-size: clamp(19px,5.4vw,26px); font-weight: 530 }
+  .app ul { margin-top: 4px; gap: 1%; font-size: min(2.85vw,13px) }
+  .app li { gap: 1px }
+  :where(.liquid) .office li { min-width: 17.8% }
+  .design li { min-width: 26% }
+  .design li > span { font-size: 1.06em }
+  :where(.liquid) .cad ul { justify-content: space-between; gap: 0; font-size: min(2.56vw,13px) }
+  .app .art { width: min(7.2vw,37px) }
+  :where(.hero) .more { right: 5px; top: 1px }
+  :where(.hero) .more .ic { width: 23px; height: 23px }
+  .downloads, .waiting { margin-top: 9px }
+  :where(.hero) .get, .waiting { font-size: clamp(13px,3.54vw,16px) }
+  :where(.hero) .get small { font-size: max(11px,.82em) }
+  :where(.hero) .get .ic { width: 22px; height: 22px }
+  .identity p { font-size: 13px; margin: 4px 0 8px }
+  .design { padding-bottom: 13px }
+  .waiting { height: 50px }
+  #ai-summary { font-size: min(3.11vw,15px); line-height: 1.5; padding: 13px 0 max(14px,env(safe-area-inset-bottom)) }
+}
+@media (max-width: 365px) {
+  :where(.hero) .get { gap: 3px; font-size: 12px }
+  :where(.hero) .get small { font-size: 10px }
+  :where(.hero) .more { top: 0; right: 0 }
+  .alt { font-size: 12px }
+}
+
+/* 긴 영문 제목과 작은 기기의 작업 이름 */
+:lang(en) .headline h1 { font-size: clamp(42px,5.3vw,96px) }
+:lang(ja) .headline h1 { font-size: clamp(39px,5.05vw,96px) }
+.headline > p:last-child { text-wrap: balance }
+:lang(en) .app ul, :lang(ja) .app ul { justify-content: space-between }
+@media (min-width:961px) and (max-width:1400px) {
+  :is(:lang(en),:lang(ja)) :where(.hero) .get { flex-direction: column; text-align: center }
+}
+@media (max-width:960px) {
+  :lang(en) .headline h1 { font-size: min(8.5vw,52px); max-width: 15em }
+  :lang(ja) .headline h1 { font-size: min(5.9vw,46px) }
+  :is(:lang(en),:lang(ja)) .app ul { gap: 0; max-width: 450px }
+}
+@media (max-width:600px) {
+  :is(:lang(en),:lang(ja)) .app h2 { font-size: min(5.12vw,26px) }
+  :is(:lang(en),:lang(ja)) :where(.hero) .get { font-size: min(3.28vw,16px); gap: 4px }
+  :is(:lang(en),:lang(ja)) :where(.liquid) .cad ul { font-size: min(2.45vw,13px) }
+  :is(:lang(en),:lang(ja)) #ai-summary { font-size: 13px }
+  .headline { padding-top: 14px }
+}
+@media (max-width:374px) {
+  :where(.hero) .get .ic { display: none }
+}
+@media (forced-colors: active) {
+  .matrix { color: CanvasText; background-image: none !important }
+}
