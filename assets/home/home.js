@@ -4,13 +4,15 @@
   const apps = [...document.querySelectorAll('.app')]
   const hero = document.querySelector('.hero')
   const apex = hero.querySelector('.apex')
+  const copy = hero.querySelector('.headline, .pitch')
+  const header = document.querySelector('.top')
   const source = apex.querySelector('.source')
   const plates = [...apps,apex]
   const objects = apps.map(a => a.querySelector('.object'))
   const motion = document.querySelector('.motion')
   const reduce = matchMedia('(prefers-reduced-motion: reduce)')
   const state = {
-    time: 0, radii: new Float32Array(4), source: new Float32Array(3),
+    time: 0, copyBounds: new Float32Array(3), radii: new Float32Array(4), source: new Float32Array(3),
     surge: 0, drops: new Float32Array(3*6*3), bounds: new Float32Array(12),
     plates: new Float32Array(16), objects: new Float32Array(12),
     tint: new Float32Array(3), pointer: new Float32Array([0,0,0,3])
@@ -36,6 +38,8 @@
       engine.resize(w,h)
     }
     const origin = canvas.getBoundingClientRect()
+    const caption = copy.lastElementChild.getBoundingClientRect()
+    state.copyBounds.set([caption.right-origin.x,caption.bottom-origin.y,header.offsetHeight+12])
     const light = source.getBoundingClientRect()
     state.source.set([light.x-origin.x+light.width/2,light.y-origin.y+light.height/2,light.width])
     plates.forEach((el,i) => {
@@ -155,7 +159,7 @@
   addEventListener('scroll',leave,{passive:true})
   addEventListener('resize',() => { settle(); invalidate() })
   const resize = new ResizeObserver(invalidate)
-  for (const el of [hero,source,...plates]) resize.observe(el)
+  for (const el of [hero,header,copy,source,...plates]) resize.observe(el)
 
   for (const app of apps) {
     const button = app.querySelector('.more')
@@ -219,7 +223,7 @@
       const remaining = Math.hypot(px-ax,py-ay)*unit/size
       const radius = size/unit*(.53+.025*Math.sin(wave))*(1-.22*u)*smooth(0,.42,remaining)
       // The same centre drives both the SVG and the shader's smooth union.
-      state.drops[slot] = px+35
+      state.drops[slot] = px+34.955
       state.drops[slot+1] = py+34
       state.drops[slot+2] = radius
       x0 = Math.min(x0,px-radius-9)

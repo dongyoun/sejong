@@ -30,12 +30,12 @@
   --chrome: #adbfbb;
   --chrome-light: #dceeea;
   --r: 18px;
-  --ink: #29191a;
-  --sheet: rgb(255 250 245 / .59);
-  --milk: rgb(255 255 255 / .5);
+  --ink: #101e35;
+  --sheet: rgb(255 255 255 / .55);
+  --milk: rgb(255 255 255 / .59);
   --gap: clamp(16px, 1.55vw, 30px);
   --pad: clamp(24px, 5.8vw, 140px);
-  --base: linear-gradient(165deg,#eb5216 5%,#e22949 32%,#d81758 44%,#ff7156 63%,#ffbc61 78%,#fff5bb);
+  --base: linear-gradient(#225ed4,#174bc6 42%,#53acfa 65%,#9cd9ff 82%,#edf7ff);
   margin-top: calc(-1 * var(--top-height));
   color: var(--ink);
   font-size: 16px;
@@ -54,9 +54,9 @@
 }
 .hero::before {
   content: ""; position: absolute; inset: 0; pointer-events: none; z-index: -2;
-  background: radial-gradient(100% 60% at 102% 1%, #ff90358f, transparent 72%),
-              radial-gradient(70% 42% at 12% 64%, #ffcd77ab, transparent 80%),
-              radial-gradient(70% 46% at 57% 90%, #fffddd99, transparent);
+  background: radial-gradient(ellipse 60% 28% at 98% 66%, #f4fcff69, transparent),
+              radial-gradient(ellipse 68% 23% at 7% 58%, #abdeff75, transparent),
+              radial-gradient(ellipse 48% 20% at 62% 80%, #459dfa75, transparent);
 }
 .liquid :where(a,button) {
   color: inherit; text-decoration: none; font: inherit; letter-spacing: inherit;
@@ -86,18 +86,20 @@
   display: flex; flex-direction: column; align-items: center; justify-content: center;
   flex: 1; text-align: center; padding: clamp(12px,2svh,32px) 0 clamp(32px,5svh,80px);
   font-weight: 410; font-size: clamp(22px,1.88vw,38px); letter-spacing: -.038em;
-  text-shadow: 0 2px 12px #99132647;
 }
 .apex, .app { border-radius: var(--r); background: var(--sheet); color: var(--ink) }
 .apex {
   display: flex; align-items: center; padding: .27em 1.1em .27em .49em;
-  font-size: clamp(17px,1.42vw,23px); font-weight: 555; letter-spacing: -.032em;
-  text-shadow: none; border-radius: 40px;
+  font-size: clamp(17px,1.42vw,23px); font-weight: 500; letter-spacing: -.032em;
+  background: rgb(255 255 255 / .73); border-radius: 40px;
 }
 .source {
   width: 1.85em; height: 1.85em; margin-right: .35em; border-radius: 56% 44% 62% 38% / 60% 56% 44% 40%;
-  background: radial-gradient(circle at 32% 14%,#fff 1%,transparent 21%),
-    radial-gradient(circle at 52% 81%,#fffbc3,#ffb54b 23%,#ff5652 48%,#e20c49 62%,#fff 77%);
+  background: radial-gradient(circle at 58% 86%,#def6ff,#59b5fa 33%,#225ed4 69%,#78c3ff);
+}
+:root:not(.live) :is(.apex,.app), .hero :is(.get,.waiting) {
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
 }
 .live :is(.source,.object) { visibility: hidden }
 .live :is(.apex,.app) { background: transparent }
@@ -109,16 +111,15 @@
   display: inline-block; width: 1.09em; height: .82em; vertical-align: -.12em;
   background: center / contain no-repeat;
   color: transparent; text-shadow: none; line-height: 1;
-  filter: drop-shadow(0 0 .052em #fff7c4a1);
 }
 #ai-summary {
-  color: #60381e; text-align: center; font-size: clamp(15px,1.14vw,20px);
+  color: #223d5f; text-align: center; font-size: clamp(15px,1.14vw,20px);
   font-weight: 490; padding: clamp(18px,2.85svh,48px) 0 clamp(23px,3.4svh,56px);
   text-wrap: balance;
 }
 #ai-summary span { white-space: nowrap }
 :where(.liquid) .office { --lit: #ff8159; --fold: #f2481d }
-:where(.liquid) .cad { --lit: #5b7bff; --fold: #2747f0 }
+:where(.liquid) .cad { --lit: #5b7bff; --fold: #2747f0; --density: .86 }
 .design { --lit: #00d69c; --fold: #009571 }
 .apps {
   display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: var(--gap);
@@ -150,7 +151,7 @@
   display: flex; align-items: start; justify-content: space-evenly; padding: 0;
   list-style: none; margin-top: clamp(10px,1.55svh,20px); min-height: 5.55em;
   font-size: clamp(11px,.88vw,15px); line-height: 1.18; letter-spacing: -.02em;
-  font-weight: 515; text-align: center;
+  font-weight: 470; text-align: center;
 }
 .app li { display: grid; justify-items: center; gap: 3px; white-space: nowrap }
 :where(.liquid) .office li { min-width: 16% }
@@ -171,7 +172,7 @@
 :where(.hero) .get, .waiting {
   width: 100%; height: var(--get); border-radius: var(--r);
   display: flex; align-items: center; justify-content: center;
-  font-weight: 595; line-height: 1.26; letter-spacing: -.03em;
+  font-weight: 535; line-height: 1.26; letter-spacing: -.03em;
   font-size: clamp(14px,1.055vw,19px); background: var(--milk);
 }
 :where(.hero) .get { gap: .42em; text-align: left; white-space: nowrap }
@@ -180,15 +181,15 @@
   display: block; margin-top: .34em; font-size: max(11.5px,.79em);
   font-weight: 445; letter-spacing: -.012em; opacity: .84;
 }
-.downloads > :first-child .get { background: white; color: #211716 }
+.downloads > :first-child .get { background: rgb(255 255 255 / .74) }
 .alt {
   width: 100%; min-height: 44px; font-size: clamp(13px,.98vw,17px);
-  font-weight: 475; opacity: .86;
+  font-weight: 475; opacity: .94;
 }
 .waiting { margin-bottom: 44px; font-weight: 510; align-self: end }
 .hero button:hover { opacity: .76 }
 .alt:hover { opacity: 1; text-decoration: underline; text-underline-offset: .24em }
-:where(.hero) .get:hover { background-color: rgb(255 255 255 / .76) }
+.hero .get:hover { background-color: rgb(255 255 255 / .88) }
 :where(.hero) .get:active { transform: scale(.98) }
 
 @media (prefers-reduced-motion: no-preference) {

@@ -1,13 +1,13 @@
-/* A single warm field runs beneath all seven sections. */
+/* Ice white at both joins with a wash of sky behind the sections. */
 .liquid {
-  --paper: white; --shade: #40221c; --body-ink: #53362e; --muted: #74554a;
-  --line: #9c64492b; --rule: #ac695d46; --soft: #fff9f3d6; --wash: #ffffff70;
-  --glass: linear-gradient(118deg, #fffdf7d9, #fffcf7a6 54%, #fffdfa97);
-  --office-paper: #ffe8dc; --cad-paper: #e0eeff; --design-paper: #d7f5ea;
+  --paper: white; --shade: #1a3960; --body-ink: #294361; --muted: #405570;
+  --line: #476c982b; --rule: #45679446; --soft: #f3f9ffd6; --wash: #ffffff70;
+  --glass: linear-gradient(118deg, #ffffffc4, #f9fcff94);
+  --office-paper: #e3f1ff; --cad-paper: #daeaff; --design-paper: #d7f5ea;
   --office-link: var(--red); --cad-link: var(--blue-ink); --design-link: var(--mint);
-  --shadow: 0 10px 38px -20px #9f51392e;
-  --float: 0 6px 14px -8px #6022184f, 0 22px 40px -18px #84301e4d;
-  --veil: #230c09cf; --ring: 0 0 0 2px #fff;
+  --shadow: 0 10px 38px -20px #2e58892b;
+  --float: 0 16px 34px -16px #294f853d;
+  --veil: #152e50cf; --ring: 0 0 0 2px #fff;
   --focus-width: 2px; --pin-focus: 0 0 0 5px white;
   --speed: 160ms ease; --hit: 44px;
   --edge: clamp(18px,5.8vw,132px); --limit: 1280px; --gutter: clamp(24px,4vw,64px);
@@ -24,13 +24,13 @@
   --s7: 32px; --s8: 40px; --s9: 48px; --s10: 64px; --s11: 80px;
   --hair: 1px; --r1: 7px; --r2: 13px; --r3: 22px; --round: 50%;
   background:
-    radial-gradient(ellipse 56% 11% at 6% 21%, #ffdaab, transparent),
-    radial-gradient(ellipse 68% 12% at 91% 18%, #ffb99e, transparent),
-    radial-gradient(ellipse 52% 13% at 110% 40%, #ffe5aa, transparent),
-    radial-gradient(ellipse 57% 13% at -5% 49%, #ffccc0, transparent),
-    radial-gradient(ellipse 68% 12% at 94% 66%, #ffdeae, transparent),
-    radial-gradient(ellipse 58% 14% at 6% 78%, #ffdbce, transparent),
-    linear-gradient(158deg,#ffdfb4,#fff2e8 40%,#fff6e6 72%,#fffaf6);
+    radial-gradient(ellipse 56% 11% at 6% 21%, #d2ebff, transparent),
+    radial-gradient(ellipse 68% 12% at 91% 18%, #cde6ff, transparent),
+    radial-gradient(ellipse 52% 13% at 110% 40%, #d9efff, transparent),
+    radial-gradient(ellipse 57% 13% at -5% 49%, #d4eaff, transparent),
+    radial-gradient(ellipse 68% 12% at 94% 66%, #cde5ff, transparent),
+    radial-gradient(ellipse 58% 14% at 6% 78%, #d6edff, transparent),
+    linear-gradient(158deg,#edf7ff,#f0f8ff 40%,#ecf5ff 72%,#f6fbff);
 }
 .home-sec, dialog { line-height: 1.55; letter-spacing: -.018em; overflow-wrap: anywhere; --pad: clamp(20px,2.1vw,32px) }
 .home-sec h2 { font-size: var(--title); font-weight: 475; letter-spacing: -.052em; line-height: 1.13 }
@@ -49,8 +49,8 @@
 :target { scroll-margin-top: 24px }
 :is(.home-plate-go, .home-link):hover { text-decoration: underline; text-underline-offset: 4px }
 .home-btn { background: var(--ink); color: white; border-radius: var(--r2); font-weight: var(--semi); line-height: var(--short) }
-.home-btn.ghost { background: #fffcf5d6; color: var(--ink) }
-.home-btn:disabled { color: #70594d; background: #ffffff59; cursor: default; -webkit-text-fill-color: currentColor }
+.home-btn.ghost { background: #ffffffa6; color: var(--ink) }
+.home-btn:disabled { color: #435878; background: #ffffff59; cursor: default; -webkit-text-fill-color: currentColor }
 a.home-btn:hover { background: var(--shade); box-shadow: var(--shadow) }
 a.ghost:hover { background: var(--paper) }
 .home-bar { display: flex; align-items: center }
@@ -59,7 +59,7 @@ a.ghost:hover { background: var(--paper) }
 .office { --color: var(--red); --accent: var(--office-link); --tint: var(--office-paper); }
 /* 제품 소개와 확대 그림 */
 .home-sec { padding-block: var(--section); }
-#intro { background: linear-gradient(#fff6c0,transparent min(100%,560px)) }
+#intro { background: linear-gradient(#edf7ff,transparent min(100%,560px)) }
 .home-sec-head,.home-duo,.home-compat,.twins,.home-ai-wrap,.prompts {
   display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); align-items: center; gap: var(--gutter);
 }
@@ -381,19 +381,20 @@ body:has(dialog[open]) { overflow: hidden; }
 .home-anno-wrap + .home-anno-wrap { margin-top: var(--space) }
 .annotation { justify-content: start; align-items: start; font-size: 15px }
 .home-anno-group h4 { font-weight: var(--medium) }
-.home-anno-group.ai h4 { color: #ad401f }
-.ai .home-pin { background: #bc451e }
+.home-anno-group.ai h4 { color: var(--blue-ink) }
 .home-anno-shot { box-shadow: var(--shadow) }
 .home-flow { font-weight: 460 }
 .home-cbox { box-shadow: var(--shadow) }
 .home-fmt { background: #ffffffab }
 .home-end { padding: clamp(40px,4.5vw,76px) 20px; border-radius: var(--r3);
   background:
-    radial-gradient(ellipse at 5% 78%, #fff3ac, transparent 50%),
-    radial-gradient(ellipse at 95% 19%, #ffbba7, transparent 57%),
-    linear-gradient(150deg,#fff7e4,#ffdad0 60%,#ffebc4);
+    radial-gradient(ellipse at 5% 78%, #f6fcff, transparent 50%),
+    radial-gradient(ellipse at 95% 19%, #a9d9ff, transparent 57%),
+    linear-gradient(150deg,#e1f1ff,#bcdfff 60%,#e4f4ff);
 }
 .home-end-go .home-btn { gap: 5px; padding-inline: 10px }
+.home-end-go a.home-btn { background: #ffffffaa; color: var(--ink) }
+.home-end-go a.home-btn:hover { background: #ffffffe0 }
 .home-wrap.status { text-align: center }
 @media (max-width: 699px) {
   .liquid { --title: clamp(29px,8vw,37px); --display: clamp(29px,8vw,39px); --edge: 4.1vw; --name: 21px; --heading-gap: 14px }

@@ -16,12 +16,13 @@ function createLight(canvas) {
     precision highp float;
     varying vec2 uv;
     uniform vec2 viewport;
+    uniform vec3 copyBounds;
     uniform float time, surge;
     uniform vec4 objects[3];
     uniform vec3 source;
     uniform vec4 pointer;
     uniform vec3 tint;
-    // A padded render target lets the lens reach a little beyond the viewport.
+    // A padded render target lets the diffusion kernel reach a little beyond the viewport.
     const float padding = .08;
     const float scale = 1. + padding * 2.;
     float soft(float x) { return 1./(1.+x*x); }
@@ -70,7 +71,7 @@ function createLight(canvas) {
       float ring = pointer.w;
       float ripples = sin(55.*d-12.*ring) * soft((d-.21*ring)*9.) * max(0.,1.-ring*.48);
       p += delta*(.105*pull + .078*ripples);
-      // Two moving noise domains bend the boundaries between the warm pigments.
+      // Two moving noise domains bend the boundaries between shades of blue.
       vec2 q = p*vec2(2.65,2.4);
       vec2 warp = vec2(noise(q+vec2(.52*t,-.33*t)),noise(q.yx+vec2(4.+.32*t,t*.46)));
       vec2 w = vec2(noise(q*1.6+warp+vec2(t*.21,6.)),noise(q*1.85+warp-vec2(7.,t*.34)));
@@ -79,39 +80,29 @@ function createLight(canvas) {
       float side = x-.5;
       float wave = y + .064*sin(5.65*x+.7*t+.5) + .034*sin(10.*x-.53*t+3.*y);
       float horizon = wave-.60 + .095*cos(6.*x+1.35*y+t*.53);
-      vec3 c = mix(vec3(.99,.36,.075),vec3(.97,.175,.11),smoothstep(-.12,.20,wave));
-      c = mix(c,vec3(.83,.045,.285),smoothstep(.105,.42,wave));
-      c = mix(c,vec3(.98,.122,.40),smoothstep(.275,.51,y+.085*warp.x));
-      c = mix(c,vec3(1.,.42,.25),smoothstep(-.14,.14,horizon));
-      c = mix(c,vec3(1.,.69,.225),smoothstep(.52,.85,wave));
-      c = mix(c,vec3(1.,.904,.612),smoothstep(.685,1.,y+.06*sin(7.*x+t)));
+      // Use a single light level for all the folds so overlapping waves
+      // stay within the same cobalt / sky / mist palette.
+      float sky = .07 + .11*smoothstep(-.12,.20,wave) - .14*smoothstep(.105,.42,wave);
+      sky += .22*smoothstep(.275,.51,y+.085*warp.x) + .18*smoothstep(-.14,.14,horizon);
+      sky += .22*smoothstep(.52,.85,wave) + .24*smoothstep(.685,1.,y+.06*sin(7.*x+t));
       // Wide folds and their scattered light merge towards the three rows.
       float sheet = y - .47 + 1.19*side*side + .087*sin(6.8*x+1.5+t*.64)
                     + .035*sin(x*11.+y*5.-t*.77);
       float second = y-.58 + .13*sin(x*6.+1.-t*.46)+.05*cos(12.*x+t*.88);
       float scatter = soft(sheet*10.)*.48 + soft((sheet+.029)*29.)*.29;
       float edge = smoothstep(.04,.45,abs(side)+.19*y)*smoothstep(.035,.21,y);
-      c = mix(c,vec3(1.,.69,.35),scatter*(.12+.88*edge));
-      c += vec3(.068,.16,.15)*edge*soft((sheet-.016)*53.);
-      c += vec3(.084,.13,.083)*soft((second+.013)*21.);
-      c += vec3(.05,.095,.052)*soft((second-.035)*56.);
-      c = mix(c,vec3(1.,.76,.39),.38*soft((horizon-.11)*18.));
+      sky += .46*scatter*(.12+.88*edge) + .12*edge*soft((sheet-.016)*53.);
+      sky += .12*soft((second+.013)*21.) + .08*soft((second-.035)*56.);
+      sky += .1*soft((horizon-.11)*18.);
       float plume = y-.615 + .145*sin(4.7*x-.5+t*.7)+.068*sin(11.*x+t+2.*y);
-      c += vec3(.07,.11,.105)*soft(plume*26.);
-      // A slow fan of transmitted light is strongest just above the glass.
+      sky += .1*soft(plume*26.);
       float arc = y-.53+.11*cos(5.4*x+t*.62)+.049*sin(11.*x-t*.88+2.*y)+.06*w.y;
-      c += vec3(.11,.19,.13)*soft(arc*26.) + vec3(.04,.065,.03)*soft((arc-.045)*51.);
-      c -= vec3(.025,.105,.065)*soft((arc+.083)*13.);
+      sky += .16*soft(arc*26.) + .06*soft((arc-.045)*51.) - .11*soft((arc+.083)*13.);
       float stream = .5+.5*cos((x-.5)*16.-3.5*warp.y+.9*sin(t+4.*x));
-      c += vec3(.065,.12,.085)*stream*soft(7.*(y-.48));
-      c -= vec3(.025,.078,.018)*soft((plume+.074)*14.);
+      sky += .1*stream*soft(7.*(y-.48)) - .10*soft((plume+.074)*14.);
       float pool = .5+.5*cos(13.*x+6.*y-1.3*t+warp.x*3.);
-      c += vec3(.066,.159,.118)*pool*smoothstep(.49,.93,y);
-      c += vec3(.05,.075,.07)*soft((wave-.79)*35.);
-      c -= vec3(.067,.06,.031)*soft((y-.31)*7.)*(1.-edge);
-      c += vec3(.09,.16,.11)*pull + vec3(.04,.055,.042)*ripples;
-      float header = 1.-smoothstep(.04,.18,pos.y/viewport.y);
-      c *= mix(vec3(1.),vec3(.81,.69,.74),header*smoothstep(.06,.31,abs(side)));
+      sky += .12*pool*smoothstep(.49,.93,y) + .07*soft((wave-.79)*35.);
+      sky += .13*pull + .06*ripples;
       // Uneven folds breathe independently over the slower bands.
       float fold = x+.048*sin(6.*y+1.24*t)+.028*sin(9.*y-2.1*t+4.*x)+.035*warp.x;
       float curtain = sin(21.*fold-1.7*t+1.3*sin(fold*9.+t*.9));
@@ -120,60 +111,44 @@ function createLight(canvas) {
       float veil = smoothstep(.015,.28,y)*(1.-smoothstep(.44,.83,y));
       float shine = .72+.28*sin(time*.81+6.*x-1.7*y);
       float wing = smoothstep(.09,.42,abs(side));
-      c += vec3(.12,.205,.118)*haze*shine*veil*(.24+.95*wing);
-      c -= vec3(.014,.055,.015)*(1.-wing)*soft(9.*(y-.31));
-      c += vec3(.052,.114,.042)*soft((wave-.51+.047*sin(7.*x+t))*23.)*shine;
-      // One rising grain per sparse cell, fading at the edges.
-      vec2 dust = pos/vec2(82.,95.) + vec2(.12*sin(t+y*9.),time*.135);
-      vec2 cell = floor(dust);
-      float seed = hash(cell);
-      vec2 mote = fract(dust)-.17-.66*vec2(seed,hash(cell+7.));
-      float star = soft(27.*length(mote))*(.5+.5*sin(time*.96+seed*73.));
-      c += vec3(.22,.34,.24)*star*veil;
+      sky += .22*haze*shine*veil*(.24+.95*wing);
+      sky += .11*soft((wave-.51+.047*sin(7.*x+t))*23.)*shine;
       float waveLight = pulse(pos);
       float halo = soft(1.4*length((pos-source.xy)/source.z));
-      c += vec3(.1,.17,.12)*waveLight + vec3(.18,.24,.16)*halo*(.9+.3*breath());
+      sky += .14*waveLight + .23*halo*(.9+.3*breath());
       for(int i=0;i<3;i++) {
         if (objects[i].z == 0.) continue;
         vec2 local = (pos-objects[i].xy)/objects[i].z;
-        c += vec3(.12,.22,.14)*soft(length(local))*(tint[i]+waveLight);
+        sky += .14*soft(length(local))*(tint[i]+waveLight);
       }
-      // Preserve contrast over bright waves behind the smaller page headings.
-      if (objects[1].z == 0.) {
-        vec2 page = pos/viewport;
-        float mask = viewport.x > 800. ? (1.-smoothstep(.47,.65,page.x))*(1.-smoothstep(.60,.84,page.y))
-                                     : 1.-smoothstep(.49,.70,page.y);
-        float bright = smoothstep(.24,.8,c.g);
-        c = mix(c,vec3(.47,.025,.15),mask*(.47+.24*bright));
-      }
-      return c;
+      // Keep the white navigation and copy legible even as a wave passes.
+      // The fade follows the last line, including wrapped translations.
+      float header = 1.-smoothstep(copyBounds.z,copyBounds.z+85.,pos.y);
+      float text = (1.-smoothstep(copyBounds.x,copyBounds.x+.18*viewport.x,pos.x))
+                  *(1.-smoothstep(copyBounds.y,copyBounds.y+.17*viewport.y,pos.y));
+      float cover = max(text,header);
+      vec3 cobalt = mix(vec3(.08,.29,.80),vec3(.14,.38,.84),smoothstep(-.05,.37,sky));
+      vec3 c = mix(cobalt,vec3(.29,.69,.99),smoothstep(.02,.58,sky));
+      c = mix(c,vec3(.91,.975,1.),smoothstep(.52,1.13,sky));
+      return mix(c,cobalt,cover);
     }
     vec3 lightAt(vec2 pos) {
       vec2 st = (pos/viewport+padding)/scale;
       return texture2D(field,vec2(st.x,1.-st.y)).rgb;
     }
+    // Diffuse the field through a flat, translucent sheet. No rim or lens.
+    vec3 diffuse(vec2 pos, float radius) {
+      vec2 dx = vec2(.94,.34)*radius, dy = vec2(-dx.y,dx.x);
+      return .2*(lightAt(pos)+lightAt(pos+dx)+lightAt(pos-dx)+lightAt(pos+dy)+lightAt(pos-dy));
+    }
     vec3 glass(vec2 pos, vec4 plate, float radius, bool tag, vec3 base) {
       vec2 v = pos - plate.xy, halfSize = plate.zw*.5;
       float r = min(radius,min(halfSize.x,halfSize.y));
       vec2 q = abs(v) - halfSize + r;
-      vec2 corner = max(q,vec2(0.));
-      float depth = r - (length(corner)+min(max(q.x,q.y),0.));
+      float depth = r - length(max(q,vec2(0.))) - min(max(q.x,q.y),0.);
       if (depth < -pixel) return base;
-      float n = smoothstep(-min(halfSize.x,halfSize.y)*.24,min(halfSize.x,halfSize.y)*.24,q.x-q.y);
-      vec2 normal = sign(v) * vec2(n,1.-n);
-      float thick = min(halfSize.x,halfSize.y);
-      float rim = soft(max(depth,0.)/(thick*.14+4.));
-      vec2 unit = v/halfSize;
-      vec2 bend = mix(unit,normal,.48*rim);
-      float drift = sin(pos.x*.026+time*.7)*cos(pos.y*.018-time*.36);
-      vec2 at = pos - bend*thick*(.08+.35*rim) + vec2(drift,drift*.7)*rim*5.;
-      float blur = min(thick*.12,16.)*(1.-.68*rim);
-      vec2 sx = vec2(.94,.34)*blur, sy=vec2(-sx.y,sx.x);
-      vec3 col = .2*(lightAt(at)+lightAt(at+sx)+lightAt(at-sx)+lightAt(at+sy)+lightAt(at-sy));
-      float haze = .485+.086*unit.y + rim*.076 + .024*drift;
-      float bloom = rim*(.06+.055*max(0.,-dot(bend,vec2(.65,.76))));
-      if(tag) { haze=.59; bloom*=.65; }
-      vec3 milk = mix(col,vec3(1.,.992,.969),haze) + bloom;
+      float haze = tag ? .66 : .45 + .06*v.y/halfSize.y;
+      vec3 milk = mix(diffuse(pos,tag ? 12. : 23.),vec3(1.),haze);
       return mix(base,milk,smoothstep(-pixel*.58,pixel*.58,depth));
     }
     // A polar liquid surface. A nearby pointer pulls one lobe outwards,
@@ -198,7 +173,7 @@ function createLight(canvas) {
       float d = length(p)/radius;
       float aa = 1.22*pixel/source.z;
       float pool = soft(length((p-vec2(.03,.91))*vec2(1.7,9.)));
-      base = mix(base,vec3(1.,.48,.14),.4*pool);
+      base = mix(base,vec3(.33,.64,.98),.22*pool);
       if (d>1.+aa) return base;
       float z = sqrt(max(0.,1.-d*d));
       vec2 q = p + .047*splash*aim;
@@ -209,97 +184,35 @@ function createLight(canvas) {
       float h = q.y+.19*sin(3.4*q.x-1.58*t+z*2.3)
                +.2*cos(q.x*2.2+z*4.3+t) + .14*q.x*sin(t)+ripple+.12*splash;
       vec3 c = lightAt(pos - q*source.z*(1.8*z+.4) + vec2(0.,source.z*h));
-      c = mix(c,vec3(.94,.033,.19),.91);
-      c = mix(c,vec3(1.,.48,.065),smoothstep(-.33,.21,h));
-      c = mix(c,vec3(1.,.97,.63),smoothstep(.19,.79,h));
-      c += vec3(.23,.58,.45)*soft((h-.11)*8.) + vec3(.1,.38,.36)*soft((h+.03)*35.);
-      c += vec3(.17,.35,.26)*lamp + .2*splash + vec3(.085,.19,.24)*soft((h+.48)*12.);
-      c += vec3(.18,.24,.29)*soft((sin(8.*arc-1.55*t)+.79)*7.)*d;
-      // Soft overhead reflection, a narrow caustic at the foot and a clear lip.
-      float sky = length((p+vec2(.25,.79+.08*sin(t)))*vec2(.84,1.4));
-      c = mix(c,vec3(1.,.967,.955),.76*(1.-smoothstep(.1,.68,sky)));
-      c += vec3(.93)*soft(13.*length((p+vec2(.37,.54)+.11*glow)*vec2(.56,1.)));
-      c = mix(c,base,.34*smoothstep(.8,1.,d));
-      c += vec3(.31,.39,.43)*soft(23.*(d-.825+.03*sin(4.*a+t)));
-      c *= 1.-.34*soft(26.*(d-.93));
-      c += vec3(.91)*soft((d-.979)*40.);
+      c = mix(c,vec3(.055,.25,.76),.91);
+      c = mix(c,vec3(.18,.60,.97),smoothstep(-.33,.21,h));
+      c = mix(c,vec3(.85,.95,1.),smoothstep(.19,.79,h));
+      c += vec3(.28,.24,.12)*soft((h-.11)*8.) + vec3(.18,.14,.08)*lamp + .15*splash;
+      c = mix(c,base,.32*smoothstep(.78,1.,d));
       return mix(base,c,1.-smoothstep(1.-aa,1.+aa,d));
     }
-    float roundedMin(float a, float b) {
-      float k = max(3.2-abs(a-b),0.);
-      return min(a,b)-k*k/12.8;
-    }
-    // Signed distances inside the two original polygons in the 69.91 x 68
-    // brand viewBox. Both surfaces meet on (58,0) - (50.36,18).
-    vec2 folds(vec2 p) {
-      float crease = dot(p-vec2(58.,0.),normalize(vec2(68.,28.86)));
-      float top = roundedMin(roundedMin(p.x,-crease),min(p.y,18.-p.y));
-      float shoulder = dot(p-vec2(58.,0.),normalize(vec2(-18.,11.91)));
-      float edge = dot(vec2(69.91,18.)-p,normalize(vec2(50.,21.22)));
-      float stem = roundedMin(min(crease,edge),min(shoulder,68.-p.y));
-      return vec2(top,stem);
-    }
-    vec3 seven(vec2 pos, vec4 obj, int i, bool merging, float swell, vec3 base) {
-      vec2 p = (pos-obj.xy)*88./obj.z + vec2(35.,34.);
-      float t = time*.94+float(i)*1.87;
-      p += vec2(.32*sin(t+p.y*.086),1.32*sin(t)+.26*cos(.093*p.x-t))*swell;
+    vec3 seven(vec2 pos, vec4 obj, int i, bool merging, vec3 base) {
+      vec2 p = (pos-obj.xy)*88./obj.z + vec2(34.955,34.);
       float aa = pixel*52./obj.z;
-      vec2 f = folds(p);
-      float depth = max(f.x,f.y);
-      float side = step(f.x,f.y);
-      vec2 v = vec2(1.-side,side);
-      vec2 n = vec2(dot(folds(p+vec2(.5,0.))-folds(p-vec2(.5,0.)),v),
-                    dot(folds(p+vec2(0.,.5))-folds(p-vec2(0.,.5)),v));
-      vec2 back = folds(p-vec2(1.7,4.));
-      float body = max(back.x,back.y);
-      float liquidPart = 0.;
-      // Blend positive interior distances and their normals together so the
-      // highlight follows the neck as the drop and the folded 7 become one.
-      if (merging) {
-        for (int j=0;j<6;j++) {
-          vec3 drop = i==0 ? drops[j] : (i==1 ? drops[j+6] : drops[j+12]);
-          if (drop.z<.01) continue;
-          vec2 delta = drop.xy-p;
-          float len = length(delta);
-          float d = drop.z-len;
-          float k = min(12.,drop.z*1.45);
-          float blend = clamp(.5+.5*(d-depth)/k,0.,1.);
-          depth = mix(depth,d,blend)+k*blend*(1.-blend);
-          n = mix(n,delta/max(len,.01),blend);
-          liquidPart = mix(liquidPart,1.,blend);
-          body = max(body,drop.z-length(delta+vec2(.8,1.7)));
-        }
-      }
-      int colorIndex = obj.w > .5 ? 1 : i;
-      vec3 paint = colorIndex==0 ? vec3(.95,.20,.035) : (colorIndex==1 ? vec3(.04,.22,.98) : vec3(.01,.62,.43));
-      vec3 sun = colorIndex==0 ? vec3(1.,.59,.16) : (colorIndex==1 ? vec3(.10,.85,1.) : vec3(.39,1.,.55));
-      float shadow = soft(length((p-vec2(42.,74.))*vec2(.062,.27)));
-      vec2 falloff = smoothstep(vec2(.48),vec2(.61),abs(pos-obj.xy)/obj.z);
-      float shade = (.26*shadow+.12*soft(max(0.,-body)*.15))*(1.-max(falloff.x,falloff.y));
-      float light = pulse(obj.xy);
-      float glow = soft(length((p-vec2(42.,38.))*.037));
-      base = mix(base,vec3(1.,.96,.72),glow*(.14+.56*light)*(1.-max(falloff.x,falloff.y)));
-      base = mix(base,paint,shade);
-      if (max(body,depth)<-aa) return base;
-      vec3 edge = mix(paint*.75,sun,.2+.32*soft(body-2.4));
-      edge += .45*soft(body*2.) + .32*soft((p.x+p.y*.3-56.)*.65);
-      base = mix(base,edge,smoothstep(-aa,aa,body));
-      if(depth < -aa) return base;
-      float rim = soft(depth*.41);
-      float bend = .5+.5*sin(.062*p.x+.1*p.y-1.3*t+2.3*rim);
-      vec3 through = lightAt(pos+(n*rim*1.4+vec2(.1,bend-.7))*obj.z);
-      vec3 color = mix(paint,sun,.22+.45*(1.-side)+.21*bend-.24*rim);
-      color = mix(color,mix(paint,sun,.45+.4*n.y),liquidPart);
-      color += light*(sun*.2+vec3(.2,.12,.07)*soft((p.y-31.)*.04));
-      color = mix(color,mix(base,through,.52),.09+.14*bend);
-      float caustic = p.y+.46*p.x+6.*sin(p.x*.074+t)-4.*rim;
-      color += .25*sun*soft((caustic-18.)*.22) + .3*sun*soft((caustic-74.)*.37);
-      color += vec3(.37,.4,.39)*soft((caustic-12.)*.16);
-      color *= 1.-.21*soft((depth-2.6)*.98);
-      float facing = dot(n,vec2(.57,.82));
-      color += vec3(.98,.96,.9)*(.25+.65*max(0.,facing))*soft((depth-1.05)*1.85);
-      color += vec3(.78)*soft(depth*3.)+.24*sun*soft((depth-4.)*.95);
-      color += .4*soft((p.x-6.)*.41)*soft((p.y-3.)*.42);
+      // Brand viewBox 69.91 x 68. Clip the union once so the shared
+      // diagonal changes pigment without a translucent seam.
+      vec2 joint = p-vec2(58.,0.);
+      float split = dot(joint,normalize(vec2(18.,7.64)));
+      float left = dot(joint,normalize(vec2(68.,28.86)));
+      float shoulder = dot(joint,normalize(vec2(-18.,11.91)));
+      float edge = dot(vec2(69.91,18.)-p,normalize(vec2(50.,21.22)));
+      float top = min(min(p.x,p.y),18.-p.y);
+      float stem = min(left,68.-p.y);
+      float depth = min(min(shoulder,edge),max(top,stem));
+      // The 7 keeps the brand's straight edges at all times. Incoming icons
+      // fade into it as they arrive (home.js); they never bulge the outline.
+      if (depth < -aa) return base;
+      bool cad = obj.w > .5;
+      vec3 bar = cad ? vec3(91.,123.,255.) : (i==2 ? vec3(0.,214.,156.) : vec3(255.,129.,89.));
+      vec3 leg = cad ? vec3(39.,71.,240.) : (i==2 ? vec3(0.,149.,113.) : vec3(242.,72.,29.));
+      vec3 ink = mix(bar,leg,smoothstep(-aa,aa,split))/255.;
+      vec3 milk = mix(mix(base,diffuse(pos,24.),.35),vec3(1.),.46);
+      vec3 color = mix(milk,ink,(cad ? .86 : .76) - .055*pulse(pos));
       return mix(base,color,smoothstep(-aa,aa,depth));
     }
     void main() {
@@ -323,12 +236,12 @@ function createLight(canvas) {
         vec4 range = bounds[i];
         if (all(lessThan(abs(delta),vec2(.68*obj.z))) ||
            (all(greaterThan(delta,range.xy)) && all(lessThan(delta,range.zw)))) {
-          color = seven(pos,obj,i,range.z>0.,1.+tint[i],color);
+          color = seven(pos,obj,i,range.z>0.,color);
         }
       }
       float grain = fract(52.982*fract(dot(gl_FragCoord.xy,vec2(.06711,.005837))));
-      color = mix(color,vec3(1.,.963,.752),smoothstep(.92,1.,uv.y));
-      gl_FragColor = vec4(color + (grain-.5)*.022,1.);
+      color = mix(color,vec3(.93,.97,1.),smoothstep(.92,1.,uv.y));
+      gl_FragColor = vec4(color + (grain-.5)*.009,1.);
     }`
   function compile(kind, code) {
     const shader = gl.createShader(kind)
@@ -346,7 +259,7 @@ function createLight(canvas) {
     gl.linkProgram(id)
     if (!gl.getProgramParameter(id,gl.LINK_STATUS)) throw Error(gl.getProgramInfoLog(id))
     const loc = { id }
-    for (const name of ['viewport','time','painting','pointer','tint','source','surge','objects', ...names]) {
+    for (const name of ['viewport','copyBounds','time','painting','pointer','tint','source','surge','objects', ...names]) {
       loc[name] = gl.getUniformLocation(id,name)
     }
     return loc
@@ -388,8 +301,9 @@ function createLight(canvas) {
     if (gl.checkFramebufferStatus(gl.FRAMEBUFFER)!==gl.FRAMEBUFFER_COMPLETE) throw Error('Light field unavailable')
     gl.bindFramebuffer(gl.FRAMEBUFFER,null)
   }
-  function draw({time,pointer,tint,plates,objects,radii,source,surge,drops,bounds}) {
+  function draw({time,copyBounds,pointer,tint,plates,objects,radii,source,surge,drops,bounds}) {
     gl.uniform2f(shader.viewport,w,h)
+    gl.uniform3fv(shader.copyBounds,copyBounds)
     gl.uniform1f(shader.time,time)
     gl.uniform1f(shader.surge,surge)
     gl.uniform4fv(shader.objects,objects)

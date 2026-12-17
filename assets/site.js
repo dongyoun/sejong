@@ -104,11 +104,21 @@ document.querySelectorAll('.lang-list a[data-l]').forEach((a) =>
   }),
 );
 
-// 머리 막대: 내리면 아래 선
+// 위로 되돌릴 때는 맨 위에 닿을 때까지 유리를 유지해 경계에서 깜빡이지 않게 한다.
 (() => {
   const top = document.querySelector('.top');
   if (!top) return;
-  const on = () => top.classList.toggle('stuck', window.scrollY > 8);
+  // 파란 첫 화면(.hero)이 막대 밑에 있는 동안은 흰 글자 그대로(float), 밝은 본문에 닿으면 옅은 유리(stuck).
+  const hero = document.querySelector('.hero');
+  const meta = document.querySelector('meta[name="theme-color"]');
+  const on = () => {
+    const y = window.scrollY;
+    const past = hero ? hero.getBoundingClientRect().bottom <= top.offsetHeight : y > 12;
+    top.classList.toggle('stuck', past);
+    top.classList.toggle('float', !past && y > 2);
+    // 휴대폰 주소 막대 색도 막대 밑 바탕과 같게
+    if (meta) meta.content = hero && !past ? '#1d55cf' : '#eef6ff';
+  };
   window.addEventListener('scroll', on, { passive: true });
   on();
 })();

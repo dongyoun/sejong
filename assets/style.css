@@ -1,20 +1,20 @@
 /* 하이퍼세븐 랩스 — 밝은 테마 하나. 색 이름: 먹(ink) · 주(ver, 오피스) · 청(blue, 캐드)
    시스템이 어두운 모드여도 바꾸지 않는다 (color-scheme: light). */
 :root {
-  /* 흰 바탕, 따뜻한 먹색과 주홍. 청색은 캐드 아이콘에 쓴다. */
-  --ink: #21191a;
-  --text: #362b29;
-  --muted: #655956;
-  --faint: #8b8f97;
-  --line: #e2e2dd;
-  --line-soft: #ecece8;
-  --line-strong: #c9c9c3;
-  --bg: #ffffff;
-  --soft: #faf6f2;
+  /* 얼음빛 바탕과 먹색. 주홍은 오피스 표식에 남긴다. */
+  --ink: #101e35;
+  --text: #233651;
+  --muted: #405570;
+  --faint: #50627b;
+  --line: #d6e3f1;
+  --line-soft: #e4edf6;
+  --line-strong: #bdcfe4;
+  --bg: #f6fbff;
+  --soft: #eef6ff;
   --ver: #f2481d;
-  --ver-ink: #c13a12;
-  --ver-soft: #fdf2ee;
-  --ver-line: #f3d3c6;
+  --ver-ink: #194fa8;
+  --ver-soft: #e2efff;
+  --ver-line: #c2dcff;
   --blue: #2747f0;
   --blue-ink: #2340d8;
   --blue-soft: #f2f4fd;
@@ -104,18 +104,35 @@ code {
   top: 0;
   z-index: 50;
   height: var(--top-height);
-  background: rgb(255 250 245 / .84);
-  -webkit-backdrop-filter: blur(22px) saturate(150%);
-  backdrop-filter: blur(22px) saturate(150%);
-  box-shadow: inset 0 -1px rgb(117 48 36 / .1);
+  color: var(--ink);
+  --control: rgb(255 255 255 / .48);
+  --hover: rgb(184 213 249 / .5);
 }
-[data-home] .top:not(.stuck) {
-  background: rgb(255 249 238 / .74);
-  box-shadow: inset 0 -1px rgb(255 255 255 / .56);
+:root:has(.hero) .top:not(.stuck) {
+  color: white;
+  --control: rgb(255 255 255 / .08);
+  --hover: rgb(10 62 160 / .23);
 }
 .top.stuck {
-  background: rgb(255 252 247 / .92);
-  box-shadow: inset 0 -1px rgb(117 48 36 / .12), 0 6px 24px -14px #72311e42;
+  background: rgb(227 241 255 / .85);
+}
+/* 파란 첫 화면 위를 지날 때: 흰 막대가 아니라 같은 파랑이 흐리게 비치는 얇은 유리, 글자는 흰색 그대로 */
+.top.float { background: rgb(29 85 207 / .9) }
+@supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .top.float {
+    background: rgb(29 85 207 / .52);
+    -webkit-backdrop-filter: blur(22px) saturate(130%);
+    backdrop-filter: blur(22px) saturate(130%);
+  }
+  .top.stuck {
+    background: rgb(228 242 255 / .57);
+    -webkit-backdrop-filter: blur(24px) saturate(115%);
+    backdrop-filter: blur(24px) saturate(115%);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .top { transition: background-color .2s ease, color .18s ease }
+  .top .hs7-stem { transition: fill .18s ease }
 }
 .top .wrap {
   display: flex;
@@ -127,6 +144,11 @@ code {
 .brand { display: inline-flex; align-items: center }
 .brand :is(img, svg) { height: 22px; width: auto }
 .top .brand { flex: none; margin-right: auto }
+.brand .logo > path, .brand .hs7-front { fill: currentColor }
+.brand .hs7 { opacity: .85 }
+:root:has(.hero) .top:not(.stuck) .hs7-stem { fill: #ffae91 }
+:root:has(.hero) .top:not(.stuck) [data-back="#2747F0"] .hs7-stem { fill: #9cdbff }
+.top :focus-visible { outline-color: currentColor }
 .top nav { display: flex; align-items: center; gap: 2px }
 .top a, .lang summary, .top .motion {
   min-height: 44px;
@@ -137,19 +159,18 @@ code {
   gap: 6px;
   line-height: 1.25;
   text-decoration: none;
-  color: var(--ink);
+  color: inherit;
   white-space: nowrap;
   border-radius: 14px;
 }
-.top nav a { padding: 8px clamp(8px, .8vw, 14px); font-size: 15px; font-weight: 530 }
-.top nav a[aria-current] { font-weight: 710 }
+.top nav a { padding: 8px clamp(8px, .8vw, 14px); font-size: 15px; font-weight: 480 }
+.top nav a[aria-current] { font-weight: 660 }
 .top nav .nav-support, .top .acct-link {
-  background: rgb(255 255 255 / .56);
-  box-shadow: inset 0 0 0 1px rgb(117 48 36 / .13);
+  background: var(--control);
   padding-inline: 14px;
-  font-weight: 600;
+  font-weight: 540;
 }
-.top .nav-support span, .heart { color: var(--ver) }
+.heart { color: var(--ver) }
 .top .acct-link { font-size: 14px }
 .acct-link svg { width: 17px; height: 17px }
 .lang { position: relative; flex: none }
@@ -164,8 +185,11 @@ code {
   display: grid;
   min-width: 150px;
   padding: 6px;
-  background: #fffdf9;
-  border: 1px solid var(--line);
+  background: rgb(244 250 255 / .94);
+  color: var(--ink);
+  --hover: var(--blue-soft);
+  -webkit-backdrop-filter: blur(20px);
+  backdrop-filter: blur(20px);
   border-radius: 17px;
   box-shadow: var(--shadow-lg);
 }
@@ -175,7 +199,7 @@ code {
 .top .motion[hidden] { display: none }
 .top .motion svg { width: 26px; height: 26px }
 .top :is(nav a, .acct-link, summary, .motion, .lang-list a):hover, .lang[open] summary {
-  background: rgb(242 72 29 / .1);
+  background: var(--hover);
 }
 @media (max-width: 960px) {
   :root { --top-height: 98px }
@@ -713,9 +737,9 @@ kbd {
 
 /* 바닥글 */
 footer {
-  background: #fffaf6;
-  color: #67483f;
-  border-top: 1px solid #9c64492b;
+  background: var(--bg);
+  color: var(--muted);
+  border-top: 1px solid var(--line);
   padding-block: clamp(32px, 4vw, 64px);
   font-size: 14px;
   letter-spacing: -.018em;
@@ -748,7 +772,7 @@ footer .legal { margin-top: 12px }
 footer h4 { margin-bottom: 12px; font-size: 14px }
 footer .cols { display: grid; grid-template-columns: 1fr 1fr 1.2fr; gap: 12px }
 footer ul { padding: 0; list-style: none }
-footer .home-tm { grid-column: 1/-1; border-top: 1px solid #9c64492b; padding-top: 24px }
+footer .home-tm { grid-column: 1/-1; border-top: 1px solid var(--line); padding-top: 24px }
 @media (max-width: 1099px) {
   footer .wrap { grid-template-columns: minmax(0, 1fr); gap: 32px }
 }
@@ -1576,7 +1600,8 @@ h4 {
   width: min(1200px, calc(100% - 64px));
 }
 ::selection {
-  background: #ffe1d6;
+  background: #c2e2ff;
+  color: var(--ink);
 }
 
 /* 단추 */
