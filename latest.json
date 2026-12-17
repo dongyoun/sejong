@@ -1,57 +1,57 @@
 {
   "product": "sejong",
-  "version": "3.5.16",
-  "date": "2026-12-14",
+  "version": "3.5.17",
+  "date": "2026-12-17",
   "minVersion": "0.0.0",
   "page": "https://hyperseven.pages.dev",
-  "notes": "하이퍼세븐 계정을 오피스·캐드·홈페이지에서 똑같이 씁니다.\n- 계정 창의 '계정 관리'를 누르면 홈페이지의 내 계정이 열려 기기·로그인 방법·계정을 한곳에서 관리합니다.\n- 계정 창에 이어 둔 로그인 방법(카카오·Google 등)이 보입니다.\n- 로그인 화면이 앱의 언어(한국어·영어)로 나오고, 로그인을 마치면 앱이 바로 알려 줍니다.\n- 홈페이지에서 바꾼 계정 정보가 앱으로 돌아오면 곧바로 보입니다.\n- 내 API 키는 계정마다 따로 둡니다. 한 컴퓨터를 여럿이 써도 각자의 키로 씁니다.\n- 한글 표에서 줄을 넣으면 합친 칸이 함께 늘고 표 아래 굵은 선이 새 끝 줄로 갑니다.\n- 밖의 AI(MCP)가 한글 표의 줄·칸을 넣고 지우며, 두 문서를 비교해 바뀐 곳을 알려 줍니다.\n- HY중고딕으로 쓴 문서의 글자 폭이 한컴오피스와 더 가깝게 맞습니다.",
+  "notes": "저장과 문서 사이 작업이 더 단단해졌습니다.\n- 앱이 가벼워졌습니다. 내려받기 크기가 맥은 100MB, 윈도우 설치 파일은 88MB 정도입니다.\n- PDF로 저장한 한글 문서가 가볍고, 어느 PDF 보기 프로그램에서나 표 안 글자가 또렷합니다. 낫표·줄표도 한컴오피스처럼 붙어 찍힙니다.\n- 읽기 전용·잠긴 파일은 저장 전에 알려 주고 다른 이름으로 저장하게 합니다. 링크로 연 문서, Finder 태그, 파일 권한도 그대로 지킵니다.\n- 같은 파일을 다시 열면 이미 열린 창이 앞으로 옵니다. 다른 곳에서 파일이 바뀌었으면 저장 전에 묻습니다.\n- 하이퍼 AI의 답과 제안은 요청한 문서에만 들어갑니다. 기다리는 동안 다른 문서로 옮겨 가도 됩니다.\n- 다른 문서로 붙여도 글상자 속 그림, 번호·글머리표, 스타일, 테두리가 그대로 옵니다. 표의 셀 블록은 표 밖에 붙이면 표로 들어갑니다.\n- 발표: 저장 전에 넣은 그림도 다른 발표로 복사되고, 제목·본문 자리를 복사해도 서식이 그대로입니다.\n- 개체·표·용지 크기 칸을 비우거나 잘못 적으면 알려 주고 원래 값을 지킵니다. 글자 크기 상자는 cm·mm 같은 단위도 읽습니다.\n- 지운 그림은 HWP·HWPX 저장본에서 빠져 파일이 가벼워집니다.\n- 셈터: 필터로 숨긴 줄은 지우기·채우기·붙이기·복사에서 건너뜁니다.\n- 셈터: 시트 보호를 지키고, TSV 파일은 탭으로 나눠 저장합니다. 엑셀에서 붙인 값과 글로 둔 번호(007 등)는 원래 값 그대로 들어갑니다.\n- 셈터: 한글을 치다 다른 칸을 눌러도 글자가 한 번만 들어갑니다.",
   "mac": {
     "arm64": {
       "dmg": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.16/HyperSeven-Office-3.5.16-arm64.dmg",
-        "size": 152164345,
-        "sha256": "b081125524d4dd5fe876fe6448fc985f4ca5a91526d548c4506ef83571a58be9"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.17/HyperSeven-Office-3.5.17-arm64.dmg",
+        "size": 104576301,
+        "sha256": "34199a46ba40f60bf96c4406b23c640411a97629e75e3e0584646afb30c7f2fa"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.16/HyperSeven-Office-3.5.16-arm64.zip",
-        "size": 146256529,
-        "sha256": "35fc6122fc011ddcac6fd7599f5dfc5be21e7038567167a5d21a3640a9e6ae5e"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.17/HyperSeven-Office-3.5.17-arm64.zip",
+        "size": 100904945,
+        "sha256": "1da5b81cd68b174cdb659e8f8cb0cf847c07497ef90434d40ec7c9c2900cf3da"
       }
     },
     "x64": {
       "dmg": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.16/HyperSeven-Office-3.5.16-x64.dmg",
-        "size": 159761627,
-        "sha256": "d181b262f926ad91794c2513ac5d7b5b884b657a3dc7179bbf4a415d1d683849"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.17/HyperSeven-Office-3.5.17-x64.dmg",
+        "size": 112162576,
+        "sha256": "5d81cf56b24ee1f3c85c03c8b31984e715be7eea4969a4bc69d3056146e68051"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.16/HyperSeven-Office-3.5.16-x64.zip",
-        "size": 153828047,
-        "sha256": "efab4e1c007a2552059b4f3e155f2c2537966101c46374de7739ef1f9a24fee8"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.17/HyperSeven-Office-3.5.17-x64.zip",
+        "size": 108476487,
+        "sha256": "b162c1e98631fc9323939a9b59c985d21cad74dfaf267096d1b622e0a2004d46"
       }
     }
   },
   "win": {
     "x64": {
       "exe": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.16/HyperSeven-Office-3.5.16-win-x64.exe",
-        "size": 125892054,
-        "sha256": "ed0c71b367d46da5b2853716fabb967b6060844e3f229a5190ba311344b8278a"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.17/HyperSeven-Office-3.5.17-win-x64.exe",
+        "size": 92275401,
+        "sha256": "c56a7ad978ee5da572093934d2872ac98dad2cf19fc41a47d8444ba42706897c"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.16/HyperSeven-Office-3.5.16-win-x64.zip",
-        "size": 163268826,
-        "sha256": "e516af33a9d2ea4fe59420ac416d93b8830ddfb7a24c141bbd51c96bba1eeb64"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.17/HyperSeven-Office-3.5.17-win-x64.zip",
+        "size": 118080107,
+        "sha256": "02a48f463b991cfe6e2ac4fa2ce21476dab5d517c0a2a3e666e3bc2c99cce452"
       }
     }
   },
   "bundle": {
-    "version": "3.5.16",
-    "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.16/HyperSeven-Office-bundle-3.5.16.zip",
-    "size": 5618508,
-    "sha256": "26169f804fcb256e89cb42d5cbb24fec733b8266667c34e585b2012f86139698",
+    "version": "3.5.17",
+    "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.17/HyperSeven-Office-bundle-3.5.17.zip",
+    "size": 5639040,
+    "sha256": "a99e7d5c8884b7d1a4d3016023e9d74460ae34b7359c77f88510686c7359084c",
     "shellMin": "3.2.0",
-    "notes": "하이퍼세븐 계정을 오피스·캐드·홈페이지에서 똑같이 씁니다.\n- 계정 창의 '계정 관리'를 누르면 홈페이지의 내 계정이 열려 기기·로그인 방법·계정을 한곳에서 관리합니다.\n- 계정 창에 이어 둔 로그인 방법(카카오·Google 등)이 보입니다.\n- 로그인 화면이 앱의 언어(한국어·영어)로 나오고, 로그인을 마치면 앱이 바로 알려 줍니다.\n- 홈페이지에서 바꾼 계정 정보가 앱으로 돌아오면 곧바로 보입니다.\n- 내 API 키는 계정마다 따로 둡니다. 한 컴퓨터를 여럿이 써도 각자의 키로 씁니다.\n- 한글 표에서 줄을 넣으면 합친 칸이 함께 늘고 표 아래 굵은 선이 새 끝 줄로 갑니다.\n- 밖의 AI(MCP)가 한글 표의 줄·칸을 넣고 지우며, 두 문서를 비교해 바뀐 곳을 알려 줍니다.\n- HY중고딕으로 쓴 문서의 글자 폭이 한컴오피스와 더 가깝게 맞습니다."
+    "notes": "저장과 문서 사이 작업이 더 단단해졌습니다.\n- 앱이 가벼워졌습니다. 내려받기 크기가 맥은 100MB, 윈도우 설치 파일은 88MB 정도입니다.\n- PDF로 저장한 한글 문서가 가볍고, 어느 PDF 보기 프로그램에서나 표 안 글자가 또렷합니다. 낫표·줄표도 한컴오피스처럼 붙어 찍힙니다.\n- 읽기 전용·잠긴 파일은 저장 전에 알려 주고 다른 이름으로 저장하게 합니다. 링크로 연 문서, Finder 태그, 파일 권한도 그대로 지킵니다.\n- 같은 파일을 다시 열면 이미 열린 창이 앞으로 옵니다. 다른 곳에서 파일이 바뀌었으면 저장 전에 묻습니다.\n- 하이퍼 AI의 답과 제안은 요청한 문서에만 들어갑니다. 기다리는 동안 다른 문서로 옮겨 가도 됩니다.\n- 다른 문서로 붙여도 글상자 속 그림, 번호·글머리표, 스타일, 테두리가 그대로 옵니다. 표의 셀 블록은 표 밖에 붙이면 표로 들어갑니다.\n- 발표: 저장 전에 넣은 그림도 다른 발표로 복사되고, 제목·본문 자리를 복사해도 서식이 그대로입니다.\n- 개체·표·용지 크기 칸을 비우거나 잘못 적으면 알려 주고 원래 값을 지킵니다. 글자 크기 상자는 cm·mm 같은 단위도 읽습니다.\n- 지운 그림은 HWP·HWPX 저장본에서 빠져 파일이 가벼워집니다.\n- 셈터: 필터로 숨긴 줄은 지우기·채우기·붙이기·복사에서 건너뜁니다.\n- 셈터: 시트 보호를 지키고, TSV 파일은 탭으로 나눠 저장합니다. 엑셀에서 붙인 값과 글로 둔 번호(007 등)는 원래 값 그대로 들어갑니다.\n- 셈터: 한글을 치다 다른 칸을 눌러도 글자가 한 번만 들어갑니다."
   },
   "config": {
     "flags": {},
@@ -60,5 +60,5 @@
       "report": "https://hyperseven.pages.dev/api/report"
     }
   },
-  "sig": "XjvTdLmzu0jj94gKygWJnSp0W2nheSRWBLyLjf5KrjUw2hkoon9UuIIIennhwsfjZaDQjXP0yyYtDKHUVJEaDQ=="
+  "sig": "xW10lXO5XpkT7GhGaVwLnNJFs4BhDIRcE/OckYQzNIDwSS471w9iJfJ823oIQ/tLl+CEDAIdv+GJR0HESN0lBg=="
 }
