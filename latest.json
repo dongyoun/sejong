@@ -1,57 +1,57 @@
 {
   "product": "sejong",
-  "version": "3.5.17",
-  "date": "2026-12-17",
+  "version": "3.5.18",
+  "date": "2026-12-19",
   "minVersion": "0.0.0",
   "page": "https://hyperseven.pages.dev",
-  "notes": "저장과 문서 사이 작업이 더 단단해졌습니다.\n- 앱이 가벼워졌습니다. 내려받기 크기가 맥은 100MB, 윈도우 설치 파일은 88MB 정도입니다.\n- PDF로 저장한 한글 문서가 가볍고, 어느 PDF 보기 프로그램에서나 표 안 글자가 또렷합니다. 낫표·줄표도 한컴오피스처럼 붙어 찍힙니다.\n- 읽기 전용·잠긴 파일은 저장 전에 알려 주고 다른 이름으로 저장하게 합니다. 링크로 연 문서, Finder 태그, 파일 권한도 그대로 지킵니다.\n- 같은 파일을 다시 열면 이미 열린 창이 앞으로 옵니다. 다른 곳에서 파일이 바뀌었으면 저장 전에 묻습니다.\n- 하이퍼 AI의 답과 제안은 요청한 문서에만 들어갑니다. 기다리는 동안 다른 문서로 옮겨 가도 됩니다.\n- 다른 문서로 붙여도 글상자 속 그림, 번호·글머리표, 스타일, 테두리가 그대로 옵니다. 표의 셀 블록은 표 밖에 붙이면 표로 들어갑니다.\n- 발표: 저장 전에 넣은 그림도 다른 발표로 복사되고, 제목·본문 자리를 복사해도 서식이 그대로입니다.\n- 개체·표·용지 크기 칸을 비우거나 잘못 적으면 알려 주고 원래 값을 지킵니다. 글자 크기 상자는 cm·mm 같은 단위도 읽습니다.\n- 지운 그림은 HWP·HWPX 저장본에서 빠져 파일이 가벼워집니다.\n- 셈터: 필터로 숨긴 줄은 지우기·채우기·붙이기·복사에서 건너뜁니다.\n- 셈터: 시트 보호를 지키고, TSV 파일은 탭으로 나눠 저장합니다. 엑셀에서 붙인 값과 글로 둔 번호(007 등)는 원래 값 그대로 들어갑니다.\n- 셈터: 한글을 치다 다른 칸을 눌러도 글자가 한 번만 들어갑니다.",
+  "notes": "새 화면 '맑은 유리'와 여러 창, 그리고 셈터에 엑셀의 기능을 크게 채웠습니다.\n- 새 화면 '맑은 유리': 밝게·어둡게 모두 맑고 투명한 유리 화면으로 새로 꾸몄습니다. 종이·셈 칸·슬라이드는 흰색 그대로이고, 보기 › 화면 테마에서 전의 화면으로 돌릴 수 있습니다.\n- 여러 창: 파일 › 새 창으로 글·셈·발표를 따로 창에 열고, 보기 › 창 나란히 놓기로 왼쪽·오른쪽에 놓습니다. 창 사이에서 셈을 복사해도 수식째 붙고, 문서 탭을 새 창으로 옮길 수 있습니다.\n- 업데이트가 원터치로 끝납니다. 받기·확인·다시 열기 단계와 진행 막대, 남은 시간이 보입니다.\n- 메뉴 막대의 '버그·의견' 단추(Shift+F1)로 바로 알려 주세요. 알려 주신 것은 다음 판에 담습니다.\n- 셈터: 엑셀에서 만든 셀 드롭다운이 보이고, 채우기 손잡이를 끄는 동안 채워질 칸과 끝 값이 바로 보입니다.\n- 셈터: 행·열 그룹, 서식 복사, 스파크라인, 칸 안 확인란·그림, 도형·텍스트 상자, 양식 컨트롤(확인란·옵션 단추·콤보 상자·스핀 단추).\n- 셈터: 표 만들기·표 서식, 셀 스타일, 조건부 서식 아이콘 집합, 혼합 차트·도넛형, 엑셀 2016 차트(히스토그램·파레토·폭포·상자 수염·트리맵·선버스트·깔때기형).\n- 셈터: 부분합, 목표값 찾기, 시나리오 관리자, 데이터 표, 통합, 고급 필터, 빠른 채우기(Ctrl+E).\n- 셈터: 수식 표시, 선택하여 붙여넣기, 수식 계산, 참조 추적, 오류 검사, 이동 옵션, 여러 범위 선택, 계열 채우기, 맞춤법 검사, 기호 넣기.\n- 셈터: 시트·통합 문서 보호, 시트 복사, 페이지 나누기 미리 보기.\n- Ctrl+Tab으로 문서 탭을 넘기고(맥은 ⌘⇧]도), 파일 이름 위에 마우스를 올리면 파일 위치가 보입니다.\n- 조판 부호·문단 부호 보기를 다음에 열 때도 기억합니다. 메모 모두 지우기는 되돌리기 한 번에 돌아옵니다.",
   "mac": {
     "arm64": {
       "dmg": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.17/HyperSeven-Office-3.5.17-arm64.dmg",
-        "size": 104576301,
-        "sha256": "34199a46ba40f60bf96c4406b23c640411a97629e75e3e0584646afb30c7f2fa"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.18/HyperSeven-Office-3.5.18-arm64.dmg",
+        "size": 104833160,
+        "sha256": "ed6a1c2af39cf719443023ed626ef99183302ccd4b9800ae03ba660ec36c7735"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.17/HyperSeven-Office-3.5.17-arm64.zip",
-        "size": 100904945,
-        "sha256": "1da5b81cd68b174cdb659e8f8cb0cf847c07497ef90434d40ec7c9c2900cf3da"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.18/HyperSeven-Office-3.5.18-arm64.zip",
+        "size": 101131593,
+        "sha256": "47535de70a44ae02cab20787943b2091ad0ba9731350028c9f8d5f3ad543a66e"
       }
     },
     "x64": {
       "dmg": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.17/HyperSeven-Office-3.5.17-x64.dmg",
-        "size": 112162576,
-        "sha256": "5d81cf56b24ee1f3c85c03c8b31984e715be7eea4969a4bc69d3056146e68051"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.18/HyperSeven-Office-3.5.18-x64.dmg",
+        "size": 112385898,
+        "sha256": "fb273d11cf69f64277b29c24bd19c228011dd282aa2a0b50ac64e60a85e750a8"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.17/HyperSeven-Office-3.5.17-x64.zip",
-        "size": 108476487,
-        "sha256": "b162c1e98631fc9323939a9b59c985d21cad74dfaf267096d1b622e0a2004d46"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.18/HyperSeven-Office-3.5.18-x64.zip",
+        "size": 108703158,
+        "sha256": "8a08f90a36db2a77dd2cf4f2217a1abee326dfb842aaa84ecd58dbc2c42366a1"
       }
     }
   },
   "win": {
     "x64": {
       "exe": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.17/HyperSeven-Office-3.5.17-win-x64.exe",
-        "size": 92275401,
-        "sha256": "c56a7ad978ee5da572093934d2872ac98dad2cf19fc41a47d8444ba42706897c"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.18/HyperSeven-Office-3.5.18-win-x64.exe",
+        "size": 92460087,
+        "sha256": "ba9a8d82084f4a9fc7e96b4aee7ace44ba4d9767c58ca21ef2e512a15b0c197a"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.17/HyperSeven-Office-3.5.17-win-x64.zip",
-        "size": 118080107,
-        "sha256": "02a48f463b991cfe6e2ac4fa2ce21476dab5d517c0a2a3e666e3bc2c99cce452"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.18/HyperSeven-Office-3.5.18-win-x64.zip",
+        "size": 118306767,
+        "sha256": "4758f6f396b53e2616ec5f33eb56ffa0a2870e8a92f2d7f0c57525fbff8d5fd0"
       }
     }
   },
   "bundle": {
-    "version": "3.5.17",
-    "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.17/HyperSeven-Office-bundle-3.5.17.zip",
-    "size": 5639040,
-    "sha256": "a99e7d5c8884b7d1a4d3016023e9d74460ae34b7359c77f88510686c7359084c",
-    "shellMin": "3.2.0",
-    "notes": "저장과 문서 사이 작업이 더 단단해졌습니다.\n- 앱이 가벼워졌습니다. 내려받기 크기가 맥은 100MB, 윈도우 설치 파일은 88MB 정도입니다.\n- PDF로 저장한 한글 문서가 가볍고, 어느 PDF 보기 프로그램에서나 표 안 글자가 또렷합니다. 낫표·줄표도 한컴오피스처럼 붙어 찍힙니다.\n- 읽기 전용·잠긴 파일은 저장 전에 알려 주고 다른 이름으로 저장하게 합니다. 링크로 연 문서, Finder 태그, 파일 권한도 그대로 지킵니다.\n- 같은 파일을 다시 열면 이미 열린 창이 앞으로 옵니다. 다른 곳에서 파일이 바뀌었으면 저장 전에 묻습니다.\n- 하이퍼 AI의 답과 제안은 요청한 문서에만 들어갑니다. 기다리는 동안 다른 문서로 옮겨 가도 됩니다.\n- 다른 문서로 붙여도 글상자 속 그림, 번호·글머리표, 스타일, 테두리가 그대로 옵니다. 표의 셀 블록은 표 밖에 붙이면 표로 들어갑니다.\n- 발표: 저장 전에 넣은 그림도 다른 발표로 복사되고, 제목·본문 자리를 복사해도 서식이 그대로입니다.\n- 개체·표·용지 크기 칸을 비우거나 잘못 적으면 알려 주고 원래 값을 지킵니다. 글자 크기 상자는 cm·mm 같은 단위도 읽습니다.\n- 지운 그림은 HWP·HWPX 저장본에서 빠져 파일이 가벼워집니다.\n- 셈터: 필터로 숨긴 줄은 지우기·채우기·붙이기·복사에서 건너뜁니다.\n- 셈터: 시트 보호를 지키고, TSV 파일은 탭으로 나눠 저장합니다. 엑셀에서 붙인 값과 글로 둔 번호(007 등)는 원래 값 그대로 들어갑니다.\n- 셈터: 한글을 치다 다른 칸을 눌러도 글자가 한 번만 들어갑니다."
+    "version": "3.5.18",
+    "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.18/HyperSeven-Office-bundle-3.5.18.zip",
+    "size": 5775579,
+    "sha256": "a9f03e0b73165732275ed05f37f9ec1fda36ec517ff91d979cc6ce1f97384c80",
+    "shellMin": "3.5.18",
+    "notes": "새 화면 '맑은 유리'와 여러 창, 그리고 셈터에 엑셀의 기능을 크게 채웠습니다.\n- 새 화면 '맑은 유리': 밝게·어둡게 모두 맑고 투명한 유리 화면으로 새로 꾸몄습니다. 종이·셈 칸·슬라이드는 흰색 그대로이고, 보기 › 화면 테마에서 전의 화면으로 돌릴 수 있습니다.\n- 여러 창: 파일 › 새 창으로 글·셈·발표를 따로 창에 열고, 보기 › 창 나란히 놓기로 왼쪽·오른쪽에 놓습니다. 창 사이에서 셈을 복사해도 수식째 붙고, 문서 탭을 새 창으로 옮길 수 있습니다.\n- 업데이트가 원터치로 끝납니다. 받기·확인·다시 열기 단계와 진행 막대, 남은 시간이 보입니다.\n- 메뉴 막대의 '버그·의견' 단추(Shift+F1)로 바로 알려 주세요. 알려 주신 것은 다음 판에 담습니다.\n- 셈터: 엑셀에서 만든 셀 드롭다운이 보이고, 채우기 손잡이를 끄는 동안 채워질 칸과 끝 값이 바로 보입니다.\n- 셈터: 행·열 그룹, 서식 복사, 스파크라인, 칸 안 확인란·그림, 도형·텍스트 상자, 양식 컨트롤(확인란·옵션 단추·콤보 상자·스핀 단추).\n- 셈터: 표 만들기·표 서식, 셀 스타일, 조건부 서식 아이콘 집합, 혼합 차트·도넛형, 엑셀 2016 차트(히스토그램·파레토·폭포·상자 수염·트리맵·선버스트·깔때기형).\n- 셈터: 부분합, 목표값 찾기, 시나리오 관리자, 데이터 표, 통합, 고급 필터, 빠른 채우기(Ctrl+E).\n- 셈터: 수식 표시, 선택하여 붙여넣기, 수식 계산, 참조 추적, 오류 검사, 이동 옵션, 여러 범위 선택, 계열 채우기, 맞춤법 검사, 기호 넣기.\n- 셈터: 시트·통합 문서 보호, 시트 복사, 페이지 나누기 미리 보기.\n- Ctrl+Tab으로 문서 탭을 넘기고(맥은 ⌘⇧]도), 파일 이름 위에 마우스를 올리면 파일 위치가 보입니다.\n- 조판 부호·문단 부호 보기를 다음에 열 때도 기억합니다. 메모 모두 지우기는 되돌리기 한 번에 돌아옵니다."
   },
   "config": {
     "flags": {},
@@ -60,5 +60,5 @@
       "report": "https://hyperseven.pages.dev/api/report"
     }
   },
-  "sig": "xW10lXO5XpkT7GhGaVwLnNJFs4BhDIRcE/OckYQzNIDwSS471w9iJfJ823oIQ/tLl+CEDAIdv+GJR0HESN0lBg=="
+  "sig": "VV/i70ELmwcPco0NS8kUgH19vEKrNPVFyNrAU543hXreS9Iii2RngIh3KWpQNw1NUivOBYUyBeNM1lMTXKKmBg=="
 }
