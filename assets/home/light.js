@@ -207,9 +207,10 @@ function createLight(canvas) {
       // The 7 keeps the brand's straight edges at all times. Incoming icons
       // fade into it as they arrive (home.js); they never bulge the outline.
       if (depth < -aa) return base;
-      bool cad = obj.w > .5;
-      vec3 bar = cad ? vec3(91.,123.,255.) : (i==2 ? vec3(0.,214.,156.) : vec3(255.,129.,89.));
-      vec3 leg = cad ? vec3(39.,71.,240.) : (i==2 ? vec3(0.,149.,113.) : vec3(242.,72.,29.));
+      bool cad = obj.w > .5 && obj.w < 1.5;
+      bool mint = i==2 || obj.w > 1.5;
+      vec3 bar = cad ? vec3(91.,123.,255.) : (mint ? vec3(0.,214.,156.) : vec3(255.,129.,89.));
+      vec3 leg = cad ? vec3(39.,71.,240.) : (mint ? vec3(0.,149.,113.) : vec3(242.,72.,29.));
       vec3 ink = mix(bar,leg,smoothstep(-aa,aa,split))/255.;
       vec3 milk = mix(mix(base,diffuse(pos,24.),.35),vec3(1.),.46);
       vec3 color = mix(milk,ink,(cad ? .86 : .76) - .055*pulse(pos));

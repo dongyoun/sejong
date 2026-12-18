@@ -19,7 +19,7 @@
   --blue-ink: #2340d8;
   --blue-soft: #f2f4fd;
   --blue-line: #d9def6;
-  --r: 14px;
+  --r: 10px;
   --shadow: 0 1px 2px rgba(17, 19, 24, 0.05), 0 8px 24px -12px rgba(17, 19, 24, 0.12);
   --shadow-lg: 0 1px 2px rgba(17, 19, 24, 0.05), 0 28px 56px -28px rgba(17, 19, 24, 0.28);
   --font: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', system-ui, sans-serif;
@@ -135,21 +135,25 @@ code {
   .top .hs7-stem { transition: fill .18s ease }
 }
 .top .wrap {
-  display: flex;
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr) max-content;
   align-items: center;
   height: 100%;
   width: min(1380px, 92%);
   gap: clamp(6px, 1.2vw, 22px);
 }
+/* 12-18: 로고 왼쪽 · 제품과 정보는 가운데 · 응원·언어·계정은 오른쪽 */
+.top-tools { display: flex; align-items: center; justify-self: end; gap: clamp(2px, .5vw, 8px) }
+.nav-sep { width: 1px; height: 16px; margin-inline: clamp(4px, .8vw, 12px); background: currentColor; opacity: .3 }
 .brand { display: inline-flex; align-items: center }
 .brand :is(img, svg) { height: 22px; width: auto }
-.top .brand { flex: none; margin-right: auto }
+.top .brand { flex: none; justify-self: start }
 .brand .logo > path, .brand .hs7-front { fill: currentColor }
-.brand .hs7 { opacity: .85 }
-:root:has(.hero) .top:not(.stuck) .hs7-stem { fill: #ffae91 }
-:root:has(.hero) .top:not(.stuck) [data-back="#2747F0"] .hs7-stem { fill: #9cdbff }
+/* 12-18 사용자: 머리 로고의 7 이 빛바래 보인다 → 불투명 · 본색 주홍 그대로 */
+.brand .hs7 { opacity: 1 }
+.top .hs7-stem { fill: #F2481D }
 .top :focus-visible { outline-color: currentColor }
-.top nav { display: flex; align-items: center; gap: 2px }
+.top nav { display: flex; align-items: center; justify-self: center; gap: 2px }
 .top a, .lang summary, .top .motion {
   min-height: 44px;
   min-width: 44px;
@@ -161,11 +165,12 @@ code {
   text-decoration: none;
   color: inherit;
   white-space: nowrap;
-  border-radius: 14px;
+  border-radius: 8px;
 }
-.top nav a { padding: 8px clamp(8px, .8vw, 14px); font-size: 15px; font-weight: 480 }
-.top nav a[aria-current] { font-weight: 660 }
-.top nav .nav-support, .top .acct-link {
+.top nav a { position: relative; padding: 8px clamp(8px, .8vw, 14px); font-size: 15px; font-weight: 560 }
+.top nav a[aria-current] { font-weight: 720 }
+.top nav a[aria-current]::after { content: ''; position: absolute; left: 50%; bottom: 5px; width: 18px; height: 2px; margin-left: -9px; background: currentColor }
+.top .nav-support, .top .acct-link {
   background: var(--control);
   padding-inline: 14px;
   font-weight: 540;
@@ -190,7 +195,7 @@ code {
   --hover: var(--blue-soft);
   -webkit-backdrop-filter: blur(20px);
   backdrop-filter: blur(20px);
-  border-radius: 17px;
+  border-radius: 10px;
   box-shadow: var(--shadow-lg);
 }
 .lang-list a { padding-inline: 12px; justify-content: start; font-size: 14px }
@@ -204,16 +209,21 @@ code {
 @media (max-width: 960px) {
   :root { --top-height: 98px }
   html { scroll-padding-top: 110px }
-  .top .wrap { flex-wrap: wrap; align-content: center; gap: 0 6px }
+  .top .wrap { display: flex; flex-wrap: wrap; align-content: center; gap: 0 6px }
+  .top .brand { margin-right: auto }
   .top nav { order: 1; width: 100%; justify-content: space-between }
+  .nav-sep { margin-inline: 2px }
   .top nav a { padding-inline: 8px; font-size: 14px }
   .top .brand :is(img, svg) { height: 20px }
 }
 @media (max-width: 600px) {
   .top .wrap { gap: 0 2px }
-  .top .brand :is(img, svg) { height: clamp(15px, 4.9vw, 20px) }
-  .top nav a, .top nav .nav-support, .top .acct-link { padding-inline: 6px }
-  .top .acct-link { border-radius: 50% }
+  .top .brand :is(img, svg) { height: clamp(14px, 4.3vw, 19px) }
+  .top-tools { gap: 0 }
+  .top-tools :is(a, summary, .motion) { min-width: 40px }
+  .top nav a, .top .nav-support, .top .acct-link { padding-inline: 6px }
+  .top .nav-support { font-size: 0; gap: 0 }
+  .top .nav-support span { font-size: 16px }
   .top .acct-link span, .lang summary span {
     position: absolute;
     width: 1px;
@@ -224,12 +234,9 @@ code {
 }
 @media (max-width: 420px) {
   .top nav a { font-size: 13px; padding-inline: 3px }
-  .top nav .nav-support { gap: 3px }
 }
 @media (max-width: 359px) {
   .top .brand :is(img,svg) { height: 15px }
-  .top nav .nav-support { font-size: 0; gap: 0 }
-  .top nav .nav-support span { font-size: 16px }
 }
 
 .btn.yellow {
@@ -247,7 +254,7 @@ code {
   align-items: center;
   gap: 12px;
   padding: 13px 22px 13px 18px;
-  border-radius: 14px;
+  border-radius: 8px;
   background: var(--ink);
   color: #fff;
   font-size: 16px;
@@ -333,7 +340,7 @@ h2 {
 .window {
   position: relative;
   overflow: hidden;
-  border-radius: 14px;
+  border-radius: 8px;
   background: #fff;
   border: 1px solid rgba(17, 19, 24, 0.09);
   box-shadow: var(--shadow-lg);
@@ -377,7 +384,7 @@ h2 {
 .mgrid a {
   display: block;
   padding: 20px 22px;
-  border-radius: 16px;
+  border-radius: 10px;
   background: #fff;
   border: 1px solid var(--line);
   text-decoration: none;
@@ -433,7 +440,7 @@ h2 {
 pre.code {
   margin: 14px 0;
   padding: 16px 18px;
-  border-radius: 12px;
+  border-radius: 8px;
   background: #14161b;
   color: #e8eaf0;
   font: 13.5px/1.6 var(--mono);
@@ -626,7 +633,7 @@ kbd {
   margin: 18px 0 8px;
   padding: 18px 20px;
   border: 1px solid var(--line);
-  border-radius: 14px;
+  border-radius: 8px;
   background: var(--soft);
   font-size: 15px;
 }
@@ -701,7 +708,7 @@ kbd {
 .g-tips {
   margin: 8px 0 0;
   padding: 14px 18px;
-  border-radius: 12px;
+  border-radius: 8px;
   background: var(--soft);
   font-size: 15px;
 }
@@ -715,7 +722,7 @@ kbd {
 .callout {
   margin: 18px 0;
   padding: 16px 18px;
-  border-radius: 14px;
+  border-radius: 8px;
   background: var(--soft);
   border: 1px solid var(--line);
   font-size: 15.5px;
@@ -799,7 +806,7 @@ footer .home-tm { grid-column: 1/-1; border-top: 1px solid var(--line); padding-
     position: static;
     max-height: none;
     padding: 4px 8px;
-    border-radius: 14px;
+    border-radius: 8px;
     border: 1px solid var(--line);
   }
   .toc summary {
@@ -874,7 +881,7 @@ html[data-store] .exe-only {
   gap: 14px;
   overflow: hidden;
   padding: 30px 30px 0;
-  border-radius: 26px;
+  border-radius: 12px;
   background: #fff;
   border: 1px solid var(--line);
   box-shadow: var(--shadow);
@@ -1008,7 +1015,7 @@ html[data-store] .exe-only {
   max-width: 820px;
   margin: 24px 0 96px;
   padding: 28px 30px;
-  border-radius: 22px;
+  border-radius: 10px;
   background: var(--soft);
   border: 1px solid var(--line);
 }
@@ -1072,7 +1079,7 @@ footer [data-email] {
   align-items: center;
   gap: 32px;
   padding: 28px 30px;
-  border-radius: 22px;
+  border-radius: 10px;
   background: #fff;
   border: 1px solid var(--line);
 }
@@ -1103,7 +1110,7 @@ footer [data-email] {
   display: block;
   width: 140px;
   height: 140px;
-  border-radius: 12px;
+  border-radius: 8px;
   border: 1px solid var(--line);
 }
 .give-qr figcaption {
@@ -1119,7 +1126,7 @@ footer [data-email] {
 }
 .addr code {
   padding: 11px 14px;
-  border-radius: 12px;
+  border-radius: 8px;
   background: var(--soft);
   border: 1px solid var(--line);
   font-size: 14px;
@@ -1167,7 +1174,7 @@ footer [data-email] {
   top: 38px;
   right: 12px;
   padding: 3px 9px;
-  border-radius: 999px;
+  border-radius: 6px;
   background: rgba(17, 19, 24, 0.62);
   color: #fff;
   font-size: 11.5px;
@@ -1288,7 +1295,7 @@ footer [data-email] {
   flex: none;
   padding: 2px 9px;
   border: 1px solid var(--blue-line);
-  border-radius: 999px;
+  border-radius: 6px;
   background: var(--blue-soft);
   color: var(--blue-ink);
   font-size: 12.5px;
@@ -1306,7 +1313,7 @@ footer [data-email] {
   gap: 12px;
   padding: 7px 16px 7px 7px;
   border: 1px solid var(--line);
-  border-radius: 14px;
+  border-radius: 8px;
   background: #fff;
   color: var(--ink);
   font-size: 15px;
@@ -1401,7 +1408,7 @@ footer [data-email] {
   margin-right: 6px;
   padding: 1px 8px;
   border: 1px solid var(--line);
-  border-radius: 999px;
+  border-radius: 6px;
   background: var(--soft);
   font-size: 12px;
   font-weight: 600;
@@ -1461,7 +1468,7 @@ footer [data-email] {
 .ref-shows li {
   padding: 6px 12px;
   border: 1px solid var(--line);
-  border-radius: 999px;
+  border-radius: 6px;
   background: #fff;
   font-size: 13.5px;
   font-weight: 600;
@@ -1609,18 +1616,19 @@ h4 {
   gap: 10px;
   min-height: 48px;
   padding: 12px 22px;
-  border: 1px solid var(--ink);
-  border-radius: 13px;
-  background: var(--ink);
+  border: 1px solid #1747c4;
+  border-radius: 8px;
+  background: #1747c4;
   color: #fff;
   font-size: 16px;
-  font-weight: 600;
+  font-weight: 650;
   box-shadow: none;
   transition: background-color 0.15s, border-color 0.15s, color 0.15s;
 }
+/* 12-18: 기본 단추는 첫 화면과 같은 파랑 (먹색 단추가 파란 바탕과 어긋났다) */
 .btn:hover {
-  background: #2b2e36;
-  border-color: #2b2e36;
+  background: #0f39a8;
+  border-color: #0f39a8;
   transform: none;
   box-shadow: none;
 }
@@ -1803,7 +1811,7 @@ figcaption {
 
 /* 화면 그림: 앱 화면 그대로. 가짜 창 막대는 그리지 않는다 */
 .window {
-  border-radius: 12px;
+  border-radius: 8px;
   border: 1px solid rgba(17, 19, 24, 0.1);
   background: #fff;
   box-shadow: var(--shadow-lg);
@@ -1875,7 +1883,7 @@ figcaption {
   min-width: 0;
   padding: 36px 36px 0;
   border: 1px solid var(--line);
-  border-radius: 16px;
+  border-radius: 10px;
   background: #fff;
   overflow: hidden;
   transition: border-color 0.15s, box-shadow 0.15s;
@@ -2315,7 +2323,7 @@ figcaption {
   min-width: 0;
   padding: 28px 32px 12px;
   border: 1px solid var(--line);
-  border-radius: 16px;
+  border-radius: 10px;
   background: #fff;
 }
 .chead {
@@ -2471,7 +2479,7 @@ figcaption {
 .board {
   padding: 24px;
   border: 1px solid var(--line);
-  border-radius: 16px;
+  border-radius: 10px;
   background: #fff;
 }
 .board-head {
@@ -2586,7 +2594,7 @@ figcaption {
   min-width: 0;
   padding: 6px 24px 20px;
   border: 1px solid var(--line);
-  border-radius: 14px;
+  border-radius: 8px;
   background: #fff;
 }
 .session .h {
@@ -2790,7 +2798,7 @@ figcaption {
   aspect-ratio: 4 / 3;
   margin-bottom: 20px;
   border: 1px solid var(--line);
-  border-radius: 12px;
+  border-radius: 8px;
   background: #fff;
   color: var(--ink);
 }
@@ -2831,7 +2839,7 @@ figcaption {
   margin-top: 48px;
   padding: 18px 22px;
   border: 1px solid var(--line);
-  border-radius: 12px;
+  border-radius: 8px;
   background: #fff;
   font-size: 16px;
   color: var(--ink);
@@ -2888,7 +2896,7 @@ figcaption {
   min-width: 0;
   overflow: hidden;
   border: 1px solid var(--line);
-  border-radius: 12px;
+  border-radius: 8px;
   background: #fff;
   transition: border-color 0.15s;
 }
@@ -2970,7 +2978,7 @@ figcaption {
   min-width: 0;
   padding: 32px;
   border: 1px solid var(--line);
-  border-radius: 16px;
+  border-radius: 10px;
   background: #fff;
 }
 .box h3 {
@@ -3082,7 +3090,7 @@ figcaption {
   max-width: 880px;
   padding: 32px 36px;
   border: 1px solid var(--line);
-  border-radius: 16px;
+  border-radius: 10px;
   background: #fff;
 }
 .notes-box ul {
@@ -3109,7 +3117,7 @@ main > .wrap:last-child > :last-child {
   letter-spacing: -0.035em;
 }
 .mgrid a {
-  border-radius: 12px;
+  border-radius: 8px;
 }
 .mgrid a:hover {
   transform: none;
@@ -3664,7 +3672,7 @@ footer .seven-mail a {
   padding: 40px 36px 30px;
   background: #fff;
   border: 1px solid var(--line);
-  border-radius: 22px;
+  border-radius: 10px;
   box-shadow: var(--shadow-lg);
   text-align: center;
 }
@@ -3689,7 +3697,7 @@ footer .seven-mail a {
 .acct-msg {
   margin: 0 0 18px;
   padding: 11px 14px;
-  border-radius: 12px;
+  border-radius: 8px;
   background: var(--ver-soft);
   border: 1px solid var(--ver-line);
   color: var(--ver-ink);
@@ -3711,7 +3719,7 @@ footer .seven-mail a {
   align-items: center;
   justify-content: center;
   height: 50px;
-  border-radius: 12px;
+  border-radius: 8px;
   font-size: 16px;
   font-weight: 600;
   text-decoration: none;
@@ -3766,7 +3774,7 @@ footer .seven-mail a {
 }
 .signin-perks li {
   padding: 16px 18px;
-  border-radius: 14px;
+  border-radius: 8px;
   background: rgba(255, 255, 255, 0.7);
   border: 1px solid var(--line-soft);
 }
@@ -3872,7 +3880,7 @@ footer .seven-mail a {
   flex: none;
   width: 48px;
   height: 48px;
-  border-radius: 12px;
+  border-radius: 8px;
 }
 .acct-prod h3 {
   margin: 2px 0 4px;
@@ -3976,7 +3984,7 @@ footer .seven-mail a {
   display: inline-block;
   margin-left: 8px;
   padding: 1px 8px;
-  border-radius: 99px;
+  border-radius: 6px;
   background: var(--blue-soft);
   color: var(--blue-ink);
   font-size: 12px;
@@ -4037,7 +4045,7 @@ footer .seven-mail a {
   width: min(440px, calc(100% - 32px));
   padding: 28px;
   border: 0;
-  border-radius: 18px;
+  border-radius: 10px;
   box-shadow: var(--shadow-lg);
   color: var(--text);
 }
@@ -4089,7 +4097,7 @@ footer .seven-mail a {
   gap: 2px;
   margin: 0 0 16px;
   padding: 14px 16px;
-  border-radius: 12px;
+  border-radius: 8px;
   background: var(--soft);
   font-size: 14px;
   color: var(--muted);
@@ -4119,7 +4127,7 @@ footer .seven-mail a {
 }
 .signin-switch .signin-who {
   padding: 14px 16px;
-  border-radius: 12px;
+  border-radius: 8px;
   background: var(--soft);
   font-size: 16px;
   font-weight: 600;
@@ -4157,7 +4165,7 @@ footer .seven-mail a {
   }
   .signin-card {
     padding: 30px 22px 24px;
-    border-radius: 18px;
+    border-radius: 10px;
   }
   .signin-perks {
     grid-template-columns: minmax(0, 1fr);
@@ -4196,4 +4204,10 @@ footer .seven-mail a {
   .acct-list li .acct-btn {
     margin-left: 50px;
   }
+}
+
+/* 12-18: 투명도 줄이기를 켠 사람에게는 유리 대신 단단한 면 */
+@media (prefers-reduced-transparency: reduce) {
+  .top.float { background: rgb(29 85 207); -webkit-backdrop-filter: none; backdrop-filter: none }
+  .top.stuck, .prod-switch { background: rgb(238 246 255); -webkit-backdrop-filter: none; backdrop-filter: none }
 }

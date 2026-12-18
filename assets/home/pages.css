@@ -1,6 +1,6 @@
 /* A continuous sky behind the navigation, hero and page content. */
 [data-page] {
-  --line:#52769f30; --line-soft:#52769f1c; --line-strong:#52769f48; --r:18px;
+  --line:#52769f30; --line-soft:#52769f1c; --line-strong:#52769f48; --r:10px;
   --glass:linear-gradient(125deg,#ffffffc4,#fafdff94);
   --depth:0 12px 34px -26px #29518b30;
   --inset:clamp(19px,2vw,32px);
@@ -12,39 +12,39 @@
     radial-gradient(ellipse 65% 800px at 96% 1300px,#d4ebff,transparent),
     linear-gradient(160deg,#f6fbff,#e0f0ff 25%,#f5fbff 55%,#dfedff 78%,#f6fbff) 0 0 / 100% 3000px;
 }
-[data-page] .hero { --r:26px; overflow:clip; color:white }
+[data-page] .hero { --r:12px; overflow:clip; color:white }
 .spread {
   display:grid; grid-template-columns:minmax(0,1.2fr) minmax(0,1fr); gap:28px 7%;
-  align-items:center; padding:clamp(46px,5.4vw,90px) 0 clamp(48px,5.7vw,94px);
+  align-items:center; padding:clamp(30px,3.6vw,62px) 0 clamp(40px,4.4vw,76px);
 }
 .pitch { align-self:end; }
-.pitch .apex { width:fit-content; font-size:17px; font-weight:510 }
-.pitch h1 { margin:.29em 0 .25em; font-size:clamp(40px,4.35vw,72px); letter-spacing:-.055em; font-weight:420; line-height:1.14 }
+.pitch .apex { width:fit-content; font-size:15px; font-weight:650 }
+.pitch h1 { margin:.29em 0 .25em; font-size:clamp(38px,4.1vw,68px); letter-spacing:-.045em; font-weight:700; line-height:1.12 }
 :lang(ja) .pitch h1 { font-size:clamp(34px,3.5vw,56px) }
 .pitch p:last-child { max-width:29em; font-size:clamp(17px,1.4vw,21px); line-height:1.5; text-wrap:pretty }
 .spread .app {
   grid-area:1 / 2 / 3 / 3; grid-template-columns:minmax(0,1fr); grid-template-rows:1fr auto;
-  width:100%; height:clamp(350px,29vw,445px); padding:24px clamp(20px,2.6vw,50px) 31px;
+  width:100%; height:clamp(300px,25vw,400px); padding:22px clamp(20px,2.6vw,50px) 26px;
 }
 .labs { --lit:#ff8159; --fold:#f2481d }
 .spread .object { width:56%; height:100% }
 .spread .identity { text-align:center; margin:8px 0 0 }
-.spread .plate-name { margin:0; font-size:clamp(26px,2.5vw,40px); font-weight:485; letter-spacing:-.045em }
+.spread .plate-name { margin:0; font-size:clamp(26px,2.4vw,38px); font-weight:700; letter-spacing:-.04em }
 .spread .app ul { min-height:0; gap:0; margin-top:18px; justify-content:space-evenly; font-size:clamp(12px,1vw,16px) }
 .spread .app li { flex:1 0 auto; min-width:0; gap:4px }
 .spread .app .art { width:clamp(38px,3.35vw,56px) }
 .spread .actions { align-self:start; color:var(--ink); max-width:530px }
 .spread .get-os { gap:0 }
 .spread .btn.os, .shortcuts a {
-  background:#ffffffc4; color:var(--ink); padding:14px 19px; font-weight:535;
-  box-shadow:none; border:1px solid transparent; border-radius:16px; line-height:1.25;
+  background:#ffffffc4; color:var(--ink); padding:14px 19px; font-weight:640;
+  box-shadow:none; border:1px solid transparent; border-radius:8px; line-height:1.25;
 }
 .spread .btn.os { min-height:79px; gap:10px; font-size:17px; justify-content:center }
 .spread .btn.os svg { width:23px; height:23px }
 .spread .btn.os small { font-size:13px; font-weight:475; margin-top:5px; color:#293f5b; opacity:1 }
 .spread .btn.ghost, .shortcuts a:not(:first-child) { background:#ffffff91 }
-.spread .get-btns { grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; border-radius:22px 22px 16px 16px; background:#ffffff87; padding:8px 8px 0 }
-.spread .get-alt { font-size:14px; color:var(--ink); font-weight:530 }
+.spread .get-btns { grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; border-radius:10px; background:#ffffff87; padding:8px 8px 0 }
+.spread .get-alt { font-size:14px; color:var(--ink); font-weight:580 }
 .spread .get-note { display:flex; align-items:center; gap:12px; margin:0; font-size:15px; color:var(--ink); justify-content:center }
 .spread .get-note a { font-weight:540 }
 .spread :is(.get-btns,.shortcuts a) {
@@ -60,26 +60,26 @@
 [data-page] main .sec, [data-page] main .ref { padding-block:clamp(36px,4.65vw,72px); background:none; border:0 }
 [data-page] .sec-head { margin-bottom:clamp(24px,2.8vw,44px) }
 [data-page] :is(.sec-head,.ref-head,.ref-end) h2 {
-  font-size:clamp(32px,3.2vw,52px); letter-spacing:-.046em; line-height:1.18; font-weight:510;
+  font-size:clamp(32px,3.2vw,52px); letter-spacing:-.046em; line-height:1.18; font-weight:700;
 }
 [data-page] .sec-head p { text-wrap:pretty; color:var(--text); font-size:17px; line-height:1.58 }
 [data-page] .sec-head .cnote { font-size:14px; color:var(--muted) }
 [data-page] :is(.split,.grid3,.pros,.gallery,.ftiles,.fcards,.install,.ref-grid,.ref-cards,.tracks,.exdocs) { gap:var(--edge) }
 [data-page] :is(.card,.cbox,.box,.pro,.ftile,.fspec,.fflow,.notes-box,.session,.exdoc,.verb,.ref-card,.ref-facts,.ref-shows,.ref-files,.track,.give-card,.mail-box,.notes-next,.manual,.toc,.acct-sec,.acct-head,.signin-card,.release,.overview .facts,.ref-log,.signin-perks li,.faq-list details) {
-  min-width:0; border:1px solid transparent; border-radius:22px; background:var(--glass); box-shadow:var(--depth);
+  min-width:0; border:1px solid transparent; border-radius:10px; background:var(--glass); box-shadow:var(--depth);
 }
 [data-page] :is(.card,.box,.track,.release,.manual,.acct-sec,.acct-head,.fspec,.fflow,.ref-shows,.ref-files,.ref-facts,.overview .facts,.pro,.verb) { padding:var(--inset) }
-[data-page] .card h3 { font-weight:620; font-size:20px; letter-spacing:-.028em }
+[data-page] .card h3 { font-weight:700; font-size:20px; letter-spacing:-.028em }
 [data-page] .card .mark, [data-page] .pro .ic { color:var(--ver-ink) }
 [data-page] .card p { color:var(--text); line-height:1.62; text-wrap:pretty }
-[data-page] .window { border-radius:16px; box-shadow:0 10px 30px -20px #2d558840 }
-[data-page] :is(.gallery figure,.ref-card,.ftile) { padding:11px; background:var(--glass); border-radius:22px; margin:0 }
+[data-page] .window { border-radius:10px; box-shadow:0 10px 30px -20px #2d558840 }
+[data-page] :is(.gallery figure,.ref-card,.ftile) { padding:11px; background:var(--glass); border-radius:10px; margin:0 }
 [data-page] :is(.gallery figcaption,.ref-card > span:first-of-type,.ftile > :not(.window)) { margin-inline:9px; margin-bottom:6px }
 [data-page] :is(.ftile,.ref-card):hover { background:#fff }
 [data-page] .overview { padding-block:18px }
 [data-page] .overview .facts { margin:0 }
 [data-page] .feat-map { margin-top:20px; border:0; padding-block:0; gap:6px }
-[data-page] .feat-map a { padding:8px 12px; min-height:44px; background:#fff9; border-radius:12px; display:inline-flex; align-items:center }
+[data-page] .feat-map a { padding:8px 12px; min-height:44px; background:#fff9; border-radius:8px; display:inline-flex; align-items:center }
 [data-page] .feat-map a:hover { background:white }
 [data-page] .fflow > div { padding-block:0 }
 [data-page] .fspec > div:first-child { padding-top:0 }
@@ -95,7 +95,7 @@
 [data-page] .ref-index { padding-block:20px; border:0 }
 [data-page] .ref-grid { margin-top:26px }
 [data-page] .ref-info { gap:var(--edge) }
-[data-page] .ref-end { padding:var(--inset); background:var(--glass); border-radius:22px }
+[data-page] .ref-end { padding:var(--inset); background:var(--glass); border-radius:10px }
 [data-page] .ref-log { margin-top:18px }
 [data-page] .ref-log summary { padding-block:15px }
 [data-page] .ref-log p:last-child { padding-bottom:20px }
@@ -109,7 +109,7 @@
 [data-page] .track .link { margin-top:auto; padding-top:12px }
 [data-page] .notes-page { margin:0 auto; padding:20px 0 0; max-width:930px }
 [data-page] .release + .release { margin-top:18px }
-[data-page] .notes-page h2 { margin:0; padding:0; border:0; font-size:30px; font-weight:560; scroll-margin-top:30px }
+[data-page] .notes-page h2 { margin:0; padding:0; border:0; font-size:30px; font-weight:700; scroll-margin-top:30px }
 [data-page] .notes-page h2 + p { color:var(--ink); font-weight:580; font-size:19px }
 [data-page] .notes-next { margin:24px auto 0; padding:var(--inset); max-width:930px }
 [data-page] body:not(:has(.hero)) {
@@ -121,14 +121,14 @@
   padding-top:clamp(28px,4vw,76px);
   background:none;
 }
-[data-page] .doc-head { background:var(--glass); border:1px solid transparent; border-radius:26px; padding:clamp(24px,4.2vw,68px); margin-bottom:30px }
-[data-page] .doc-head h1 { font-size:clamp(32px,3.8vw,60px); font-weight:490; letter-spacing:-.045em }
+[data-page] .doc-head { background:var(--glass); border:1px solid transparent; border-radius:12px; padding:clamp(24px,4.2vw,68px); margin-bottom:30px }
+[data-page] .doc-head h1 { font-size:clamp(32px,3.8vw,60px); font-weight:700; letter-spacing:-.045em }
 [data-page] .doc-head p { max-width:56em }
 [data-page] .doc-head:has(.seven-404) { max-width:800px }
 [data-page] .toc { padding:18px; scroll-padding:20px }
 [data-page] .toc a.on { background:#d9eaff; color:#174b9b; border-radius:10px }
 [data-page] .manual { overflow-wrap:anywhere }
-[data-page] .manual h2 { letter-spacing:-.03em; font-weight:585 }
+[data-page] .manual h2 { letter-spacing:-.03em; font-weight:700 }
 [data-page] .manual th { background:#e1efff }
 [data-page] .signin-card { background:#ffffffa8; padding:clamp(22px,3vw,42px) }
 [data-page] :is(.signin-perks li,.acct-sec,.acct-head) { background-color:#fff9; padding:20px }
@@ -166,7 +166,7 @@
 @media(max-width:600px) {
   [data-page] main .wrap { width:92% }
   .spread .get-btns { padding:5px 5px 0; gap:6px }
-  .spread .btn.os { border-radius:14px; font-size:clamp(12px,3.4vw,16px); min-height:64px; padding:7px 3px; gap:5px }
+  .spread .btn.os { border-radius:8px; font-size:clamp(12px,3.4vw,16px); min-height:64px; padding:7px 3px; gap:5px }
   .spread .btn.os small { font-size:clamp(10px,2.82vw,13px) }
   .spread .btn.os svg { width:17px; height:17px }
   .spread .get-alt, .spread .get-note { font-size:13px }
@@ -178,7 +178,7 @@
 @media(max-width:380px) {
   .spread .btn.os svg { display:none }
   .shortcuts a { font-size:13px; padding:10px }
-  .top nav .nav-support { gap:1px; padding-inline:2px }
+  .top .nav-support { gap:1px; padding-inline:2px }
 }
 @media(prefers-reduced-motion:reduce) {
   html { scroll-behavior:auto }
@@ -195,3 +195,30 @@
   :lang(en) .spread .app.labs .art, :lang(en) .spread .app.cad .art { width:6.4vw }
   :lang(en) .spread .app ul { letter-spacing:-.035em }
 }
+
+/* 12-18 세 제품을 같은 틀로: 기능 보기·업데이트 내역의 제품 바꾸기 막대 (머리 막대 아래에 붙는 얇은 유리) */
+.prod-switch {
+  position:sticky; top:var(--top-height); z-index:40;
+  background:rgb(238 246 255 / .86); box-shadow:0 1px 0 #52769f24;
+}
+@supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))) {
+  .prod-switch { background:rgb(238 246 255 / .62); -webkit-backdrop-filter:blur(20px) saturate(120%); backdrop-filter:blur(20px) saturate(120%) }
+}
+.prod-switch .wrap { display:flex; justify-content:center; gap:6px; padding-block:8px }
+.prod-switch :is(a,button) {
+  display:inline-flex; align-items:center; gap:8px; min-height:44px; padding:6px 18px;
+  border:0; border-radius:8px; background:transparent; color:var(--ink);
+  font:inherit; font-size:16px; font-weight:620; text-decoration:none; cursor:pointer;
+}
+.prod-switch img { width:22px; height:22px; border-radius:5px }
+.prod-switch :is(a,button):hover { background:#ffffffa8 }
+.prod-switch :is(a[aria-current],button[aria-pressed="true"]) { background:white; font-weight:760; box-shadow:0 6px 18px -12px #1d4f9a66 }
+.prod-switch :focus-visible { outline:2px solid #1747c4; outline-offset:2px }
+[data-page] :is(#office,#cad,#design) { scroll-margin-top:calc(var(--top-height) + 68px) }
+[data-page] .overview .ptitle, [data-page] .feat-design .ptitle { margin-bottom:24px }
+.soon-tag { margin-left:auto; padding:5px 10px; border-radius:4px; background:#d7f5ea; color:#005d48; font-size:14px; font-weight:700 }
+.split.three { grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px }
+@media (max-width:760px) { .split.three { grid-template-columns:1fr } .prod-switch :is(a,button) { padding-inline:12px; font-size:15px } }
+.shortcuts.vers a { gap:10px }
+.shortcuts.vers b { font-size:20px; font-weight:780; letter-spacing:-.02em; font-variant-numeric:tabular-nums }
+.shortcuts .soon { display:inline-flex; align-items:center; min-height:56px; padding:14px 19px; border-radius:8px; background:#ffffff59; color:var(--ink); font-weight:700; line-height:1.25 }

@@ -293,3 +293,50 @@ document.querySelectorAll('.bridge').forEach((box) => {
     }),
   );
 })();
+
+// 12-18 제품 바꾸기 막대(.prod-switch): 기능 보기는 지금 보이는 제품을 표시하고, 업데이트 내역은 고른 제품만 보인다(#office·#cad 주소와 함께)
+(() => {
+  const bar = document.querySelector('.prod-switch');
+  if (!bar) return;
+  if (bar.hasAttribute('data-filter')) {
+    const btns = [...bar.querySelectorAll('button[data-show]')];
+    const parts = [...document.querySelectorAll('[data-prod]')];
+    const show = (k, push) => {
+      if (!btns.some((b) => b.dataset.show === k)) k = 'all';
+      btns.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.show === k)));
+      parts.forEach((p) => (p.hidden = k !== 'all' && p.dataset.prod !== k));
+      if (push) history.replaceState(null, '', k === 'all' ? location.pathname + location.search : '#' + k);
+    };
+    btns.forEach((b) =>
+      b.addEventListener('click', () => {
+        show(b.dataset.show, true);
+        const top = bar.getBoundingClientRect().top + scrollY;
+        if (scrollY > top) scrollTo({ top, behavior: 'smooth' });
+      }),
+    );
+    bar.addEventListener('keydown', (e) => {
+      const i = btns.indexOf(document.activeElement);
+      if (i < 0 || (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft')) return;
+      e.preventDefault();
+      btns[(i + (e.key === 'ArrowRight' ? 1 : btns.length - 1)) % btns.length].focus();
+    });
+    const fromHash = () => show(location.hash.slice(1), false);
+    addEventListener('hashchange', fromHash);
+    fromHash();
+    return;
+  }
+  const links = [...bar.querySelectorAll('a[href^="#"]')];
+  const secs = links.map((a) => document.getElementById(a.hash.slice(1))).filter(Boolean);
+  if (!secs.length) return;
+  // 지금 보는 제품: 막대 바로 아래 줄을 지난 마지막 제품 구역 (캐드는 여러 구역이 이어지므로 시작점만 본다)
+  let tick = 0;
+  const mark = () => {
+    tick = 0;
+    const line = bar.getBoundingClientRect().bottom + 80;
+    let on = null;
+    secs.forEach((s) => { if (s.getBoundingClientRect().top <= line) on = s; });
+    links.forEach((a) => (on && a.hash === '#' + on.id ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current')));
+  };
+  addEventListener('scroll', () => { if (!tick) tick = requestAnimationFrame(mark); }, { passive: true });
+  mark();
+})();

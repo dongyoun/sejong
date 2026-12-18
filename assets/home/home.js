@@ -53,7 +53,7 @@
       const r = el.getBoundingClientRect()
       const size = Math.min(r.width,r.height)
       const cx = r.x+r.width/2, cy = r.y+r.height/2
-      state.objects.set([cx-origin.x,cy-origin.y,size,Number(el.closest('.app').classList.contains('cad') || i === 1)],i*4)
+      state.objects.set([cx-origin.x,cy-origin.y,size,(el.closest('.app').classList.contains('design') ? 2 : Number(el.closest('.app').classList.contains('cad') || i === 1))],i*4)
       // The caption stays in place, even while the artwork travels.
       for (const icon of icons[i]) {
         const cell = icon.art.parentElement.getBoundingClientRect()
