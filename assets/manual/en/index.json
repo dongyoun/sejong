@@ -130,14 +130,14 @@
   "name": "setup",
   "file": "ai-connect-setup.webp",
   "w": 339,
-  "h": 392
+  "h": 593
  },
  {
   "guide": "ai-connect",
   "name": "local",
   "file": "ai-connect-local.webp",
   "w": 339,
-  "h": 337
+  "h": 372
  },
  {
   "guide": "ai-mcp",
@@ -158,6 +158,6 @@
   "name": "dialog",
   "file": "report-dialog.webp",
   "w": 548,
-  "h": 376
+  "h": 462
  }
 ]

@@ -14,13 +14,6 @@
   "h": 256
  },
  {
-  "guide": "doc-convert",
-  "name": "window",
-  "file": "doc-convert-window.webp",
-  "w": 1280,
-  "h": 800
- },
- {
   "guide": "doc-table",
   "name": "grid",
   "file": "doc-table-grid.webp",
@@ -137,14 +130,14 @@
   "name": "setup",
   "file": "ai-connect-setup.webp",
   "w": 339,
-  "h": 394
+  "h": 577
  },
  {
   "guide": "ai-connect",
   "name": "local",
   "file": "ai-connect-local.webp",
   "w": 339,
-  "h": 320
+  "h": 337
  },
  {
   "guide": "ai-mcp",
@@ -161,10 +154,17 @@
   "h": 109
  },
  {
+  "guide": "doc-convert",
+  "name": "window",
+  "file": "doc-convert-window.webp",
+  "w": 1280,
+  "h": 800
+ },
+ {
   "guide": "report",
   "name": "dialog",
   "file": "report-dialog.webp",
   "w": 548,
-  "h": 346
+  "h": 432
  }
 ]
