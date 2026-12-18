@@ -307,20 +307,38 @@ document.querySelectorAll('.bridge').forEach((box) => {
       parts.forEach((p) => (p.hidden = k !== 'all' && p.dataset.prod !== k));
       if (push) history.replaceState(null, '', k === 'all' ? location.pathname + location.search : '#' + k);
     };
+    // 고른 제품의 첫 칸을 막대 바로 밑으로 (12-18 사용자: 첫 화면의 'CAD 1.7.1'을 누르면 오피스 목록을 지나 맨 밑으로 내려가 어색했다)
+    const land = (smooth) => {
+      const first = parts.find((p) => !p.hidden);
+      if (first) first.scrollIntoView({ behavior: smooth ? 'smooth' : 'instant', block: 'start' });
+    };
+    const known = (k) => btns.some((b) => b.dataset.show === k);
     btns.forEach((b) =>
       b.addEventListener('click', () => {
         show(b.dataset.show, true);
-        const top = bar.getBoundingClientRect().top + scrollY;
-        if (scrollY > top) scrollTo({ top, behavior: 'smooth' });
+        const first = parts.find((p) => !p.hidden);
+        if (first && first.getBoundingClientRect().top < bar.getBoundingClientRect().bottom) land(true);
       }),
     );
+    // 첫 화면의 '오피스 3.5.17'·'CAD 1.7.1' 같은 #office·#cad 링크: 주소로 뛰기 전에 그 제품만 보이게 하고 그 칸으로
+    document.addEventListener('click', (e) => {
+      const a = e.target.closest('a[href^="#"]');
+      if (!a || a.closest('.prod-switch') || !known(a.hash.slice(1))) return;
+      e.preventDefault();
+      show(a.hash.slice(1), true);
+      land(true);
+    });
     bar.addEventListener('keydown', (e) => {
       const i = btns.indexOf(document.activeElement);
       if (i < 0 || (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft')) return;
       e.preventDefault();
       btns[(i + (e.key === 'ArrowRight' ? 1 : btns.length - 1)) % btns.length].focus();
     });
-    const fromHash = () => show(location.hash.slice(1), false);
+    const fromHash = () => {
+      const k = location.hash.slice(1);
+      show(k, false);
+      if (known(k)) land(false);
+    };
     addEventListener('hashchange', fromHash);
     fromHash();
     return;

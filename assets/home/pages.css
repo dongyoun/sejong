@@ -24,7 +24,7 @@
 .pitch p:last-child { max-width:29em; font-size:clamp(17px,1.4vw,21px); line-height:1.5; text-wrap:pretty }
 .spread .app {
   grid-area:1 / 2 / 3 / 3; grid-template-columns:minmax(0,1fr); grid-template-rows:1fr auto;
-  width:100%; height:clamp(300px,25vw,400px); padding:22px clamp(20px,2.6vw,50px) 26px;
+  width:100%; height:clamp(350px,29vw,445px); padding:24px clamp(20px,2.6vw,50px) 31px;
 }
 .labs { --lit:#ff8159; --fold:#f2481d }
 .spread .object { width:56%; height:100% }

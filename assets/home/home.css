@@ -126,7 +126,8 @@
   position: relative; text-align: center;
   display: grid; grid-template-rows: 1fr auto auto; grid-template-columns: minmax(0,1fr); align-items: center;
   padding: clamp(13px,2svh,28px) var(--inner) clamp(8px,1.14svh,20px);
-  height: clamp(320px,39svh,440px);
+  /* 12-18 사용자: 7 이 큼직해야 믿음직하다 → 카드 높이는 예전 그대로(첫 화면은 제목 여백과 화면 높이 채우기만 줄였다) */
+  height: clamp(366px,47.3svh,515px);
 }
 :where(.hero) .more {
   position: absolute; right: calc(var(--inner) - 6px); top: calc(var(--inner) - 6px);
