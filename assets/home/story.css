@@ -263,7 +263,8 @@ body:has(dialog[open]) { overflow: hidden; }
   .home-tok { grid-column: 2; grid-row: 1/3; }
   .home-res { grid-column: 1; }
   .home-anno-pane { gap: var(--s6); }
-  .home-anno-shot { align-self: start; position: sticky; top: calc(var(--top-height) + var(--s4)); }
+  /* 12-18 사용자: 스크롤할 때 예시 장면이 위아래로 흔들린다 → 잠깐 붙었다 떨어지는 sticky 를 뺐다. 그림은 본문과 함께 움직인다 */
+  .home-anno-shot { align-self: start; }
   .home-facts { grid-template-columns: repeat(2,minmax(0,1fr)); }
   .home-verbs { gap: var(--s4); }
   .search { font-size: var(--caption); }
