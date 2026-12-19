@@ -1,43 +1,48 @@
 {
   "product": "hyperseven-cad",
-  "version": "1.7.1",
-  "date": "2026-12-18",
+  "version": "1.7.2",
+  "date": "2026-12-19",
   "minVersion": "0.0.0",
-  "page": "https://github.com/dongyoun/hyperseven-cad/releases/tag/v1.7.1",
-  "notes": "1.7.0 설치본을 처음부터 끝까지 써 보며 찾은 결함과 불편 201건 가운데 194건을 고친 버전입니다. 저장이 중간에 끊겨도 원래 도면이 깨지지 않고, 잠근 · 동결 레이어나 다른 뷰에만 있는 요소가 지우기에 함께 지워지지 않습니다. 가구 · 패밀리 치수와 방 면적이 IFC 같은 납품 파일까지 바르게 가고, 한글 입력 중 글자가 두 번 들어가거나 빠지던 것도 고쳤습니다. 윈도우에서 일부 그래픽 장치로 시작하자마자 꺼지던 문제도 고쳤습니다.",
-  "notes_en": "This version fixes 194 of the 201 defects and rough edges found by using the 1.7.0 release from start to finish. An interrupted save no longer damages the original drawing, and erasing no longer takes elements on locked or frozen layers or elements that only another view shows. Furniture and family sizes and room areas now reach delivered files such as IFC correctly, and Korean input no longer doubles or drops characters. A crash right after start-up on some Windows graphics devices is fixed too.",
+  "page": "https://github.com/dongyoun/hyperseven-cad/releases/tag/v1.7.2",
+  "notes": "그룹과 컴포넌트가 SketchUp 처럼 움직입니다. 한 번 누르면 하나로 잡히고, 두 번 눌러 들어가면 주변이 흐려지며, 컴포넌트 사본 하나를 고치면 같은 사본이 모두 함께 바뀝니다. 닫힌 그룹은 바깥의 밀기 · 당기기와 지우개에 들러붙지 않습니다. 모델을 고쳐도 단면 · 입면 뷰의 자리가 밀리지 않고, 그 뷰에서 고르는 명령은 보이는 것만 잡습니다. 윈도우에는 설치 파일이 생겼고, zip 판 · 설치판도 이 버전부터 앱이 새 버전을 받아 한 번에 바꿔 넣습니다. 그리다 틀리고 고치는 흐름도 모드마다 다시 살펴, 스케치업 모드에서 면이 사라지던 것과 고른 선이 잘 안 보이던 것을 고쳤습니다.",
+  "notes_en": "Groups and components now behave as they do in SketchUp. One click selects a whole group, double-clicking opens it with the rest faded, and changing one component copy changes every copy. Push/pull and the eraser used from outside no longer stick to a closed group. Section and elevation views keep their place when the model changes. Windows gets a setup file, and from this version Windows copies update themselves with one click. We also went back over making and fixing mistakes in every mode: faces no longer vanish in SketchUp mode, and selected lines are easier to see.",
   "mac": {
     "arm64": {
       "dmg": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.7.1/HyperSeven-CAD-1.7.1-arm64.dmg",
-        "size": 89823410,
-        "sha256": "0d3b3c7edf9495851eecbd2dd69ab81ba050f32b90fc27c92ea7bc35aa8d0ef8"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.7.2/HyperSeven-CAD-1.7.2-arm64.dmg",
+        "size": 90068872,
+        "sha256": "28f080ffedbf186d8482e54ee6b4e857f71d76ba6228c44edcffa166bf945faa"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.7.1/HyperSeven-CAD-1.7.1-arm64.zip",
-        "size": 81693422,
-        "sha256": "e21174ed004a38fa357e88ca811c706f4f3842d8836391829fd0cf50eab41978"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.7.2/HyperSeven-CAD-1.7.2-arm64.zip",
+        "size": 82043528,
+        "sha256": "b64370607725f0ab12ee23136e5bb8e0a819c6da8b51f538260a0f2fcfecf8d1"
       }
     },
     "x64": {
       "dmg": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.7.1/HyperSeven-CAD-1.7.1-x64.dmg",
-        "size": 104105925,
-        "sha256": "04f9a66dcd2433d10d20e292529adbbe5c3c26a9796bc7f0d63dae5b7a75149a"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.7.2/HyperSeven-CAD-1.7.2-x64.dmg",
+        "size": 104564286,
+        "sha256": "6c927b647ad3b73ae5e237d96f6d94abac8c45ead17d3ddc0cf89eacce0b90ff"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.7.1/HyperSeven-CAD-1.7.1-x64.zip",
-        "size": 93524704,
-        "sha256": "c2a391aa9501b25c8a2ea3e6e7966df084645f235f9911c1553d44a96304e416"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.7.2/HyperSeven-CAD-1.7.2-x64.zip",
+        "size": 93981870,
+        "sha256": "9282a84545c251e1a477867bcc78943df1dd5ef3590f96bd70cddf0115f72475"
       }
     }
   },
   "win": {
     "x64": {
       "zip": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.7.1/HyperSeven-CAD-1.7.1-win-x64.zip",
-        "size": 103302587,
-        "sha256": "220f45ac5a08adafdf50802a7fe7bfb559bab76286f785d8ea3371d1e834f41a"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.7.2/HyperSeven-CAD-1.7.2-win-x64.zip",
+        "size": 103408241,
+        "sha256": "766054f4e5361214cdd272826cd3340807d9aa7bb88445dffe0b200eb894e140"
+      },
+      "exe": {
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.7.2/HyperSeven-CAD-1.7.2-win-x64.exe",
+        "size": 69374975,
+        "sha256": "0034aa33bdd640b2d02421597bf55c1d69c398d709165c6a88b7cf24430a8604"
       }
     }
   }
