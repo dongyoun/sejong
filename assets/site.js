@@ -117,7 +117,7 @@ document.querySelectorAll('.lang-list a[data-l]').forEach((a) =>
     top.classList.toggle('stuck', past);
     top.classList.toggle('float', !past && y > 2);
     // 휴대폰 주소 막대 색도 막대 밑 바탕과 같게
-    if (meta) meta.content = hero && !past ? '#1d55cf' : '#eef6ff';
+    if (meta) meta.content = hero && !past ? '#fbfbfd' : '#fbfbfd';
   };
   window.addEventListener('scroll', on, { passive: true });
   on();

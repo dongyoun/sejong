@@ -1,13 +1,13 @@
 /* Ice white at both joins with a wash of sky behind the sections. */
 .liquid {
-  --paper: white; --shade: #1a3960; --body-ink: #294361; --muted: #405570;
-  --line: #476c982b; --rule: #45679446; --soft: #f3f9ffd6; --wash: #ffffff70;
-  --glass: linear-gradient(118deg, #ffffffc4, #f9fcff94);
-  --office-paper: #e3f1ff; --cad-paper: #daeaff; --design-paper: #d7f5ea;
+  --paper: white; --shade: #26262a; --body-ink: #3a3a3e; --muted: #55565c;
+  --line: #1d1d1f1f; --rule: #1d1d1f33; --soft: #fafafcd6; --wash: #ffffff70;
+  --glass: linear-gradient(118deg, #ffffffc4, #fbfbfd94);
+  --office-paper: #f4f4f6; --cad-paper: #daeaff; --design-paper: #d7f5ea;
   --office-link: var(--red); --cad-link: var(--blue-ink); --design-link: var(--mint);
-  --shadow: 0 10px 38px -20px #2e58892b;
-  --float: 0 16px 34px -16px #294f853d;
-  --veil: #152e50cf; --ring: 0 0 0 2px #fff;
+  --shadow: 0 10px 38px -20px #1d1d1f1f;
+  --float: 0 16px 34px -16px #1d1d1f2b;
+  --veil: #1d1d1fcc; --ring: 0 0 0 2px #fff;
   --focus-width: 2px; --pin-focus: 0 0 0 5px white;
   --speed: 160ms ease; --hit: 44px;
   --edge: clamp(18px,5.8vw,132px); --limit: 1280px; --gutter: clamp(24px,4vw,64px);
@@ -24,13 +24,13 @@
   --s7: 32px; --s8: 40px; --s9: 48px; --s10: 64px; --s11: 80px;
   --hair: 1px; --r1: 4px; --r2: 8px; --r3: 10px; --round: 50%;
   background:
-    radial-gradient(ellipse 56% 11% at 6% 21%, #d2ebff, transparent),
-    radial-gradient(ellipse 68% 12% at 91% 18%, #cde6ff, transparent),
-    radial-gradient(ellipse 52% 13% at 110% 40%, #d9efff, transparent),
-    radial-gradient(ellipse 57% 13% at -5% 49%, #d4eaff, transparent),
-    radial-gradient(ellipse 68% 12% at 94% 66%, #cde5ff, transparent),
-    radial-gradient(ellipse 58% 14% at 6% 78%, #d6edff, transparent),
-    linear-gradient(158deg,#edf7ff,#f0f8ff 40%,#ecf5ff 72%,#f6fbff);
+    radial-gradient(ellipse 56% 11% at 6% 21%, #ffeadf, transparent),
+    radial-gradient(ellipse 68% 12% at 91% 18%, #ffe6d8, transparent),
+    radial-gradient(ellipse 52% 13% at 110% 40%, #fff0e8, transparent),
+    radial-gradient(ellipse 57% 13% at -5% 49%, #ffece2, transparent),
+    radial-gradient(ellipse 68% 12% at 94% 66%, #ffe6d8, transparent),
+    radial-gradient(ellipse 58% 14% at 6% 78%, #ffeee5, transparent),
+    linear-gradient(158deg,#f5f5f7,#f7f7f9 40%,#f4f4f6 72%,#fbfbfd);
 }
 .home-sec, dialog { line-height: 1.55; letter-spacing: -.018em; overflow-wrap: anywhere; --pad: clamp(20px,2.1vw,32px) }
 .home-sec h2 { font-size: var(--title); font-weight: 700; letter-spacing: -.045em; line-height: 1.13 }
@@ -48,10 +48,10 @@
 .trio { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)) }
 :target { scroll-margin-top: 24px }
 :is(.home-plate-go, .home-link):hover { text-decoration: underline; text-underline-offset: 4px }
-.home-btn { background: #1747c4; color: white; border-radius: var(--r2); font-weight: var(--semi); line-height: var(--short) }
+.home-btn { background: #d93d0b; color: white; border-radius: var(--r2); font-weight: var(--semi); line-height: var(--short) }
 .home-btn.ghost { background: #ffffffa6; color: var(--ink) }
-.home-btn:disabled { color: #435878; background: #ffffff59; cursor: default; -webkit-text-fill-color: currentColor }
-a.home-btn:hover { background: #0f39a8; box-shadow: var(--shadow) }
+.home-btn:disabled { color: #5a5a60; background: #ffffff59; cursor: default; -webkit-text-fill-color: currentColor }
+a.home-btn:hover { background: #b8360a; box-shadow: var(--shadow) }
 a.ghost:hover { background: var(--paper) }
 .home-bar { display: flex; align-items: center }
 .cad { --color: var(--blue); --accent: var(--cad-link); --tint: var(--cad-paper); }
@@ -59,7 +59,7 @@ a.ghost:hover { background: var(--paper) }
 .office { --color: var(--red); --accent: var(--office-link); --tint: var(--office-paper); }
 /* 제품 소개와 확대 그림 */
 .home-sec { padding-block: var(--section); }
-#intro { background: linear-gradient(#edf7ff,transparent min(100%,560px)) }
+#intro { background: linear-gradient(#f5f5f7,transparent min(100%,560px)) }
 .home-sec-head,.home-duo,.home-compat,.twins,.home-ai-wrap,.prompts {
   display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); align-items: center; gap: var(--gutter);
 }
@@ -124,7 +124,7 @@ body:has(dialog[open]) { overflow: hidden; }
   background: var(--ink); color: var(--paper); font-size: var(--label); font-weight: var(--bold);
 }
 .spot .home-pin { box-shadow: var(--ring),var(--shadow); background: var(--shade); color: var(--white); }
-.ai .home-pin { background: var(--blue); color: var(--white); }
+.ai .home-pin { background: var(--sig); color: var(--white); }
 .home-anno-group h4 { margin: 0 0 var(--s1) var(--s3); font-size: var(--small); letter-spacing: var(--reading); color: var(--muted); }
 .home-anno-group + .home-anno-group { margin-top: var(--s5); }
 .annotation { width: 100%; display: flex; gap: var(--s3); padding: var(--s2) var(--s3); text-align: left; line-height: var(--description); border-radius: var(--r2); }
@@ -133,7 +133,7 @@ body:has(dialog[open]) { overflow: hidden; }
 .annotation.hot,.home-anno-pane:not(:has(.hot)) .annotation[aria-pressed=true] { background: var(--tint); }
 .home-anno-pane { --active-ring: 0 0 0 var(--focus-width) var(--white),0 0 0 calc(2 * var(--focus-width)) var(--color),var(--float); }
 .spot.hot .home-pin,.home-anno-pane:not(:has(.hot)) .spot[aria-pressed=true] .home-pin { box-shadow: var(--active-ring); }
-.spot:focus-visible { outline-color: var(--blue); box-shadow: var(--pin-focus); }
+.spot:focus-visible { outline-color: var(--sig); box-shadow: var(--pin-focus); }
 .home-flow { display: flex; align-items: center; justify-content: space-evenly; text-align: center; margin-top: var(--space); padding: var(--s7) var(--s4); background: var(--glass); border-radius: var(--r3); }
 .home-flow b,.home-pro > b,.home-ai-card b,.home-chead b,.home-verb .txt > b { line-height: var(--short); font-size: var(--emphasis); letter-spacing: var(--compact); }
 .home-flow span,.home-verb .what { display: block; margin-top: var(--s1); color: var(--muted); }
@@ -382,7 +382,7 @@ body:has(dialog[open]) { overflow: hidden; }
 .home-anno-wrap + .home-anno-wrap { margin-top: var(--space) }
 .annotation { justify-content: start; align-items: start; font-size: 15px }
 .home-anno-group h4 { font-weight: var(--medium) }
-.home-anno-group.ai h4 { color: var(--blue-ink) }
+.home-anno-group.ai h4 { color: var(--sig-ink) }
 .home-anno-shot { box-shadow: var(--shadow) }
 .home-flow { font-weight: 460 }
 .home-cbox { box-shadow: var(--shadow) }
@@ -459,3 +459,241 @@ body:has(dialog[open]) { overflow: hidden; }
 @media (max-width: 900px) {
   .home-upd { grid-template-columns: 1fr }
 }
+
+/* 12-20 앱 화면 그림 톤 맞추기 (사용자): 화면 그림을 반투명하게 해 뒤의 유리·빛이 비치게 한다.
+   그림을 새로 바꿔도(캐드 화면 개편 등) 같은 톤이 되도록, 조절은 아래 값만 고친다.
+   --screen-alpha 그림 불투명도 · --screen-tone 색 누그러뜨리기 · --screen-wash 위에 덮는 젖빛 · --screen-glass 그림 뒤 유리 */
+.liquid {
+  --screen-alpha: .95;
+  --screen-blend: multiply; /* 흰 바탕만 비치고 글자·선은 또렷하게 */
+  --screen-alpha-read: .93;
+  --screen-tone: saturate(.8) contrast(.94) brightness(1.04);
+  --screen-wash: linear-gradient(165deg, #ffffff70 0%, #ffffff12 40%, #fff1ea2e 72%, #ffffff99 100%);
+  --screen-glass: linear-gradient(150deg, #ffffffc2, #ffffff66 55%, #ffe4d680);
+  --screen-rim: inset 0 0 0 1px #ffffffc7, 0 22px 48px -34px #1d1d1f40;
+}
+.cover { background: var(--screen-glass); box-shadow: var(--screen-rim) }
+@supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .cover { -webkit-backdrop-filter: blur(18px) saturate(140%); backdrop-filter: blur(18px) saturate(140%) }
+}
+.cover img { opacity: var(--screen-alpha); filter: var(--screen-tone); mix-blend-mode: var(--screen-blend); box-shadow: 0 14px 32px -22px #1d1d1f4d }
+.cover img.front { -webkit-mask-image: linear-gradient(#000 52%, #0000 97%); mask-image: linear-gradient(#000 52%, #0000 97%) }
+.cover::after { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; background: var(--screen-wash) }
+.cover :is(.home-shot-tag, .pending, .zoom) { z-index: 2 }
+.zoom { border-radius: var(--r1); background: #ffffffd9; box-shadow: inset 0 0 0 1px #ffffff, 0 8px 20px -12px #1d1d1f59 }
+.home-shot-tag, .pending { background: #1d1d1fc2 }
+.home-anno-img { background: var(--screen-glass); box-shadow: var(--screen-rim); border-radius: var(--r1) }
+.home-anno-img img, .prompt img { opacity: var(--screen-alpha-read); filter: var(--screen-tone); mix-blend-mode: var(--screen-blend) }
+@media (prefers-reduced-transparency: reduce) {
+  .liquid { --screen-alpha: 1; --screen-alpha-read: 1; --screen-wash: none; --screen-blend: normal }
+}
+
+/* ───── 12-20 모바일 출시 예고 (사용자): 맑은 흰 바탕, 주황 빛, 유리 판. 둥근 바둑판 대신 큰 글·가는 선·기기 줄 ───── */
+.mobile { position: relative; overflow: hidden; isolation: isolate; padding-block: clamp(72px,9vw,160px) clamp(56px,7vw,120px) }
+.mo-glow { position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background:
+    radial-gradient(ellipse 46% 30% at 50% 47%, #ff7a3d52, transparent 70%),
+    radial-gradient(ellipse 30% 22% at 78% 40%, #ffb07a4d, transparent 70%),
+    radial-gradient(ellipse 34% 26% at 20% 56%, #ffd0b061, transparent 70%),
+    radial-gradient(ellipse 40% 18% at 70% 86%, #ff9a5c33, transparent 70%),
+    linear-gradient(#fbfbfd, #fff7f2 46%, #fbfbfd);
+}
+.mo-head { text-align: center; max-width: 1100px; margin-inline: auto }
+.mo-eyebrow { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 10px;
+  font-size: clamp(14px,1.05vw,17px); font-weight: 600; color: var(--muted) }
+.mo-tag { padding: 4px 10px; border-radius: 4px; color: white; background: var(--sig); font-weight: 700; letter-spacing: -.01em }
+#mobile .mo-title { margin-top: .32em; font-size: clamp(46px,7.4vw,132px); font-weight: 760; line-height: 1.02; letter-spacing: -.062em; color: var(--ink); text-wrap: balance }
+.mo-lead { max-width: 34em; margin: clamp(18px,2vw,30px) auto 0; font-size: clamp(17px,1.5vw,24px); line-height: 1.45; color: var(--muted); text-wrap: pretty }
+.mo-stores { display: flex; justify-content: center; gap: 10px; margin: clamp(22px,2.4vw,36px) 0 0; padding: 0; list-style: none }
+.mo-stores li { display: flex; align-items: baseline; justify-content: center; gap: .7em; min-width: 236px; min-height: 60px; padding: 14px 24px; border-radius: 6px;
+  background: linear-gradient(160deg,#ffffffd9,#ffffff8c); box-shadow: inset 0 1px 0 #fff, inset 0 0 0 1px #1d1d1f1c, 0 18px 36px -26px #1d1d1f59; color: var(--ink) }
+.mo-stores b { font-size: 19px; font-weight: 740; letter-spacing: -.025em }
+.mo-stores span { font-size: 14px; font-weight: 600; color: var(--sig-ink) }
+
+/* 기기 무대: 중립 회색 스튜디오, 뒤에서 새어 나오는 주황 빛. 휴대폰이 주인공, 노트북·태블릿은 뒤로 겹친다 */
+.mo-line { position: relative; margin: clamp(40px,5vw,88px) calc(50% - 50vw) 0; padding: clamp(36px,4vw,72px) 0 0; isolation: isolate;
+  background: linear-gradient(#fbfbfd00, #ececee 16%, #dcdcdf 62%, #e9e9eb 88%, #fbfbfd) }
+.mo-line::before { content: ""; position: absolute; inset: 10% 8% 6%; z-index: -1; pointer-events: none; filter: blur(30px);
+  background: radial-gradient(ellipse 34% 46% at 72% 58%, #ff6a2bb3, transparent 70%),
+              radial-gradient(ellipse 30% 30% at 44% 62%, #ffb06e8c, transparent 70%),
+              radial-gradient(ellipse 40% 24% at 24% 72%, #ff8a4d59, transparent 72%) }
+.mo-devs { position: relative; width: min(1500px, 94vw); margin-inline: auto; aspect-ratio: 2.05 }
+.dev { position: absolute; bottom: 9%; flex: none }
+.dev .scr { position: relative; overflow: hidden; background: #0d0d0f; border: solid #1d1d1f;
+  box-shadow: 0 60px 90px -50px #5a1c0499, 0 0 0 1px #ffffff26 inset }
+.dev .scr::after { content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(118deg, #ffffff38 0%, #ffffff0a 32%, #ffffff00 48%, #ffffff12 100%) }
+.dev .scr > img { width: 100%; height: 100%; object-fit: cover; object-position: left top; filter: var(--screen-tone) }
+.laptop { left: 3%; width: 54%; bottom: 11% }
+.laptop .scr { aspect-ratio: 16 / 10; border-width: clamp(6px,.65vw,11px); border-bottom-width: clamp(10px,1vw,18px); border-radius: 14px 14px 0 0 }
+.laptop .deck { height: clamp(8px,.85vw,14px); margin: 0 -7%; border-radius: 0 0 12px 12px;
+  background: linear-gradient(#f4f4f6, #cbcbd1 70%, #a6a6ad); box-shadow: 0 30px 40px -26px #1d1d1f99 }
+.tablet { left: 40%; width: 33%; bottom: 7%; z-index: 2 }
+.tablet .scr { aspect-ratio: 4 / 3; border-width: clamp(7px,.75vw,13px); border-radius: clamp(14px,1.4vw,24px) }
+.mo-devs .phone { left: auto; right: 6%; width: 19.5%; bottom: 3%; z-index: 3; transform: perspective(1800px) rotateY(-12deg) rotateX(3deg); transform-origin: 30% 80% }
+.phone .scr { aspect-ratio: 9 / 19.5; border-width: clamp(5px,.6vw,10px); border-radius: clamp(22px,2.6vw,44px); background: #fbfbfd }
+.mo-devs .phone .scr { box-shadow: 0 80px 110px -50px #5a1c04b3, 0 0 0 1px #ffffff40 inset, -30px 40px 80px -40px #1d1d1f80 }
+.phone.big { position: relative; bottom: auto; width: min(330px,74%) }
+.phone.big .scr { border-width: 9px; border-radius: 44px }
+.mo-devcaps { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); width: min(var(--limit), 100% - 2 * var(--edge)); margin: clamp(18px,2vw,32px) auto 0; padding-bottom: clamp(36px,4vw,64px) }
+.mo-devcaps div { padding: 0 clamp(12px,1.6vw,28px); border-left: 1px solid #1d1d1f26 }
+.mo-devcaps dt { font-size: clamp(17px,1.3vw,21px); font-weight: 740; letter-spacing: -.035em; color: var(--ink) }
+.mo-devcaps dd { margin: .3em 0 0; font-size: clamp(14px,1vw,16px); color: var(--muted) }
+#mobile .mo-title br { display: inline }
+
+/* 휴대폰 안 예시 화면 (실제 앱 화면이 나오면 그림으로 바꾼다) */
+.scr :is(.ui-top,.ui-bar,.ui-tabs) { position: relative; z-index: 1 }
+.ui-doc, .ui-field-app { display: grid; grid-template-rows: auto 1fr auto; color: var(--ink); font-size: clamp(7px,.95vw,15px) }
+.ui-top { display: flex; align-items: center; justify-content: space-between; gap: .6em; padding: 2.6em 1.2em .9em; font-weight: 650; letter-spacing: -.02em;
+  background: #ffffffcc; border-bottom: 1px solid #1d1d1f14 }
+.ui-top small { font-weight: 600; color: var(--sig-ink); font-size: .9em }
+.ui-back { width: .7em; height: .7em; border-left: 1.5px solid; border-bottom: 1.5px solid; transform: rotate(45deg); margin-right: auto }
+.ui-doc .ui-top span { margin-right: auto }
+.ui-paper { display: grid; align-content: start; gap: .75em; margin: 1.1em; padding: 1.6em 1.3em; background: white; box-shadow: 0 6px 20px -12px #1d1d1f40 }
+.ui-paper b { font-size: 1.25em; text-align: center; margin-bottom: .4em }
+.l { display: block; height: .42em; border-radius: 1px; background: #1d1d1f1f }
+.w9 { width: 92% } .w8 { width: 80% } .w7 { width: 70% } .w6 { width: 60% } .w5 { width: 48% }
+.ui-field { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: .6em; padding: .5em .6em; border: 1px solid #f2481d80; background: #fff4ee }
+.ui-field small { font-weight: 650; color: var(--sig-ink) }
+.sig { width: 100%; height: 2.6em; fill: none; stroke: #1d1d1f; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round }
+.ui-bar { display: grid; grid-template-columns: 1fr 1fr; gap: .6em; padding: .9em 1.1em 2.4em; background: #ffffffd9; border-top: 1px solid #1d1d1f14 }
+.ui-bar span { display: grid; place-items: center; height: 3.2em; border-radius: .5em; font-weight: 700; background: #1d1d1f0d }
+.ui-bar .pdf { background: var(--sig); color: white }
+
+/* 오피스: 확인 → 서명 → PDF 유리판 세 장 */
+.mo-spread { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.05fr); align-items: center; gap: clamp(32px,6vw,110px);
+  margin-top: clamp(96px,11vw,200px) }
+.mo-kicker { font-size: clamp(14px,1.05vw,17px); font-weight: 700; color: var(--sig-ink); letter-spacing: -.01em }
+#mobile .mo-h { margin-top: .5em; font-size: clamp(34px,4vw,68px); font-weight: 740; line-height: 1.08; letter-spacing: -.055em; color: var(--ink); text-wrap: balance }
+.mo-p { margin-top: 1.1em; max-width: 30em; font-size: clamp(16px,1.2vw,20px); line-height: 1.55; color: var(--muted) }
+.mo-spec { margin: clamp(24px,2.6vw,40px) 0 0; border-top: 1px solid #1d1d1f26 }
+.mo-spec > div { display: grid; grid-template-columns: 7.5em minmax(0,1fr); gap: 1em; padding: .95em 0; border-bottom: 1px solid #1d1d1f17 }
+.mo-spec dt { font-weight: 700; color: var(--ink) }
+.mo-spec dd { color: var(--muted) }
+.mo-fan { position: relative; aspect-ratio: 1.05; perspective: 1400px; isolation: isolate }
+.mo-fan::before { content: ""; position: absolute; inset: 8% -4% 0 6%; z-index: -1; pointer-events: none; filter: blur(8px);
+  background:
+    radial-gradient(ellipse 38% 34% at 34% 40%, #ff6a2b8c, transparent 70%),
+    radial-gradient(ellipse 30% 30% at 70% 30%, #ffb35c80, transparent 70%),
+    radial-gradient(ellipse 34% 28% at 62% 78%, #ff3d0a59, transparent 70%) }
+.mo-fan .sheet { position: absolute; width: 50%; aspect-ratio: .74; display: grid; align-content: start; gap: 4.2%; padding: 7% 7.5%;
+  border-radius: 10px; color: var(--ink);
+  background: linear-gradient(150deg, #ffffffd1, #ffffff73 55%, #ffd9c48c);
+  box-shadow: inset 0 0 0 1px #ffffffe6, inset 0 1px 0 #fff, 0 50px 80px -40px #b8360a59;
+  transform-style: preserve-3d }
+@supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .mo-fan .sheet { -webkit-backdrop-filter: blur(16px) saturate(150%); backdrop-filter: blur(16px) saturate(150%) }
+}
+.mo-fan .sheet small { font-size: clamp(13px,1.1vw,18px); font-weight: 750; letter-spacing: -.02em; color: var(--sig-ink); margin-bottom: 4% }
+.mo-fan .s1 { left: 2%; top: 4%; transform: rotateY(24deg) rotateX(6deg) translateZ(-60px) }
+.mo-fan .s2 { left: 25%; top: 17%; transform: rotateY(24deg) rotateX(6deg) translateZ(0) }
+.mo-fan .s3 { left: 48%; top: 30%; transform: rotateY(24deg) rotateX(6deg) translateZ(60px);
+  background: linear-gradient(150deg, #ff8a4ee6, #f2481dd1 60%, #d93d0be0); color: white; box-shadow: inset 0 0 0 1px #ffffff66, 0 50px 80px -36px #b8360a99 }
+.mo-fan .s3 small { color: #fff }
+.mo-fan .s3 .l { background: #ffffff59 }
+.mo-fan .box { display: block; padding: 6% 5%; border: 1px dashed #b8360a80; background: #ffffff8c }
+.mo-fan .sig { height: auto; aspect-ratio: 3; stroke-width: 2.6 }
+.pdf-mark { font-size: clamp(34px,3.4vw,60px); font-weight: 800; letter-spacing: -.06em; line-height: 1 }
+.pdf-note { font-size: clamp(12px,.95vw,15px); font-weight: 600; opacity: .9; margin-bottom: 8% }
+.mo-fan .home-shot-tag, .mo-field-art .home-shot-tag { top: 0; left: 0 }
+
+/* 캐드: 도면이 첫 화면인 현장 도구 */
+.mo-field { grid-template-columns: minmax(0,1.05fr) minmax(0,1fr) }
+.mo-field-art { position: relative; display: grid; place-items: center; padding: 4% 0;
+  background: radial-gradient(ellipse 52% 46% at 50% 54%, #ff7a3d40, transparent 72%) }
+.ui-field-app { font-size: 11px }
+.ui-plan { position: relative; overflow: hidden; background: #fbfbfd }
+.ui-plan svg { position: absolute; inset: 0; width: 100%; height: 100% }
+.ui-plan .grid path { stroke: #1d1d1f12; stroke-width: .6; fill: none }
+.ui-plan .wall path { stroke: #1d1d1f; stroke-width: 2.2; fill: none; stroke-linejoin: miter }
+.ui-plan .door path { stroke: #1d1d1f8c; stroke-width: .8; fill: none; stroke-dasharray: 2 2 }
+.ui-plan .pen { fill: #f2481d14; stroke: #e5330a; stroke-width: 1.8; stroke-linecap: round }
+.pin { position: absolute; display: grid; place-items: center; width: 22px; height: 22px; border-radius: 3px; font-size: 11px; font-weight: 750;
+  color: white; background: #1d1d1f; box-shadow: 0 0 0 2px white, 0 6px 14px -6px #1d1d1f99 }
+.pin.on { background: var(--sig) }
+.p1 { left: 24%; top: 22% } .p2 { left: 66%; top: 30% } .p3 { left: 68%; top: 61% }
+.ui-pop { position: absolute; left: 10%; right: 10%; bottom: 5%; display: grid; gap: 3px; padding: 10px 12px; border-radius: 8px;
+  background: #ffffffc7; box-shadow: inset 0 0 0 1px #ffffff, 0 18px 30px -18px #1d1d1f66 }
+@supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .ui-pop { -webkit-backdrop-filter: blur(14px) saturate(140%); backdrop-filter: blur(14px) saturate(140%); background: #ffffff9e }
+}
+.ui-pop b { font-size: 12px; font-weight: 700 }
+.ui-pop small { font-size: 10.5px; color: var(--muted) }
+.ui-tabs { display: grid; grid-template-columns: repeat(5,1fr); padding: 10px 8px 22px; background: #ffffffe0; border-top: 1px solid #1d1d1f14;
+  font-size: 10.5px; font-weight: 600; text-align: center; color: var(--faint) }
+.ui-tabs .on { color: var(--sig-ink); font-weight: 750 }
+
+/* 세 가지 약속: 카드 대신 가는 선으로 나눈 세 칸 */
+.mo-points { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); margin: clamp(64px,7vw,120px) 0 0; padding: 0; list-style: none; border-top: 1px solid #1d1d1f26 }
+.mo-points li { padding: clamp(20px,2vw,32px) clamp(16px,2vw,36px) 0 0 }
+.mo-points li + li { padding-left: clamp(16px,2vw,36px); border-left: 1px solid #1d1d1f17 }
+#mobile .mo-points h3 { font-size: clamp(20px,1.7vw,28px); font-weight: 720; letter-spacing: -.04em; color: var(--ink) }
+.mo-points p { margin-top: .6em; color: var(--muted); font-size: clamp(15px,1.05vw,17px); line-height: 1.55 }
+
+@media (max-width: 960px) {
+  .mo-devs { aspect-ratio: 1.6 }
+  .laptop { width: 62%; left: 2% } .tablet { left: 44%; width: 36% } .mo-devs .phone { width: 25%; right: 3% }
+  .mo-devcaps { grid-template-columns: minmax(0,1fr) }
+  .mo-devcaps div { border-left: 0; border-top: 1px solid #1d1d1f1f; padding: 12px 0 }
+  .mo-points { grid-template-columns: minmax(0,1fr) }
+  .mo-points li + li { padding-left: 0; border-left: 0; border-top: 1px solid #1d1d1f17; margin-top: 20px }
+  .mo-spread, .mo-field { grid-template-columns: minmax(0,1fr) }
+  .mo-field .mo-field-art { order: 2 }
+  .mo-fan { max-width: 560px; width: 100%; margin-inline: auto }
+}
+@media (max-width: 600px) {
+    .mo-devs { aspect-ratio: 1.25 } .tablet { display: none } .laptop { width: 70% } .mo-devs .phone { width: 34% }
+  .mo-stores li { min-width: 0; min-height: 54px; padding: 12px 14px; flex-direction: column; align-items: start; gap: 2px }
+  .mo-spec > div { grid-template-columns: 5.5em minmax(0,1fr) }
+}
+
+/* ───── 12-20 둥근 바둑판 걷어내기 (사용자 "모서리 둥근 벤토그리드는 식상"): 칸 바탕 대신 가는 선, 모서리는 각지게, 유리는 빛 위에만 ───── */
+.liquid { --r2: 4px; --r3: 4px; --hairline: 1px solid #1d1d1f1f; --hairline-soft: 1px solid #1d1d1f14 }
+#intro { background: linear-gradient(#fbfbfd, transparent min(100%,560px)) }
+
+/* 업데이트: 파란 띠 → 가는 선 사이의 큰 판 번호 */
+#update { padding-block: calc(var(--section) * .6) }
+.home-upd { padding: clamp(28px,3vw,48px) 0; border-radius: 0; color: var(--ink); background: none; box-shadow: none;
+  border-top: 1px solid #1d1d1f33; border-bottom: var(--hairline) }
+.home-upd .home-lead { color: var(--muted) }
+.home-upd .home-kicker { color: var(--sig-ink); opacity: 1 }
+.home-upd-note { color: var(--faint); opacity: 1 }
+.home-upd .home-upd-vers div { background: none; border: 0; border-left: var(--hairline); border-radius: 0; box-shadow: none; padding: 0 0 0 var(--s4); -webkit-backdrop-filter: none; backdrop-filter: none }
+.home-upd-vers dd { color: var(--sig); font-weight: 760; letter-spacing: -.05em }
+.home-upd-vers dt { color: var(--muted) }
+.home-upd .home-link { color: var(--sig-ink) }
+
+/* 형식 판: 흰 카드 → 선으로 나눈 규격표 */
+.home-board { background: none; box-shadow: none; border-radius: 0; padding: 0; border-top: 1px solid #1d1d1f33 }
+.home-board-head { padding: var(--s4) 0 }
+.home-board-grid { gap: 0; margin-block: 0; border-top: var(--hairline); border-left: var(--hairline) }
+.home-tile { background: none; border-radius: 0; border-right: var(--hairline); border-bottom: var(--hairline); padding: var(--s5) var(--s2) }
+.home-board-ai { background: none; border-radius: 0; border-bottom: var(--hairline); padding: var(--s4) 0; color: var(--sig-ink) }
+.pro-icon, .home-pro > .ui { background: none; box-shadow: inset 0 0 0 1px #1d1d1f1f; border-radius: var(--r1) }
+
+/* 앱 모형 둘: 각진 유리판 */
+.mock { border-radius: var(--r1); background: linear-gradient(150deg,#ffffffc7,#ffffff73 60%,#fff0e78c); box-shadow: inset 0 0 0 1px #ffffffd9, 0 30px 60px -40px #b8360a4d }
+.home-verbs { gap: 0; border-top: var(--hairline) }
+.home-verb { padding: var(--s5) var(--s4) 0 }
+.home-verb + .home-verb { border-left: var(--hairline-soft) }
+.home-onemodel { background: none; border-radius: 0; border-top: var(--hairline); border-bottom: var(--hairline) }
+
+/* 세 단계 띠 · 표 상자 · 대화 상자: 바탕 없이 선 */
+.home-flow { background: none; border-radius: 0; border-top: var(--hairline); border-bottom: var(--hairline) }
+.home-cbox, .home-session { background: linear-gradient(150deg,#ffffffb3,#ffffff66); border-radius: var(--r1); box-shadow: inset 0 0 0 1px #ffffffd9, 0 24px 50px -40px #1d1d1f40 }
+.home-fmt { background: none; box-shadow: inset 0 0 0 1px #1d1d1f1f }
+
+/* 끝: 파란 판 → 맑은 바탕에 주황 빛 */
+.home-end { border-radius: 0;
+  background: radial-gradient(ellipse 50% 60% at 50% 100%, #ff7a3d47, transparent 70%),
+              radial-gradient(ellipse 36% 40% at 88% 20%, #ffc29a52, transparent 70%),
+              linear-gradient(#fbfbfd, #fff6f0) }
+.home-btn { background: var(--sig) }
+a.home-btn:hover { background: var(--sig-hover) }
+.home-btn.ghost { background: #ffffffa6; box-shadow: inset 0 0 0 1px #1d1d1f1f }
+@media (max-width: 960px) {
+  .home-verb + .home-verb { border-left: 0 }
+  .home-verb { padding-inline: 0; border-bottom: var(--hairline-soft); padding-bottom: var(--s4) }
+}
+/* 캐드 화면은 어두운 창이라 곱하기로는 비치지 않는다 → 반투명으로 (캐드 화면을 밝게 다시 찍으면 이 줄을 지운다) */
+.cad .cover img { --screen-blend: normal; --screen-alpha: .72 }

@@ -1,20 +1,26 @@
 /* 하이퍼세븐 랩스 — 밝은 테마 하나. 색 이름: 먹(ink) · 주(ver, 오피스) · 청(blue, 캐드)
    시스템이 어두운 모드여도 바꾸지 않는다 (color-scheme: light). */
 :root {
-  /* 얼음빛 바탕과 먹색. 주홍은 오피스 표식에 남긴다. */
-  --ink: #101e35;
-  --text: #233651;
-  --muted: #405570;
-  --faint: #50627b;
-  --line: #d6e3f1;
-  --line-soft: #e4edf6;
-  --line-strong: #bdcfe4;
-  --bg: #f6fbff;
-  --soft: #eef6ff;
+  /* 12-20 맑은 흰빛과 중성 먹색, 시그니처 주황(--sig)이 단추·링크·빛. 파랑(--blue)은 캐드 제품색. */
+  --ink: #1d1d1f;
+  --text: #2c2c30;
+  --muted: #55565c;
+  --faint: #6e6e73;
+  --line: #e2e2e7;
+  --line-soft: #ececf0;
+  --line-strong: #d2d2d7;
+  --bg: #fbfbfd;
+  --soft: #f5f5f7;
   --ver: #f2481d;
-  --ver-ink: #194fa8;
-  --ver-soft: #e2efff;
-  --ver-line: #c2dcff;
+  --ver-ink: #b33209;
+  --ver-soft: #fff1ea;
+  --ver-line: #ffd6c4;
+  --sig: #d93d0b;
+  --sig-hover: #b8360a;
+  --sig-ink: #b33209;
+  --sig-bright: #f2481d;
+  --sig-soft: #fff1ea;
+  --sig-line: #ffd6c4;
   --blue: #2747f0;
   --blue-ink: #2340d8;
   --blue-soft: #f2f4fd;
@@ -106,26 +112,26 @@ code {
   height: var(--top-height);
   color: var(--ink);
   --control: rgb(255 255 255 / .48);
-  --hover: rgb(184 213 249 / .5);
+  --hover: rgb(0 0 0 / .05);
 }
 :root:has(.hero) .top:not(.stuck) {
-  color: white;
-  --control: rgb(255 255 255 / .08);
-  --hover: rgb(10 62 160 / .23);
+  color: var(--ink);
+  --control: rgb(255 255 255 / .6);
+  --hover: rgb(0 0 0 / .06);
 }
 .top.stuck {
-  background: rgb(227 241 255 / .85);
+  background: rgb(251 251 253 / .85);
 }
-/* 파란 첫 화면 위를 지날 때: 흰 막대가 아니라 같은 파랑이 흐리게 비치는 얇은 유리, 글자는 흰색 그대로 */
-.top.float { background: rgb(29 85 207 / .9) }
+/* 12-20 맑은 첫 화면 위를 지날 때: 흰 젖빛 유리, 글자는 먹색 */
+.top.float { background: rgb(251 251 253 / .9) }
 @supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
   .top.float {
-    background: rgb(29 85 207 / .52);
+    background: rgb(251 251 253 / .62);
     -webkit-backdrop-filter: blur(22px) saturate(130%);
     backdrop-filter: blur(22px) saturate(130%);
   }
   .top.stuck {
-    background: rgb(228 242 255 / .57);
+    background: rgb(251 251 253 / .62);
     -webkit-backdrop-filter: blur(24px) saturate(115%);
     backdrop-filter: blur(24px) saturate(115%);
   }
@@ -190,9 +196,9 @@ code {
   display: grid;
   min-width: 150px;
   padding: 6px;
-  background: rgb(244 250 255 / .94);
+  background: rgb(251 251 253 / .94);
   color: var(--ink);
-  --hover: var(--blue-soft);
+  --hover: var(--sig-soft);
   -webkit-backdrop-filter: blur(20px);
   backdrop-filter: blur(20px);
   border-radius: 10px;
@@ -650,7 +656,7 @@ kbd {
   text-decoration: none;
 }
 .g-index a:hover {
-  color: var(--blue-ink);
+  color: var(--sig-ink);
 }
 .guide {
   margin: 44px 0 0;
@@ -1607,7 +1613,7 @@ h4 {
   width: min(1200px, calc(100% - 64px));
 }
 ::selection {
-  background: #c2e2ff;
+  background: #ffd9c7;
   color: var(--ink);
 }
 
@@ -1616,9 +1622,9 @@ h4 {
   gap: 10px;
   min-height: 48px;
   padding: 12px 22px;
-  border: 1px solid #1747c4;
+  border: 1px solid #d93d0b;
   border-radius: 8px;
-  background: #1747c4;
+  background: #d93d0b;
   color: #fff;
   font-size: 16px;
   font-weight: 650;
@@ -1627,8 +1633,8 @@ h4 {
 }
 /* 12-18: 기본 단추는 첫 화면과 같은 파랑 (먹색 단추가 파란 바탕과 어긋났다) */
 .btn:hover {
-  background: #0f39a8;
-  border-color: #0f39a8;
+  background: #b8360a;
+  border-color: #b8360a;
   transform: none;
   box-shadow: none;
 }
@@ -3706,9 +3712,9 @@ footer .seven-mail a {
 }
 .signin-msg.ok,
 .acct-msg.ok {
-  background: var(--blue-soft);
-  border-color: var(--blue-line);
-  color: var(--blue-ink);
+  background: var(--sig-soft);
+  border-color: var(--sig-line);
+  color: var(--sig-ink);
 }
 .signin-btns {
   display: grid;
@@ -3985,8 +3991,8 @@ footer .seven-mail a {
   margin-left: 8px;
   padding: 1px 8px;
   border-radius: 6px;
-  background: var(--blue-soft);
-  color: var(--blue-ink);
+  background: var(--sig-soft);
+  color: var(--sig-ink);
   font-size: 12px;
   font-style: normal;
   font-weight: 600;
@@ -4208,6 +4214,6 @@ footer .seven-mail a {
 
 /* 12-18: 투명도 줄이기를 켠 사람에게는 유리 대신 단단한 면 */
 @media (prefers-reduced-transparency: reduce) {
-  .top.float { background: rgb(29 85 207); -webkit-backdrop-filter: none; backdrop-filter: none }
-  .top.stuck, .prod-switch { background: rgb(238 246 255); -webkit-backdrop-filter: none; backdrop-filter: none }
+  .top.float { background: rgb(251 251 253); -webkit-backdrop-filter: none; backdrop-filter: none }
+  .top.stuck, .prod-switch { background: rgb(251 251 253); -webkit-backdrop-filter: none; backdrop-filter: none }
 }

@@ -1,18 +1,18 @@
 /* A continuous sky behind the navigation, hero and page content. */
 [data-page] {
-  --line:#52769f30; --line-soft:#52769f1c; --line-strong:#52769f48; --r:10px;
-  --glass:linear-gradient(125deg,#ffffffc4,#fafdff94);
-  --depth:0 12px 34px -26px #29518b30;
+  --line:#1d1d1f22; --line-soft:#1d1d1f14; --line-strong:#1d1d1f30; --r:10px;
+  --glass:linear-gradient(125deg,#ffffffc4,#fbfbfd94);
+  --depth:0 12px 34px -26px #1d1d1f24;
   --inset:clamp(19px,2vw,32px);
   --edge:clamp(14px,1.55vw,24px);
 }
 [data-page] main {
   padding-bottom:clamp(52px,6vw,100px);
-  background:linear-gradient(#edf7ff 480px,transparent 1100px),
-    radial-gradient(ellipse 65% 800px at 96% 1300px,#d4ebff,transparent),
-    linear-gradient(160deg,#f6fbff,#e0f0ff 25%,#f5fbff 55%,#dfedff 78%,#f6fbff) 0 0 / 100% 3000px;
+  background:linear-gradient(#f5f5f7 480px,transparent 1100px),
+    radial-gradient(ellipse 65% 800px at 96% 1300px,#ffece2,transparent),
+    linear-gradient(160deg,#fbfbfd,#fff3ec 25%,#fafafc 55%,#f5f5f7 78%,#fbfbfd) 0 0 / 100% 3000px;
 }
-[data-page] .hero { --r:12px; overflow:clip; color:white }
+[data-page] .hero { --r:12px; overflow:clip; color:var(--ink) }
 .spread {
   display:grid; grid-template-columns:minmax(0,1.2fr) minmax(0,1fr); gap:28px 7%;
   align-items:center; padding:clamp(30px,3.6vw,62px) 0 clamp(40px,4.4vw,76px);
@@ -41,7 +41,7 @@
 }
 .spread .btn.os { min-height:79px; gap:10px; font-size:17px; justify-content:center }
 .spread .btn.os svg { width:23px; height:23px }
-.spread .btn.os small { font-size:13px; font-weight:475; margin-top:5px; color:#293f5b; opacity:1 }
+.spread .btn.os small { font-size:13px; font-weight:475; margin-top:5px; color:#3a3a3e; opacity:1 }
 .spread .btn.ghost, .shortcuts a:not(:first-child) { background:#ffffff91 }
 .spread .get-btns { grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; border-radius:10px; background:#ffffff87; padding:8px 8px 0 }
 .spread .get-alt { font-size:14px; color:var(--ink); font-weight:580 }
@@ -72,7 +72,7 @@
 [data-page] .card h3 { font-weight:700; font-size:20px; letter-spacing:-.028em }
 [data-page] .card .mark, [data-page] .pro .ic { color:var(--ver-ink) }
 [data-page] .card p { color:var(--text); line-height:1.62; text-wrap:pretty }
-[data-page] .window { border-radius:10px; box-shadow:0 10px 30px -20px #2d558840 }
+[data-page] .window { border-radius:10px; box-shadow:0 10px 30px -20px #1d1d1f2b }
 [data-page] :is(.gallery figure,.ref-card,.ftile) { padding:11px; background:var(--glass); border-radius:10px; margin:0 }
 [data-page] :is(.gallery figcaption,.ref-card > span:first-of-type,.ftile > :not(.window)) { margin-inline:9px; margin-bottom:6px }
 [data-page] :is(.ftile,.ref-card):hover { background:#fff }
@@ -85,11 +85,11 @@
 [data-page] .fspec > div:first-child { padding-top:0 }
 [data-page] .fspec > div:last-child { padding-bottom:0; border:0 }
 [data-page] :is(.cbox,.ref-log,.faq-list details) { padding-inline:var(--inset) }
-[data-page] :is(.fmt,.fspec dd span) { background:#fff; border-color:#466e9726; border-radius:8px }
+[data-page] :is(.fmt,.fspec dd span) { background:#fff; border-color:#1d1d1f1c; border-radius:8px }
 [data-page] .faq-list { border:0 }
 [data-page] .faq-list details + details { margin-top:10px }
 [data-page] .faq-list details[open] { background:#ffffffbd }
-[data-page] .faq-list details .card { background:#f5faff; border-color:var(--line) }
+[data-page] .faq-list details .card { background:#fafafc; border-color:var(--line) }
 [data-page] .faq-list summary { min-height:54px }
 [data-page] .session .row { grid-template-columns:minmax(0,1fr) minmax(0,1fr) }
 [data-page] .ref-index { padding-block:20px; border:0 }
@@ -113,9 +113,9 @@
 [data-page] .notes-page h2 + p { color:var(--ink); font-weight:580; font-size:19px }
 [data-page] .notes-next { margin:24px auto 0; padding:var(--inset); max-width:930px }
 [data-page] body:not(:has(.hero)) {
-  background:radial-gradient(ellipse 55% 480px at 4% 0,#aedaff9c,transparent),
-    radial-gradient(ellipse 78% 550px at 80% -70px,#accfff85,transparent),
-    linear-gradient(#def0ff,#f5faff 620px,#edf6ff 1350px);
+  background:radial-gradient(ellipse 55% 480px at 4% 0,#ffe0cf8a,transparent),
+    radial-gradient(ellipse 78% 550px at 80% -70px,#ffd9c470,transparent),
+    linear-gradient(#f7f7f9,#fafafc 620px,#f5f5f7 1350px);
 }
 [data-page] main:not(:has(.hero)) {
   padding-top:clamp(28px,4vw,76px);
@@ -126,14 +126,14 @@
 [data-page] .doc-head p { max-width:56em }
 [data-page] .doc-head:has(.seven-404) { max-width:800px }
 [data-page] .toc { padding:18px; scroll-padding:20px }
-[data-page] .toc a.on { background:#d9eaff; color:#174b9b; border-radius:10px }
+[data-page] .toc a.on { background:#fff1ea; color:#b33209; border-radius:10px }
 [data-page] .manual { overflow-wrap:anywhere }
 [data-page] .manual h2 { letter-spacing:-.03em; font-weight:700 }
-[data-page] .manual th { background:#e1efff }
+[data-page] .manual th { background:#f2f2f5 }
 [data-page] .signin-card { background:#ffffffa8; padding:clamp(22px,3vw,42px) }
 [data-page] :is(.signin-perks li,.acct-sec,.acct-head) { background-color:#fff9; padding:20px }
 [data-page] .acct-sec { margin-top:16px }
-[data-page] .acct-prod { background:#f5faff80 }
+[data-page] .acct-prod { background:#fafafc80 }
 [data-page] .acct-btn { min-height:44px }
 @media(max-width:1040px) {
   .spread { gap:22px 4% }
@@ -189,8 +189,8 @@
 [data-page] .give-card[hidden] { display:none }
 [data-page] .shortcuts .mail-only { text-align:center }
 [data-page]:not(.live) .hero::before { background:
-  linear-gradient(#225ed4 10%,transparent 30%),
-  radial-gradient(ellipse 85% 66% at 10% 30%,#194ecf 32%,transparent 82%) }
+  linear-gradient(#fbfbfd 10%,transparent 30%),
+  radial-gradient(ellipse 85% 66% at 10% 30%,#ffd9c4 32%,transparent 82%) }
 @media(max-width:460px){
   :lang(en) .spread .app.labs .art, :lang(en) .spread .app.cad .art { width:6.4vw }
   :lang(en) .spread .app ul { letter-spacing:-.035em }
@@ -199,10 +199,10 @@
 /* 12-18 세 제품을 같은 틀로: 기능 보기·업데이트 내역의 제품 바꾸기 막대 (머리 막대 아래에 붙는 얇은 유리) */
 .prod-switch {
   position:sticky; top:var(--top-height); z-index:40;
-  background:rgb(238 246 255 / .86); box-shadow:0 1px 0 #52769f24;
+  background:rgb(251 251 253 / .86); box-shadow:0 1px 0 #1d1d1f1a;
 }
 @supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))) {
-  .prod-switch { background:rgb(238 246 255 / .62); -webkit-backdrop-filter:blur(20px) saturate(120%); backdrop-filter:blur(20px) saturate(120%) }
+  .prod-switch { background:rgb(251 251 253 / .62); -webkit-backdrop-filter:blur(20px) saturate(120%); backdrop-filter:blur(20px) saturate(120%) }
 }
 .prod-switch .wrap { display:flex; justify-content:center; gap:6px; padding-block:8px }
 .prod-switch :is(a,button) {
@@ -212,8 +212,8 @@
 }
 .prod-switch img { width:22px; height:22px; border-radius:5px }
 .prod-switch :is(a,button):hover { background:#ffffffa8 }
-.prod-switch :is(a[aria-current],button[aria-pressed="true"]) { background:white; font-weight:760; box-shadow:0 6px 18px -12px #1d4f9a66 }
-.prod-switch :focus-visible { outline:2px solid #1747c4; outline-offset:2px }
+.prod-switch :is(a[aria-current],button[aria-pressed="true"]) { background:white; font-weight:760; box-shadow:0 6px 18px -12px #1d1d1f33 }
+.prod-switch :focus-visible { outline:2px solid #d93d0b; outline-offset:2px }
 [data-page] :is(#office,#cad,#design) { scroll-margin-top:calc(var(--top-height) + 68px) }
 [data-page] .overview .ptitle, [data-page] .feat-design .ptitle { margin-bottom:24px }
 .soon-tag { margin-left:auto; padding:5px 10px; border-radius:4px; background:#d7f5ea; color:#005d48; font-size:14px; font-weight:700 }

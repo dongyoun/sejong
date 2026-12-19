@@ -71,7 +71,7 @@ function createLight(canvas) {
       float ring = pointer.w;
       float ripples = sin(55.*d-12.*ring) * soft((d-.21*ring)*9.) * max(0.,1.-ring*.48);
       p += delta*(.105*pull + .078*ripples);
-      // Two moving noise domains bend the boundaries between shades of blue.
+      // Two moving noise domains bend the boundaries of the orange light on a clear field.
       vec2 q = p*vec2(2.65,2.4);
       vec2 warp = vec2(noise(q+vec2(.52*t,-.33*t)),noise(q.yx+vec2(4.+.32*t,t*.46)));
       vec2 w = vec2(noise(q*1.6+warp+vec2(t*.21,6.)),noise(q*1.85+warp-vec2(7.,t*.34)));
@@ -127,10 +127,16 @@ function createLight(canvas) {
       float text = (1.-smoothstep(copyBounds.x,copyBounds.x+.18*viewport.x,pos.x))
                   *(1.-smoothstep(copyBounds.y,copyBounds.y+.17*viewport.y,pos.y));
       float cover = max(text,header);
-      vec3 cobalt = mix(vec3(.08,.29,.80),vec3(.14,.38,.84),smoothstep(-.05,.37,sky));
-      vec3 c = mix(cobalt,vec3(.29,.69,.99),smoothstep(.02,.58,sky));
-      c = mix(c,vec3(.91,.975,1.),smoothstep(.52,1.13,sky));
-      return mix(c,cobalt,cover);
+      // 12-20: clear white field; the signature orange gathers in the folds and
+      // behind the glass, as light seen through frosted sheets.
+      vec3 paper = vec3(.984,.984,.992);
+      float glow = smoothstep(.40,1.,sky);
+      float hot = smoothstep(.78,1.18,sky);
+      vec3 c = mix(paper,vec3(1.,.9,.84),smoothstep(.16,.52,sky));
+      c = mix(c,vec3(1.,.52,.22),.64*glow);
+      c = mix(c,vec3(.95,.3,.08),.32*hot);
+      c = mix(c,vec3(1.,.80,.55),.35*smoothstep(1.05,1.4,sky));
+      return mix(c,paper,.82*cover);
     }
     vec3 lightAt(vec2 pos) {
       vec2 st = (pos/viewport+padding)/scale;
@@ -147,8 +153,10 @@ function createLight(canvas) {
       vec2 q = abs(v) - halfSize + r;
       float depth = r - length(max(q,vec2(0.))) - min(max(q.x,q.y),0.);
       if (depth < -pixel) return base;
-      float haze = tag ? .66 : .45 + .06*v.y/halfSize.y;
-      vec3 milk = mix(diffuse(pos,tag ? 12. : 23.),vec3(1.),haze);
+      // Clear frosted glass: the light behind reads through, a thin bright rim marks the edge.
+      float haze = tag ? .5 : .2 + .08*v.y/halfSize.y;
+      vec3 milk = mix(diffuse(pos,tag ? 12. : 26.),vec3(1.),haze);
+      milk = mix(milk,vec3(1.),.75*(1.-smoothstep(0.,1.6*pixel,depth)));
       return mix(base,milk,smoothstep(-pixel*.58,pixel*.58,depth));
     }
     // A polar liquid surface. A nearby pointer pulls one lobe outwards,
@@ -173,7 +181,7 @@ function createLight(canvas) {
       float d = length(p)/radius;
       float aa = 1.22*pixel/source.z;
       float pool = soft(length((p-vec2(.03,.91))*vec2(1.7,9.)));
-      base = mix(base,vec3(.33,.64,.98),.22*pool);
+      base = mix(base,vec3(1.,.62,.36),.22*pool);
       if (d>1.+aa) return base;
       float z = sqrt(max(0.,1.-d*d));
       vec2 q = p + .047*splash*aim;
@@ -184,9 +192,9 @@ function createLight(canvas) {
       float h = q.y+.19*sin(3.4*q.x-1.58*t+z*2.3)
                +.2*cos(q.x*2.2+z*4.3+t) + .14*q.x*sin(t)+ripple+.12*splash;
       vec3 c = lightAt(pos - q*source.z*(1.8*z+.4) + vec2(0.,source.z*h));
-      c = mix(c,vec3(.055,.25,.76),.91);
-      c = mix(c,vec3(.18,.60,.97),smoothstep(-.33,.21,h));
-      c = mix(c,vec3(.85,.95,1.),smoothstep(.19,.79,h));
+      c = mix(c,vec3(.86,.22,.04),.91);
+      c = mix(c,vec3(1.,.52,.18),smoothstep(-.33,.21,h));
+      c = mix(c,vec3(1.,.93,.84),smoothstep(.19,.79,h));
       c += vec3(.28,.24,.12)*soft((h-.11)*8.) + vec3(.18,.14,.08)*lamp + .15*splash;
       c = mix(c,base,.32*smoothstep(.78,1.,d));
       return mix(base,c,1.-smoothstep(1.-aa,1.+aa,d));
@@ -241,7 +249,7 @@ function createLight(canvas) {
         }
       }
       float grain = fract(52.982*fract(dot(gl_FragCoord.xy,vec2(.06711,.005837))));
-      color = mix(color,vec3(.93,.97,1.),smoothstep(.92,1.,uv.y));
+      color = mix(color,vec3(.984,.984,.992),smoothstep(.8,1.,uv.y));
       gl_FragColor = vec4(color + (grain-.5)*.009,1.);
     }`
   function compile(kind, code) {

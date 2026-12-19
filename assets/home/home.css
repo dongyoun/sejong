@@ -30,12 +30,12 @@
   --chrome: #adbfbb;
   --chrome-light: #dceeea;
   --r: 10px;
-  --ink: #101e35;
+  --ink: #1d1d1f;
   --sheet: rgb(255 255 255 / .55);
   --milk: rgb(255 255 255 / .59);
   --gap: clamp(16px, 1.55vw, 30px);
   --pad: clamp(24px, 5.8vw, 140px);
-  --base: linear-gradient(#225ed4,#174bc6 42%,#53acfa 65%,#9cd9ff 82%,#edf7ff);
+  --base: linear-gradient(#fbfbfd,#f6f4f2 38%,#ffe9dc 62%,#fff4ec 84%,#fbfbfd);
   margin-top: calc(-1 * var(--top-height));
   color: var(--ink);
   font-size: 16px;
@@ -49,14 +49,14 @@
 .liquid img { max-width: none }
 .hero {
   padding-top: var(--top-height);
-  isolation: isolate; position: relative; color: white;
+  isolation: isolate; position: relative; color: var(--ink);
   background: var(--base);
 }
 .hero::before {
   content: ""; position: absolute; inset: 0; pointer-events: none; z-index: -2;
-  background: radial-gradient(ellipse 60% 28% at 98% 66%, #f4fcff69, transparent),
-              radial-gradient(ellipse 68% 23% at 7% 58%, #abdeff75, transparent),
-              radial-gradient(ellipse 48% 20% at 62% 80%, #459dfa75, transparent);
+  background: radial-gradient(ellipse 60% 28% at 98% 66%, #ffb38a69, transparent),
+              radial-gradient(ellipse 68% 23% at 7% 58%, #ffc6a075, transparent),
+              radial-gradient(ellipse 48% 20% at 62% 80%, #ff7a3d5c, transparent);
 }
 .liquid :where(a,button) {
   color: inherit; text-decoration: none; font: inherit; letter-spacing: inherit;
@@ -96,7 +96,7 @@
 }
 .source {
   width: 1.85em; height: 1.85em; margin-right: .35em; border-radius: 56% 44% 62% 38% / 60% 56% 44% 40%;
-  background: radial-gradient(circle at 58% 86%,#def6ff,#59b5fa 33%,#225ed4 69%,#78c3ff);
+  background: radial-gradient(circle at 58% 86%,#fff3e8,#ff9a4d 33%,#e8440f 69%,#ffb27a);
 }
 :root:not(.live) :is(.apex,.app), .hero :is(.get,.waiting) {
   -webkit-backdrop-filter: blur(16px);
