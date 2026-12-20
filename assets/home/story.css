@@ -534,6 +534,7 @@ body:has(dialog[open]) { overflow: hidden; }
 .dev .scr::after { content: ""; position: absolute; inset: 0; pointer-events: none;
   background: linear-gradient(118deg, #ffffff38 0%, #ffffff0a 32%, #ffffff00 48%, #ffffff12 100%) }
 .dev .scr > img { width: 100%; height: 100%; object-fit: cover; object-position: left top; filter: var(--screen-tone) }
+.phone .scr > img { object-position: center top }
 .laptop { left: 3%; width: 54%; bottom: 11% }
 .laptop .scr { aspect-ratio: 16 / 10; border-width: clamp(6px,.65vw,11px); border-bottom-width: clamp(10px,1vw,18px); border-radius: 14px 14px 0 0 }
 .laptop .deck { height: clamp(8px,.85vw,14px); margin: 0 -7%; border-radius: 0 0 12px 12px;
@@ -551,20 +552,13 @@ body:has(dialog[open]) { overflow: hidden; }
 .mo-devcaps dd { margin: .3em 0 0; font-size: clamp(14px,1vw,16px); color: var(--muted) }
 #mobile .mo-title br { display: inline }
 
-/* 휴대폰 안 예시 화면 (실제 앱 화면이 나오면 그림으로 바꾼다) */
 .scr :is(.ui-top,.ui-bar,.ui-tabs) { position: relative; z-index: 1 }
 .ui-doc, .ui-field-app { display: grid; grid-template-rows: auto 1fr auto; color: var(--ink); font-size: clamp(7px,.95vw,15px) }
 .ui-top { display: flex; align-items: center; justify-content: space-between; gap: .6em; padding: 2.6em 1.2em .9em; font-weight: 650; letter-spacing: -.02em;
   background: #ffffffcc; border-bottom: 1px solid #1d1d1f14 }
 .ui-top small { font-weight: 600; color: var(--sig-ink); font-size: .9em }
-.ui-back { width: .7em; height: .7em; border-left: 1.5px solid; border-bottom: 1.5px solid; transform: rotate(45deg); margin-right: auto }
-.ui-doc .ui-top span { margin-right: auto }
-.ui-paper { display: grid; align-content: start; gap: .75em; margin: 1.1em; padding: 1.6em 1.3em; background: white; box-shadow: 0 6px 20px -12px #1d1d1f40 }
-.ui-paper b { font-size: 1.25em; text-align: center; margin-bottom: .4em }
 .l { display: block; height: .42em; border-radius: 1px; background: #1d1d1f1f }
 .w9 { width: 92% } .w8 { width: 80% } .w7 { width: 70% } .w6 { width: 60% } .w5 { width: 48% }
-.ui-field { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: .6em; padding: .5em .6em; border: 1px solid #f2481d80; background: #fff4ee }
-.ui-field small { font-weight: 650; color: var(--sig-ink) }
 .sig { width: 100%; height: 2.6em; fill: none; stroke: #1d1d1f; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round }
 .ui-bar { display: grid; grid-template-columns: 1fr 1fr; gap: .6em; padding: .9em 1.1em 2.4em; background: #ffffffd9; border-top: 1px solid #1d1d1f14 }
 .ui-bar span { display: grid; place-items: center; height: 3.2em; border-radius: .5em; font-weight: 700; background: #1d1d1f0d }
