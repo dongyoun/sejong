@@ -1,57 +1,57 @@
 {
   "product": "sejong",
-  "version": "3.5.18",
-  "date": "2026-12-19",
+  "version": "3.5.19",
+  "date": "2026-12-20",
   "minVersion": "0.0.0",
   "page": "https://hyperseven.pages.dev",
-  "notes": "새 화면 '맑은 유리'와 여러 창, 그리고 셈터에 엑셀의 기능을 크게 채웠습니다.\n- 새 화면 '맑은 유리': 밝게·어둡게 모두 맑고 투명한 유리 화면으로 새로 꾸몄습니다. 종이·셈 칸·슬라이드는 흰색 그대로이고, 보기 › 화면 테마에서 전의 화면으로 돌릴 수 있습니다.\n- 여러 창: 파일 › 새 창으로 글·셈·발표를 따로 창에 열고, 보기 › 창 나란히 놓기로 왼쪽·오른쪽에 놓습니다. 창 사이에서 셈을 복사해도 수식째 붙고, 문서 탭을 새 창으로 옮길 수 있습니다.\n- 업데이트가 원터치로 끝납니다. 받기·확인·다시 열기 단계와 진행 막대, 남은 시간이 보입니다.\n- 메뉴 막대의 '버그·의견' 단추(Shift+F1)로 바로 알려 주세요. 알려 주신 것은 다음 판에 담습니다.\n- 셈터: 엑셀에서 만든 셀 드롭다운이 보이고, 채우기 손잡이를 끄는 동안 채워질 칸과 끝 값이 바로 보입니다.\n- 셈터: 행·열 그룹, 서식 복사, 스파크라인, 칸 안 확인란·그림, 도형·텍스트 상자, 양식 컨트롤(확인란·옵션 단추·콤보 상자·스핀 단추).\n- 셈터: 표 만들기·표 서식, 셀 스타일, 조건부 서식 아이콘 집합, 혼합 차트·도넛형, 엑셀 2016 차트(히스토그램·파레토·폭포·상자 수염·트리맵·선버스트·깔때기형).\n- 셈터: 부분합, 목표값 찾기, 시나리오 관리자, 데이터 표, 통합, 고급 필터, 빠른 채우기(Ctrl+E).\n- 셈터: 수식 표시, 선택하여 붙여넣기, 수식 계산, 참조 추적, 오류 검사, 이동 옵션, 여러 범위 선택, 계열 채우기, 맞춤법 검사, 기호 넣기.\n- 셈터: 시트·통합 문서 보호, 시트 복사, 페이지 나누기 미리 보기.\n- Ctrl+Tab으로 문서 탭을 넘기고(맥은 ⌘⇧]도), 파일 이름 위에 마우스를 올리면 파일 위치가 보입니다.\n- 조판 부호·문단 부호 보기를 다음에 열 때도 기억합니다. 메모 모두 지우기는 되돌리기 한 번에 돌아옵니다.",
+  "notes": "표와 붙여넣기가 더 정확해졌습니다.\n- 문서 탭을 창 밖으로 끌어 새 창으로 떼어 내고, 다른 창으로 옮기거나 탭 줄 안에서 자리를 바꿉니다.\n- 붙여넣기: 셈 표를 글에 붙이면 맞춤·굵게·선 모양이 그대로 오고, '원본 서식 유지'와 '문서 서식 사용'을 고를 수 있습니다. 셈 범위를 발표에 붙이면 발표 표가 됩니다.\n- 발표 표: 조절점으로 행·열 크기가 함께 바뀌고, 안쪽 선을 끌어 칸 너비·줄 높이를 맞추며, 고치는 칸이 표시됩니다.\n- 글 표: 선 가까이 가면 선이 강조되고, 끄는 동안 바뀔 칸 너비가 mm로 보입니다.\n- 셀 테두리: '선택 범위'와 '각 셀'을 나눠 고르고, 적용하기 전에 모양을 미리 봅니다.\n- 셈터: 한 열만 정렬하면 '정렬 경고'로 범위를 넓힐지 묻고, 인쇄·PDF에서 열이 넘치면 '모든 열을 한 쪽 너비에'로 맞춥니다.\n- 셈터: 표 머리글 필터 단추와 표 슬라이서로 표를 바로 거릅니다.\n- 워드·한글 문서를 여러 번 고쳐 저장해도 표와 문단 자리가 그대로이고, 남이 만든 주석이 든 PDF도 열고 저장합니다.\n- 다른 이름으로 저장하면 창 제목이 새 이름으로 바뀌고, 발표에서 한글 입력 중에도 Ctrl+M으로 새 슬라이드를 넣습니다.\n- 인쇄 미리 보기 단추가 다크 화면에서도 또렷하고, ☐☑☒ 기호가 같은 크기로 보입니다.",
   "mac": {
     "arm64": {
       "dmg": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.18/HyperSeven-Office-3.5.18-arm64.dmg",
-        "size": 104833160,
-        "sha256": "ed6a1c2af39cf719443023ed626ef99183302ccd4b9800ae03ba660ec36c7735"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.19/HyperSeven-Office-3.5.19-arm64.dmg",
+        "size": 104842989,
+        "sha256": "b8a79c4eeaa5bfe42c86ff7853b7fa1a83f34209fe71d4757608776dbdc141b4"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.18/HyperSeven-Office-3.5.18-arm64.zip",
-        "size": 101131593,
-        "sha256": "47535de70a44ae02cab20787943b2091ad0ba9731350028c9f8d5f3ad543a66e"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.19/HyperSeven-Office-3.5.19-arm64.zip",
+        "size": 101165702,
+        "sha256": "d54f7628cd2e77b8d7c2d20439701d8cb12128941486fe843a832dac19d5befb"
       }
     },
     "x64": {
       "dmg": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.18/HyperSeven-Office-3.5.18-x64.dmg",
-        "size": 112385898,
-        "sha256": "fb273d11cf69f64277b29c24bd19c228011dd282aa2a0b50ac64e60a85e750a8"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.19/HyperSeven-Office-3.5.19-x64.dmg",
+        "size": 112431564,
+        "sha256": "f2321aa1c4bccf69ed47ee3fbe7071da9e285f77290ac050df6af94029989d78"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.18/HyperSeven-Office-3.5.18-x64.zip",
-        "size": 108703158,
-        "sha256": "8a08f90a36db2a77dd2cf4f2217a1abee326dfb842aaa84ecd58dbc2c42366a1"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.19/HyperSeven-Office-3.5.19-x64.zip",
+        "size": 108737242,
+        "sha256": "fae0c4ba398fc9263b41a7110528d8785178da18740a18ec4e991fc5b727d907"
       }
     }
   },
   "win": {
     "x64": {
       "exe": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.18/HyperSeven-Office-3.5.18-win-x64.exe",
-        "size": 92460087,
-        "sha256": "ba9a8d82084f4a9fc7e96b4aee7ace44ba4d9767c58ca21ef2e512a15b0c197a"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.19/HyperSeven-Office-3.5.19-win-x64.exe",
+        "size": 92484606,
+        "sha256": "6bb50b26c5c9eec4119d0366f9b2e6afe6e8450c602e569252218b05122870bb"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.18/HyperSeven-Office-3.5.18-win-x64.zip",
-        "size": 118306767,
-        "sha256": "4758f6f396b53e2616ec5f33eb56ffa0a2870e8a92f2d7f0c57525fbff8d5fd0"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.19/HyperSeven-Office-3.5.19-win-x64.zip",
+        "size": 118340836,
+        "sha256": "aca38c0369c9ce89b7c9d01d946bb108cfa028108bca1b9d41917ffeb6bce521"
       }
     }
   },
   "bundle": {
-    "version": "3.5.18",
-    "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.18/HyperSeven-Office-bundle-3.5.18.zip",
-    "size": 5775579,
-    "sha256": "a9f03e0b73165732275ed05f37f9ec1fda36ec517ff91d979cc6ce1f97384c80",
-    "shellMin": "3.5.18",
-    "notes": "새 화면 '맑은 유리'와 여러 창, 그리고 셈터에 엑셀의 기능을 크게 채웠습니다.\n- 새 화면 '맑은 유리': 밝게·어둡게 모두 맑고 투명한 유리 화면으로 새로 꾸몄습니다. 종이·셈 칸·슬라이드는 흰색 그대로이고, 보기 › 화면 테마에서 전의 화면으로 돌릴 수 있습니다.\n- 여러 창: 파일 › 새 창으로 글·셈·발표를 따로 창에 열고, 보기 › 창 나란히 놓기로 왼쪽·오른쪽에 놓습니다. 창 사이에서 셈을 복사해도 수식째 붙고, 문서 탭을 새 창으로 옮길 수 있습니다.\n- 업데이트가 원터치로 끝납니다. 받기·확인·다시 열기 단계와 진행 막대, 남은 시간이 보입니다.\n- 메뉴 막대의 '버그·의견' 단추(Shift+F1)로 바로 알려 주세요. 알려 주신 것은 다음 판에 담습니다.\n- 셈터: 엑셀에서 만든 셀 드롭다운이 보이고, 채우기 손잡이를 끄는 동안 채워질 칸과 끝 값이 바로 보입니다.\n- 셈터: 행·열 그룹, 서식 복사, 스파크라인, 칸 안 확인란·그림, 도형·텍스트 상자, 양식 컨트롤(확인란·옵션 단추·콤보 상자·스핀 단추).\n- 셈터: 표 만들기·표 서식, 셀 스타일, 조건부 서식 아이콘 집합, 혼합 차트·도넛형, 엑셀 2016 차트(히스토그램·파레토·폭포·상자 수염·트리맵·선버스트·깔때기형).\n- 셈터: 부분합, 목표값 찾기, 시나리오 관리자, 데이터 표, 통합, 고급 필터, 빠른 채우기(Ctrl+E).\n- 셈터: 수식 표시, 선택하여 붙여넣기, 수식 계산, 참조 추적, 오류 검사, 이동 옵션, 여러 범위 선택, 계열 채우기, 맞춤법 검사, 기호 넣기.\n- 셈터: 시트·통합 문서 보호, 시트 복사, 페이지 나누기 미리 보기.\n- Ctrl+Tab으로 문서 탭을 넘기고(맥은 ⌘⇧]도), 파일 이름 위에 마우스를 올리면 파일 위치가 보입니다.\n- 조판 부호·문단 부호 보기를 다음에 열 때도 기억합니다. 메모 모두 지우기는 되돌리기 한 번에 돌아옵니다."
+    "version": "3.5.19",
+    "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.19/HyperSeven-Office-bundle-3.5.19.zip",
+    "size": 5796641,
+    "sha256": "953fe4f842c49330d8eab6a447c3303895b5f4636338025cd6a154d33bf8b572",
+    "shellMin": "3.2.0",
+    "notes": "표와 붙여넣기가 더 정확해졌습니다.\n- 문서 탭을 창 밖으로 끌어 새 창으로 떼어 내고, 다른 창으로 옮기거나 탭 줄 안에서 자리를 바꿉니다.\n- 붙여넣기: 셈 표를 글에 붙이면 맞춤·굵게·선 모양이 그대로 오고, '원본 서식 유지'와 '문서 서식 사용'을 고를 수 있습니다. 셈 범위를 발표에 붙이면 발표 표가 됩니다.\n- 발표 표: 조절점으로 행·열 크기가 함께 바뀌고, 안쪽 선을 끌어 칸 너비·줄 높이를 맞추며, 고치는 칸이 표시됩니다.\n- 글 표: 선 가까이 가면 선이 강조되고, 끄는 동안 바뀔 칸 너비가 mm로 보입니다.\n- 셀 테두리: '선택 범위'와 '각 셀'을 나눠 고르고, 적용하기 전에 모양을 미리 봅니다.\n- 셈터: 한 열만 정렬하면 '정렬 경고'로 범위를 넓힐지 묻고, 인쇄·PDF에서 열이 넘치면 '모든 열을 한 쪽 너비에'로 맞춥니다.\n- 셈터: 표 머리글 필터 단추와 표 슬라이서로 표를 바로 거릅니다.\n- 워드·한글 문서를 여러 번 고쳐 저장해도 표와 문단 자리가 그대로이고, 남이 만든 주석이 든 PDF도 열고 저장합니다.\n- 다른 이름으로 저장하면 창 제목이 새 이름으로 바뀌고, 발표에서 한글 입력 중에도 Ctrl+M으로 새 슬라이드를 넣습니다.\n- 인쇄 미리 보기 단추가 다크 화면에서도 또렷하고, ☐☑☒ 기호가 같은 크기로 보입니다."
   },
   "config": {
     "flags": {},
@@ -60,5 +60,5 @@
       "report": "https://hyperseven.pages.dev/api/report"
     }
   },
-  "sig": "VV/i70ELmwcPco0NS8kUgH19vEKrNPVFyNrAU543hXreS9Iii2RngIh3KWpQNw1NUivOBYUyBeNM1lMTXKKmBg=="
+  "sig": "TSNsUrClv9jhyuqKSyOjr6UBPYWGAiwze6IV+kd6pNK5J6ziL8aFg5+aiU9l1SetMyF9QCsCYXdMDoCAASDQDg=="
 }
