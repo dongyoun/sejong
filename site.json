@@ -17,5 +17,11 @@
     "token": "live_cabb4139eaefc5352ff10633596"
   },
   "storeVersion": "3.5.18",
+  "mobile": {
+    "office": {
+      "appStore": "",
+      "playStore": ""
+    }
+  },
   "webAccount": true
 }
