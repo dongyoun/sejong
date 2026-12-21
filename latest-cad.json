@@ -1,48 +1,48 @@
 {
   "product": "hyperseven-cad",
-  "version": "1.7.2",
-  "date": "2026-12-19",
+  "version": "1.7.3",
+  "date": "2026-12-21",
   "minVersion": "0.0.0",
-  "page": "https://github.com/dongyoun/hyperseven-cad/releases/tag/v1.7.2",
-  "notes": "그룹과 컴포넌트가 SketchUp 처럼 움직입니다. 한 번 누르면 하나로 잡히고, 두 번 눌러 들어가면 주변이 흐려지며, 컴포넌트 사본 하나를 고치면 같은 사본이 모두 함께 바뀝니다. 닫힌 그룹은 바깥의 밀기 · 당기기와 지우개에 들러붙지 않습니다. 모델을 고쳐도 단면 · 입면 뷰의 자리가 밀리지 않고, 그 뷰에서 고르는 명령은 보이는 것만 잡습니다. 윈도우에는 설치 파일이 생겼고, zip 판 · 설치판도 이 버전부터 앱이 새 버전을 받아 한 번에 바꿔 넣습니다. 그리다 틀리고 고치는 흐름도 모드마다 다시 살펴, 스케치업 모드에서 면이 사라지던 것과 고른 선이 잘 안 보이던 것을 고쳤습니다.",
-  "notes_en": "Groups and components now behave as they do in SketchUp. One click selects a whole group, double-clicking opens it with the rest faded, and changing one component copy changes every copy. Push/pull and the eraser used from outside no longer stick to a closed group. Section and elevation views keep their place when the model changes. Windows gets a setup file, and from this version Windows copies update themselves with one click. We also went back over making and fixing mistakes in every mode: faces no longer vanish in SketchUp mode, and selected lines are easier to see.",
+  "page": "https://github.com/dongyoun/hyperseven-cad/releases/tag/v1.7.3",
+  "notes": "구성이 다른 두 벽이 만나는 모서리에 빈 틈이 남지 않고, 실 면적을 더 정확하게 잽니다. 어긋난 칸막이를 잇는 벽, 끝이 열린 칸막이, 실 경계선이 있는 방의 면적이 조금씩 틀리던 것을 바로잡았습니다. 전에 만든 파일의 실 면적은 그 층을 고칠 때 새 계산으로 바뀝니다. 재질 색을 되돌리면 그 뒤에 그린 것까지 사라지던 것도 고쳤습니다. 이름 없는 실도 IFC 에 번호로 나가고, 비스듬한 3D 화면이 잘려 출력되던 것과 바깥 치수가 문 열림 호에 겹치던 것을 고쳤습니다. 화면은 배치를 그대로 두고, 그림 위에 뜬 도구가 뒤를 흐리게 비추는 맑은 유리 느낌으로 바뀌었습니다.",
+  "notes_en": "Walls with different layers now meet at corners without a gap, and room areas are measured more accurately where offset partitions are joined, a partition end is open or a separation line divides a room. Older files switch to the new room measurement when you edit that level. Undoing a material colour no longer removes what you drew after it. Unnamed rooms keep their number in IFC, an angled 3D view no longer plots cut off, and outside dimensions stay clear of door swings. Tools floating over the drawing become clear glass panels.",
   "mac": {
     "arm64": {
       "dmg": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.7.2/HyperSeven-CAD-1.7.2-arm64.dmg",
-        "size": 90068872,
-        "sha256": "28f080ffedbf186d8482e54ee6b4e857f71d76ba6228c44edcffa166bf945faa"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.7.3/HyperSeven-CAD-1.7.3-arm64.dmg",
+        "size": 90439999,
+        "sha256": "77e4465c293d8731fed162cfbcb86aed034a55797953fcb9f1fdf9826ae37e3f"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.7.2/HyperSeven-CAD-1.7.2-arm64.zip",
-        "size": 82043528,
-        "sha256": "b64370607725f0ab12ee23136e5bb8e0a819c6da8b51f538260a0f2fcfecf8d1"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.7.3/HyperSeven-CAD-1.7.3-arm64.zip",
+        "size": 82368961,
+        "sha256": "ba8f720421d4b71f2f082b8ebac708add8877613b074428a51f2f84f354403c1"
       }
     },
     "x64": {
       "dmg": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.7.2/HyperSeven-CAD-1.7.2-x64.dmg",
-        "size": 104564286,
-        "sha256": "6c927b647ad3b73ae5e237d96f6d94abac8c45ead17d3ddc0cf89eacce0b90ff"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.7.3/HyperSeven-CAD-1.7.3-x64.dmg",
+        "size": 105041048,
+        "sha256": "e3b86c9b347857b975229c98f89de25b3bc2b709af5bd537eca0943d1a382068"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.7.2/HyperSeven-CAD-1.7.2-x64.zip",
-        "size": 93981870,
-        "sha256": "9282a84545c251e1a477867bcc78943df1dd5ef3590f96bd70cddf0115f72475"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.7.3/HyperSeven-CAD-1.7.3-x64.zip",
+        "size": 94439508,
+        "sha256": "9ad491aed144183a5f51968324e954b0d637a5a5d9d74e99e3cbfe0d27c7784f"
       }
     }
   },
   "win": {
     "x64": {
       "zip": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.7.2/HyperSeven-CAD-1.7.2-win-x64.zip",
-        "size": 103408241,
-        "sha256": "766054f4e5361214cdd272826cd3340807d9aa7bb88445dffe0b200eb894e140"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.7.3/HyperSeven-CAD-1.7.3-win-x64.zip",
+        "size": 104980528,
+        "sha256": "de7d7531a991d039d7987ae3a5e7fdd5cb9f1713a25124e62f4bca0110fa443c"
       },
       "exe": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.7.2/HyperSeven-CAD-1.7.2-win-x64.exe",
-        "size": 69374975,
-        "sha256": "0034aa33bdd640b2d02421597bf55c1d69c398d709165c6a88b7cf24430a8604"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.7.3/HyperSeven-CAD-1.7.3-win-x64.exe",
+        "size": 70049477,
+        "sha256": "ae528468fa0b4e5f706ffe952321383b6e97918a9a174bd1c40ce38fe4062071"
       }
     }
   }
