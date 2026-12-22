@@ -1,5 +1,6 @@
 // 새 홈 (2026-12-22): 12-08 홈의 여백에 살아 있는 붉은 빛을 켠다. 빛은 오른쪽 여백에서 피어 프로그램 판 뒤로 흐르고,
-// 판은 투명해서 그 색이 비친다. 색은 산호·장미·살구 사이를 천천히 오간다(늘 붉은 계열 하나).
+// 판은 투명해서 그 색이 비친다. 붉은 빛은 산호·장미·살구 사이를 천천히 오가고, 왼쪽으로는 옅은 라일락에서 하늘빛으로 식는다.
+// 식은 빛은 판(.v-apps·.v-glass)이 놓인 높이를 따라 둘레에 깔린다 — 흰 바탕에 흰 판이 묻히지 않게. 진하게가 아니라 옅게.
 (() => {
   const calm = matchMedia('(prefers-reduced-motion: reduce)');
 
@@ -23,8 +24,8 @@
 
   // ── 빛
   const VS = 'attribute vec2 p;varying vec2 v;void main(){v=p*.5+.5;gl_Position=vec4(p,0.,1.);}';
-  // S: 자리의 크기(1000px 단위), L: 빛 다섯까지(가로·세로·반지름·세기. 세기가 음수면 식은 라일락빛), P: 손끝
-  const FS = `precision highp float;varying vec2 v;uniform vec2 S;uniform float T,E;uniform vec4 L[5];uniform vec3 P;
+  // S: 자리의 크기(1000px 단위), L: 빛 다섯까지(가로·세로·반지름·세기. 세기가 음수면 식은 빛), P: 손끝, B: 판이 놓인 높이(위·아래)와 그 둘레 빛의 세기
+  const FS = `precision highp float;varying vec2 v;uniform vec2 S;uniform float T,E;uniform vec4 L[5];uniform vec3 P,B;
   float h2(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}
   float n2(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*f*(f*(f*6.-15.)+10.);
     return mix(mix(h2(i),h2(i+vec2(1,0)),f.x),mix(h2(i+vec2(0,1)),h2(i+vec2(1,1)),f.x),f.y);}
@@ -39,13 +40,14 @@
       float fi=float(i);vec2 c=L[i].xy+vec2(.05*sin(T*.17+fi*2.),.04*sin(T*.23+fi));
       vec2 d=mat2(.86,.50,-.50,.86)*(p-c+w*L[i].z*.95)/L[i].z;d.y*=1.42;
       float e=a*exp(-dot(d,d)*2.3);if(L[i].w<0.)cool=max(cool,e);else f=1.-(1.-f)*(1.-e);}
+    float by=p.y+w.y*.12;cool=max(cool,B.z*smoothstep(B.x-.19,B.x-.01,by)*(1.-smoothstep(B.y+.01,B.y+.19,by))*(.8+.4*l));
     f*=.80+.40*l;f+=near*.10*smoothstep(.02,.3,f);
     float hue=n2(q*1.3+vec2(-t*1.6,t*2.))+.22*sin(T*.16);                  // 살구(조금) ↔ 산호 ↔ 장미
     vec3 core=mix(vec3(1.,.56,.27),mix(vec3(1.,.35,.21),vec3(.99,.33,.42),smoothstep(.50,.84,hue)),smoothstep(.06,.34,hue));
     vec3 body=mix(vec3(1.,.76,.62),vec3(1.,.655,.62),smoothstep(.08,.6,hue)),pale=vec3(1.,.905,.895),cold=vec3(.958,.942,1.);
     vec3 o=mix(vec3(1.),cold,smoothstep(.0,.07,f));o=mix(o,pale,smoothstep(.05,.22,f));   // 가장자리는 옅은 라일락으로 식는다
     o=mix(o,body,smoothstep(.10,.44,f));o=mix(o,core,smoothstep(.36,.92,f)*.92);
-    o=mix(o,vec3(.925,.905,1.),cool*(1.-smoothstep(.0,.3,f)));
+    o=mix(o,mix(vec3(.898,.904,1.),vec3(.922,.900,.998),smoothstep(.0,.62,v.x)),min(cool,1.)*(1.-smoothstep(.0,.3,f)));   // 왼쪽 하늘빛 → 라일락
     float edge=smoothstep(0.,.26,v.y*S.y)*mix(1.,smoothstep(0.,.24,p.y),E);o=mix(vec3(1.),o,edge);
     gl_FragColor=vec4(o+(h2(gl_FragCoord.xy)-.5)*.012,1.);}`;
   let time = 40, mx = 0, my = 0, on = 0, paused = false, raf = 0, last = 0, then = 0;
@@ -62,16 +64,18 @@
     gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
     gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
     gl.enableVertexAttribArray(0); gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0);
-    const u = Object.fromEntries(['S', 'T', 'E', 'L', 'P'].map((n) => [n, gl.getUniformLocation(pr, n)]));
+    const u = Object.fromEntries(['S', 'T', 'E', 'L', 'P', 'B'].map((n) => [n, gl.getUniformLocation(pr, n)]));
     const A = { canvas, seen: false, p: [0, 0, 0] };
     A.size = () => {
       const w = canvas.clientWidth, h = canvas.clientHeight, r = Math.min(1, 820 / Math.max(w, h));
       canvas.width = Math.max(2, Math.round(w * r)); canvas.height = Math.max(2, Math.round(h * r)); gl.viewport(0, 0, canvas.width, canvas.height);
-      // 자리는 "가로(폭의 비율), 세로(px), 반지름(폭의 비율), 세기" — 좁은 화면은 data-light-s
+      // 자리는 "가로(폭의 비율), 세로(px. 1보다 작으면 높이의 비율), 반지름(폭의 비율), 세기" — 좁은 화면은 data-light-s
       const rows = (w < 700 && canvas.dataset.lightS ? canvas.dataset.lightS : canvas.dataset.light).split(';').map((x) => x.split(',').map(Number));
-      const v = new Float32Array(20); rows.forEach(([x, y, rad, k], i) => v.set([(x * w) / 1000, y / 1000, (rad * Math.min(w, 1700)) / 1000, k], i * 4));
+      const v = new Float32Array(20); rows.forEach(([x, y, rad, k], i) => v.set([(x * w) / 1000, (y > 1 ? y : y * h) / 1000, (rad * Math.min(w, 1700)) / 1000, k], i * 4));
       gl.uniform4fv(u.L, v); gl.uniform1f(u.E, canvas.closest('.hero') ? 0 : 1);   // 첫 화면 말고는 위쪽도 흰 바탕에서 스며 나온다
       gl.uniform2f(u.S, w / 1000, h / 1000);
+      const top = canvas.getBoundingClientRect().top, box = [...canvas.parentElement.querySelectorAll('.v-apps, .v-glass')].map((x) => x.getBoundingClientRect());
+      gl.uniform3f(u.B, ...(box.length ? [(Math.min(...box.map((r) => r.top)) - top) / 1000, (Math.max(...box.map((r) => r.bottom)) - top) / 1000, w > 1000 ? 0.5 : 0.74] : [0, 0, 0]));
     };
     A.draw = () => { gl.uniform1f(u.T, time); gl.uniform3f(u.P, A.p[0] / 1000, A.p[1] / 1000, A.p[2]); gl.drawArrays(gl.TRIANGLES, 0, 3); };
     canvas.addEventListener('webglcontextlost', () => { canvas.style.visibility = 'hidden'; layers.splice(layers.indexOf(A), 1); });

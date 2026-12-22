@@ -1,9 +1,9 @@
 /* 새 홈 (2026-12-22) — 바탕은 12-08 홈 '좋은 도구를, 문턱 없이': 왼쪽 큰 제목, 오른쪽 여백, 그 아래 프로그램 셋.
-   색은 붉은 빛 하나(field.js 의 캔버스)뿐이고, 판은 그 빛이 비치는 투명한 유리다. 구역마다 새 색·새 모양을 만들지 않는다. */
+   색은 붉은 빛 하나와 그것이 식은 옅은 라일락·하늘빛(field.js 의 캔버스)뿐이고, 판은 그 빛이 비치는 투명한 유리다. 구역마다 새 색·새 모양을 만들지 않는다. */
 .field {
   --ink: #111215; --body: #3b3d45; --dim: #473f49; --red: #f2481d; --line: rgb(60 20 10 / .1); --r: 14px; --rs: 8px;
   --white: #fff; --ivory: #fff6de; --red-soft: #ffb17e; --mint: #009573; --mint-soft: #65d4ad; --mint-deep: #083d34; --mint-shade: #267363;
-  --glass: rgb(255 246 243 / .36); --tint: rgb(96 30 14 / .06); --ease: cubic-bezier(.2, .8, .2, 1);
+  --glass: rgb(255 255 255 / .52); --tint: rgb(70 32 48 / .06); --ease: cubic-bezier(.2, .8, .2, 1);
   --w1: 850; --w2: 810; --w3: 740; --w4: 660; --w0: 400; /* 글자 굵기: 큰 제목 · 구역 제목 · 이름 · 단추 · 본문. 중간 굵기를 두지 않아 힘 있는 것과 얇은 것이 갈린다 */
   display: block; position: relative; margin-top: calc(-1 * var(--top-height)); overflow-x: clip;
   color: var(--ink); font-size: 17px; line-height: 1.6; letter-spacing: -.016em; font-weight: var(--w0); word-break: keep-all;
@@ -32,6 +32,8 @@ html[data-field], [data-field] body { background: #fff }
 /* 빛 */
 .v-light { position: absolute; left: 0; top: 0; z-index: 0; width: 100%; height: 100%; pointer-events: none }
 .v-hero, .v-sec { position: relative; isolation: isolate }
+/* 빛을 그리기 전이나 그리지 못하는 기기에서 보이는 밑색. 없으면 입자 무늬만 남아 회색이 된다 */
+.v-hero, .v-sec:has(> .v-light) { background: radial-gradient(46% 40% at 104% 26%, #ffc3ab, transparent), radial-gradient(80% 46% at 8% 62%, #ebecff, transparent), #fff }
 /* 빛에만 도는 고운 입자: 흰 데서는 보이지 않고, 유리 안은 흐려져 매끈하다 */
 .v-hero::before, .v-sec:has(> .v-light)::before { content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none; background: url(grain.png) 0 0 / 110px; mix-blend-mode: overlay; opacity: .3 }
  .v-hero > .v-wrap, .v-sec > .v-wrap { position: relative; z-index: 1 }
@@ -49,7 +51,7 @@ html[data-field], [data-field] body { background: #fff }
 .v-app > p { margin: 24px 0 28px; font-size: 15.5px; line-height: 1.58; color: var(--body) } .v-app > p:nth-of-type(1) { min-height: 3.2em }
 /* 받기: 두 칸. 단추마다 판 번호, 그 바로 아래에 다른 설치 파일 하나씩 */
 .v-get { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 8px }
-.v-dl { display: flex; align-items: center; justify-content: center; min-height: 48px; padding: 4px 8px; border-radius: var(--rs); background: var(--tint); font-size: 15.5px; font-weight: var(--w4); letter-spacing: -.034em; line-height: 1.3; white-space: nowrap; transition: background-color .25s } a.v-dl:hover { background: rgb(96 30 14 / .11) }
+.v-dl { display: flex; align-items: center; justify-content: center; min-height: 48px; padding: 4px 8px; border-radius: var(--rs); background: var(--tint); font-size: 15.5px; font-weight: var(--w4); letter-spacing: -.034em; line-height: 1.3; white-space: nowrap; transition: background-color .25s } a.v-dl:hover { background: rgb(70 32 48 / .11) }
 .v-dl.main { background: #141418; color: #fff } a.v-dl.main:hover { background: #000 } .v-dl b { font-weight: inherit } .v-dl.off { color: var(--dim) }
 .v-get .v-dl { flex-direction: column; min-height: 70px; padding: 10px 6px } .v-get .v-dl small { margin-top: 4px; font-size: 12px; font-weight: var(--w0); letter-spacing: -.015em; color: var(--dim) } .v-get .v-dl.main small { color: rgb(255 255 255 / .76) } .v-get .v-dl.off { grid-column: 1 / -1 }
 .v-alt { display: flex; align-items: center; justify-content: center; min-height: 46px; font-size: 13.5px; letter-spacing: -.02em; color: var(--dim); white-space: nowrap } .v-alt:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 4px } .v-dl.off + .v-alt { grid-column: 1 / -1 }
@@ -81,7 +83,7 @@ html[data-field], [data-field] body { background: #fff }
 .v-pic { display: block; border-radius: var(--r); overflow: hidden; box-shadow: 0 30px 60px -44px rgb(90 30 14 / .5) } .v-pic img { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; object-position: right top }
 
 /* 모바일 */
-.v-mobile { padding-bottom: clamp(30px, 4vw, 60px) }
+.v-mobile { padding-bottom: clamp(30px, 4vw, 60px) } .v-mobile > .v-light { height: calc(100% + 190px) }
 /* 세 기기: 크기는 모두 무대 폭의 비율(cqw)이라, 좁은 화면에서도 셋이 빠짐없이 같은 모양으로 작아진다. 화면은 실제 앱을 찍은 것(scripts/site/devices/real) */
 .v-devs { container-type: inline-size; margin: 0 0 clamp(36px, 4vw, 58px) !important } .v-stage { position: relative; height: 38.6cqw }
 .dev { position: absolute; display: block; transition: transform .6s var(--ease) } a.dev:hover { transform: translateY(-.5cqw) } .dev .scr { box-sizing: content-box; position: relative; display: block; overflow: hidden; background: #0d0d0f; border: .62cqw solid #131316 } .dev .scr > img { width: 100%; height: 100%; object-fit: cover; object-position: left top }
