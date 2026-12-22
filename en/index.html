@@ -1,12 +1,12 @@
 <!doctype html>
-<html lang="en" data-store data-sponsor data-mail data-home>
+<html lang="en" data-store data-sponsor data-mail data-home data-field>
 <head>
   <meta charset="utf-8" />
   <script>(function(){var o={"dongyoun.github.io":7,"hyperseven.pages.dev":0};if(location.host in o)location.replace("https://hypersevenlabs.com"+location.pathname.slice(o[location.host])+location.search+location.hash)})()</script>
   
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="light" />
-  <meta name="theme-color" content="#eef6ff" />
+  <meta name="theme-color" content="#ffffff" />
   <title>HyperSeven — AI-powered next-generation platform</title>
   <meta name="description" content="Everything you did across many programs, in one app. Work with Hyper AI in HyperSeven Office and CAD. HyperSeven Design is coming soon." />
   <meta property="og:site_name" content="HyperSeven" />
@@ -27,8 +27,7 @@
   <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <link rel="stylesheet" href="../assets/style.css?v=5dbfb3d278" />
-  <link rel="stylesheet" href="../assets/home/home.css?v=cce33c5012" />
-  <link rel="stylesheet" href="../assets/home/story.css?v=e39b3aa4ff" />
+  <link rel="stylesheet" href="../assets/home/field.css?v=b81c1c6852" />
   <style>.hs7-pre [data-hs7] .hs7-stem{opacity:0}</style>
   <script>document.documentElement.classList.add('hs7-pre');setTimeout(function(){document.documentElement.classList.remove('hs7-pre')},2500)</script>
 </head>
@@ -55,814 +54,160 @@
     </div>
   </header>
 
-<main class="liquid">
-    <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0">
-    <!-- Same two folds as site/assets/brand/hyperseven-mark*.svg. Static fallback. -->
-  <symbol id="jelly" viewBox="-9 -8 88 88" opacity=".82">
-    <path d="M0 0H58L50.36 18H0Z" fill="var(--lit)"/>
-    <path d="M58 0L69.91 18L48.69 68H29.14Z" fill="var(--fold)"/>
-  </symbol>
-  <!-- home-v5의 작업 그림. 형식명은 그림과 분리해 아래 목록에만 표시한다. -->
-  <linearGradient id="sheet" x1=".2" x2=".8" y2="1">
-    <stop stop-color="var(--white)"/><stop offset=".34" stop-color="#fff3e9"/><stop offset=".46" stop-color="white"/><stop offset="1" stop-color="var(--red-pale)"/>
-  </linearGradient>
-  <linearGradient id="orange" x1=".2" x2=".8" y2="1">
-    <stop stop-color="var(--red-pale)"/><stop offset=".35" stop-color="var(--red-light)"/><stop offset=".74" stop-color="var(--red)"/><stop offset="1" stop-color="var(--red-light)"/>
-  </linearGradient>
-  <linearGradient id="blue" x1=".2" x2=".8" y2="1">
-    <stop stop-color="var(--blue-pale)"/><stop offset=".35" stop-color="var(--blue-light)"/><stop offset=".74" stop-color="var(--blue)"/><stop offset="1" stop-color="var(--blue-light)"/>
-  </linearGradient>
-  <linearGradient id="mint" x1=".2" x2=".8" y2="1">
-    <stop stop-color="var(--mint-pale)"/><stop offset=".35" stop-color="var(--mint-light)"/><stop offset=".74" stop-color="var(--mint)"/><stop offset="1" stop-color="var(--mint-light)"/>
-  </linearGradient>
-  <linearGradient id="metal" x1=".25" x2=".85" y2=".75">
-    <stop stop-color="var(--mint-line)"/><stop offset=".19" stop-color="var(--white)"/><stop offset=".48" stop-color="var(--chrome-light)"/><stop offset=".52" stop-color="var(--chrome)"/><stop offset=".85" stop-color="var(--white)"/><stop offset="1" stop-color="var(--mint-line)"/>
-  </linearGradient>
-  <radialGradient id="sphere" cx=".32" cy=".21" r=".84">
-    <stop stop-color="var(--white)"/><stop offset=".09" stop-color="var(--blue-soft)"/><stop offset=".35" stop-color="var(--blue-light)"/><stop offset=".72" stop-color="var(--blue)"/><stop offset=".91" stop-color="var(--blue-deep)"/><stop offset="1" stop-color="var(--blue-light)"/>
-  </radialGradient>
-  <symbol id="letter" viewBox="0 0 72 72">
-    <g transform="rotate(-6 36 36)">
-      <path fill="var(--red)" d="M12 13q0-4 4-4h36l6 7v47q0 4-4 4H16q-4 0-4-4Z"/>
-      <path fill="url(#sheet)" stroke="var(--red-line)" d="M15 8q0-3 3-3h27l13 13v42q0 3-3 3H18q-3 0-3-3Z"/>
-      <path fill="var(--red-light)" d="M45 5v10q0 3 3 3h10Z"/>
-      <path fill="var(--red)" d="M23 16h15v4H23z"/>
-      <path stroke="var(--red-shade)" d="M23 26h27m-27 5h23m-23 5h27M23 54h21"/>
-      <path fill="var(--red-pale)" d="M23 40h27v10H23z"/>
-      <path stroke="var(--red)" fill="none" d="M23 40h27v10H23zm0 5h27m-17-5v10"/>
-    </g>
-  </symbol>
-  <symbol id="report" viewBox="0 0 72 72">
-    <g transform="rotate(6 36 36)">
-      <rect x="10" y="10" width="44" height="56" rx="4" fill="var(--red-soft)" stroke="var(--red-light)"/>
-      <rect x="15" y="5" width="46" height="57" rx="4" fill="url(#sheet)" stroke="var(--red-line)"/>
-      <path fill="url(#orange)" d="M21 13h34v16H21z"/>
-      <circle cx="48" cy="18" r="3" fill="var(--red-pale)"/>
-      <path fill="var(--red-soft)" d="m21 25 6-5 6 4 5-5 11 10H21z"/>
-      <path stroke="var(--red-deep)" d="M21 36h23"/>
-      <path stroke="var(--red-shade)" d="M21 43h34m-34 5h30m-30 5h22"/>
-    </g>
-  </symbol>
-  <symbol id="pdf" viewBox="0 0 72 72">
-    <path fill="url(#sheet)" stroke="var(--red-line)" d="M14 9q0-4 4-4h25l15 15v42q0 4-4 4H18q-4 0-4-4Z"/>
-    <path fill="var(--red-soft)" d="M43 5v11q0 4 4 4h11Z"/>
-    <path stroke="var(--red-line)" d="M22 17h13M22 23h16m-16 6h26M22 57h26"/>
-    <path fill="url(#orange)" d="M38 23h14v34l-7-6-7 6z"/>
-    <path stroke="var(--red)" stroke-width="3" stroke-linecap="round" fill="none" d="m18 48 4-8 5 5 5-10"/>
-  </symbol>
-  <symbol id="calc" viewBox="0 0 72 72">
-    <g transform="rotate(-4 36 36)">
-      <rect x="5" y="12" width="60" height="47" rx="4" fill="url(#sheet)" stroke="var(--red-line)"/>
-      <path d="M5 22v-6q0-4 4-4h52q4 0 4 4v6" fill="url(#orange)"/>
-      <path stroke="var(--red-line)" d="M5 31h60M5 40h60M5 49h60M17 22v37m16-37v37m16-37v37"/>
-      <path stroke="var(--white)" d="M9 17h4m3 0h3"/>
-      <path d="M18 32h14v7H18z" fill="var(--red-pale)" stroke="var(--red)"/>
-      <path d="M32 62V49h8v13Z" fill="var(--amber)"/><path d="M44 62V40h8v22Z" fill="var(--red-light)"/><path d="M56 62V30h8v32Z" fill="var(--red)"/>
-      <path stroke="var(--red-ink)" d="M30 62h37"/>
-    </g>
-  </symbol>
-  <symbol id="talk" viewBox="0 0 72 72">
-    <path d="M36 43v16m-13 6 13-6 13 6" stroke="var(--red-ink)" stroke-linecap="round" fill="none"/>
-    <rect x="7" y="12" width="58" height="40" rx="4" fill="url(#sheet)" stroke="var(--red-line)"/>
-    <path d="M6 12h60M8 52h56" stroke="url(#orange)" stroke-linecap="round"/>
-    <path fill="var(--red)" d="M27 21a12 12 0 1 0 12 12H27z"/>
-    <path fill="var(--amber)" d="M30 18a12 12 0 0 1 12 12H30z"/>
-    <path stroke="var(--red-shade)" d="M45 27h13m-13 6h13m-13 6h9"/>
-  </symbol>
-
-  <!-- 도면과 모델 -->
-  <pattern id="grid" width="7" height="7" patternUnits="userSpaceOnUse">
-    <path d="M0 7V0h7" stroke="var(--blue-line)" fill="none"/>
-  </pattern>
-  <symbol id="work-plan" viewBox="0 0 72 72">
-    <g transform="rotate(-10 36 36)">
-      <rect x="7" y="12" width="58" height="48" rx="4" fill="var(--blue-pale)" stroke="var(--blue-light)"/>
-      <rect x="7" y="12" width="58" height="48" fill="url(#grid)"/>
-      <path stroke="var(--blue-ink)" d="M30 51H16V21h39v30H39M16 37h10m6 0h12V21m0 16v7m0 7v-3" fill="none"/>
-      <path stroke="var(--blue-ink)" d="M39 51v-9a9 9 0 0 0-9 9M12 16h47m-43-2v5m39-5v5M25 37v-7a7 7 0 0 1 7 7" fill="none"/>
-      <path d="M4 61V13q0-4 5-4t5 4v48" fill="var(--blue-soft)" stroke="var(--blue-shade)"/>
-      <ellipse cx="9" cy="61" rx="5" ry="3" fill="var(--blue-ink)"/>
-      <path d="M7 15v41" stroke="var(--white)"/>
-    </g>
-  </symbol>
-  <g id="block" stroke="var(--blue-pale)" stroke-linejoin="round">
-    <path fill="var(--blue-soft)" d="m0 0 16-8 16 8-16 8Z"/>
-    <path fill="url(#blue)" d="m0 0 16 8v18L0 18Z"/>
-    <path fill="var(--blue-ink)" d="M32 0 16 8v18l16-8Z"/>
-  </g>
-  <symbol id="solid" viewBox="0 0 72 72">
-    <use href="#block" x="4" y="32"/><use href="#block" x="36" y="32"/>
-    <use href="#block" x="20" y="40"/><use href="#block" x="20" y="16"/>
-  </symbol>
-  <symbol id="surface" viewBox="0 0 72 72">
-    <path d="M4 25C30 25 19-2 49 10L68 46C36 34 48 61 21 60Z" fill="url(#blue)"/>
-    <g stroke="var(--blue-line)" fill="none">
-      <path d="M4 25C30 25 19-2 49 10M7 32C33 32 23 5 53 17M11 39C37 39 27 12 57 24M14 46C40 46 30 19 61 31M18 53C44 53 34 26 65 38M21 60C48 61 36 34 68 46"/>
-      <path d="M4 25 21 60M14 23l17 35M22 17l18 35M27 11l19 36M34 8l19 36M41 7l19 36M49 10l19 36"/>
-    </g>
-    <path fill="none" stroke="var(--blue)" d="M4 25C30 25 19-2 49 10L68 46C36 34 48 61 21 60Z"/>
-    <g fill="var(--blue-pale)" stroke="var(--blue-ink)"><circle cx="4" cy="25" r="2.6"/><circle cx="21" cy="60" r="2.6"/><circle cx="49" cy="10" r="2.6"/><circle cx="68" cy="46" r="2.6"/></g>
-  </symbol>
-  <g id="storey" stroke-linejoin="round">
-    <path fill="var(--blue-light)" d="M9 2 37 14v11L9 13Z"/>
-    <path fill="var(--blue-ink)" d="M37 14 63 2v11L37 25Z"/>
-    <path fill="none" stroke="var(--blue-pale)" d="M11 2v12m8-9v12m9-8v12m9-8v12m8-16v12m8-16v12m8-15v12"/>
-    <path fill="var(--blue-pale)" stroke="var(--blue-ink)" d="M5 1 36-12 67 1 37 15Z"/>
-    <path fill="var(--blue-soft)" d="m16 1 20-8 19 8-19 9Z"/>
-  </g>
-  <symbol id="bim" viewBox="0 0 72 72">
-    <path fill="var(--blue-deep)" d="m5 50 32 14 30-14v4L37 68 5 54Z"/>
-    <use href="#storey" y="49"/><use href="#storey" y="37"/><use href="#storey" y="25"/>
-    <path fill="var(--blue-shade)" d="m5 14 32 14 30-14v3L37 31 5 17Z"/>
-    <path fill="var(--blue-line)" stroke="var(--blue-shade)" d="M5 14 36 2l31 12-30 14Z"/>
-    <path fill="var(--blue-light)" d="m24 12 11-5 12 5-11 5Z"/>
-  </symbol>
-  <pattern id="tiles" width="20" height="20" patternUnits="userSpaceOnUse">
-    <path d="M0 0h20v20H0z" fill="var(--blue-line)"/><path d="M0 0h10v10H0ZM10 10h10v10H10z" fill="var(--blue-shade)"/>
-  </pattern>
-  <symbol id="render" viewBox="0 0 72 72">
-    <path transform="matrix(.8 .36 -.8 .36 36 37)" fill="url(#tiles)" stroke="var(--blue-ink)" d="M0 0h40v40H0z"/>
-    <ellipse cx="40" cy="51" rx="20" ry="5.4" fill="var(--blue-deep)" opacity=".6"/>
-    <circle cx="34" cy="31" r="23" fill="url(#sphere)"/>
-    <path d="m20 20 5-5 3 1-4 6z" fill="var(--white)" opacity=".84"/>
-  </symbol>
-  <symbol id="nodes" viewBox="0 0 72 72">
-    <path stroke="var(--blue)" fill="none" d="M23 19C44 19 25 31 47 31M23 54C44 54 26 42 47 42"/>
-    <g stroke="var(--blue-ink)" fill="var(--blue-pale)">
-      <rect x="3" y="8" width="22" height="21" rx="4"/><rect x="3" y="43" width="22" height="21" rx="4"/><rect x="46" y="20" width="23" height="32" rx="4"/>
-    </g>
-    <path stroke="var(--blue-light)" d="M8 17h11M8 22h8M8 52h11M8 57h8M52 30h12m-12 6h12m-12 6h8"/>
-    <path fill="var(--blue-ink)" d="M5 8h18v4H5zm0 35h18v4H5zm43-23h19v4H48z"/>
-    <g fill="var(--blue-deep)"><circle cx="25" cy="19" r="2.8"/><circle cx="25" cy="54" r="2.8"/><circle cx="46" cy="31" r="2.8"/><circle cx="46" cy="42" r="2.8"/></g>
-  </symbol>
-
-  <!-- 사진, 벡터와 지면 -->
-    <symbol id="photo" viewBox="0 0 72 72">
-    <g transform="rotate(9 36 36)">
-      <rect x="9" y="8" width="56" height="48" rx="4" stroke="var(--mint-line)" fill="var(--white)"/>
-      <path d="M13 12h48v39H13z" fill="var(--mint-light)"/>
-    </g>
-    <g transform="rotate(-9 36 36)">
-      <rect x="5" y="14" width="57" height="49" rx="4" fill="var(--white)" stroke="var(--chrome)"/>
-      <path fill="var(--mint-pale)" d="M9 18h49v39H9z"/>
-      <circle cx="43" cy="29" r="7.5" fill="var(--red-light)"/>
-      <path d="m9 45 19-16 17 15 13-7v20H9Z" fill="var(--mint-light)"/>
-      <path d="M9 41Q23 54 36 45T58 40V57H9Z" fill="var(--mint-ink)"/>
-      <path d="M9 51q18 4 29-1t20-1v8H9Z" fill="var(--mint-deep)"/>
-    </g>
-  </symbol>
-  <symbol id="pen" viewBox="0 0 72 72">
-    <path fill="none" stroke="var(--mint-ink)" d="M7 58Q9 16 62 11"/>
-    <path fill="none" stroke="var(--mint-shade)" d="M7 58 9 16l53-5"/>
-    <circle cx="9" cy="16" r="3" fill="var(--mint)"/>
-    <path fill="var(--white)" stroke="var(--mint-ink)" d="M4 55h6v6H4zM59 8h6v6h-6z"/>
-    <g transform="rotate(-45 42 41)">
-      <path fill="url(#metal)" stroke="var(--mint-shade)" stroke-linejoin="round" d="m42 14-15 24 5 12h20l5-12Z"/>
-      <path stroke="var(--mint-deep)" d="M42 15v18"/>
-      <circle cx="42" cy="34" r="3.2" fill="var(--mint-deep)"/>
-      <path d="M29 49h26v17H29z" fill="url(#mint)"/>
-      <rect x="27" y="47" width="30" height="5" rx="4" fill="var(--mint-deep)"/>
-    </g>
-  </symbol>
-  <symbol id="layout" viewBox="0 0 72 72">
-    <g transform="rotate(7 36 36)">
-      <path d="M6 14 34 9l32 5v49l-31-4-29 4Z" fill="var(--mint-ink)"/>
-      <path d="M6 11 35 7v49L6 60Z" fill="var(--white)" stroke="var(--mint-line)"/>
-      <path d="m35 7 31 4v49l-31-4Z" fill="var(--mint-pale)" stroke="var(--mint-line)"/>
-      <path fill="var(--mint-ink)" d="m10 17 21-3v4l-21 3Zm0 7 14-2v4l-14 2Z"/>
-      <path d="m10 33 20-3m-20 8 20-3m-20 8 20-3m-20 8 20-3m-20 8 13-2" stroke="var(--mint-line)"/>
-      <path d="m39 13 23 3v26l-23-3Z" fill="var(--mint)"/>
-      <circle cx="52" cy="27" r="8" fill="var(--red-soft)"/>
-      <path d="m39 44 23 3m-23 1 23 3m-23 1 13 2" stroke="var(--mint-shade)"/>
-      <path d="M33 8h4v48h-4z" fill="var(--mint-deep)" opacity=".13"/>
-    </g>
-  </symbol>
-
-  <symbol id="download" viewBox="0 0 32 32">
-    <circle cx="16" cy="16" r="14.5"/><path d="M16 9v14m-6-6 6 6 6-6"/>
-  </symbol>
-  <symbol id="more" viewBox="0 0 32 32">
-    <circle cx="16" cy="16" r="14.5"/><path d="M16 9v14M9 16h14"/>
-  </symbol>
-  <symbol id="down" viewBox="0 0 72 72"><path vector-effect="non-scaling-stroke" d="M36 9v36M19 29l17 17 17-17M12 48v12h48V48"/></symbol>
-  <symbol id="plus" viewBox="0 0 72 72"><path vector-effect="non-scaling-stroke" d="M12 36h48M36 12v48"/></symbol>
-  <symbol id="arrow" viewBox="0 0 72 72"><path vector-effect="non-scaling-stroke" d="M9 36h53M41 15l21 21-21 21"/></symbol>
-  <symbol id="ui-close" viewBox="0 0 72 72"><path vector-effect="non-scaling-stroke" d="m16 16 40 40M16 56l40-40"/></symbol>
-  <symbol id="heart" viewBox="0 0 72 72"><path vector-effect="non-scaling-stroke" d="M36 61 12 38C-5 19 20 0 36 18 52 0 77 19 60 38Z"/></symbol>
-  <symbol id="find" viewBox="0 0 72 72"><path vector-effect="non-scaling-stroke" d="M48 48 63 63M54 31A23 23 0 1 1 8 31a23 23 0 1 1 46 0"/></symbol>
-  <symbol id="swap" viewBox="0 0 72 72"><path vector-effect="non-scaling-stroke" d="M10 31v-3q0-11 11-11h40M49 5l12 12-12 12M62 41v3q0 11-11 11H11m12 12L11 55l12-12"/></symbol>
-  <symbol id="keys" viewBox="0 0 72 72"><path vector-effect="non-scaling-stroke" d="M12 16h48q6 0 6 6v28q0 6-6 6H12q-6 0-6-6V22q0-6 6-6M17 29h1m11 0h1m11 0h1m11 0h1M23 43h26"/></symbol>
-  <!-- 세 겹의 판과 접은 7 -->
-  <linearGradient id="ai-face" x1="0" y1="0" x2=".9" y2=".8">
-    <stop stop-color="#728fb5"/><stop offset=".52" stop-color="#26496f"/><stop offset="1" stop-color="#102843"/>
-  </linearGradient>
-  <symbol id="ai-mark" viewBox="0 0 72 72">
-    <path fill="#b1d8fa" d="m7 45 25-13q4-2 8 0l25 13q5 3 0 6L40 65q-4 2-8 0L7 51q-5-3 0-6Z"/>
-    <path fill="#659ce0" fill-opacity=".82" d="m7 33 25-13q4-2 8 0l25 13q5 3 0 6L40 53q-4 2-8 0L7 39q-5-3 0-6Z"/>
-    <path fill="url(#ai-face)" d="M7 21 32 8q4-2 8 0l25 13q5 3 0 6L40 41q-4 2-8 0L7 27q-5-3 0-6Z"/>
-    <path fill="#fff" d="m21 24 19-10 2 5-15 8Z"/><path fill="#cbeaff" d="m40 14 9 1 5 13-7 4Z"/>
-  </symbol>
-  <symbol id="cube" viewBox="0 0 72 72"><path vector-effect="non-scaling-stroke" d="M36 6 62 21v30L36 66 10 51V21ZM10 21l26 15 26-15M36 36v30"/></symbol>
-  <symbol id="note" viewBox="0 0 72 72"><path vector-effect="non-scaling-stroke" d="M10 12h52v40H30L16 64V52h-6ZM23 26h26M23 37h16"/></symbol>
-  <symbol id="penline" viewBox="0 0 72 72"><path vector-effect="non-scaling-stroke" d="M11 61l4-16 35-35q4-4 8 0l4 4q4 4 0 8L27 57ZM44 16l12 12M15 45l12 12M40 60h22"/></symbol>
-  <!-- 접은 7은 운영 마크의 좌표를 유지한다. -->
-  <symbol id="brand-mark" viewBox="0 0 69.91 68">
-    <path d="M0 0H58L50.36 18H0Z" fill="currentColor"/><path d="M58 0L69.91 18L48.69 68H29.14Z" fill="var(--red)"/>
-  </symbol>
-  <symbol id="app-mark" viewBox="0 0 72 72">
-    <rect width="72" height="72" rx="16" fill="currentColor"/>
-    <rect width="72" height="72" rx="16" fill="url(#sheen)"/>
-    <g transform="translate(19.4 19.8) scale(.475)" fill="var(--white)">
-      <path d="M0 0H58L50.36 18H0Z"/><path d="M58 0L69.91 18L48.69 68H29.14Z" opacity=".78"/>
-    </g>
-  </symbol>
-  <linearGradient id="sheen" x1=".2" x2=".8" y2="1">
-    <stop stop-color="var(--white)" stop-opacity=".21"/><stop offset=".65" stop-color="var(--white)" stop-opacity="0"/><stop offset="1" stop-color="var(--shade)" stop-opacity=".12"/>
-  </linearGradient>
-  <!-- 디자인 작업 예시. 두 장의 인쇄물만 그린다. -->
-  <pattern id="halftone" width="4" height="4" patternUnits="userSpaceOnUse">
-    <circle cx="1" cy="1" r=".95" fill="var(--mint-deep)"/>
-  </pattern>
-  <symbol id="print-a" viewBox="0 0 360 500">
-    <path fill="var(--ivory)" d="M0 0h360v500H0z"/>
-    <path d="M22 24h316M22 104h316M22 455h316" stroke="var(--mint-deep)"/>
-    <text x="21" y="86" fill="var(--mint-deep)" class="print-title">Waves</text>
-    <circle cx="236" cy="224" r="89" fill="var(--red)"/>
-    <path d="M0 304C107 314 111 180 220 251Q282 296 360 252V432H0Z" fill="var(--mint-soft)"/>
-    <path d="M0 256C87 193 147 325 223 292Q330 236 360 174V432H0Z" fill="url(#halftone)"/>
-    <path d="M0 355C144 350 175 156 278 295Q325 352 360 316V432H0Z" fill="var(--mint)"/>
-    <path d="M0 288C93 226 148 440 257 336Q306 281 360 272V432H0Z" fill="var(--mint-deep)"/>
-    <g fill="none" stroke="var(--ivory)">
-      <path id="wave" d="M0 378Q69 321 158 358T360 338"/>
-      <use href="#wave" y="8"/><use href="#wave" y="16"/><use href="#wave" y="24"/><use href="#wave" y="32"/>
-    </g>
-    <text x="22" y="482" class="print-label" fill="var(--mint-deep)">Coastlines</text>
-    <circle cx="327" cy="476" r="9" fill="var(--red)"/>
-  </symbol>
-  <symbol id="print-b" viewBox="0 0 360 500">
-    <path fill="var(--mint-deep)" d="M0 0h360v500H0z"/>
-    <path d="M25 25h310v450H25z" fill="var(--mint-shade)"/>
-    <circle cx="162" cy="145" r="112" fill="var(--red-soft)"/>
-    <path d="M0 162q100 79 177 7t183-25v273H0Z" fill="var(--mint-soft)"/>
-    <circle cx="203" cy="273" r="126" fill="url(#halftone)"/>
-    <path d="M0 214q80 2 180 33t180-7v161H0Z" fill="var(--red)"/>
-    <path d="M0 319q64-74 153-18t207-29v145H0Z" fill="var(--mint-deep)"/>
-    <path d="M0 286q56-59 188 35t172-20v124H0Z" fill="var(--ivory)"/>
-    <path stroke="var(--ivory)" d="M26 441h308"/>
-    <text x="25" y="472" class="print-label" fill="var(--ivory)">Coastlines</text>
-  </symbol>
+<main class="field">
+    <svg class="symbols" aria-hidden="true" focusable="false">
+  <symbol id="f-doc" viewBox="0 0 24 24"><path d="M6.5 3.5h7l4 4v13h-11zM13.5 3.5v4h4M9 12h6M9 15.5h6"/></symbol>
+  <symbol id="f-sheet" viewBox="0 0 24 24"><path d="M4 5h16v14H4zM4 9.7h16M4 14.3h16M9.4 5v14"/></symbol>
+  <symbol id="f-talk" viewBox="0 0 24 24"><path d="M3.5 4.5h17v11h-17zM12 15.5v4M8.5 19.5h7M8 12l2.7-3 2.3 2 3-3.6"/></symbol>
+  <symbol id="f-pdf" viewBox="0 0 24 24"><path d="M6.5 3.5h7l4 4v13h-11zM13.5 3.5v4h4"/><path d="M8.8 16.4c1.7-3.6 2.4-1 3.2-1.6s1.4-1.6 3.2-.3"/></symbol>
+  <symbol id="f-plan" viewBox="0 0 24 24"><path d="M4 4h16v16H4zM4 12h6M13 12h7M12 4v5M12 15v5"/></symbol>
+  <symbol id="f-cube" viewBox="0 0 24 24"><path d="M12 3.2l7.6 4.4v8.8L12 20.8l-7.6-4.4V7.6zM4.4 7.6L12 12l7.6-4.4M12 12v8.8"/></symbol>
+  <symbol id="f-surf" viewBox="0 0 24 24"><path d="M3 9c4-5 7 3 11-1 2.500-2.500 4.500-2.500 7-1v10c-2.500-1.500-4.500-1.500-7 1-4 4-7-4-11 1zM3 14c4-5 7 3 11-1 2.500-2.500 4.500-2.500 7-1M8.600 8v9.300M14.500 7.600v10"/></symbol>
+  <symbol id="f-bim" viewBox="0 0 24 24"><path d="M5 20.500V7l7-3.500L19 7v13.500zM5 11.500h14M5 16h14M12 3.500v17"/></symbol>
+  <symbol id="f-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H11l-4.500 3.800V16H4z"/></symbol>
+  <symbol id="f-heart" viewBox="0 0 24 24"><path d="M12 19.500C5.500 15 3.800 11.900 3.800 9.200a4.100 4.100 0 0 1 8.200-1 4.100 4.100 0 0 1 8.200 1c0 2.700-1.700 5.800-8.200 10.300z"/></symbol>
+  <symbol id="f-play" viewBox="0 0 24 24"><path d="M9 6.500v11l8.700-5.500z" fill="currentColor"/></symbol>
+  <symbol id="f-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="f-out" viewBox="0 0 24 24"><path d="M8 16L17 7M9.500 7H17v7.500"/></symbol>
+  <symbol id="f-down" viewBox="0 0 24 24"><path d="M12 4.500v12M6.700 11.500L12 16.800l5.300-5.300M5.500 20h13"/></symbol>
+  <symbol id="f-plus" viewBox="0 0 24 24"><path d="M12 5.500v13M5.500 12h13"/></symbol>
+  <symbol id="f-x" viewBox="0 0 24 24"><path d="M6.500 6.500l11 11M17.500 6.500l-11 11"/></symbol>
+  <symbol id="f-hand" viewBox="0 0 24 24"><path d="M3.500 13.500l4-4.500 4 1.500 3-1.500h3l3.500 4M7 14.500l4.500 4.200c.8.700 1.700.5 2.200-.2l3.800-4.500M11.500 10.500l-2 2.500c1.500 1 3 .5 4-.5l4.500 3.500"/></symbol>
+  <symbol id="f-pc" viewBox="0 0 24 24"><path d="M3.500 5h17v11h-17zM9 20h6M12 16v4"/></symbol>
+  <symbol id="f-phone" viewBox="0 0 24 24"><path d="M7.500 3h9A1.500 1.500 0 0 1 18 4.500v15a1.500 1.500 0 0 1-1.500 1.500h-9A1.500 1.500 0 0 1 6 19.500v-15A1.500 1.500 0 0 1 7.500 3zM10.500 18h3"/></symbol>
+  <symbol id="v-seven" viewBox="0 0 69.91 68"><path class="bar" d="M0 0H58L50.36 18H0Z"/><path class="leg" d="M58 0L69.91 18L48.69 68H29.14Z"/></symbol>
 </svg>
 
-    <div class="hero">
-  <canvas id="light" aria-hidden="true"></canvas>
-  <div class="stage">
-    <div class="headline">
-      <p class="apex"><span class="source" aria-hidden="true"></span>Hyper AI</p>
-      <h1><span class="matrix" style="background-image:url('../assets/home/dots.svg?v=34ebcee3df')">AI</span>-powered next-generation platform</h1>
-      <p>Everything you did across many programs, in one app.</p>
+    <section class="hero v-hero" aria-labelledby="hero-h">
+  <canvas class="v-light" data-light="1.00,230,0.42,0.58;0.84,700,0.36,0.32;0.24,740,0.30,0.17" data-light-s="1.05,170,0.9,0.58;0.95,980,0.8,0.26" aria-hidden="true"></canvas>
+  <div class="v-wrap">
+    <p class="v-eyebrow"><img src="../assets/brand/hyperseven-mark.svg" alt="" width="18" height="18" />The AI-native workspace</p>
+    <h1 id="hero-h">Great tools,<br />no barriers<i>.</i></h1>
+    <p class="v-lead">Words, drawings and images, together with AI.</p>
+    <span id="download"></span>
+    <div class="v-apps" id="get">
+      <article class="v-app" aria-labelledby="office-name">
+        <a class="v-top" href="office.html"><img src="../assets/brand/icon-office.svg" alt="" width="44" height="44" /><span><b id="office-name">HyperSeven Office</b><small>Docs · Sheets · Slides · PDF</small></span></a>
+        <p>Mark it in red, say what you want, and AI proposes the edits.</p>
+        <div class="v-get" role="group" aria-labelledby="office-name">
+  <a class="v-dl main" href="https://apps.microsoft.com/detail/9NZLHSVCKQ55" target="_blank" rel="noopener" data-store-ver="3.5.19">Get for Windows</a><a class="v-dl" href="https://github.com/dongyoun/sejong/releases/download/v3.5.19/HyperSeven-Office-3.5.19-arm64.dmg">Get for Mac</a>
+  <p class="v-alt"><span data-ver>3.5.19</span><a href="https://github.com/dongyoun/sejong/releases/download/v3.5.19/HyperSeven-Office-3.5.19-win-x64.exe">Installer (.exe)</a><a href="https://github.com/dongyoun/sejong/releases/download/v3.5.19/HyperSeven-Office-3.5.19-x64.dmg">Intel Mac (.dmg)</a></p>
+</div>
+
+      </article>
+      <article class="v-app" aria-labelledby="cad-name">
+        <a class="v-top" href="cad.html"><img src="../assets/brand/icon-cad.svg" alt="" width="44" height="44" /><span><b id="cad-name">HyperSeven CAD</b><small>2D · 3D · Surfaces · Nodes · BIM</small></span></a>
+        <p>Build by talking, refine by hand. From drawings to BIM in one flow.</p>
+        <div class="v-get" role="group" aria-labelledby="cad-name">
+  <a class="v-dl main" href="https://apps.microsoft.com/detail/9N3V14L2F5MW" target="_blank" rel="noopener">Get for Windows</a><a class="v-dl" href="https://github.com/dongyoun/hyperseven-cad/releases/download/v1.7.3/HyperSeven-CAD-1.7.3-arm64.dmg">Get for Mac</a>
+  <p class="v-alt"><span>1.7.3</span><a href="https://github.com/dongyoun/hyperseven-cad/releases/download/v1.7.3/HyperSeven-CAD-1.7.3-win-x64.exe">Installer (.exe)</a><a href="https://github.com/dongyoun/hyperseven-cad/releases/download/v1.7.3/HyperSeven-CAD-1.7.3-x64.dmg">Intel Mac (.dmg)</a></p>
+</div>
+
+      </article>
+      <article class="v-app" aria-labelledby="design-name">
+        <a class="v-top" href="design.html"><img src="../assets/brand/icon-design.svg" alt="" width="44" height="44" /><span><b id="design-name">HyperSeven Design</b><small>Photo · Vector · Layout</small></span></a>
+        <p>Photos, drawings and type on one page. Make posters and books here.</p>
+        <p class="v-soon">Coming soon</p>
+      </article>
     </div>
-    <section class="apps" aria-label="HyperSeven apps">
-      <article class="app office" aria-labelledby="office-name">
-        <svg class="object" aria-hidden="true"><use href="#jelly"/></svg>
-        <div class="identity">
-          <div class="name">
-            <h2 id="office-name">HyperSeven Office</h2>
-            <button class="more" hidden aria-expanded="false" aria-controls="office-detail" aria-label="About HyperSeven Office">
-              <svg class="ic" aria-hidden="true"><use href="#more"/></svg>
-            </button>
-          </div>
-          <p id="office-detail" hidden>Write HWP and DOCX documents, read PDFs and turn spreadsheet data into slides.</p>
-          <ul aria-label="Office tasks">
-            <li><svg class="art" aria-hidden="true"><use href="#letter"/></svg><span>Hangul<span class="format"><span class="dot"> · </span>HWP</span></span></li>
-            <li><svg class="art" aria-hidden="true"><use href="#report"/></svg><span>Word<span class="format"><span class="dot"> · </span>DOCX</span></span></li>
-            <li><svg class="art" aria-hidden="true"><use href="#pdf"/></svg><span>PDF</span></li>
-            <li><svg class="art" aria-hidden="true"><use href="#calc"/></svg><span>Excel<span class="format"><span class="dot"> · </span>XLSX</span></span></li>
-            <li><svg class="art" aria-hidden="true"><use href="#talk"/></svg><span>PowerPoint<span class="format"><span class="dot"> · </span>PPTX</span></span></li>
-          </ul>
-        </div>
-        <div class="downloads" role="group" aria-labelledby="office-name">
-  <div>
-    <a class="get" href="https://apps.microsoft.com/detail/9NZLHSVCKQ55" target="_blank" rel="noopener">
-      <span>Download for Windows<small data-store-ver="3.5.19">3.5.19 · Microsoft Store</small></span><svg class="ic" aria-hidden="true"><use href="#download"/></svg>
-    </a>
-    <a class="alt" href="https://github.com/dongyoun/sejong/releases/download/v3.5.19/HyperSeven-Office-3.5.19-win-x64.exe">Installer (.exe)</a>
+    <section class="v-lecs" id="lectures" aria-labelledby="lec-h">
+  <div class="v-lecs-bar">
+    <h2 id="lec-h">2-minute lessons <small>(Korean)</small></h2>
+    <ul>
+      <li><a href="https://www.youtube.com/watch?v=yWGLyoFW5hA" data-video="yWGLyoFW5hA" target="_blank" rel="noopener"><svg class="v-ic" aria-hidden="true"><use href="#f-play"/></svg><b>Draw by talking</b><time datetime="PT2M9S">2:09</time></a></li>
+      <li><a href="https://www.youtube.com/watch?v=-2yrYhFKuO0" data-video="-2yrYhFKuO0" target="_blank" rel="noopener"><svg class="v-ic" aria-hidden="true"><use href="#f-play"/></svg><b>Design with AI</b><time datetime="PT2M4S">2:04</time></a></li>
+    </ul>
+    <a class="v-mo" href="#mobile">Mobile app <svg class="v-ic" aria-hidden="true"><use href="#f-arrow"/></svg></a>
   </div>
-  <div>
-    <a class="get" href="https://github.com/dongyoun/sejong/releases/download/v3.5.19/HyperSeven-Office-3.5.19-arm64.dmg">
-      <span>Download for Mac<small>3.5.19 · Apple Silicon</small></span><svg class="ic" aria-hidden="true"><use href="#download"/></svg>
-    </a>
-    <a class="alt" href="https://github.com/dongyoun/sejong/releases/download/v3.5.19/HyperSeven-Office-3.5.19-x64.dmg">Intel Mac (.dmg)</a>
-  </div>
-</div>
+  <div class="v-lecs-fold"><div><div class="v-lecs-play"></div><p><a class="v-link" href="https://www.youtube.com/@hypersevenlabs" target="_blank" rel="noopener">Watch on YouTube <svg class="v-ic" aria-hidden="true"><use href="#f-out"/></svg></a><button type="button" class="v-link" data-fold>Close <svg class="v-ic" aria-hidden="true"><use href="#f-x"/></svg></button></p></div></div>
+</section>
 
-      </article>
-      <article class="app cad" aria-labelledby="cad-name">
-        <svg class="object" aria-hidden="true"><use href="#jelly"/></svg>
-        <div class="identity">
-          <div class="name">
-            <h2 id="cad-name">HyperSeven CAD</h2>
-            <button class="more" hidden aria-expanded="false" aria-controls="cad-detail" aria-label="About HyperSeven CAD">
-              <svg class="ic" aria-hidden="true"><use href="#more"/></svg>
-            </button>
-          </div>
-          <p id="cad-detail" hidden>Draw floor plans, shape 3D surfaces, explore BIM models and render your designs.</p>
-          <ul aria-label="CAD tasks">
-            <li><svg class="art" aria-hidden="true"><use href="#work-plan"/></svg><span><span class="sr">Drawings · </span>AutoCAD<span class="format"><span class="dot"> · </span>DWG</span></span></li>
-            <li><svg class="art" aria-hidden="true"><use href="#solid"/></svg><span><span class="sr">3D </span>SketchUp<span class="format"><span class="dot"> · </span>SKP</span></span></li>
-            <li><svg class="art" aria-hidden="true"><use href="#surface"/></svg><span><span class="sr">Surfaces · </span>Rhino<span class="format"><span class="dot"> · </span>3DM</span></span></li>
-            <li><svg class="art" aria-hidden="true"><use href="#bim"/></svg><span><span class="sr">BIM </span>Revit<span class="format"><span class="dot"> · </span>RVT import</span></span></li>
-            <li><svg class="art" aria-hidden="true"><use href="#render"/></svg><span>Render</span></li>
-            <li><svg class="art" aria-hidden="true"><use href="#nodes"/></svg><span><span class="sr">Nodes · </span>Grasshopper<span class="format"><span class="dot"> · </span>GH import</span></span></li>
-          </ul>
-        </div>
-        <div class="downloads" role="group" aria-labelledby="cad-name">
-  <div>
-    <a class="get" href="https://apps.microsoft.com/detail/9N3V14L2F5MW" target="_blank" rel="noopener">
-      <span>Download for Windows<small>1.7.3 · Microsoft Store</small></span><svg class="ic" aria-hidden="true"><use href="#download"/></svg>
-    </a>
-    <a class="alt" href="https://github.com/dongyoun/hyperseven-cad/releases/download/v1.7.3/HyperSeven-CAD-1.7.3-win-x64.exe">Installer (.exe)</a>
   </div>
-  <div>
-    <a class="get" href="https://github.com/dongyoun/hyperseven-cad/releases/download/v1.7.3/HyperSeven-CAD-1.7.3-arm64.dmg">
-      <span>Download for Mac<small>1.7.3 · Apple Silicon</small></span><svg class="ic" aria-hidden="true"><use href="#download"/></svg>
-    </a>
-    <a class="alt" href="https://github.com/dongyoun/hyperseven-cad/releases/download/v1.7.3/HyperSeven-CAD-1.7.3-x64.dmg">Intel Mac (.dmg)</a>
-  </div>
-</div>
+</section>
 
-      </article>
-      <article class="app design" aria-labelledby="design-name">
-        <svg class="object" aria-hidden="true"><use href="#jelly"/></svg>
-        <div class="identity">
-          <div class="name">
-            <h2 id="design-name">HyperSeven Design</h2>
-            <button class="more" hidden aria-expanded="false" aria-controls="design-detail" aria-label="About HyperSeven Design">
-              <svg class="ic" aria-hidden="true"><use href="#more"/></svg>
-            </button>
-          </div>
-          <p id="design-detail" hidden>Retouch photos, draw with vectors and arrange text and images on the page.</p>
-          <ul aria-label="Design tasks">
-            <li><svg class="art" aria-hidden="true"><use href="#photo"/></svg><span>Photo editing</span></li>
-            <li><svg class="art" aria-hidden="true"><use href="#pen"/></svg><span>Vector drawing</span></li>
-            <li><svg class="art" aria-hidden="true"><use href="#layout"/></svg><span>Page layout</span></li>
-          </ul>
+
+    <section class="v-sec" id="ai" aria-labelledby="ai-h">
+      <div class="v-wrap">
+        <header class="v-head"><h2 id="ai-h">Work your way,<br />with AI beside you</h2><p>Mark it or say it, and AI shows you the change first.<br />You decide what to apply.</p></header>
+        <div class="v-pair">
+          <figure><a class="v-glass v-pic" href="../assets/shots/office-ai-en.webp" data-zoom="Close"><img loading="lazy" src="../assets/shots/office-ai-en.webp" alt="AI’s proposed quarterly schedule" width="1920" height="1080" /></a><figcaption>“Put the project schedule in a table by quarter.”</figcaption></figure>
+          <figure><a class="v-glass v-pic" href="../assets/shots/cad-ai-en.webp" data-zoom="Close"><img loading="lazy" src="../assets/shots/cad-ai-en.webp" alt="AI’s proposed rooftop solar layout" width="1600" height="1000" /></a><figcaption>“Place solar panels on the roof, facing south.”</figcaption></figure>
         </div>
-        <div class="waiting" aria-disabled="true">Coming soon</div>
-      </article>
+      </div>
     </section>
-  </div>
-</div>
 
-    <section class="home-sec mobile" id="mobile" aria-labelledby="mobile-h">
-  <div class="mo-glow" aria-hidden="true"></div>
-  <div class="home-wrap">
-    <header class="mo-head">
-      <p class="mo-eyebrow"><span class="mo-tag">Coming soon</span>HyperSeven Mobile — iPhone · iPad · Android</p>
-      <h2 class="mo-title" id="mobile-h">Everything on your desk,<br>now in your hand.</h2>
-      <p class="mo-lead">Office and CAD are coming to phones and tablets. The same engine and the same files as on the desktop. One app, from the desk to the site.</p>
+    <section class="v-sec v-mobile" id="mobile" aria-labelledby="mobile-h">
+  <canvas class="v-light" data-light="0.96,620,0.38,0.6;0.80,1240,0.40,0.34" data-light-s="1.0,470,0.9,0.5;0.9,1500,0.8,0.3" aria-hidden="true"></canvas>
+  <div class="v-wrap">
+    <header class="v-head"><h2 id="mobile-h">Everything on your desk,<br>now in your hand.</h2><p>Office and CAD are coming to phones and tablets. The same engine and the same files as on the desktop. One app, from the desk to the site.</p></header>
+    <figure class="v-devs">
+      <div class="v-stage">
+        <a class="dev laptop" href="../assets/shots/real-desktop-en.webp" data-zoom="Close" data-cap="Desktop · Documents" aria-label="Desktop · Documents"><span class="scr"><img loading="lazy" src="../assets/shots/real-desktop-en.webp" srcset="../assets/shots/real-desktop-en-640.webp 640w, ../assets/shots/real-desktop-en-1280.webp 1280w, ../assets/shots/real-desktop-en.webp 1920w" sizes="(max-width: 1220px) 53vw, 640px" alt="" width="1920" height="1200" /></span><i class="deck"></i></a>
+        <a class="dev tablet" href="../assets/shots/real-tablet-en.webp" data-zoom="Close" data-cap="Tablet · Excel" aria-label="Tablet · Excel"><span class="scr"><img loading="lazy" src="../assets/shots/real-tablet-en.webp" srcset="../assets/shots/real-tablet-en-400.webp 400w, ../assets/shots/real-tablet-en-800.webp 800w, ../assets/shots/real-tablet-en.webp 1680w" sizes="(max-width: 1220px) 33vw, 400px" alt="" width="1680" height="1260" /></span></a>
+        <a class="dev phone" href="../assets/shots/real-phone-1-en.webp" data-zoom="Close" data-cap="Phone · Sign and PDF" aria-label="Phone · Sign and PDF"><span class="scr"><img loading="lazy" src="../assets/shots/real-phone-1-en.webp" srcset="../assets/shots/real-phone-1-en-190.webp 190w, ../assets/shots/real-phone-1-en-380.webp 380w, ../assets/shots/real-phone-1-en.webp 760w" sizes="(max-width: 1220px) 14vw, 175px" alt="" width="760" height="1652" /><img loading="lazy" src="../assets/shots/real-phone-2-en.webp" srcset="../assets/shots/real-phone-2-en-190.webp 190w, ../assets/shots/real-phone-2-en-380.webp 380w, ../assets/shots/real-phone-2-en.webp 760w" sizes="(max-width: 1220px) 14vw, 175px" alt="" width="760" height="1652" /><img loading="lazy" src="../assets/shots/real-phone-3-en.webp" srcset="../assets/shots/real-phone-3-en-190.webp 190w, ../assets/shots/real-phone-3-en-380.webp 380w, ../assets/shots/real-phone-3-en.webp 760w" sizes="(max-width: 1220px) 14vw, 175px" alt="" width="760" height="1652" /></span></a>
+      </div>
+      <figcaption><span><b>Desktop</b>Write the report</span><span><b>Tablet</b>Work the numbers</span><span><b>Phone</b>Sign, send as PDF</span></figcaption>
+    </figure>
+    <article class="v-glass v-mo-app">
+      <div><h3>HyperSeven Office Mobile</h3><p>Open a received HWP, Word or PDF file at once, fill in the fields and sign with your finger. Make a PDF with searchable text and send it right away.</p>
+        <div class="v-stores">
       <ul class="mo-stores" aria-label="Mobile app stores">
         <li><b>App Store</b><span>Coming soon</span></li>
         <li><b>Google Play</b><span>Coming soon</span></li>
       </ul>
-    </header>
-
-    <figure class="mo-line">
-      <div class="mo-devs" aria-hidden="true">
-        <div class="dev laptop">
-          <div class="scr"><img loading="lazy" src="../assets/shots/project-desktop-en.webp" alt="" width="1900" height="1150"></div>
-          <div class="deck"></div>
-        </div>
-        <div class="dev tablet">
-          <div class="scr"><img loading="lazy" src="../assets/shots/project-tablet-en.webp" alt="" width="1400" height="1030"></div>
-        </div>
-        <div class="dev phone">
-          <div class="scr"><img loading="lazy" src="../assets/shots/project-phone-en.webp" alt="" width="780" height="1756"></div>
-        </div>
-      </div>
-      <figcaption class="sr">One design report edited on a desktop, marked up in red pen on a tablet and signed on a phone</figcaption>
-      <dl class="mo-devcaps">
-        <div><dt>Desktop</dt><dd>All your work on the widest screen</dd></div>
-        <div><dt>Tablet</dt><dd>A laptop with keyboard and pen</dd></div>
-        <div><dt>Phone</dt><dd>Review, sign, site notes</dd></div>
+        </div></div>
+      <dl>
+          <div><dt>Review</dt><dd>Open HWP, HWPX, Word, Excel, PowerPoint and PDF at once</dd></div>
+          <div><dt>Sign</dt><dd>Tap a field to fill it in large, then sign with your finger</dd></div>
+          <div><dt>PDF</dt><dd>Publish as a PDF with searchable text</dd></div>
+          <div><dt>Send</dt><dd>Mail or messages from the share sheet</dd></div>
       </dl>
-    </figure>
-
-    <ul class="mo-points">
-      <li><h3>Anywhere, no limits</h3><p>Open a file made on the desktop on your tablet or phone and pick up where you left off. On a tablet, work as on a laptop with keyboard and pen.</p></li>
-      <li><h3>Review, sign, PDF</h3><p>Open a received HWP, Word or PDF file at once, fill in the fields and sign with your finger. Make a PDF with searchable text and send it right away.</p></li>
-      <li><h3>Right on site</h3><p>Tap the drawing and a photo, note or issue stays at that exact spot. Finish construction checks and inspection notes on site.</p></li>
-    </ul>
-  </div>
-
-  <div class="home-wrap mo-spread mo-sign">
-    <div class="mo-text">
-      <p class="mo-kicker">HyperSeven Office Mobile</p>
-      <h3 class="mo-h">Review, sign, publish as PDF.<br>All on the go.</h3>
-      <p class="mo-p">Open a document from a message or an email, and PDF and Send are at your fingertips. Opening, signing and making the PDF all happen on the device.</p>
-      <dl class="mo-spec">
-        <div><dt>Review</dt><dd>Open HWP, HWPX, Word, Excel, PowerPoint and PDF at once</dd></div>
-        <div><dt>Sign</dt><dd>Tap a field to fill it in large, then sign with your finger</dd></div>
-        <div><dt>PDF</dt><dd>Publish as a PDF with searchable text</dd></div>
-        <div><dt>Send</dt><dd>Mail or messages from the share sheet</dd></div>
-      </dl>
-    </div>
-    <div class="mo-fan" aria-hidden="true">
-      <div class="sheet s1"><small>Review</small><i class="l w9"></i><i class="l w7"></i><i class="l w8"></i><i class="l w6"></i><i class="l w9"></i><i class="l w5"></i></div>
-      <div class="sheet s2"><small>Sign</small><i class="l w8"></i><i class="l w6"></i><span class="box"><svg class="sig" viewBox="0 0 150 50"><path d="M6 38c14-30 26 6 34-14s10-14 16 2 14 10 22-8 12-10 16 4 18 10 26-6 16-12 24-4"/></svg></span><i class="l w7"></i></div>
-      <div class="sheet s3"><small>PDF</small><b class="pdf-mark">PDF</b><span class="pdf-note">Searchable text · send at once</span><i class="l w8"></i><i class="l w6"></i></div>
-    </div>
-  </div>
-
-  <div class="home-wrap mo-spread mo-field wide">
-    <div class="mo-text">
-      <p class="mo-kicker">HyperSeven CAD Mobile</p>
-      <h3 class="mo-h">A site tool<br>that opens on the drawing.</h3>
-      <p class="mo-p">Built for construction sites and construction management. Tap the drawing to pin a spot; photos, notes and issues stay right there.</p>
-    </div>
-    <figure class="mo-field-art">
-      <img loading="lazy" src="../assets/shots/cad-mobile-field-en.webp" alt="A phone showing pins and an issue card on a drawing, with five site features around it" width="1600" height="1200">
-      <figcaption class="mo-field-list">
-        <dl class="mo-spec">
+    </article>
+    <article class="v-glass v-mo-app cad">
+      <div><h3>HyperSeven CAD Mobile</h3><p>Tap the drawing and a photo, note or issue stays at that exact spot. Finish construction checks and inspection notes on site.</p>
+        <p class="v-soon">Coming soon</p></div>
+      <dl>
           <div><dt>Pinned records</dt><dd>Each photo carries its spot on the drawing and the time</dd></div>
           <div><dt>Red pen</dt><dd>Draw with a finger or pencil and speak; the note becomes a record</dd></div>
           <div><dt>Offline records</dt><dd>Records stay on the device in a basement and go out once connected</dd></div>
           <div><dt>To the office</dt><dd>Sent to the PC on the same Wi-Fi; elsewhere, share a record bundle by message</dd></div>
           <div><dt>Inspection papers</dt><dd>Print photo sheets and lists (Excel) at once</dd></div>
-        </dl>
-      </figcaption>
-    </figure>
+      </dl>
+      <img loading="lazy" src="../assets/shots/cad-mobile-phone-en.webp" alt="A phone showing pins and an issue card on a drawing, with five site features around it" width="476" height="998" />
+    </article>
   </div>
 </section>
 
-    <section class="home-sec" id="intro">
-      <div class="home-wrap">
-        <div class="home-sec-head">
-          <h2>See what you can make</h2>
-        </div>
-        <span class="home-seven-perch" aria-hidden="true"><img class="s" src="../assets/seven/sit.webp" alt="" width="76" height="76" /><img class="t" src="../assets/seven/talk.webp" alt="" width="76" height="76" loading="lazy" /></span>
-<div role="group" class="examples trio" id="examples" aria-label="Examples">
-  <figure class="office">
-    <button class="cover" type="button" aria-label="HyperSeven Office · Enlarge" aria-haspopup="dialog">
-      <img loading="lazy" class="back" src="../assets/shots/office-slides-en.webp" alt="Slides made from a report" width="1920" height="1080">
-      <img loading="lazy" class="front" src="../assets/shots/office-ink-en.webp" alt="HyperSeven Office: red-pen marks on an HWP report, and the AI assistant on the right proposing two changes with an Apply button" width="1920" height="1080">
-<span class="zoom"><svg class="ui" aria-hidden="true"><use href="#plus"/></svg></span>
-    </button>
-    <figcaption class="copy">
-      <h3><a class="home-plate-go" href="office.html">HyperSeven Office <svg class="ui" aria-hidden="true"><use href="#arrow"/></svg></a></h3>
-      <p>Turn report headings into slides and bring the tables along.</p>
-    </figcaption>
-  </figure>
-  <figure class="cad">
-    <button class="cover" type="button" aria-label="HyperSeven CAD · Enlarge" aria-haspopup="dialog">
-      <img loading="lazy" class="back" src="../assets/shots/cad-library-sheets-en.webp" alt="Library elevations and sections" width="1600" height="1000">
-      <img loading="lazy" class="front" src="../assets/shots/cad-ai-en.webp" alt="HyperSeven CAD: after a spoken request, AI places 104 solar panels on the roof as purple proposals, with Accept and Discard buttons above" width="1600" height="1000">
-<span class="zoom"><svg class="ui" aria-hidden="true"><use href="#plus"/></svg></span>
-    </button>
-    <figcaption class="copy">
-      <h3><a class="home-plate-go" href="cad.html">HyperSeven CAD <svg class="ui" aria-hidden="true"><use href="#arrow"/></svg></a></h3>
-      <p>Move a wall in the model and the floor plans and sections update with it.</p>
-    </figcaption>
-  </figure>
-  <figure class="design">
-    <button class="cover" type="button" aria-label="Waves, an exhibition poster made with overlapping curves · Enlarge" aria-haspopup="dialog">
-      <svg class="paper back" viewBox="0 0 360 500" aria-hidden="true"><use href="#print-b"/></svg>
-      <svg class="paper front" viewBox="0 0 360 500" aria-hidden="true"><use href="#print-a"/></svg>
-      <span class="pending">Coming soon</span>
-      <span class="zoom"><svg class="ui" aria-hidden="true"><use href="#plus"/></svg></span>
-    </button>
-    <figcaption class="copy">
-      <h3>HyperSeven Design</h3>
-      <p>Waves, an exhibition poster made with overlapping curves</p>
-    </figcaption>
-  </figure>
-</div>
 
-      </div>
-    </section>
-
-    <section class="home-sec" id="update">
-      <div class="home-wrap">
-        <div class="home-upd">
-          <div class="home-upd-text">
-            <p class="home-kicker">Always up to date</p>
-            <h2>Updates in one click</h2>
-            <p class="home-lead">When a new version is out, the app tells you first. Click Update now once and it reopens on the new version in seconds. We keep refining every version to make it easier to use.</p>
-            <p class="home-upd-note">If you installed from the Microsoft Store, the Store updates it for you.</p>
-          </div>
-          <div class="home-upd-side">
-            <dl class="home-upd-vers">
-              <div><dt>HyperSeven Office</dt><dd data-ver>3.5.19</dd></div>
-              <div><dt>HyperSeven CAD</dt><dd>1.7.3</dd></div>
-            </dl>
-            <a class="home-link" href="notes.html">Release notes <svg class="ui" aria-hidden="true"><use href="#arrow"/></svg></a>
-          </div>
+    <section class="v-sec" id="compat" aria-labelledby="files-h">
+      <div class="v-wrap">
+        <header class="v-head"><h2 id="files-h">Whatever they use,<br />your files fit right in</h2><p>Open the file you received, edit it, and save it in the format they use.</p></header>
+        <div class="v-pair">
+          <div class="v-files" id="formats-office"><h3>HyperSeven Office</h3><dl>
+            <div><dt>Hangul</dt><dd><i>HWP</i><i>HWPX</i></dd></div>
+            <div><dt>Word</dt><dd><i>DOCX</i><small>open</small><i>DOC</i><i>RTF</i><i>ODT</i></dd></div>
+            <div><dt>Excel</dt><dd><i>XLSX</i><i>CSV</i><small>open</small><i>XLS</i><i>ODS</i></dd></div>
+            <div><dt>PowerPoint</dt><dd><i>PPTX</i><small>open</small><i>PPT</i></dd></div>
+            <div><dt>PDF</dt><dd><i>PDF</i><small>Annotate, fill forms, edit text, export any document</small></dd></div>
+          </dl></div>
+          <div class="v-files" id="formats-cad"><h3>HyperSeven CAD</h3><dl>
+            <div><dt>AutoCAD</dt><dd><i>DWG</i><i>DXF</i></dd></div>
+            <div><dt>SketchUp</dt><dd><i>SKP</i></dd></div>
+            <div><dt>Rhino</dt><dd><i>3DM</i><i>STEP</i></dd></div>
+            <div><dt>Revit</dt><dd><i>IFC</i><small>import</small><i>RVT</i><i>RFA</i></dd></div>
+            <div><dt>Open formats</dt><dd><i>IFC</i><i>glTF</i><i>OBJ</i><i>PDF</i></dd></div>
+          </dl></div>
         </div>
       </div>
     </section>
 
-    <section class="home-sec" id="platform">
-      <div class="home-wrap home-duo">
-        <div>
-          <h2>The same shortcuts in Office and CAD</h2>
-          <div class="home-pros">
-            <div class="home-pro"><span class="pro-icon"><svg class="ui" aria-hidden="true"><use href="#swap"/></svg></span><b>Keep your layout</b><p>Tables, fonts and page layout carry over from HWP to DOCX.</p></div>
-            <div class="home-pro"><span class="pro-icon"><svg class="ui" aria-hidden="true"><use href="#keys"/></svg></span><b>Your shortcuts carry over</b><p>Work right away with the command names and shortcuts you learned in other programs.</p></div>
-            <div class="home-pro"><span class="pro-icon"><svg class="ui" aria-hidden="true"><use href="#find"/></svg></span><b>One way of working</b><p><kbd data-k>⌘K</kbd> search and AI work the same in every tool.</p></div>
-          </div>
-        </div>
-        <div class="home-board" id="board" role="group" aria-label="The tools on the HyperSeven platform: documents, sheets, slides, PDF, drawings, 3D models, surfaces, nodes, BIM">
-  <div class="home-board-head"><span class="who"><svg class="brand-mark" aria-hidden="true"><use href="#brand-mark"/></svg>HyperSeven</span><span>One platform</span></div>
-  <div class="home-board-grid">
-    <div class="home-tile office"><svg class="art" aria-hidden="true"><use href="#letter"/></svg><b>Documents</b><span>HWP · HWPX · DOCX</span></div>
-    <div class="home-tile office"><svg class="art" aria-hidden="true"><use href="#calc"/></svg><b>Sheets</b><span>XLSX · XLS · CSV</span></div>
-    <div class="home-tile office"><svg class="art" aria-hidden="true"><use href="#talk"/></svg><b>Slides</b><span>PPTX · PPT</span></div>
-    <div class="home-tile office"><svg class="art" aria-hidden="true"><use href="#pdf"/></svg><b>PDF</b><span>Annotate · Edit</span></div>
-    <div class="home-tile cad"><svg class="art" aria-hidden="true"><use href="#work-plan"/></svg><b>Drawings</b><span>DWG · DXF</span></div>
-    <div class="home-tile cad"><svg class="art" aria-hidden="true"><use href="#solid"/></svg><b>3D models</b><span>SKP · OBJ</span></div>
-    <div class="home-tile cad"><svg class="art" aria-hidden="true"><use href="#surface"/></svg><b>Surfaces</b><span>3DM · STEP</span></div>
-    <div class="home-tile cad"><svg class="art" aria-hidden="true"><use href="#nodes"/></svg><b>Nodes</b><span>Parametric</span></div>
-    <div class="home-tile cad"><svg class="art" aria-hidden="true"><use href="#bim"/></svg><b>BIM</b><span>IFC · RVT</span></div>
-  </div>
-  <div class="home-board-ai">AI agents · MCP — the same way in every tool</div>
-  <div class="home-board-legend"><span><i class="office"></i>Office</span><span><i class="cad"></i>CAD</span></div>
-</div>
-
-      </div>
-      <div class="home-wrap">
-  <div class="twins" id="twins">
-    <figure class="mock office">
-      <div class="mbar"><svg class="app-mark" aria-hidden="true"><use href="#app-mark"/></svg><span class="name">HyperSeven Office</span><span class="search"><svg class="ui" aria-hidden="true"><use href="#find"/></svg>Find a command<kbd data-k>⌘K</kbd></span><span class="ai"><svg class="ui" aria-hidden="true"><use href="#ai-mark"/></svg></span></div>
-      <div class="mbody">
-        <div class="rail"><i></i><i></i><i></i><i></i></div>
-        <div class="canvas"><div class="mpage"><i class="h"></i><i></i><i></i><i class="v"></i><i></i><i class="s"></i><div class="mt"><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div>
-        <div class="side"><i></i><i class="s"></i><i></i><i></i><i class="s"></i></div>
-      </div>
-      <figcaption class="cap">HyperSeven Office — editing a report</figcaption>
-    </figure>
-    <figure class="mock cad">
-      <div class="mbar"><svg class="app-mark" aria-hidden="true"><use href="#app-mark"/></svg><span class="name">HyperSeven CAD</span><span class="search"><svg class="ui" aria-hidden="true"><use href="#find"/></svg>Find a command<kbd data-k>⌘K</kbd></span><span class="ai"><svg class="ui" aria-hidden="true"><use href="#ai-mark"/></svg></span></div>
-      <div class="mbody">
-        <div class="rail"><i></i><i></i><i></i><i></i></div>
-        <div class="canvas"><svg aria-hidden="true" viewBox="0 0 160 120" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M60 40 100 26l24 18-40 14z" fill="currentColor" fill-opacity=".14" /><path d="M36 58l24-18 24 18v36H36z" fill="var(--paper)" /><path d="M84 58l40-14v36L84 94" fill="var(--paper)" /><path d="M48 70h12v12H48zM96 66l14-5v12l-14 5z" /><path d="M20 94h116" stroke-dasharray="3 4" stroke-opacity=".5" /></svg></div>
-        <div class="side"><i></i><i class="s"></i><i></i><i></i><i class="s"></i></div>
-      </div>
-      <figcaption class="cap">HyperSeven CAD — same tools, same places</figcaption>
-    </figure>
-  </div>
-  <div class="home-verbs" id="verbs">
-    <div class="home-verb">
-      <div class="art"><svg viewBox="0 0 160 120" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="34" y="24" width="92" height="64" fill="var(--paper)" /><path d="M80 24v28M80 70v18" /><path d="M80 52a18 18 0 0 1 18 18H80" /><path d="M100 22v4M116 22v4M100 24h16" /><path d="M34 102h92M34 97v10M126 97v10" /></svg></div>
-      <div class="txt"><b>Draw</b><span class="what">2D drafting</span><p>Command line and aliases, snaps, dimensions, hatches and blocks.</p><p class="home-like">Open and save AutoCAD (DWG)</p></div>
-    </div>
-    <div class="home-verb">
-      <div class="art"><svg viewBox="0 0 160 120" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M44 56 80 38l36 18-36 18z" fill="currentColor" fill-opacity=".16" /><path d="M44 56v30l36 18 36-18V56" fill="var(--paper)" /><path d="M80 74v30" /><path d="M44 56 80 38l36 18-36 18z" /><path d="M80 52V12M71 21l9-9 9 9" /></svg></div>
-      <div class="txt"><b>Raise</b><span class="what">3D modeling</span><p>Push and pull faces into masses, and group repeats into components.</p><p class="home-like">Open and save SketchUp (SKP)</p></div>
-    </div>
-    <div class="home-verb">
-      <div class="art"><svg viewBox="0 0 160 120" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 88c26-30 50 14 76-12s42-8 50-18" /><path d="M24 72c26-30 50 14 76-12s40-8 48-18" stroke-opacity=".55" /><path d="M30 56c26-30 50 14 76-12s38-8 46-18" stroke-opacity=".3" /><path d="M18 88 30 56M144 58l8-32" stroke-opacity=".45" /><path d="M18 30l38 12 38-24 40 14" stroke-dasharray="3 4" /><rect x="15" y="27" width="6" height="6" fill="var(--paper)" /><rect x="53" y="39" width="6" height="6" fill="var(--paper)" /><rect x="91" y="15" width="6" height="6" fill="var(--paper)" /><rect x="131" y="29" width="6" height="6" fill="var(--paper)" /></svg></div>
-      <div class="txt"><b>Shape</b><span class="what">Freeform surfaces</span><p>Shape NURBS curves and surfaces by their control points; work with SubD and meshes.</p><p class="home-like">Open and save Rhino (3DM)</p></div>
-    </div>
-    <div class="home-verb">
-      <div class="art"><svg viewBox="0 0 160 120" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="14" y="20" width="44" height="28" rx="6" fill="var(--paper)" /><rect x="14" y="72" width="44" height="28" rx="6" fill="var(--paper)" /><rect x="102" y="44" width="44" height="32" rx="6" fill="currentColor" fill-opacity=".16" /><path d="M58 34c24 0 20 20 44 20M58 86c24 0 20-20 44-20" /><circle cx="58" cy="34" r="3" fill="currentColor" /><circle cx="58" cy="86" r="3" fill="currentColor" /><circle cx="102" cy="54" r="3" fill="currentColor" /><circle cx="102" cy="66" r="3" fill="currentColor" /><path d="M22 30h22M22 38h14M22 82h22M22 90h14M110 56h26M110 64h18" /></svg></div>
-      <div class="txt"><b>Wire</b><span class="what">Nodes · Parametric</span><p>Connect nodes to write the rules of a form, then change values to compare options.</p><p class="home-like">Import Grasshopper definitions (GH)</p></div>
-    </div>
-    <div class="home-verb">
-      <div class="art"><svg viewBox="0 0 160 120" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M58 40 98 26l26 18-40 14z" fill="currentColor" fill-opacity=".16" /><path d="M34 58l24-18 26 18v38H34z" fill="var(--paper)" /><path d="M84 58l40-14v38L84 96" fill="var(--paper)" /><path d="M46 70h14v13H46zM96 68l16-6v13l-16 6z" /><path d="M14 96h132" stroke-dasharray="3 4" stroke-opacity=".5" /><path d="M60 76 74 102h30" stroke-dasharray="2 3" /><rect x="104" y="96" width="32" height="12" rx="6" fill="var(--paper)" /><path d="M120 48 136 24h12" stroke-dasharray="2 3" /></svg></div>
-      <div class="txt"><b>Build</b><span class="what">BIM</span><p>Build with walls, doors, windows, slabs, roofs and stairs; plans, sections, elevations and schedules come from the model.</p><p class="home-like">Import Revit files (RVT, RFA)<br>Exchange IFC files with Archicad</p></div>
-    </div>
-  </div>
-  <div class="home-onemodel"><svg class="ui" aria-hidden="true"><use href="#cube"/></svg>Draw a wall in plan and see it in 3D, on drawings and in schedules.</div>
-</div>
-
-    </section>
-
-    <section class="home-sec" id="bridge">
-      <div class="home-wrap">
-        <div class="home-sec-head">
-          <h2>Mark the spot for AI</h2>
-          <p>Mark up a report or describe a change to a building. Select a number to see how each proposal works.</p>
-        </div>
-        <div class="bridge">
-  <div class="home-anno-wrap office" data-pane="office" role="group" id="panel-office" aria-labelledby="tab-office">
-    <h3 id="tab-office" class="pane-name"><svg class="app-mark" aria-hidden="true"><use href="#app-mark"/></svg>Office</h3>
-    <div class="home-anno-pane">
-      <div class="home-anno-shot">
-        <div class="home-anno-img">
-          <img src="../assets/shots/office-ink-en.webp" alt="HyperSeven Office: red-pen marks on an HWP report, and the AI assistant on the right proposing two changes with an Apply button" loading="lazy" width="1920" height="1080" />
-          <button class="spot" data-pin="1" type="button" style="--x: 93.5%; --y: 4.5%" aria-label="1 · Your HWP file, as is" aria-pressed="false"><span class="home-pin">1</span></button>
-          <button class="spot" data-pin="2" type="button" style="--x: 4.8%; --y: 7.5%" aria-label="2 · Familiar menus and shortcuts" aria-pressed="false"><span class="home-pin">2</span></button>
-          <button class="spot" data-pin="3" type="button" style="--x: 65%; --y: 50.5%" aria-label="3 · A red pen, like on paper" aria-pressed="false"><span class="home-pin">3</span></button>
-          <button class="spot ai" data-pin="4" type="button" style="--x: 97%; --y: 24%" aria-label="4 · AI reads your markup" aria-pressed="false"><span class="home-pin">4</span></button>
-          <button class="spot ai" data-pin="5" type="button" style="--x: 82%; --y: 40.8%" aria-label="5 · You apply it" aria-pressed="false"><span class="home-pin">5</span></button>
-        </div>
-      </div>
-      <div class="home-anno-legend">
-        <div class="home-anno-group">
-          <h4>As you know it</h4>
-          <ol>
-            <li><button class="annotation" data-pin="1" type="button" aria-pressed="false"><span class="home-pin">1</span><span><b>Your HWP file, as is</b><span class="explain">Open what you receive and save it back in the same format.</span></span></button></li>
-            <li><button class="annotation" data-pin="2" type="button" aria-pressed="false"><span class="home-pin">2</span><span><b>Familiar menus and shortcuts</b><span class="explain">Character, Paragraph, Ctrl+S — the names and keys you already know.</span></span></button></li>
-            <li><button class="annotation" data-pin="3" type="button" aria-pressed="false"><span class="home-pin">3</span><span><b>A red pen, like on paper</b><span class="explain">Strike through and write the fix in the margin.</span></span></button></li>
-          </ol>
-        </div>
-        <div class="home-anno-group ai">
-          <h4>With AI</h4>
-          <ol>
-            <li><button class="annotation" data-pin="4" type="button" aria-pressed="false"><span class="home-pin ai">4</span><span><b>AI reads your markup</b><span class="explain">Say “Apply my red-pen markup” and see only what will change.</span></span></button></li>
-            <li><button class="annotation" data-pin="5" type="button" aria-pressed="false"><span class="home-pin ai">5</span><span><b>You apply it</b><span class="explain">Nothing changes until you click Apply, and one Undo puts it back.</span></span></button></li>
-          </ol>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div class="home-anno-wrap cad" data-pane="cad" role="group" id="panel-cad" aria-labelledby="tab-cad">
-    <h3 id="tab-cad" class="pane-name"><svg class="app-mark" aria-hidden="true"><use href="#app-mark"/></svg>CAD</h3>
-    <div class="home-anno-pane">
-      <div class="home-anno-shot">
-        <div class="home-anno-img">
-          <img src="../assets/shots/cad-ai-en.webp" alt="HyperSeven CAD: after a spoken request, AI places 104 solar panels on the roof as purple proposals, with Accept and Discard buttons above" loading="lazy" width="1600" height="1000" />
-          <button class="spot" data-pin="1" type="button" style="--x: 39%; --y: 6.2%" aria-label="1 · From 2D drafting to BIM" aria-pressed="false"><span class="home-pin">1</span></button>
-          <button class="spot" data-pin="2" type="button" style="--x: 8.5%; --y: 26%" aria-label="2 · The commands you know" aria-pressed="false"><span class="home-pin">2</span></button>
-          <button class="spot ai" data-pin="3" type="button" style="--x: 76%; --y: 27%" aria-label="3 · Say what you want" aria-pressed="false"><span class="home-pin">3</span></button>
-          <button class="spot ai" data-pin="4" type="button" style="--x: 44%; --y: 36%" aria-label="4 · Purple proposals" aria-pressed="false"><span class="home-pin">4</span></button>
-          <button class="spot ai" data-pin="5" type="button" style="--x: 51.5%; --y: 21.5%" aria-label="5 · You accept it" aria-pressed="false"><span class="home-pin">5</span></button>
-        </div>
-      </div>
-      <div class="home-anno-legend">
-        <div class="home-anno-group">
-          <h4>As you know it</h4>
-          <ol>
-            <li><button class="annotation" data-pin="1" type="button" aria-pressed="false"><span class="home-pin">1</span><span><b>From 2D drafting to BIM</b><span class="explain">Move between drawings, 3D, surfaces and BIM the way you are used to.</span></span></button></li>
-            <li><button class="annotation" data-pin="2" type="button" aria-pressed="false"><span class="home-pin">2</span><span><b>The commands you know</b><span class="explain">Wall, Door, Window — familiar command names and shortcuts.</span></span></button></li>
-          </ol>
-        </div>
-        <div class="home-anno-group ai">
-          <h4>With AI</h4>
-          <ol>
-            <li><button class="annotation" data-pin="3" type="button" aria-pressed="false"><span class="home-pin ai">3</span><span><b>Say what you want</b><span class="explain">“Lay out south-facing solar panels on the roof.”</span></span></button></li>
-            <li><button class="annotation" data-pin="4" type="button" aria-pressed="false"><span class="home-pin ai">4</span><span><b>Purple proposals</b><span class="explain">Changes show up as proposals before they touch the model.</span></span></button></li>
-            <li><button class="annotation" data-pin="5" type="button" aria-pressed="false"><span class="home-pin ai">5</span><span><b>You accept it</b><span class="explain">Only proposals that pass the checks become real when you click Accept.</span></span></button></li>
-          </ol>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div role="group" class="home-flow" aria-label="How you work with AI">
-    <div><b>Mark it or say it</b><span>Red pen · voice · text</span></div>
-    <svg class="ui" aria-hidden="true"><use href="#arrow"/></svg>
-    <div class="ai"><b>AI proposes</b><span>Only what will change</span></div>
-    <svg class="ui" aria-hidden="true"><use href="#arrow"/></svg>
-    <div><b>You decide</b><span>Apply or discard</span></div>
-  </div>
-</div>
-
+    <section class="v-sec v-end" id="end" aria-labelledby="end-h">
+      <canvas class="v-light" data-light="0.88,330,0.40,0.9" data-light-s="1,260,0.9,0.85" aria-hidden="true"></canvas>
+      <div class="v-wrap">
+        <h2 id="end-h">Start<br />right away<i>.</i></h2>
+        <p class="v-go"><a class="v-dl main" href="#get"><b>Get the apps</b></a><a class="v-dl" href="#mobile"><b>Mobile app</b></a></p>
       </div>
     </section>
-
-    <section class="home-sec" id="ai">
-      <div class="home-wrap">
-        <div class="home-sec-head">
-          <h2>Let AI handle repeat edits</h2>
-          <p>Collect tables from several reports or change the same field across files.</p>
-        </div>
-        <div class="home-ai-wrap">
-          <div class="ai-cards">
-            <div class="home-ai-card"><b>Find the right table</b><p>The agent checks headings and tables to locate the right section.</p></div>
-            <div class="home-ai-card"><b>Change just the text</b><p>Edit a paragraph or cell while keeping the formatting.</p></div>
-            <div class="home-ai-card key"><b>Work across files</b><p>An agent combines command-line tools and MCP to apply edits in batches.</p></div>
-          </div>
-          <div class="home-session" id="session" role="group" aria-label="Edit two cells in a report">
-  <div class="h"><span>Edit two cells in a report</span></div>
-  <div class="home-row"><span class="home-call"><em>office_outline</em> report.hwp</span><span class="home-res">12 headings · 3 tables · 5 blanks</span></div>
-  <div class="home-row"><span class="home-call"><em>office_table</em> t0.3.0</span><span class="home-res">just one table · 6 × 4</span></div>
-  <div class="home-row"><span class="home-call"><em>office_apply</em> set_cell ×2</span><span class="home-res">2 cells changed · formatting kept</span></div>
-  <div class="home-row"><span class="home-call"><em>office_save</em></span><span class="home-res">saved · .bak kept</span></div>
-</div>
-
-        </div>
-      </div>
-      <div class="home-wrap prompts">
-  <button type="button" class="prompt office" aria-haspopup="dialog">
-    <img loading="lazy" width="1920" height="1080" src="../assets/shots/office-ai-en.webp" alt="">
-    <svg class="app-mark" aria-hidden="true"><use href="#app-mark"/></svg>
-    <span><small>Office · View suggestion</small>“Put the project schedule in a table by quarter.”</span>
-    <svg class="ui" aria-hidden="true"><use href="#plus"/></svg>
-  </button>
-  <button type="button" class="prompt cad" aria-haspopup="dialog">
-    <img loading="lazy" width="1600" height="1000" src="../assets/shots/cad-ai-en.webp" alt="">
-    <svg class="app-mark" aria-hidden="true"><use href="#app-mark"/></svg>
-    <span><small>CAD · View suggestion</small>“Lay out south-facing solar panels on the roof.”</span>
-    <svg class="ui" aria-hidden="true"><use href="#plus"/></svg>
-  </button>
-</div>
-<p class="home-wrap status">Design AI coming soon</p>
-
-    </section>
-
-    <section class="home-sec" id="compat">
-      <div class="home-wrap">
-        <div class="home-sec-head">
-          <div>
-            <h2>Open their file, choose how to share it</h2>
-            <p>Send an HWP report as a DOCX file or share a building model as IFC.</p>
-          </div>
-          <div class="fan" aria-hidden="true">
-  <div class="fc f1"><div class="ln"><i class="h"></i><i></i><i></i><i class="s"></i><i></i><i></i></div><span class="badge">HWP</span></div>
-  <div class="fc f2"><div class="ln"><i class="h"></i><i></i><i class="s"></i><i></i><i></i></div><span class="badge">DOCX</span></div>
-  <div class="fc f3"><div class="gridc"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="bars"><i style="height: 40%"></i><i style="height: 65%"></i><i class="a" style="height: 100%"></i><i style="height: 55%"></i></div><span class="badge">XLSX</span></div>
-  <div class="fc f4"><div class="sl"><i></i></div><div class="ln" style="margin-top: 12px"><i class="s"></i></div><span class="badge">PPTX</span></div>
-  <div class="fc f5"><div class="ln"><i class="h"></i><i></i><i class="hl"></i><i></i><i class="s"></i></div><span class="badge">PDF</span></div>
-</div>
-
-        </div>
-        <div class="home-compat">
-          <div class="home-cbox office" id="formats-office">
-            <div class="home-chead"><svg class="app-mark" aria-hidden="true"><use href="#app-mark"/></svg><b>HyperSeven Office</b><span class="home-tag">Windows · Mac</span></div>
-            <dl class="home-crows">
-              <div><dt>Hangul</dt><dd><span class="home-fmt">HWP</span><span class="home-fmt">HWPX</span></dd></div>
-              <div><dt>Word</dt><dd><span class="home-fmt">DOCX</span><span class="home-fmt">DOC<small>open</small></span><span class="home-fmt">RTF<small>open</small></span><span class="home-fmt">ODT<small>open</small></span></dd></div>
-              <div><dt>Excel</dt><dd><span class="home-fmt">XLSX</span><span class="home-fmt">CSV</span><span class="home-fmt">XLS<small>open</small></span><span class="home-fmt">ODS<small>open</small></span></dd></div>
-              <div><dt>PowerPoint</dt><dd><span class="home-fmt">PPTX</span><span class="home-fmt">PPT<small>open</small></span></dd></div>
-              <div><dt>PDF</dt><dd><span class="home-fmt">PDF</span><span class="home-via">Annotate, fill forms, edit text; export any document to PDF</span></dd></div>
-            </dl>
-          </div>
-          <div class="home-cbox cad" id="formats-cad">
-            <div class="home-chead"><svg class="app-mark" aria-hidden="true"><use href="#app-mark"/></svg><b>HyperSeven CAD</b><span class="home-tag">Windows · Mac</span></div>
-            <dl class="home-crows">
-              <div><dt>AutoCAD</dt><dd><span class="home-fmt">DWG</span><span class="home-fmt">DXF</span></dd></div>
-              <div><dt>SketchUp</dt><dd><span class="home-fmt">SKP</span></dd></div>
-              <div><dt>Rhino</dt><dd><span class="home-fmt">3DM</span><span class="home-fmt">STEP</span></dd></div>
-              <div><dt>Revit</dt><dd><span class="home-fmt">RVT<small>import</small></span><span class="home-fmt">RFA<small>import</small></span><span class="home-fmt">IFC</span></dd></div>
-              <div><dt>Archicad</dt><dd><span class="home-fmt">IFC</span><span class="home-via">Exchange via IFC</span></dd></div>
-              <div><dt>Open standards</dt><dd><span class="home-fmt">IFC</span><span class="home-fmt">glTF</span><span class="home-fmt">OBJ</span><span class="home-fmt">PDF</span></dd></div>
-            </dl>
-          </div>
-        </div>
-        <p class="home-cnote">You can open and save each format unless it’s marked for opening or import only.</p>
-      </div>
-    </section>
-
-    <section class="home-sec" id="together">
-      <div class="home-wrap">
-        <div>
-          <h2>Send feedback as you work</h2>
-          <p class="home-lead">In Office, click <b>Feedback</b> in the menu bar (<b>Shift+F1</b>). In CAD, press <b>⌘⇧F</b> or <b>Ctrl+Shift+F</b>.</p>
-          <div class="home-cta"><a class="home-btn" href="notes.html">Release notes <svg class="ui" aria-hidden="true"><use href="#arrow"/></svg></a><a class="home-link" data-contact href="https://github.com/dongyoun/sejong/issues">Report on GitHub <svg class="ui" aria-hidden="true"><use href="#arrow"/></svg></a></div>
-        </div>
-      </div>
-      <div class="home-wrap">
-        <div class="home-biz-band"><p>Need support for your forms or drafting standards?</p><a class="home-btn ghost" href="business.html">Work with us <svg class="ui" aria-hidden="true"><use href="#arrow"/></svg></a></div>
-        <div class="home-warm-band sponsor-only">
-          <p><img src="../assets/seven/happy.webp" width="64" height="64" loading="lazy" alt=""> If it helped you, buy us a coffee.</p>
-          <div class="home-btns"><a class="home-btn ghost" href="support.html"><svg class="ui" aria-hidden="true"><use href="#heart"/></svg> Support HyperSeven</a></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="home-sec" id="end">
-      <div class="home-wrap">
-        <div class="home-end">
-          <svg class="home-end-mark" aria-hidden="true"><use href="#brand-mark"/></svg>
-          <h2>What will you work on?</h2>
-          <p class="home-end-lead">Edit a sample document in Office or open a building model in CAD.</p>
-          <div class="home-end-go">
-            <a class="home-btn" href="office.html#download">Get Office <svg class="ui" aria-hidden="true"><use href="#arrow"/></svg></a>
-            <a class="home-btn ghost" href="cad.html#download">Get CAD <svg class="ui" aria-hidden="true"><use href="#arrow"/></svg></a>
-            <button class="home-btn" type="button" disabled>Design <span>Coming soon</span></button>
-          </div>
-        </div>
-      </div>
-    </section>
-    <dialog aria-labelledby="caption">
-  <div class="home-bar">
-    <strong id="caption" aria-live="polite"></strong>
-    <button type="button" id="previous" aria-label="Previous screen"><svg class="ui" aria-hidden="true"><use href="#arrow"/></svg></button>
-    <button type="button" id="next" aria-label="Next screen"><svg class="ui" aria-hidden="true"><use href="#arrow"/></svg></button>
-    <button type="button" id="close" aria-label="Close" autofocus><svg class="ui" aria-hidden="true"><use href="#ui-close"/></svg></button>
-  </div>
-  <div id="preview"></div>
-  <template id="slides">
-    <div data-group="office">
-      <span data-src=".front">Office · Red pen edits</span>
-      <span data-src=".back">Office · Slides made from a report</span>
-      <span data-src="../assets/shots/office-sheet-en.webp">Office · Spreadsheet and bar chart</span>
-      <span data-src="../assets/shots/office-ai-en.webp" data-ai>Office · AI’s proposed quarterly schedule</span>
-    </div>
-    <div data-group="cad">
-      <span data-src="../assets/shots/cad-ai-en.webp" data-ai>CAD · AI’s proposed rooftop solar layout</span>
-      <span data-src="../assets/shots/cad-library-en.webp">CAD · Community library</span>
-      <span data-src=".back">CAD · Library elevations and sections</span>
-      <span data-src="../assets/shots/cad-wave-vault-en.webp">CAD · Curved roof built with nodes</span>
-      <span data-src="../assets/shots/cad-study-en.webp">CAD · Study and furniture</span>
-    </div>
-    <div data-group="design">
-      <span data-src=".front">Coming soon · Waves</span>
-      <span data-src=".back">Coming soon · Coastlines</span>
-    </div>
-  </template>
-</dialog>
-
   </main>
 
 
@@ -883,7 +228,8 @@
           <ul>
             <li><a href="office.html">HyperSeven Office</a></li>
             <li><a href="cad.html">HyperSeven CAD</a></li>
-            <li><a href="design.html">HyperSeven Design</a></li><li><a href="references.html">Reference gallery</a></li>
+            <li><a href="design.html">HyperSeven Design</a></li>
+            <li><a href="index.html#mobile">Mobile app</a></li><li><a href="references.html">Reference gallery</a></li>
           </ul>
         </div>
         <div>
@@ -910,10 +256,8 @@
       <p class="home-tm"><span>Word, Excel and PowerPoint are trademarks of Microsoft.</span> <span>AutoCAD, Revit and DWG are trademarks of Autodesk, SketchUp of Trimble, Rhino and Grasshopper of Robert McNeel &amp; Associates, and Archicad of Graphisoft. App Store, iPhone and iPad are trademarks of Apple, and Google Play and Android of Google.</span></p>
     </div>
   </footer>
-  <script src="../assets/site.js?v=674634e122" data-root="../"></script>
+  <script src="../assets/site.js?v=a1f40c8e18" data-root="../"></script>
   <script src="../assets/brand/hs7.js?v=53fdd6db13" defer></script>
-  <script defer src="../assets/home/light.js?v=b9ff228f68"></script>
-  <script defer src="../assets/home/home.js?v=66c3595c78"></script>
-  <script defer src="../assets/home/examples.js?v=bc4a3d871c"></script>
+  <script defer src="../assets/home/field.js?v=558ef80490"></script>
 </body>
 </html>

@@ -117,7 +117,7 @@ document.querySelectorAll('.lang-list a[data-l]').forEach((a) =>
     top.classList.toggle('stuck', past);
     top.classList.toggle('float', !past && y > 2);
     // 휴대폰 주소 막대 색도 막대 밑 바탕과 같게
-    if (meta) meta.content = hero && !past ? '#fbfbfd' : '#fbfbfd';
+    if (meta) meta.content = document.documentElement.hasAttribute('data-field') ? '#eeeef1' : '#fbfbfd';
   };
   window.addEventListener('scroll', on, { passive: true });
   on();
@@ -287,7 +287,7 @@ document.querySelectorAll('.bridge').forEach((box) => {
       img.alt = small ? small.alt : '';
       // 그림 표(실제 화면·앱 렌더·AI 렌더)도 크게 볼 때 함께 — 어떤 그림인지 늘 밝힌다
       const fc = a.closest('figure')?.querySelector('figcaption');
-      cap.textContent = fc ? fc.textContent.trim() : img.alt; // 설명 줄 앞의 표(.ref-tag)도 함께
+      cap.textContent = a.dataset.cap || (fc ? fc.textContent.trim() : img.alt); // 설명 줄 앞의 표(.ref-tag)도 함께
       x.setAttribute('aria-label', a.dataset.zoom || 'Close');
       d.showModal();
     }),
