@@ -17,7 +17,7 @@ It does not fit character modelling, animation, final structural design (its fra
 
 Ask the person before you install anything. Skip this step if the app is already there.
 
-macOS, about 80 to 95 MB. This reads the current version, checks the SHA-256 and unpacks the app:
+macOS, about 60 to 70 MB. This reads the current version, checks the SHA-256 and unpacks the app:
 
 ```bash
 cd "$(mktemp -d)"
@@ -28,7 +28,7 @@ echo "$(plutil -extract mac.$A.zip.sha256 raw latest.json)  cad.zip" | shasum -a
 ditto -x -k cad.zip /Applications
 ```
 
-Windows, about 70 MB. The installer goes into the user's own folder and needs no administrator rights. We have run every macOS command in this guide, but not yet these Windows ones, so check each step:
+Windows, about 55 MB. The installer goes into the user's own folder and needs no administrator rights. We have run every macOS command in this guide, but not yet these Windows ones, so check each step:
 
 ```powershell
 $j = Invoke-RestMethod https://hypersevenlabs.com/latest-cad.json
@@ -98,26 +98,23 @@ CAD="/Applications/HyperSeven CAD.app/Contents/MacOS/supercad"
 
 Look at the result before you say the work is done:
 
+- Drawing titles, sheet names and the title block come out in English or Korean. Set `SUPERCAD_LANG=en` or `SUPERCAD_LANG=ko` to choose. Without it the app follows the language settings of the computer.
 - `house.png` needs a graphics device. Some agent sandboxes block it, and `render` then reports that it found no adapter. Ask for permission to run that one command outside the sandbox, or look at the drawings instead.
 - The drawing set never needs a graphics device. On macOS, `sips -s format png house-drawings.pdf --out page1.png` turns its first page into a picture. `"$CAD" draw house.sdz -o elevation.svg --kind elevation` writes SVG files.
-- `checks` in the output of `run` lists problems such as an opening outside its wall. An empty list is not proof that the design is right. Compare the stair length with the hole in the slab above it, and the door swings with the stairs. A straight stair is about `rise / 0.18 × 0.28` metres long. A `"kind":"u"` stair turns left on the way up.
+- `checks` in the output of `run` lists problems such as an opening outside its wall. An empty list is not proof that the design is right. `stair_blocked` means the slab above has no hole for the stair, or a hole that is too small. It does not cover round stairs or stairs under a sloped roof. Compare the door swings with the stairs yourself. A straight stair is about `rise / 0.18 × 0.28` metres long. A `"kind":"u"` stair turns left on the way up.
 - Pieces from `library.place` sit with their front left corner at `at`, back to the north. `rotation_deg` 90 turns the back to the west. Treating `at` as the centre puts beds through walls.
 - To count things that run into each other, use [clash.py](https://github.com/dongyoun/hyperseven-cad-mcp/blob/main/houses/clash.py) on the IFC file.
 
 ## 3. Find other commands
 
-There are over 300 ops. Common prefixes are `arch.` (walls, stairs, curtain walls, railings, ceilings), `draft.` (2D drawing), `geom.` (solids and surfaces), `element.` (move, copy, set, delete) and `struct.`. This prints the parameters for one prefix:
+There are over 300 ops. Common prefixes are `arch.` (walls, stairs, curtain walls, railings, ceilings), `draft.` (2D drawing), `geom.` (solids and surfaces), `element.` (move, copy, set, delete) and `struct.`. This prints the parameters for one name or prefix. Without a name, `ops` lists all names. It needs version 1.8.0 or later:
 
 ```bash
 CAD="/Applications/HyperSeven CAD.app/Contents/MacOS/supercad"
-printf '%s\n' \
- '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-06-18","capabilities":{},"clientInfo":{"name":"agent","version":"1"}}}' \
- '{"jsonrpc":"2.0","method":"notifications/initialized"}' \
- '{"jsonrpc":"2.0","id":2,"method":"tools/call","params":{"name":"supercad_ops_help","arguments":{"prefix":"arch.railing"}}}' \
- | "$CAD" mcp | tail -1
+"$CAD" ops arch.railing
 ```
 
-Some descriptions are in Korean. The op names, parameter names and error codes are in English.
+The descriptions in this list and the messages in `checks` are in Korean. The op names, parameter names and codes are in English.
 
 ## 4. Work in the same window as the person (MCP)
 
@@ -135,7 +132,7 @@ Most clients load a new MCP server only in the next session. Use the command lin
 - DWG export writes 3D elements as meshes. BIM meaning is kept in IFC and SDZ, not in DWG.
 - RVT and RFA files can be opened but not saved.
 - A wall attached to a pitched roof is written to IFC as a mesh. Its doors and windows stay linked to it (since version 1.8.0).
-- Drawing titles and messages follow the language of the computer: Korean on a Korean system, English on any other. Put `SUPERCAD_LANG=en` in front of a command to get English everywhere, for example `SUPERCAD_LANG=en "$CAD" sheets house.sdz -o house-drawings.pdf`.
+- Results for structure, U-values, sunlight and building services are reference values for design. They do not replace a check by a licensed engineer.
 - Checks report facts about the model. They are not a building code approval.
 
 Contact: hypersevenlabs@gmail.com · https://hypersevenlabs.com/en/cad
