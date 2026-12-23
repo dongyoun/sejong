@@ -10,8 +10,8 @@
   "guide": "doc-letter",
   "name": "pagenum",
   "file": "doc-letter-pagenum.webp",
-  "w": 402,
-  "h": 255
+  "w": 452,
+  "h": 260
  },
  {
   "guide": "doc-convert",
@@ -25,7 +25,7 @@
   "name": "grid",
   "file": "doc-table-grid.webp",
   "w": 760,
-  "h": 307
+  "h": 300
  },
  {
   "guide": "doc-table",
@@ -81,7 +81,7 @@
   "name": "themes",
   "file": "slide-new-themes.webp",
   "w": 708,
-  "h": 437
+  "h": 748
  },
  {
   "guide": "slide-new",
@@ -109,7 +109,7 @@
   "name": "signature",
   "file": "pdf-sign-signature.webp",
   "w": 588,
-  "h": 402
+  "h": 406
  },
  {
   "guide": "pdf-sign",
@@ -123,7 +123,7 @@
   "name": "pane",
   "file": "ai-connect-pane.webp",
   "w": 340,
-  "h": 653
+  "h": 651
  },
  {
   "guide": "ai-connect",

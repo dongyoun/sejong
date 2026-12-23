@@ -10,15 +10,22 @@
   "guide": "doc-letter",
   "name": "pagenum",
   "file": "doc-letter-pagenum.webp",
-  "w": 388,
-  "h": 256
+  "w": 412,
+  "h": 261
+ },
+ {
+  "guide": "doc-convert",
+  "name": "window",
+  "file": "doc-convert-window.webp",
+  "w": 1280,
+  "h": 800
  },
  {
   "guide": "doc-table",
   "name": "grid",
   "file": "doc-table-grid.webp",
   "w": 760,
-  "h": 308
+  "h": 301
  },
  {
   "guide": "doc-table",
@@ -81,7 +88,7 @@
   "name": "themes",
   "file": "slide-new-themes.webp",
   "w": 708,
-  "h": 440
+  "h": 748
  },
  {
   "guide": "slide-new",
@@ -109,7 +116,7 @@
   "name": "signature",
   "file": "pdf-sign-signature.webp",
   "w": 588,
-  "h": 405
+  "h": 409
  },
  {
   "guide": "pdf-sign",
@@ -152,13 +159,6 @@
   "file": "ai-mcp-result.webp",
   "w": 355,
   "h": 109
- },
- {
-  "guide": "doc-convert",
-  "name": "window",
-  "file": "doc-convert-window.webp",
-  "w": 1280,
-  "h": 800
  },
  {
   "guide": "report",
