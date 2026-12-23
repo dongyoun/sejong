@@ -35,13 +35,16 @@ $j = Invoke-RestMethod https://hypersevenlabs.com/latest-cad.json
 $f = Join-Path $env:TEMP 'HyperSevenCAD.exe'
 Invoke-WebRequest $j.win.x64.exe.url -OutFile $f
 if ((Get-FileHash $f -Algorithm SHA256).Hash -ne $j.win.x64.exe.sha256) { throw 'checksum mismatch' }
-Start-Process $f -ArgumentList '/S' -Wait
+$p = Start-Process $f -ArgumentList '/S' -Wait -PassThru
+if ($p.ExitCode -ne 0) { throw "installer exit code $($p.ExitCode)" }
 ```
+
+Exit code 2 means the app is open and nothing was installed. Ask the person to close it, then run the installer again. If the app was installed before in another folder, it goes into that folder again. The silent install does not open the app.
 
 The command line is then at:
 
 - macOS: `/Applications/HyperSeven CAD.app/Contents/MacOS/supercad`
-- Windows: `%LOCALAPPDATA%\Programs\HyperSeven CAD\supercad.com`
+- Windows: `%LOCALAPPDATA%\Programs\HyperSeven CAD\supercad.com` (use `.com`, not `.exe`: the shell does not wait for `supercad.exe`)
 
 ## 2. Build a two-storey house
 
