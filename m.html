@@ -47,7 +47,7 @@
 <script>
     // 휴대폰 바로가기: 스토어가 열려 있으면 그 스토어로, 아니면 홈의 모바일 칸으로 (주소는 site.json mobile.office)
     (function () {
-      var go = {"ios":"","android":""}, ua = navigator.userAgent;
+      var go = {"ios":"https://apps.apple.com/app/id6849680558","android":""}, ua = navigator.userAgent;
       var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
       var to = ios ? go.ios : /Android/.test(ua) ? go.android : '';
       location.replace(to || './#mobile');
@@ -55,10 +55,11 @@
   </script>
   <main class="wrap" style="padding: 120px 0; text-align: center">
     <h1>하이퍼세븐 모바일</h1>
-      <ul class="mo-stores" aria-label="모바일 앱 스토어">
-        <li><b>App Store</b><span>출시 준비 중</span></li>
+      <ul class="mo-stores" aria-label="하이퍼세븐 오피스 모바일 받기">
+        <li><a href="https://apps.apple.com/app/id6849680558" target="_blank" rel="noopener"><b>App Store</b></a><span>아이폰 · 아이패드</span></li>
         <li><b>Google Play</b><span>출시 준비 중</span></li>
       </ul>
+      <p class="mo-next">하이퍼세븐 캐드 모바일<span>출시 준비 중</span></p>
   </main>
 
 
