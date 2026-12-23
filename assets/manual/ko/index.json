@@ -42,20 +42,6 @@
   "h": 200
  },
  {
-  "guide": "doc-ink",
-  "name": "tools",
-  "file": "doc-ink-tools.webp",
-  "w": 392,
-  "h": 62
- },
- {
-  "guide": "doc-ink",
-  "name": "pen",
-  "file": "doc-ink-pen.webp",
-  "w": 355,
-  "h": 90
- },
- {
   "guide": "sheet-sum",
   "name": "list",
   "file": "sheet-sum-list.webp",
@@ -126,27 +112,6 @@
   "h": 221
  },
  {
-  "guide": "ai-connect",
-  "name": "pane",
-  "file": "ai-connect-pane.webp",
-  "w": 340,
-  "h": 653
- },
- {
-  "guide": "ai-connect",
-  "name": "setup",
-  "file": "ai-connect-setup.webp",
-  "w": 339,
-  "h": 577
- },
- {
-  "guide": "ai-connect",
-  "name": "local",
-  "file": "ai-connect-local.webp",
-  "w": 339,
-  "h": 337
- },
- {
   "guide": "ai-mcp",
   "name": "connect",
   "file": "ai-mcp-connect.webp",
@@ -166,5 +131,40 @@
   "file": "report-dialog.webp",
   "w": 548,
   "h": 432
+ },
+ {
+  "guide": "doc-ink",
+  "name": "tools",
+  "file": "doc-ink-tools.webp",
+  "w": 392,
+  "h": 62
+ },
+ {
+  "guide": "doc-ink",
+  "name": "pen",
+  "file": "doc-ink-pen.webp",
+  "w": 355,
+  "h": 90
+ },
+ {
+  "guide": "ai-connect",
+  "name": "pane",
+  "file": "ai-connect-pane.webp",
+  "w": 340,
+  "h": 653
+ },
+ {
+  "guide": "ai-connect",
+  "name": "setup",
+  "file": "ai-connect-setup.webp",
+  "w": 339,
+  "h": 577
+ },
+ {
+  "guide": "ai-connect",
+  "name": "local",
+  "file": "ai-connect-local.webp",
+  "w": 339,
+  "h": 337
  }
 ]
