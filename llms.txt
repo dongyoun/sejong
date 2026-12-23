@@ -35,6 +35,9 @@
 
 ## 하이퍼세븐 캐드 — 에이전트 연결 · CAD for agents
 
+- Start here (install, build a house, connect): https://hypersevenlabs.com/cad/agents.md
+- Examples and plugin: https://github.com/dongyoun/hyperseven-cad-mcp
+- No window needed: `supercad run house.json -o house.sdz -o house.ifc` builds a model from JSON; `supercad sheets house.sdz -o set.pdf` writes the drawing set. macOS and Windows. No Linux build.
 - MCP 서버, 맥: `claude mcp add hyperseven-cad -- "/Applications/HyperSeven CAD.app/Contents/MacOS/supercad" mcp`
 - 정확한 명령은 앱 오른쪽 **AI** 탭의 '연결 방법'(복사 단추)이나 `supercad mcp-config` 가 알려 준다(윈도우 포함).
 - 창이 떠 있으면 에이전트는 사람이 보는 그 창에서 일한다.

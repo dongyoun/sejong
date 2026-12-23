@@ -1,0 +1,870 @@
+[
+ {
+  "op": "arch.level.create",
+  "name": "Ground",
+  "z": 0.0
+ },
+ {
+  "op": "arch.level.create",
+  "name": "Upper",
+  "z": 3.4
+ },
+ {
+  "op": "arch.level.create",
+  "name": "Roof",
+  "z": 6.8
+ },
+ {
+  "op": "arch.slab.create",
+  "outline": [
+   [
+    -0.12,
+    -0.12
+   ],
+   [
+    18.12,
+    -0.12
+   ],
+   [
+    18.12,
+    12.12
+   ],
+   [
+    -0.12,
+    12.12
+   ]
+  ],
+  "holes": [],
+  "level": "Ground"
+ },
+ {
+  "op": "arch.walls.rect",
+  "min": [
+   0,
+   0
+  ],
+  "max": [
+   18,
+   12
+  ],
+  "level": "Ground",
+  "height": 3.4,
+  "thickness": 0.24
+ },
+ {
+  "op": "arch.wall.create",
+  "axis": [
+   [
+    7,
+    0
+   ],
+   [
+    7,
+    12
+   ]
+  ],
+  "height": 3.4,
+  "thickness": 0.16,
+  "level": "Ground"
+ },
+ {
+  "op": "arch.wall.create",
+  "axis": [
+   [
+    11,
+    0
+   ],
+   [
+    11,
+    12
+   ]
+  ],
+  "height": 3.4,
+  "thickness": 0.16,
+  "level": "Ground"
+ },
+ {
+  "op": "arch.window.place",
+  "host": "$4.ids.0",
+  "offset": 0.6599999999999999,
+  "width": 1.58,
+  "height": 1.95,
+  "sill": 0.65,
+  "kind": "double_casement"
+ },
+ {
+  "op": "arch.window.place",
+  "host": "$4.ids.2",
+  "offset": 15.760000000000002,
+  "width": 1.58,
+  "height": 1.95,
+  "sill": 0.65,
+  "kind": "double_casement"
+ },
+ {
+  "op": "arch.window.place",
+  "host": "$4.ids.0",
+  "offset": 2.71,
+  "width": 1.58,
+  "height": 1.95,
+  "sill": 0.65,
+  "kind": "double_casement"
+ },
+ {
+  "op": "arch.window.place",
+  "host": "$4.ids.2",
+  "offset": 13.71,
+  "width": 1.58,
+  "height": 1.95,
+  "sill": 0.65,
+  "kind": "double_casement"
+ },
+ {
+  "op": "arch.window.place",
+  "host": "$4.ids.0",
+  "offset": 4.76,
+  "width": 1.58,
+  "height": 1.95,
+  "sill": 0.65,
+  "kind": "double_casement"
+ },
+ {
+  "op": "arch.window.place",
+  "host": "$4.ids.2",
+  "offset": 11.66,
+  "width": 1.58,
+  "height": 1.95,
+  "sill": 0.65,
+  "kind": "double_casement"
+ },
+ {
+  "op": "arch.window.place",
+  "host": "$4.ids.0",
+  "offset": 11.66,
+  "width": 1.58,
+  "height": 1.95,
+  "sill": 0.65,
+  "kind": "double_casement"
+ },
+ {
+  "op": "arch.window.place",
+  "host": "$4.ids.2",
+  "offset": 4.760000000000001,
+  "width": 1.58,
+  "height": 1.95,
+  "sill": 0.65,
+  "kind": "double_casement"
+ },
+ {
+  "op": "arch.window.place",
+  "host": "$4.ids.0",
+  "offset": 13.71,
+  "width": 1.58,
+  "height": 1.95,
+  "sill": 0.65,
+  "kind": "double_casement"
+ },
+ {
+  "op": "arch.window.place",
+  "host": "$4.ids.2",
+  "offset": 2.71,
+  "width": 1.58,
+  "height": 1.95,
+  "sill": 0.65,
+  "kind": "double_casement"
+ },
+ {
+  "op": "arch.window.place",
+  "host": "$4.ids.0",
+  "offset": 15.760000000000002,
+  "width": 1.58,
+  "height": 1.95,
+  "sill": 0.65,
+  "kind": "double_casement"
+ },
+ {
+  "op": "arch.window.place",
+  "host": "$4.ids.2",
+  "offset": 0.6599999999999993,
+  "width": 1.58,
+  "height": 1.95,
+  "sill": 0.65,
+  "kind": "double_casement"
+ },
+ {
+  "op": "arch.window.place",
+  "host": "$4.ids.1",
+  "offset": 0.51,
+  "width": 2.08,
+  "height": 1.95,
+  "sill": 0.65,
+  "kind": "double_casement"
+ },
+ {
+  "op": "arch.window.place",
+  "host": "$4.ids.3",
+  "offset": 0.51,
+  "width": 2.08,
+  "height": 1.95,
+  "sill": 0.65,
+  "kind": "double_casement"
+ },
+ {
+  "op": "arch.window.place",
+  "host": "$4.ids.1",
+  "offset": 3.41,
+  "width": 2.08,
+  "height": 1.95,
+  "sill": 0.65,
+  "kind": "double_casement"
+ },
+ {
+  "op": "arch.window.place",
+  "host": "$4.ids.3",
+  "offset": 3.41,
+  "width": 2.08,
+  "height": 1.95,
+  "sill": 0.65,
+  "kind": "double_casement"
+ },
+ {
+  "op": "arch.window.place",
+  "host": "$4.ids.1",
+  "offset": 6.51,
+  "width": 2.08,
+  "height": 1.95,
+  "sill": 0.65,
+  "kind": "double_casement"
+ },
+ {
+  "op": "arch.window.place",
+  "host": "$4.ids.3",
+  "offset": 6.51,
+  "width": 2.08,
+  "height": 1.95,
+  "sill": 0.65,
+  "kind": "double_casement"
+ },
+ {
+  "op": "arch.window.place",
+  "host": "$4.ids.1",
+  "offset": 9.41,
+  "width": 2.08,
+  "height": 1.95,
+  "sill": 0.65,
+  "kind": "double_casement"
+ },
+ {
+  "op": "arch.window.place",
+  "host": "$4.ids.3",
+  "offset": 9.41,
+  "width": 2.08,
+  "height": 1.95,
+  "sill": 0.65,
+  "kind": "double_casement"
+ },
+ {
+  "op": "arch.door.place",
+  "host": "$5",
+  "offset": 0.795,
+  "width": 1.45,
+  "height": 2.35,
+  "kind": "double_glass"
+ },
+ {
+  "op": "arch.door.place",
+  "host": "$6",
+  "offset": 3.975,
+  "width": 1.45,
+  "height": 2.35,
+  "kind": "double_glass"
+ },
+ {
+  "op": "arch.door.place",
+  "host": "$4.ids.0",
+  "offset": 7.9,
+  "width": 2.2,
+  "height": 2.35,
+  "kind": "double_glass"
+ },
+ {
+  "op": "arch.window.place",
+  "host": "$4.ids.2",
+  "offset": 8.15,
+  "width": 1.7,
+  "height": 0.65,
+  "sill": 1.95,
+  "kind": "double_casement"
+ },
+ {
+  "op": "arch.wall.create",
+  "axis": [
+   [
+    7,
+    9.5
+   ],
+   [
+    11,
+    9.5
+   ]
+  ],
+  "height": 3.4,
+  "thickness": 0.16,
+  "level": "Ground"
+ },
+ {
+  "op": "arch.door.place",
+  "host": "$31",
+  "offset": 2.45,
+  "width": 1,
+  "height": 2.35,
+  "kind": "single"
+ },
+ {
+  "op": "arch.stair.create",
+  "at": [
+   7.95,
+   2.55
+  ],
+  "dir_deg": 90,
+  "rise": 3.4,
+  "riser": 0.17,
+  "tread": 0.28,
+  "width": 1.5,
+  "kind": "straight",
+  "level": "Ground"
+ },
+ {
+  "op": "arch.slab.create",
+  "level": "Ground",
+  "outline": [
+   [
+    6.65,
+    -2.3
+   ],
+   [
+    11.35,
+    -2.3
+   ],
+   [
+    11.35,
+    -0.12
+   ],
+   [
+    6.65,
+    -0.12
+   ]
+  ]
+ },
+ {
+  "op": "arch.column.create",
+  "at": [
+   7.0,
+   -1.85
+  ],
+  "width": 0.2,
+  "height": 3.15,
+  "level": "Ground"
+ },
+ {
+  "op": "arch.column.create",
+  "at": [
+   7.38,
+   -1.85
+  ],
+  "width": 0.2,
+  "height": 3.15,
+  "level": "Ground"
+ },
+ {
+  "op": "arch.column.create",
+  "at": [
+   10.62,
+   -1.85
+  ],
+  "width": 0.2,
+  "height": 3.15,
+  "level": "Ground"
+ },
+ {
+  "op": "arch.column.create",
+  "at": [
+   11.0,
+   -1.85
+  ],
+  "width": 0.2,
+  "height": 3.15,
+  "level": "Ground"
+ },
+ {
+  "op": "arch.beam.create",
+  "a": [
+   6.65,
+   -1.15,
+   3.4
+  ],
+  "b": [
+   11.35,
+   -1.15,
+   3.4
+  ],
+  "width": 2.3,
+  "height": 0.25,
+  "level": "Ground"
+ },
+ {
+  "op": "arch.room.auto",
+  "level": "Ground",
+  "at": [
+   3,
+   6
+  ],
+  "name": "Reading room"
+ },
+ {
+  "op": "arch.room.auto",
+  "level": "Ground",
+  "at": [
+   10,
+   4
+  ],
+  "name": "Entrance hall"
+ },
+ {
+  "op": "arch.room.auto",
+  "level": "Ground",
+  "at": [
+   14,
+   5
+  ],
+  "name": "Children's room"
+ },
+ {
+  "op": "arch.room.auto",
+  "level": "Ground",
+  "at": [
+   9,
+   11
+  ],
+  "name": "Toilet"
+ },
+ {
+  "op": "arch.slab.create",
+  "outline": [
+   [
+    -0.12,
+    -0.12
+   ],
+   [
+    18.12,
+    -0.12
+   ],
+   [
+    18.12,
+    12.12
+   ],
+   [
+    -0.12,
+    12.12
+   ]
+  ],
+  "holes": [
+   [
+    [
+     7.12,
+     2.55
+    ],
+    [
+     8.78,
+     2.55
+    ],
+    [
+     8.78,
+     8.15
+    ],
+    [
+     7.12,
+     8.15
+    ]
+   ]
+  ],
+  "level": "Upper"
+ },
+ {
+  "op": "arch.walls.rect",
+  "min": [
+   0,
+   0
+  ],
+  "max": [
+   18,
+   12
+  ],
+  "level": "Upper",
+  "height": 3.4,
+  "thickness": 0.24
+ },
+ {
+  "op": "arch.wall.create",
+  "axis": [
+   [
+    7,
+    0
+   ],
+   [
+    7,
+    12
+   ]
+  ],
+  "height": 3.4,
+  "thickness": 0.16,
+  "level": "Upper"
+ },
+ {
+  "op": "arch.wall.create",
+  "axis": [
+   [
+    11,
+    0
+   ],
+   [
+    11,
+    12
+   ]
+  ],
+  "height": 3.4,
+  "thickness": 0.16,
+  "level": "Upper"
+ },
+ {
+  "op": "arch.window.place",
+  "host": "$45.ids.0",
+  "offset": 0.6599999999999999,
+  "width": 1.58,
+  "height": 1.95,
+  "sill": 0.65,
+  "kind": "double_casement"
+ },
+ {
+  "op": "arch.window.place",
+  "host": "$45.ids.2",
+  "offset": 15.760000000000002,
+  "width": 1.58,
+  "height": 1.95,
+  "sill": 0.65,
+  "kind": "double_casement"
+ },
+ {
+  "op": "arch.window.place",
+  "host": "$45.ids.0",
+  "offset": 2.71,
+  "width": 1.58,
+  "height": 1.95,
+  "sill": 0.65,
+  "kind": "double_casement"
+ },
+ {
+  "op": "arch.window.place",
+  "host": "$45.ids.2",
+  "offset": 13.71,
+  "width": 1.58,
+  "height": 1.95,
+  "sill": 0.65,
+  "kind": "double_casement"
+ },
+ {
+  "op": "arch.window.place",
+  "host": "$45.ids.0",
+  "offset": 4.76,
+  "width": 1.58,
+  "height": 1.95,
+  "sill": 0.65,
+  "kind": "double_casement"
+ },
+ {
+  "op": "arch.window.place",
+  "host": "$45.ids.2",
+  "offset": 11.66,
+  "width": 1.58,
+  "height": 1.95,
+  "sill": 0.65,
+  "kind": "double_casement"
+ },
+ {
+  "op": "arch.window.place",
+  "host": "$45.ids.0",
+  "offset": 11.66,
+  "width": 1.58,
+  "height": 1.95,
+  "sill": 0.65,
+  "kind": "double_casement"
+ },
+ {
+  "op": "arch.window.place",
+  "host": "$45.ids.2",
+  "offset": 4.760000000000001,
+  "width": 1.58,
+  "height": 1.95,
+  "sill": 0.65,
+  "kind": "double_casement"
+ },
+ {
+  "op": "arch.window.place",
+  "host": "$45.ids.0",
+  "offset": 13.71,
+  "width": 1.58,
+  "height": 1.95,
+  "sill": 0.65,
+  "kind": "double_casement"
+ },
+ {
+  "op": "arch.window.place",
+  "host": "$45.ids.2",
+  "offset": 2.71,
+  "width": 1.58,
+  "height": 1.95,
+  "sill": 0.65,
+  "kind": "double_casement"
+ },
+ {
+  "op": "arch.window.place",
+  "host": "$45.ids.0",
+  "offset": 15.760000000000002,
+  "width": 1.58,
+  "height": 1.95,
+  "sill": 0.65,
+  "kind": "double_casement"
+ },
+ {
+  "op": "arch.window.place",
+  "host": "$45.ids.2",
+  "offset": 0.6599999999999993,
+  "width": 1.58,
+  "height": 1.95,
+  "sill": 0.65,
+  "kind": "double_casement"
+ },
+ {
+  "op": "arch.window.place",
+  "host": "$45.ids.1",
+  "offset": 0.51,
+  "width": 2.08,
+  "height": 1.95,
+  "sill": 0.65,
+  "kind": "double_casement"
+ },
+ {
+  "op": "arch.window.place",
+  "host": "$45.ids.3",
+  "offset": 0.51,
+  "width": 2.08,
+  "height": 1.95,
+  "sill": 0.65,
+  "kind": "double_casement"
+ },
+ {
+  "op": "arch.window.place",
+  "host": "$45.ids.1",
+  "offset": 3.41,
+  "width": 2.08,
+  "height": 1.95,
+  "sill": 0.65,
+  "kind": "double_casement"
+ },
+ {
+  "op": "arch.window.place",
+  "host": "$45.ids.3",
+  "offset": 3.41,
+  "width": 2.08,
+  "height": 1.95,
+  "sill": 0.65,
+  "kind": "double_casement"
+ },
+ {
+  "op": "arch.window.place",
+  "host": "$45.ids.1",
+  "offset": 6.51,
+  "width": 2.08,
+  "height": 1.95,
+  "sill": 0.65,
+  "kind": "double_casement"
+ },
+ {
+  "op": "arch.window.place",
+  "host": "$45.ids.3",
+  "offset": 6.51,
+  "width": 2.08,
+  "height": 1.95,
+  "sill": 0.65,
+  "kind": "double_casement"
+ },
+ {
+  "op": "arch.window.place",
+  "host": "$45.ids.1",
+  "offset": 9.41,
+  "width": 2.08,
+  "height": 1.95,
+  "sill": 0.65,
+  "kind": "double_casement"
+ },
+ {
+  "op": "arch.window.place",
+  "host": "$45.ids.3",
+  "offset": 9.41,
+  "width": 2.08,
+  "height": 1.95,
+  "sill": 0.65,
+  "kind": "double_casement"
+ },
+ {
+  "op": "arch.door.place",
+  "host": "$46",
+  "offset": 8.925,
+  "width": 1.45,
+  "height": 2.35,
+  "kind": "double_glass"
+ },
+ {
+  "op": "arch.door.place",
+  "host": "$47",
+  "offset": 3.975,
+  "width": 1.45,
+  "height": 2.35,
+  "kind": "double_glass"
+ },
+ {
+  "op": "arch.wall.create",
+  "axis": [
+   [
+    11,
+    6.5
+   ],
+   [
+    18,
+    6.5
+   ]
+  ],
+  "height": 3.4,
+  "thickness": 0.16,
+  "level": "Upper"
+ },
+ {
+  "op": "arch.door.place",
+  "host": "$47",
+  "offset": 9.25,
+  "width": 1,
+  "height": 2.35,
+  "kind": "single"
+ },
+ {
+  "op": "arch.window.place",
+  "host": "$45.ids.0",
+  "offset": 7.55,
+  "width": 2.9,
+  "height": 1.95,
+  "sill": 0.65,
+  "kind": "double_casement"
+ },
+ {
+  "op": "arch.window.place",
+  "host": "$45.ids.2",
+  "offset": 7.55,
+  "width": 2.9,
+  "height": 1.95,
+  "sill": 0.65,
+  "kind": "double_casement"
+ },
+ {
+  "op": "arch.railing.create",
+  "level": "Upper",
+  "path": [
+   [
+    7.1,
+    2.55
+   ],
+   [
+    8.78,
+    2.55
+   ],
+   [
+    8.78,
+    8.15
+   ]
+  ],
+  "height": 1.1
+ },
+ {
+  "op": "arch.roof.create",
+  "outline": [
+   [
+    0,
+    0
+   ],
+   [
+    18,
+    0
+   ],
+   [
+    18,
+    12
+   ],
+   [
+    0,
+    12
+   ]
+  ],
+  "level": "Roof",
+  "kind": "gable",
+  "overhang": 0.8,
+  "slope_deg": 20
+ },
+ {
+  "op": "arch.wall.attach",
+  "ids": [
+   "$45.ids.1",
+   "$45.ids.3",
+   "$46",
+   "$47",
+   "$70",
+   "$45.ids.0",
+   "$45.ids.2"
+  ],
+  "roof": "$75"
+ },
+ {
+  "op": "arch.room.auto",
+  "level": "Upper",
+  "at": [
+   3,
+   5
+  ],
+  "name": "Study room"
+ },
+ {
+  "op": "arch.room.auto",
+  "level": "Upper",
+  "at": [
+   10,
+   6
+  ],
+  "name": "Landing"
+ },
+ {
+  "op": "arch.room.auto",
+  "level": "Upper",
+  "at": [
+   14,
+   4
+  ],
+  "name": "Meeting room"
+ },
+ {
+  "op": "arch.room.auto",
+  "level": "Upper",
+  "at": [
+   14,
+   9
+  ],
+  "name": "Staff office"
+ }
+]

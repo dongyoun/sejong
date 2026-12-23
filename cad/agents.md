@@ -1,0 +1,136 @@
+# HyperSeven CAD for AI agents
+
+HyperSeven CAD is a free architecture CAD and BIM app for macOS and Windows, made by HyperSeven Labs. The app contains a command line and an MCP server. An agent can build a building from a JSON file and get IFC, DWG, a PDF drawing set and a rendered image, with no window, no sign-in and no API key.
+
+## When it fits
+
+Use it when the result has to be a building rather than a picture of one:
+
+- walls, slabs, doors, windows, stairs, roofs and rooms as BIM elements, saved as IFC
+- floor plans, sections, elevations and a titled drawing set in PDF, or plans in SVG
+- room areas and quantities read back from the model
+- opening DWG, DXF, SKP, 3DM, STEP, IFC, RVT or RFA files and saving DWG, DXF, SKP, 3DM, STEP, IFC, glTF or OBJ
+
+It does not fit character modelling, animation, structural analysis, saving RVT files, or Linux (there is no Linux build).
+
+## 1. Install
+
+Ask the person before you install anything. Skip this step if the app is already there.
+
+macOS, about 80 to 95 MB. This reads the current version, checks the SHA-256 and unpacks the app:
+
+```bash
+cd "$(mktemp -d)"
+curl -fsSL https://hypersevenlabs.com/latest-cad.json -o latest.json
+A=$([ "$(uname -m)" = arm64 ] && echo arm64 || echo x64)
+curl -fL "$(plutil -extract mac.$A.zip.url raw latest.json)" -o cad.zip
+echo "$(plutil -extract mac.$A.zip.sha256 raw latest.json)  cad.zip" | shasum -a 256 -c -
+ditto -x -k cad.zip /Applications
+```
+
+Windows, about 70 MB. The installer goes into the user's own folder and needs no administrator rights:
+
+```powershell
+$j = Invoke-RestMethod https://hypersevenlabs.com/latest-cad.json
+$f = Join-Path $env:TEMP 'HyperSevenCAD.exe'
+Invoke-WebRequest $j.win.x64.exe.url -OutFile $f
+if ((Get-FileHash $f -Algorithm SHA256).Hash -ne $j.win.x64.exe.sha256) { throw 'checksum mismatch' }
+Start-Process $f -ArgumentList '/S' -Wait
+```
+
+The command line is then at:
+
+- macOS: `/Applications/HyperSeven CAD.app/Contents/MacOS/supercad`
+- Windows: `%LOCALAPPDATA%\Programs\HyperSeven CAD\supercad.com`
+
+## 2. Build a two-storey house
+
+Units are metres and degrees. Plan north is +y. `$3` is the id made by op number 3, counting from 0. `$3.ids.0` is the first id when an op makes several. Walls from `arch.walls.rect` come in the order south, east, north, west, and each wall starts at its counterclockwise corner, so a door `offset` counts from there. `arch.wall.attach` carries walls up to the underside of a pitched roof; without it there is a gap under the roof. The whole file is applied together: if one op fails, nothing is saved, the exit code is 1, and the message names the op.
+
+Save this as `house.json`:
+
+```json
+[
+ {"op":"arch.level.create","name":"1F","z":0.0},
+ {"op":"arch.level.create","name":"2F","z":3.0},
+ {"op":"arch.level.create","name":"RF","z":6.0},
+
+ {"op":"arch.slab.create","outline":[[0,0],[10,0],[10,8],[0,8]],"level":"1F"},
+ {"op":"arch.walls.rect","min":[0,0],"max":[10,8],"level":"1F","height":3.0,"thickness":0.2},
+ {"op":"arch.wall.create","axis":[[6,0],[6,8]],"level":"1F","height":3.0,"thickness":0.15},
+ {"op":"arch.door.place","host":"$4.ids.0","offset":2.0,"width":1.0},
+ {"op":"arch.door.place","host":"$5","offset":3.0,"width":0.9},
+ {"op":"arch.window.place","host":"$4.ids.1","offset":3.0,"width":1.8,"sill":0.9},
+ {"op":"arch.window.place","host":"$4.ids.2","offset":6.0,"width":1.8,"sill":0.9},
+ {"op":"arch.stair.create","at":[1.0,2.0],"dir_deg":90,"rise":3.0,"width":1.0,"kind":"straight","level":"1F"},
+
+ {"op":"arch.slab.create","outline":[[0,0],[10,0],[10,8],[0,8]],"holes":[[[0.4,1.8],[1.6,1.8],[1.6,7.0],[0.4,7.0]]],"level":"2F"},
+ {"op":"arch.walls.rect","min":[0,0],"max":[10,8],"level":"2F","height":3.0,"thickness":0.2},
+ {"op":"arch.wall.create","axis":[[5,0],[5,8]],"level":"2F","height":3.0,"thickness":0.15},
+ {"op":"arch.door.place","host":"$13","offset":4.0,"width":0.9},
+ {"op":"arch.window.place","host":"$12.ids.0","offset":1.5,"width":1.8,"sill":0.9},
+ {"op":"arch.window.place","host":"$12.ids.1","offset":3.0,"width":1.8,"sill":0.9},
+
+ {"op":"arch.roof.create","outline":[[-0.5,-0.5],[10.5,-0.5],[10.5,8.5],[-0.5,8.5]],"kind":"gable","level":"RF"},
+ {"op":"arch.wall.attach","ids":["$12.ids.0","$12.ids.1","$12.ids.2","$12.ids.3","$13"],"roof":"$17"},
+
+ {"op":"arch.room.auto","level":"1F","at":[4,4],"name":"Living room"},
+ {"op":"arch.room.auto","level":"1F","at":[8,4],"name":"Kitchen"},
+ {"op":"arch.room.auto","level":"2F","at":[3,4],"name":"Bedroom 1"},
+ {"op":"arch.room.auto","level":"2F","at":[8,4],"name":"Bedroom 2"}
+]
+```
+
+Then run:
+
+```bash
+CAD="/Applications/HyperSeven CAD.app/Contents/MacOS/supercad"
+"$CAD" run house.json -o house.sdz -o house.ifc -o house.dwg
+"$CAD" sheets house.sdz -o house-drawings.pdf
+"$CAD" render house.sdz -o house.png
+"$CAD" info house.ifc
+```
+
+`house.sdz` is the editable source. The person can open it in the app. Change the numbers in `house.json` and run it again to change the house. To add to an existing file, use `--base house.sdz`.
+
+Look at the result before you say the work is done:
+
+- `house.png` needs a graphics device. Some agent sandboxes block it, and `render` then reports that it found no adapter. Ask for permission to run that one command outside the sandbox, or look at the drawings instead.
+- The drawing set never needs a graphics device. On macOS, `sips -s format png house-drawings.pdf --out page1.png` turns its first page into a picture. `"$CAD" draw house.sdz -o elevation.svg --kind elevation` writes SVG files.
+- `checks` in the output of `run` lists problems such as an opening outside its wall. An empty list is not proof that the design is right. Compare the stair length with the hole in the slab above it, and the door swings with the stairs. A straight stair is about `rise / 0.18 × 0.28` metres long.
+
+## 3. Find other commands
+
+There are over 300 ops. Common prefixes are `arch.` (walls, stairs, curtain walls, railings, ceilings), `draft.` (2D drawing), `geom.` (solids and surfaces), `element.` (move, copy, set, delete) and `struct.`. This prints the parameters for one prefix:
+
+```bash
+CAD="/Applications/HyperSeven CAD.app/Contents/MacOS/supercad"
+printf '%s\n' \
+ '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-06-18","capabilities":{},"clientInfo":{"name":"agent","version":"1"}}}' \
+ '{"jsonrpc":"2.0","method":"notifications/initialized"}' \
+ '{"jsonrpc":"2.0","id":2,"method":"tools/call","params":{"name":"supercad_ops_help","arguments":{"prefix":"arch.railing"}}}' \
+ | "$CAD" mcp | tail -1
+```
+
+Some descriptions and messages are in Korean. The op names, parameter names and error codes are in English.
+
+## 4. Work in the same window as the person (MCP)
+
+When the app window is open, the MCP server edits the document in that window. The person watches the changes arrive as purple proposals and accepts or rejects them. When no window is open, the server works on its own document.
+
+```bash
+claude mcp add hyperseven-cad -- "/Applications/HyperSeven CAD.app/Contents/MacOS/supercad" mcp
+codex mcp add hyperseven-cad -- "/Applications/HyperSeven CAD.app/Contents/MacOS/supercad" mcp
+```
+
+Most clients load a new MCP server only in the next session. Use the command line above to finish the current request. `supercad mcp-config` prints the exact lines for this computer, Windows included.
+
+## Limits to tell the person
+
+- DWG export writes 3D elements as meshes. BIM meaning is kept in IFC and SDZ, not in DWG.
+- RVT and RFA files can be opened but not saved.
+- A wall attached to a pitched roof is written to IFC as a mesh, and its doors and windows are not linked to it as openings (version 1.7.3). Walls that are not attached keep the link.
+- Drawing titles are in Korean.
+- Checks report facts about the model. They are not a building code approval.
+
+Contact: hypersevenlabs@gmail.com · https://hypersevenlabs.com/en/cad

@@ -87,6 +87,13 @@
 [data-page] :is(.give, .tracks) { margin-top: 0 } [data-page] .track { display: flex; flex-direction: column; align-items: start } [data-page] .track .link { display: inline-flex; align-items: center; min-height: 44px; margin-top: auto; padding-top: 12px }
 [data-page] .give-card { padding: 24px 0 } [data-page] .give-qr img { border-radius: 10px; background: #fff } [data-page] .give-card[hidden] { display: none } [data-page] .notes-sponsor { text-align: left } [data-page] .give-note { margin-inline: 0; padding-inline: 0 }
 
+/* AI에게 맡기기(agents): 붙여 넣을 글과 명령 — 옅은 판 하나에 글과 복사 단추 */
+.paste { display: flex; flex-direction: column; align-items: start; gap: 18px; min-width: 0; padding: var(--inset); border-radius: var(--r); background: var(--panel) } .hero .paste { width: min(100%, 660px) }
+[data-page] .paste code { display: block; padding: 0; background: none; font: 500 16.5px/1.7 var(--font); letter-spacing: -.02em; color: var(--ink); overflow-wrap: anywhere } .paste .btn { margin-top: auto }
+[data-page] .paste.cmd { gap: 12px } [data-page] .paste.cmd h3 { font-size: 18.5px; font-weight: var(--w3); letter-spacing: -.034em } [data-page] .paste.cmd code { font: 400 14px/1.65 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 0; color: var(--text) }
+.lib-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap); align-items: stretch; margin-top: var(--gap) } [data-page] #library .window { box-shadow: none } .lib-pair .plan { display: flex; align-items: center; padding: var(--inset); background: var(--panel) } .lib-pair .plan img { mix-blend-mode: multiply } .lib-pair .cbox { align-content: center } [data-page] .lib-pair dd a { color: var(--ink); text-decoration: none } [data-page] .lib-pair dd .fmt { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px } [data-page] .lib-pair dd a:hover .fmt { text-decoration-thickness: 2px }
+@media (max-width: 860px) { .lib-pair { grid-template-columns: minmax(0, 1fr) } }
+
 /* 문서 쪽(매뉴얼·약관·로그인·내 계정): 첫 화면이 없어 오른쪽 위에 같은 빛을 옅게 둔다 */
 [data-page] body:not(:has(.hero)) { background: radial-gradient(ellipse 34% 460px at 104% 60px, rgb(255 176 158 / .62), rgb(255 214 202 / .4) 45%, rgb(246 242 255 / .5) 72%, transparent) no-repeat, #fff }
 [data-page] main:not(:has(.hero)) { padding-top: clamp(32px, 4.400vw, 68px) }
