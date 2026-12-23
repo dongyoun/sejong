@@ -64,7 +64,7 @@
           <a href="#plan">Briefing · regulations</a>
           <div class="grp">Authoring — Feature Map</div>
           <a href="#authoring">Workspaces</a>
-          <a href="#ws-draft">2D Drafting</a>
+          <a href="#ws-draft">CAD Drafting</a>
           <a href="#ws-model">3D Modeling</a>
           <a href="#ws-surface">Surface Modeling</a>
           <a href="#ws-bim">BIM Design</a>
@@ -86,7 +86,7 @@
             <table>
               <thead><tr><th>Workspace</th><th>What it does</th></tr></thead>
               <tbody>
-                <tr><td><a href="#ws-draft">2D Drafting</a></td><td>Draw plan drawings with lines, circles and dimensions, like using a ruler on paper (DWG, DXF)</td></tr>
+                <tr><td><a href="#ws-draft">CAD Drafting</a></td><td>Draw plan drawings with lines, circles and dimensions, like using a ruler on paper (DWG, DXF)</td></tr>
                 <tr><td><a href="#ws-model">3D Modeling</a></td><td>Draw faces and push and pull them to make solids quickly (SKP)</td></tr>
                 <tr><td><a href="#ws-surface">Surface Modeling</a></td><td>Draw curves and join them into surfaces to make smooth, precise forms (3DM, STEP)</td></tr>
                 <tr><td><a href="#ws-bim">BIM Design</a></td><td>BIM is a building information model. You build with parts such as walls, doors, windows and floors, not lines. Plans, sections and quantity tables follow automatically (IFC, RVT)</td></tr>
@@ -95,7 +95,7 @@
               </tbody>
             </table>
           </div>
-          <figure><div class="window dark"><img src="../assets/manual/cad/en/q-atlas.webp" loading="lazy" width="1600" height="1012" alt="The Feature Map view of Find, with the tool groups of every workspace laid out in one window"></div><figcaption>The app's Feature Map (⌘K), in the same order as Workspaces on this page.</figcaption></figure>
+          <figure><div class="window dark"><img src="../assets/manual/cad/en/q-atlas.webp" loading="lazy" width="1600" height="1004" alt="The Feature Map view of Find, with the tool groups of every workspace laid out in one window"></div><figcaption>The app's Feature Map (⌘K), in the same order as Workspaces on this page.</figcaption></figure>
           <p>Commands you know from other programs run by that name on the command line and in Find (<kbd>⌘K</kbd>). Of the 2,919 commands of AutoCAD, Rhino, SketchUp, Revit and Archicad taken on, 2,916 are marked “works” (the main path and main options work; not compared one by one with the original), and 3 work in part. These commands run by name even when they are not on the Feature Map.</p>
         </section>
 
@@ -120,7 +120,7 @@
               <thead><tr><th>Stage</th><th>Module</th><th>What it does</th></tr></thead>
               <tbody>
                 <tr><td>Brief</td><td>Brief</td><td>Keeps the rooms and areas you need and shows how much of them the model fills</td></tr>
-                <tr><td>Design</td><td>Egress</td><td>Measures the farthest point on each floor and the walk to the stair, and checks the number and spacing of stairs against the code</td></tr>
+                <tr><td>Design</td><td>Egress</td><td>Checks the walk to the stairs and the number of stairs against the code</td></tr>
               </tbody>
             </table>
           </div>
@@ -130,7 +130,7 @@
         <section>
           <h2 id="authoring">Workspaces</h2>
           <p>The same order and groups as the <b>Feature Map</b> in Find (<kbd>⌘K</kbd>). Within a workspace each tool is listed once, and tools whose name or job matches a tool on that workspace's rail are gathered under <b>Other ways</b> at the end. A tool found in several workspaces is listed in each of them.</p>
-          <h3 id="ws-draft">2D Drafting</h3>
+          <h3 id="ws-draft">CAD Drafting</h3>
           <p>Draw plan drawings with lines, circles and dimensions, like using a ruler on paper (DWG, DXF)</p>
           <div class="tbl">
             <table>
@@ -610,10 +610,10 @@
           <p>BIM is a building information model. You build with parts such as walls, doors, windows and floors, not lines. Plans, sections and quantity tables follow automatically (IFC, RVT)</p>
           <div class="tbl">
             <table>
-              <thead><tr><th>Structure</th><th>What it does</th></tr></thead>
+              <thead><tr><th>Building Elements</th><th>What it does</th></tr></thead>
               <tbody>
                 <tr><td>Wall</td><td>Connect two points to build a wall. Enter a number for the length</td></tr>
-                <tr><td>Slab</td><td>Trace an outline, or follow the wall outline, to make a floor slab</td></tr>
+                <tr><td>Floor (slab)</td><td>Trace an outline, or follow the wall outline, to make a floor slab</td></tr>
                 <tr><td>Roof</td><td>Trace an outline, or follow the wall outline, to raise a roof</td></tr>
                 <tr><td>Ceiling</td><td>Trace an outline, or click inside a room, to make a ceiling</td></tr>
                 <tr><td>Column</td><td>Click the point to place</td></tr>
@@ -653,7 +653,7 @@
                 <tr><td>Area</td><td>Area measured to the wall centerline. Shown as a fill in the area plan</td></tr>
                 <tr><td>Area boundary line</td><td>Divide an area</td></tr>
                 <tr><td>Grid</td><td>Place reference lines</td></tr>
-                <tr><td>Add layer</td><td>Name and height</td></tr>
+                <tr><td>Add level</td><td>Name and height</td></tr>
                 <tr><td>Level table</td><td>Edit level names and heights in a table</td></tr>
                 <tr><td>Section view</td><td>Draw a section line on the plan. Double-click to open it</td></tr>
                 <tr><td>Callout</td><td>View one part of the plan at a larger scale</td></tr>
@@ -665,7 +665,7 @@
               <thead><tr><th>Site and other</th><th>What it does</th></tr></thead>
               <tbody>
                 <tr><td>Terrain</td><td>Build terrain from contour lines or height points</td></tr>
-                <tr><td>Pad</td><td>A slab that cuts into the terrain at the outline</td></tr>
+                <tr><td>Pad</td><td>A slab that cuts into or fills the terrain at the outline</td></tr>
                 <tr><td>Terrain region</td><td>A region of another material following the ground surface. Paths and yards</td></tr>
                 <tr><td>Terrain point</td><td>Add a point and enter its height</td></tr>
                 <tr><td>Contour values</td><td>Writes the height wherever the drawn line meets a contour</td></tr>
@@ -711,6 +711,7 @@
                 <tr><td>Merge terrain</td><td>Two into one</td></tr>
                 <tr><td>Parking space</td><td>A definition with width and length values</td></tr>
                 <tr><td>Site component</td><td>Trees. Size changes with values</td></tr>
+                <tr><td>Scatter</td><td>Place trees and plants evenly inside an outline or over terrain</td></tr>
               </tbody>
             </table>
           </div>
@@ -829,7 +830,9 @@
                 <tr><td>Mechanical equipment</td><td>Place mechanical equipment where you click</td></tr>
                 <tr><td>Plumbing fixture</td><td>Place a plumbing fixture where you click</td></tr>
                 <tr><td>Sprinkler</td><td>Place a sprinkler where you click</td></tr>
+                <tr><td>Room sprinklers</td><td>Click inside a room to place heads so every spot of the ceiling is within reach</td></tr>
                 <tr><td>Lighting fixture</td><td>Place a lighting fixture where you click</td></tr>
+                <tr><td>Room lighting</td><td>Click inside a room to place lights evenly for the target illuminance and see the average</td></tr>
                 <tr><td>Electrical equipment</td><td>Place electrical equipment where you click</td></tr>
                 <tr><td>Outlets and switches</td><td>Place an outlet or switch where you click</td></tr>
               </tbody>
@@ -851,9 +854,14 @@
                 <tr><td>Parallel routes</td><td>Number of rows and columns and spacing</td></tr>
                 <tr><td>Route height alignment</td><td>Top, middle or bottom to the first route</td></tr>
                 <tr><td>Generate route layout</td><td>Connect equipment with a trunk and branches</td></tr>
+                <tr><td>Size ducts and pipes</td><td>From flow: equal friction, velocity, static regain</td></tr>
+                <tr><td>Services Plan</td><td>Opens a plan for one trade at a time: ducts, piping, fire protection or power</td></tr>
+                <tr><td>Riser Diagram</td><td>Draws the risers, the branches on each storey and the fixture counts from the model</td></tr>
+                <tr><td>Pressure loss table</td><td>Loss per system and the critical path</td></tr>
+                <tr><td>Sprinkler calculation</td><td>Flow and pressure in every segment with the most remote heads open</td></tr>
                 <tr><td>System legend</td><td>Count and length per system as a table</td></tr>
-                <tr><td>Pressure loss table</td><td>Length, bends and loss per system</td></tr>
-                <tr><td>Panel schedule</td><td>Circuits and load totals</td></tr>
+                <tr><td>Make circuit</td><td>Group the selected devices into a panel circuit and size its breaker, wire and voltage drop</td></tr>
+                <tr><td>Panel schedule</td><td>List the load, breaker and wire of each circuit and total each phase</td></tr>
               </tbody>
             </table>
           </div>
@@ -999,7 +1007,7 @@
                 <tr><td>Classification code</td><td>A code table attached to types. Switch with a file</td></tr>
                 <tr><td>Material assets</td><td>Density, thermal conductivity, specific heat. Used by U-value and weight</td></tr>
                 <tr><td>Arrowheads</td><td>Shapes that dimensions and leaders use by name</td></tr>
-                <tr><td>MEP settings</td><td>Size table, fluid, roughness, bend loss</td></tr>
+                <tr><td>MEP settings</td><td>Size table, fluids, roughness, fitting losses</td></tr>
                 <tr><td>Structural settings</td><td>Beam symbols in coarse plans</td></tr>
                 <tr><td>Tasks</td><td>Attach dates to element sets. Drag the date and the 3D shows that day's state</td></tr>
                 <tr><td>Cost report</td><td>Multiply unit price by quantity to get the amount</td></tr>
@@ -1101,16 +1109,16 @@
           <p>The <b>Analysis and loads</b> group extracts an analytical model (beam and column axes and slab faces) and records loads, load cases, load combinations and support conditions on the model. The app does not run structural calculations (analysis) that size members.</p>
           <h3>MEP · electrical · fire</h3>
           <ul>
-            <li><b>MEP</b> — Duct · Piping · Conduit · Cable tray · Diffuser · Mechanical equipment · Plumbing fixture · Sprinkler · Lighting fixture · Electrical equipment · Outlets and switches</li>
-            <li><b>Route tools</b> — Flex duct · Flex pipe · Convert to flex pipe · Wire · Duct placeholder · Pipe placeholder · Placeholder to route · Fitting · Control device · Parallel routes · Route height alignment · Generate route layout · System legend · Pressure loss table · Panel schedule</li>
+            <li><b>MEP</b> — Duct · Piping · Conduit · Cable tray · Diffuser · Mechanical equipment · Plumbing fixture · Sprinkler · Room sprinklers · Lighting fixture · Room lighting · Electrical equipment · Outlets and switches</li>
+            <li><b>Route tools</b> — Flex duct · Flex pipe · Convert to flex pipe · Wire · Duct placeholder · Pipe placeholder · Placeholder to route · Fitting · Control device · Parallel routes · Route height alignment · Generate route layout · Size ducts and pipes · Services Plan · Riser Diagram · Pressure loss table · Sprinkler calculation · System legend · Make circuit · Panel schedule</li>
             <li><b>Spaces and loads</b> — Space · Space tag · Space separator · Zone · Heating and cooling loads</li>
           </ul>
           <ul>
-            <li><b>MEP</b> — Ducts and pipes follow the path you click, with size, height and system. System legends and pressure loss tables are generated, and heating and cooling loads are estimated from exterior walls, windows and ventilation.</li>
+            <li><b>MEP</b> — Ducts and pipes follow the path you click, with size, height and system. Touch another run with an end and they connect; elbows, tees and reducers go in by themselves. Sizes can follow the flow, system legends and the pressure loss of the worst path are generated, and heating and cooling loads are estimated from exterior walls, windows and ventilation.</li>
             <li><b>Electrical</b> — Place conduits, cable trays, wires, light fixtures, electrical equipment, and outlets and switches, and see circuits and load totals in the panel schedule.</li>
             <li><b>Fire</b> — Place sprinklers; the <a href="#modules">Egress</a> module checks each level's walking distance and the number and spacing of direct stairs against the code.</li>
           </ul>
-          <p>When exported to IFC, these elements go out in their own classes: footings IfcFooting, rebar IfcReinforcingBar, ducts IfcDuctSegment, pipes IfcPipeSegment, conduits and cable trays IfcCableCarrierSegment, sprinklers IfcFireSuppressionTerminal, light fixtures IfcLightFixture.</p>
+          <p>When exported to IFC, these elements go out in their own classes: footings IfcFooting, rebar IfcReinforcingBar, ducts IfcDuctSegment, pipes IfcPipeSegment, their fittings IfcDuctFitting and IfcPipeFitting, conduits and cable trays IfcCableCarrierSegment, sprinklers IfcFireSuppressionTerminal, light fixtures IfcLightFixture.</p>
         </section>
 
         <section>
@@ -1121,17 +1129,21 @@
               <thead><tr><th>Stage</th><th>Module</th><th>What it does</th></tr></thead>
               <tbody>
                 <tr><td>Brief</td><td>Brief</td><td>Keeps the rooms and areas you need and shows how much of them the model fills</td></tr>
-                <tr><td>Design</td><td>Change impact</td><td>Shows what you changed since a baseline or an issue, what followed, and how quantities, cost and building scale moved</td></tr>
-                <tr><td>Design</td><td>Drawing issue</td><td>Keeps issued drawings and the model exactly as they were, and shows what went out when</td></tr>
-                <tr><td>Design</td><td>Egress</td><td>Measures the farthest point on each floor and the walk to the stair, and checks the number and spacing of stairs against the code</td></tr>
-                <tr><td>Cost</td><td>Quantities</td><td>Measures concrete, formwork, finishes, doors and windows from the built shape, then layers deduction rules and hand values, keeping the formula of every row</td></tr>
-                <tr><td>Cost</td><td>Estimate</td><td>Puts material, labour and expense rates on quantities, and keeps every hand-entered value through an Excel round trip</td></tr>
-                <tr><td>Cost</td><td>Schedule</td><td>Attaches the schedule you receive to the model to show today, the next two weeks and what is late. Links carry over when a new schedule comes in</td></tr>
-                <tr><td>Construction</td><td>Site</td><td>Collects photos and items to fix placed on the drawings, and checks that every photo the law requires is there</td></tr>
-                <tr><td>Construction</td><td>Materials</td><td>Keeps source approvals, deliveries and quality tests, and counts what arrived unapproved and which tests are short</td></tr>
-                <tr><td>Handover</td><td>Verification</td><td>Records what was seen and measured, and counts what is verified for each element. LOD 500 is never typed in; it follows from the records</td></tr>
-                <tr><td>Handover</td><td>Handover</td><td>Hands checked assets and received documents over as the owner's form, COBie and a bundle that opens without the app, and knows what changed afterwards</td></tr>
-                <tr><td>Operation</td><td>Operation</td><td>Reads the manager's Excel register as it is, keeps history across replaced assets, and counts statutory inspection and defect deadlines only for what a person chose</td></tr>
+                <tr><td>Design</td><td>Change impact</td><td>Shows what changed since a baseline and how quantities and cost moved</td></tr>
+                <tr><td>Design</td><td>Drawing issue</td><td>Keeps issued drawings and the model as they were; shows what went out when</td></tr>
+                <tr><td>Design</td><td>Egress</td><td>Checks the walk to the stairs and the number of stairs against the code</td></tr>
+                <tr><td>Design</td><td>Environment</td><td>Measures sun hours and radiation; draws shadows, wind roses and sun paths</td></tr>
+                <tr><td>Design</td><td>Insulation</td><td>Calculates the U-values of walls, windows, roofs and floors against the code</td></tr>
+                <tr><td>Design</td><td>Structure</td><td>Analyzes the frame for axial force, moment, shear, deflection and reactions</td></tr>
+                <tr><td>Cost</td><td>Quantities</td><td>Measures concrete, formwork, finishes and openings, with a formula per row</td></tr>
+                <tr><td>Cost</td><td>Estimate</td><td>Prices the quantities and keeps hand-entered values through an Excel round trip</td></tr>
+                <tr><td>Cost</td><td>Schedule</td><td>Attaches the schedule to the model: today, the next two weeks, what is late</td></tr>
+                <tr><td>Construction</td><td>Site</td><td>Collects photos and items to fix on the drawings; checks required photos</td></tr>
+                <tr><td>Construction</td><td>Materials</td><td>Keeps approvals, deliveries and tests, and counts what is missing</td></tr>
+                <tr><td>Completion</td><td>Verification</td><td>Records what was seen and measured, and counts what is verified</td></tr>
+                <tr><td>Completion</td><td>Handover</td><td>Hands over assets and documents as the owner's form, COBie or a bundle</td></tr>
+                <tr><td>Operation</td><td>Operation</td><td>Reads the equipment register and tracks history, inspections and defects</td></tr>
+                <tr><td>Brief</td><td>Pre-screening</td><td>Measures each entry's area, coverage, FAR and height against the brief</td></tr>
               </tbody>
             </table>
           </div>
@@ -1146,7 +1158,7 @@
         <section>
           <h2 id="files">Collaboration · files</h2>
           <h3>Opens</h3>
-          <div class="fmts"><span class="fmt">IFC</span><span class="fmt">DWG</span><span class="fmt">DXF</span><span class="fmt">PDF</span><span class="fmt">gbXML</span><span class="fmt">RVT</span><span class="fmt">RFA</span><span class="fmt">3DM</span><span class="fmt">SKP</span><span class="fmt">STEP<small>step · stp</small></span><span class="fmt">FBX</span><span class="fmt">USD<small>usd · usda · usdc · usdz</small></span><span class="fmt">OBJ</span><span class="fmt">STL</span><span class="fmt">PLY</span><span class="fmt">glTF<small>gltf · glb</small></span><span class="fmt">DAE</span><span class="fmt">IGES<small>igs · iges</small></span><span class="fmt">3DS</span><span class="fmt">WMF</span></div>
+          <div class="fmts"><span class="fmt">IFC</span><span class="fmt">DWG</span><span class="fmt">DXF</span><span class="fmt">DWS</span><span class="fmt">DWT</span><span class="fmt">PDF</span><span class="fmt">gbXML<small>gbxml · xml</small></span><span class="fmt">RVT</span><span class="fmt">RFA</span><span class="fmt">RTE</span><span class="fmt">RFT</span><span class="fmt">3DM</span><span class="fmt">SKP</span><span class="fmt">STEP<small>step · stp</small></span><span class="fmt">FBX</span><span class="fmt">USD<small>usd · usda · usdc · usdz</small></span><span class="fmt">OBJ</span><span class="fmt">STL</span><span class="fmt">PLY</span><span class="fmt">glTF<small>gltf · glb</small></span><span class="fmt">DAE</span><span class="fmt">IGES<small>igs · iges</small></span><span class="fmt">3DS</span><span class="fmt">WMF</span></div>
           <h3>Exports</h3>
           <div class="fmts"><span class="fmt">IFC</span><span class="fmt">DXF</span><span class="fmt">DWG</span><span class="fmt">SKP</span><span class="fmt">3DM</span><span class="fmt">STEP</span><span class="fmt">IGES<small>igs</small></span><span class="fmt">3DS</span><span class="fmt">WMF</span><span class="fmt">EPS</span><span class="fmt">SAT</span><span class="fmt">DXX</span><span class="fmt">FBX</span><span class="fmt">USD<small>usda</small></span><span class="fmt">DAE</span><span class="fmt">OBJ</span><span class="fmt">STL</span><span class="fmt">PLY</span><span class="fmt">glTF<small>glb</small></span></div>
           <p>A document is one design source file (.sdz), and DWG and DXF are saved in their own format. Drawings go out as PDF or print from <b>Output</b>.</p>
@@ -1182,7 +1194,7 @@
           </div>
           <ul>
             <li><b>Hyper AI</b> — Sign in and enter an API key for Claude, GPT or Gemini in the <b>My AI keys</b> card. The key is kept in this computer's credential store (Keychain on Mac, Credential Manager on Windows).</li>
-            <li><b>Outside AI (MCP)</b> — Agents such as Claude Desktop, Claude Code and Codex connect through the MCP server built into the app, with no sign-in and no API key. An outside AI has 53 tools, plus one module tool when any module is on. While it works, a band at the top of the window shows who is doing what; <b>Follow on screen</b> lets you watch, and <b>Stop</b> blocks its further requests.</li>
+            <li><b>Outside AI (MCP)</b> — Agents such as Claude Desktop, Claude Code and Codex connect through the MCP server built into the app, with no sign-in and no API key. An outside AI has 55 tools, plus one module tool when any module is on. While it works, a band at the top of the window shows who is doing what; <b>Follow on screen</b> lets you watch, and <b>Stop</b> blocks its further requests.</li>
             <li><b>Design automation</b> — Without an API key, only the cards with fixed calculations run (site, regulation limits, check, BIM, drawing set); mass options and written instructions need an AI connected.</li>
             <li><b>AI Render</b> — With <b>Keep the building as rendered</b> on, AI changes only the background and surroundings and leaves the building as rendered.</li>
           </ul>
