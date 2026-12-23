@@ -11,7 +11,7 @@ Use it when the result has to be a building rather than a picture of one:
 - room areas and quantities read back from the model
 - opening DWG, DXF, SKP, 3DM, STEP, IFC, RVT or RFA files and saving DWG, DXF, SKP, 3DM, STEP, IFC, glTF or OBJ
 
-It does not fit character modelling, animation, structural analysis, saving RVT files, or Linux (there is no Linux build).
+It does not fit character modelling, animation, final structural design (its frame analysis gives reference values), saving RVT files, or Linux (there is no Linux build).
 
 ## 1. Install
 
@@ -117,7 +117,7 @@ printf '%s\n' \
  | "$CAD" mcp | tail -1
 ```
 
-Some descriptions and messages are in Korean. The op names, parameter names and error codes are in English.
+Some descriptions are in Korean. The op names, parameter names and error codes are in English.
 
 ## 4. Work in the same window as the person (MCP)
 
@@ -134,8 +134,8 @@ Most clients load a new MCP server only in the next session. Use the command lin
 
 - DWG export writes 3D elements as meshes. BIM meaning is kept in IFC and SDZ, not in DWG.
 - RVT and RFA files can be opened but not saved.
-- A wall attached to a pitched roof is written to IFC as a mesh, and its doors and windows are not linked to it as openings (version 1.7.3). Walls that are not attached keep the link.
-- Drawing titles are in Korean.
+- A wall attached to a pitched roof is written to IFC as a mesh. Its doors and windows stay linked to it (since version 1.8.0).
+- Drawing titles and messages follow the language of the computer: Korean on a Korean system, English on any other. Put `SUPERCAD_LANG=en` in front of a command to get English everywhere, for example `SUPERCAD_LANG=en "$CAD" sheets house.sdz -o house-drawings.pdf`.
 - Checks report facts about the model. They are not a building code approval.
 
 Contact: hypersevenlabs@gmail.com · https://hypersevenlabs.com/en/cad
