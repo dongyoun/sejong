@@ -1,48 +1,48 @@
 {
   "product": "hyperseven-cad",
-  "version": "1.7.3",
-  "date": "2026-12-21",
+  "version": "1.8.0",
+  "date": "2026-12-24",
   "minVersion": "0.0.0",
-  "page": "https://github.com/dongyoun/hyperseven-cad/releases/tag/v1.7.3",
-  "notes": "구성이 다른 두 벽이 만나는 모서리에 빈 틈이 남지 않고, 실 면적을 더 정확하게 잽니다. 어긋난 칸막이를 잇는 벽, 끝이 열린 칸막이, 실 경계선이 있는 방의 면적이 조금씩 틀리던 것을 바로잡았습니다. 전에 만든 파일의 실 면적은 그 층을 고칠 때 새 계산으로 바뀝니다. 재질 색을 되돌리면 그 뒤에 그린 것까지 사라지던 것도 고쳤습니다. 이름 없는 실도 IFC 에 번호로 나가고, 비스듬한 3D 화면이 잘려 출력되던 것과 바깥 치수가 문 열림 호에 겹치던 것을 고쳤습니다. 화면은 배치를 그대로 두고, 그림 위에 뜬 도구가 뒤를 흐리게 비추는 맑은 유리 느낌으로 바뀌었습니다.",
-  "notes_en": "Walls with different layers now meet at corners without a gap, and room areas are measured more accurately where offset partitions are joined, a partition end is open or a separation line divides a room. Older files switch to the new room measurement when you edit that level. Undoing a material colour no longer removes what you drew after it. Unnamed rooms keep their number in IFC, an angled 3D view no longer plots cut off, and outside dimensions stay clear of door swings. Tools floating over the drawing become clear glass panels.",
+  "page": "https://github.com/dongyoun/hyperseven-cad/releases/tag/v1.8.0",
+  "notes": "받은 DWG · 3DM · SKP · IFC 를 고친 것만 바뀌게 다시 저장하고, 도곽이 여럿인 도면을 한 번에 여러 쪽 PDF 로 출력합니다. CAD 제도로 가면 1층 평면이 바로 열리고, 벽도 선처럼 자르고 늘입니다. 문 · 창의 타입 기호는 새 크기를 놓아도 밀리지 않습니다. 같은 모델에서 골조 해석, 열관류율, 일조와 일사, 급수 · 배수 · 전기 · 조명을 바로 셈하고, 공종별 평면과 계통도를 그립니다. 장면과 걸어가기는 MP4 영상으로 나갑니다. AI 에게 말로 시킬 수 있고, 영어 화면에서는 도면도 영어로 나옵니다. 자주 쓰는 명령은 하나씩 써 보며 막히던 곳을 고쳤습니다.",
+  "notes_en": "Edit DWG, 3DM, SKP and IFC files and save them back with only your changes, and plot a drawing with several title blocks to one PDF. CAD drafting opens the ground floor plan, walls trim and extend like lines, and door and window marks no longer shift. From the same model, analyse the frame, check U-values, sunlight and solar gain, and size water, drainage, power and lighting. Export scenes and walkthroughs as MP4, talk to the AI, and get English drawings when the app is in English.",
   "mac": {
     "arm64": {
       "dmg": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.7.3/HyperSeven-CAD-1.7.3-arm64.dmg",
-        "size": 90439999,
-        "sha256": "77e4465c293d8731fed162cfbcb86aed034a55797953fcb9f1fdf9826ae37e3f"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.8.0/HyperSeven-CAD-1.8.0-arm64.dmg",
+        "size": 66531869,
+        "sha256": "a9fa2e90adc6714e33b2e7c1049f5f093aa8a002fb4abda0f43c3761f9d14c15"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.7.3/HyperSeven-CAD-1.7.3-arm64.zip",
-        "size": 82368961,
-        "sha256": "ba8f720421d4b71f2f082b8ebac708add8877613b074428a51f2f84f354403c1"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.8.0/HyperSeven-CAD-1.8.0-arm64.zip",
+        "size": 60001164,
+        "sha256": "f604627fae10fc8fc1dcfd2656e800e3a9ba6ebf7e846dafa1afa9fbe8346fb5"
       }
     },
     "x64": {
       "dmg": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.7.3/HyperSeven-CAD-1.7.3-x64.dmg",
-        "size": 105041048,
-        "sha256": "e3b86c9b347857b975229c98f89de25b3bc2b709af5bd537eca0943d1a382068"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.8.0/HyperSeven-CAD-1.8.0-x64.dmg",
+        "size": 75932646,
+        "sha256": "f79cf7cdc7818dd77eda21024c6a2fb04023d67958c51fcee4665ff8c0d717ac"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.7.3/HyperSeven-CAD-1.7.3-x64.zip",
-        "size": 94439508,
-        "sha256": "9ad491aed144183a5f51968324e954b0d637a5a5d9d74e99e3cbfe0d27c7784f"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.8.0/HyperSeven-CAD-1.8.0-x64.zip",
+        "size": 67642345,
+        "sha256": "842c21cd48b90ef2fa81fe85d45fdd26631ec15f4307a7d98154f9c48f5ecda7"
       }
     }
   },
   "win": {
     "x64": {
       "zip": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.7.3/HyperSeven-CAD-1.7.3-win-x64.zip",
-        "size": 104980528,
-        "sha256": "de7d7531a991d039d7987ae3a5e7fdd5cb9f1713a25124e62f4bca0110fa443c"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.8.0/HyperSeven-CAD-1.8.0-win-x64.zip",
+        "size": 79119299,
+        "sha256": "257be30c736bf712c83f50eaf816c9239332aee53ceb8a4cb13e7bfa534f6004"
       },
       "exe": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.7.3/HyperSeven-CAD-1.7.3-win-x64.exe",
-        "size": 70049477,
-        "sha256": "ae528468fa0b4e5f706ffe952321383b6e97918a9a174bd1c40ce38fe4062071"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.8.0/HyperSeven-CAD-1.8.0-win-x64.exe",
+        "size": 53472981,
+        "sha256": "d3a4b6eebd4260d631d4dfd573d73bb61e938a278664ef60d64211ee95b5d7d6"
       }
     }
   }
