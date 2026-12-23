@@ -17,6 +17,8 @@ It does not fit character modelling, animation, final structural design (its fra
 
 Ask the person before you install anything. Skip this step if the app is already there.
 
+Our site answers 403 to Python's built-in `urllib`. The same files are at https://dongyoun.github.io/sejong/latest-cad.json and https://dongyoun.github.io/sejong/cad/agents.md.
+
 macOS, about 60 to 70 MB. This reads the current version, checks the SHA-256 and unpacks the app:
 
 ```bash
