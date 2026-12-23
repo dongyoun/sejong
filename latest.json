@@ -1,57 +1,57 @@
 {
   "product": "sejong",
-  "version": "3.5.19",
-  "date": "2026-12-20",
+  "version": "3.5.20",
+  "date": "2026-12-24",
   "minVersion": "0.0.0",
   "page": "https://hyperseven.pages.dev",
-  "notes": "표와 붙여넣기가 더 정확해졌습니다.\n- 문서 탭을 창 밖으로 끌어 새 창으로 떼어 내고, 다른 창으로 옮기거나 탭 줄 안에서 자리를 바꿉니다.\n- 붙여넣기: 셈 표를 글에 붙이면 맞춤·굵게·선 모양이 그대로 오고, '원본 서식 유지'와 '문서 서식 사용'을 고를 수 있습니다. 셈 범위를 발표에 붙이면 발표 표가 됩니다.\n- 발표 표: 조절점으로 행·열 크기가 함께 바뀌고, 안쪽 선을 끌어 칸 너비·줄 높이를 맞추며, 고치는 칸이 표시됩니다.\n- 글 표: 선 가까이 가면 선이 강조되고, 끄는 동안 바뀔 칸 너비가 mm로 보입니다.\n- 셀 테두리: '선택 범위'와 '각 셀'을 나눠 고르고, 적용하기 전에 모양을 미리 봅니다.\n- 셈터: 한 열만 정렬하면 '정렬 경고'로 범위를 넓힐지 묻고, 인쇄·PDF에서 열이 넘치면 '모든 열을 한 쪽 너비에'로 맞춥니다.\n- 셈터: 표 머리글 필터 단추와 표 슬라이서로 표를 바로 거릅니다.\n- 워드·한글 문서를 여러 번 고쳐 저장해도 표와 문단 자리가 그대로이고, 남이 만든 주석이 든 PDF도 열고 저장합니다.\n- 다른 이름으로 저장하면 창 제목이 새 이름으로 바뀌고, 발표에서 한글 입력 중에도 Ctrl+M으로 새 슬라이드를 넣습니다.\n- 인쇄 미리 보기 단추가 다크 화면에서도 또렷하고, ☐☑☒ 기호가 같은 크기로 보입니다.",
+  "notes": "한글·워드·엑셀·파워포인트·PDF에서 매일 하는 일을 처음부터 끝까지 해 보며 다듬었습니다. 새 버전으로 바꾸시기를 권합니다.\n- 지운 내용이 파일에 남지 않습니다: PDF에서 지운 쪽과 고치기 전 글, 워드·엑셀·파워포인트에서 지운 그림·이름·금액·메모가 저장한 파일에서도 빠집니다. 3.5.19까지 만든 파일에는 남아 있을 수 있으니, 보내실 파일은 원본을 새 버전에서 열어 다시 만들어 주세요.\n- 저장이 더 안전해졌습니다: 치던 글까지 저장하고, 되살린 문서는 원래 형식 그대로 이어 쓰며, PDF와 암호를 건 글·셈·발표 문서도 자동으로 보관합니다.\n- 글: 변경 내용을 기록하고 하나씩 적용·취소합니다. 메모에 답글과 해결 표시를 달고, 두 문서를 비교합니다.\n- 글: 차례가 글을 고친 뒤에도 쪽 번호를 맞추고, 캡션·상호 참조·표지 쪽 번호가 쉬워졌습니다. 여러 쪽에 걸친 표는 제목 줄이 되풀이됩니다.\n- 글: 받은 워드 문서를 고쳐 저장해도 주석·차례·추적 표시가 그대로이고, 한글 문서를 워드로 저장할 때 쪽이 더 잘 맞습니다. 암호를 건 한글 문서도 엽니다.\n- 셈: 여러 필드로 묶는 피벗 테이블과 피벗 차트, 인쇄 미리 보기, 텍스트 나누기, =합계(A1:A10) 같은 우리말 함수 이름.\n- 셈: 복사해 붙이면 합친 셀·메모·드롭다운·조건부 서식까지 함께 가고, 수만 줄 자료도 가볍게 고칩니다.\n- 발표: 동영상·소리 넣기, 다른 발표에서 슬라이드 가져오기, 모든 슬라이드에 로고, 글꼴 한꺼번에 바꾸기, 유인물 인쇄, 예행연습.\n- PDF: 글 고치기, 쪽 합치기·순서 바꾸기, 서명·도장, 개인 정보 가리기, 암호 걸기, 용량 줄이기, 한글·워드·엑셀로 바꾸기.\n- 스캔한 문서와 그림에서 글자를 읽어 옵니다. 이 컴퓨터 안에서만 처리합니다.\n- 엑셀 표·웹 표·AI 답을 붙이면 제목·목록·표 모양이 그대로 오고, 차트와 그림을 글·셈·발표 사이에서 옮깁니다.\n- 말로 시키기(⌥⌘K, 윈도우 Ctrl+Alt+K): 운영체제의 받아쓰기로 명령을 말하면 바로 실행합니다.\n- 하이퍼 AI와 밖의 AI(MCP)가 표·메모·피벗·슬라이드·PDF까지 읽고 고칩니다.",
   "mac": {
     "arm64": {
       "dmg": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.19/HyperSeven-Office-3.5.19-arm64.dmg",
-        "size": 104842989,
-        "sha256": "b8a79c4eeaa5bfe42c86ff7853b7fa1a83f34209fe71d4757608776dbdc141b4"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.20/HyperSeven-Office-3.5.20-arm64.dmg",
+        "size": 106098297,
+        "sha256": "f925058e87f4625afd14d9c41b498f1e35b46a44e340fea2ae416d30019a1491"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.19/HyperSeven-Office-3.5.19-arm64.zip",
-        "size": 101165702,
-        "sha256": "d54f7628cd2e77b8d7c2d20439701d8cb12128941486fe843a832dac19d5befb"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.20/HyperSeven-Office-3.5.20-arm64.zip",
+        "size": 102370648,
+        "sha256": "7c2ba584b049b814e67c290a7aa8a50c9b122db5402a1ae17983add04ecb1f07"
       }
     },
     "x64": {
       "dmg": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.19/HyperSeven-Office-3.5.19-x64.dmg",
-        "size": 112431564,
-        "sha256": "f2321aa1c4bccf69ed47ee3fbe7071da9e285f77290ac050df6af94029989d78"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.20/HyperSeven-Office-3.5.20-x64.dmg",
+        "size": 113684572,
+        "sha256": "7e63cf25f292ab4408effcfe30df838e3c43d56e2011566d71e36ac03aa215dd"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.19/HyperSeven-Office-3.5.19-x64.zip",
-        "size": 108737242,
-        "sha256": "fae0c4ba398fc9263b41a7110528d8785178da18740a18ec4e991fc5b727d907"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.20/HyperSeven-Office-3.5.20-x64.zip",
+        "size": 109942220,
+        "sha256": "8746dd3bed94f648dab9b719255a6f0fcc5d28701f1e670b8423d4bc9c7e01c0"
       }
     }
   },
   "win": {
     "x64": {
       "exe": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.19/HyperSeven-Office-3.5.19-win-x64.exe",
-        "size": 92484606,
-        "sha256": "6bb50b26c5c9eec4119d0366f9b2e6afe6e8450c602e569252218b05122870bb"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.20/HyperSeven-Office-3.5.20-win-x64.exe",
+        "size": 93496650,
+        "sha256": "faeca84562f1915c18cbf9c2e6e97872e3e52df22bb8981b8cb8f9e576f34503"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.19/HyperSeven-Office-3.5.19-win-x64.zip",
-        "size": 118340836,
-        "sha256": "aca38c0369c9ce89b7c9d01d946bb108cfa028108bca1b9d41917ffeb6bce521"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.20/HyperSeven-Office-3.5.20-win-x64.zip",
+        "size": 119545848,
+        "sha256": "e7de4eff553dd20fb6d42b37f83f34750031f71ce7b5c3ada3e77d1d5f153b09"
       }
     }
   },
   "bundle": {
-    "version": "3.5.19",
-    "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.19/HyperSeven-Office-bundle-3.5.19.zip",
-    "size": 5796641,
-    "sha256": "953fe4f842c49330d8eab6a447c3303895b5f4636338025cd6a154d33bf8b572",
+    "version": "3.5.20",
+    "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.20/HyperSeven-Office-bundle-3.5.20.zip",
+    "size": 6349075,
+    "sha256": "bf74b0fe8fc9e658b5a99af234e229cc16e5e2a4e97a48ad573421177cd37890",
     "shellMin": "3.2.0",
-    "notes": "표와 붙여넣기가 더 정확해졌습니다.\n- 문서 탭을 창 밖으로 끌어 새 창으로 떼어 내고, 다른 창으로 옮기거나 탭 줄 안에서 자리를 바꿉니다.\n- 붙여넣기: 셈 표를 글에 붙이면 맞춤·굵게·선 모양이 그대로 오고, '원본 서식 유지'와 '문서 서식 사용'을 고를 수 있습니다. 셈 범위를 발표에 붙이면 발표 표가 됩니다.\n- 발표 표: 조절점으로 행·열 크기가 함께 바뀌고, 안쪽 선을 끌어 칸 너비·줄 높이를 맞추며, 고치는 칸이 표시됩니다.\n- 글 표: 선 가까이 가면 선이 강조되고, 끄는 동안 바뀔 칸 너비가 mm로 보입니다.\n- 셀 테두리: '선택 범위'와 '각 셀'을 나눠 고르고, 적용하기 전에 모양을 미리 봅니다.\n- 셈터: 한 열만 정렬하면 '정렬 경고'로 범위를 넓힐지 묻고, 인쇄·PDF에서 열이 넘치면 '모든 열을 한 쪽 너비에'로 맞춥니다.\n- 셈터: 표 머리글 필터 단추와 표 슬라이서로 표를 바로 거릅니다.\n- 워드·한글 문서를 여러 번 고쳐 저장해도 표와 문단 자리가 그대로이고, 남이 만든 주석이 든 PDF도 열고 저장합니다.\n- 다른 이름으로 저장하면 창 제목이 새 이름으로 바뀌고, 발표에서 한글 입력 중에도 Ctrl+M으로 새 슬라이드를 넣습니다.\n- 인쇄 미리 보기 단추가 다크 화면에서도 또렷하고, ☐☑☒ 기호가 같은 크기로 보입니다."
+    "notes": "한글·워드·엑셀·파워포인트·PDF에서 매일 하는 일을 처음부터 끝까지 해 보며 다듬었습니다. 새 버전으로 바꾸시기를 권합니다.\n- 지운 내용이 파일에 남지 않습니다: PDF에서 지운 쪽과 고치기 전 글, 워드·엑셀·파워포인트에서 지운 그림·이름·금액·메모가 저장한 파일에서도 빠집니다. 3.5.19까지 만든 파일에는 남아 있을 수 있으니, 보내실 파일은 원본을 새 버전에서 열어 다시 만들어 주세요.\n- 저장이 더 안전해졌습니다: 치던 글까지 저장하고, 되살린 문서는 원래 형식 그대로 이어 쓰며, PDF와 암호를 건 글·셈·발표 문서도 자동으로 보관합니다.\n- 글: 변경 내용을 기록하고 하나씩 적용·취소합니다. 메모에 답글과 해결 표시를 달고, 두 문서를 비교합니다.\n- 글: 차례가 글을 고친 뒤에도 쪽 번호를 맞추고, 캡션·상호 참조·표지 쪽 번호가 쉬워졌습니다. 여러 쪽에 걸친 표는 제목 줄이 되풀이됩니다.\n- 글: 받은 워드 문서를 고쳐 저장해도 주석·차례·추적 표시가 그대로이고, 한글 문서를 워드로 저장할 때 쪽이 더 잘 맞습니다. 암호를 건 한글 문서도 엽니다.\n- 셈: 여러 필드로 묶는 피벗 테이블과 피벗 차트, 인쇄 미리 보기, 텍스트 나누기, =합계(A1:A10) 같은 우리말 함수 이름.\n- 셈: 복사해 붙이면 합친 셀·메모·드롭다운·조건부 서식까지 함께 가고, 수만 줄 자료도 가볍게 고칩니다.\n- 발표: 동영상·소리 넣기, 다른 발표에서 슬라이드 가져오기, 모든 슬라이드에 로고, 글꼴 한꺼번에 바꾸기, 유인물 인쇄, 예행연습.\n- PDF: 글 고치기, 쪽 합치기·순서 바꾸기, 서명·도장, 개인 정보 가리기, 암호 걸기, 용량 줄이기, 한글·워드·엑셀로 바꾸기.\n- 스캔한 문서와 그림에서 글자를 읽어 옵니다. 이 컴퓨터 안에서만 처리합니다.\n- 엑셀 표·웹 표·AI 답을 붙이면 제목·목록·표 모양이 그대로 오고, 차트와 그림을 글·셈·발표 사이에서 옮깁니다.\n- 말로 시키기(⌥⌘K, 윈도우 Ctrl+Alt+K): 운영체제의 받아쓰기로 명령을 말하면 바로 실행합니다.\n- 하이퍼 AI와 밖의 AI(MCP)가 표·메모·피벗·슬라이드·PDF까지 읽고 고칩니다."
   },
   "config": {
     "flags": {},
@@ -60,5 +60,5 @@
       "report": "https://hyperseven.pages.dev/api/report"
     }
   },
-  "sig": "TSNsUrClv9jhyuqKSyOjr6UBPYWGAiwze6IV+kd6pNK5J6ziL8aFg5+aiU9l1SetMyF9QCsCYXdMDoCAASDQDg=="
+  "sig": "g5033JqYt5jDZ3039TgxFIE6cFGuLxmEfN2nT2mxmTOEyOLMNwsiJPEso357R9AilS7ilrNQjZ0KMZGl1D+VCQ=="
 }
