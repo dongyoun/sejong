@@ -45,7 +45,7 @@ The command line is then at:
 
 ## 2. Build a two-storey house
 
-Units are metres and degrees. Plan north is +y. `$3` is the id made by op number 3, counting from 0. `$3.ids.0` is the first id when an op makes several. Walls from `arch.walls.rect` come in the order south, east, north, west, and each wall starts at its counterclockwise corner, so a door `offset` counts from there. `arch.wall.attach` carries walls up to the underside of a pitched roof; without it there is a gap under the roof. The whole file is applied together: if one op fails, nothing is saved, the exit code is 1, and the message names the op.
+Units are metres and degrees. Plan north is +y. `$3` is the id made by op number 3, counting from 0. `$3.ids.0` is the first id when an op makes several. Walls from `arch.walls.rect` come in the order south, east, north, west, and each wall starts at its counterclockwise corner, so a door `offset` counts from there. `arch.wall.attach` carries walls up to the underside of a pitched roof; without it there is a gap under the roof. The whole file is applied together: if one op fails, nothing is saved, the exit code is 1, and the message names the op. A wall axis is the middle of the wall, so a 10 × 8 m house with 0.2 m walls has its axes at 0.1 and 9.9. The top of a slab is at its level, so walls below a 0.2 m slab are 0.2 m shorter than the storey.
 
 Save this as `house.json`:
 
@@ -56,17 +56,17 @@ Save this as `house.json`:
  {"op":"arch.level.create","name":"RF","z":6.0},
 
  {"op":"arch.slab.create","outline":[[0,0],[10,0],[10,8],[0,8]],"level":"1F"},
- {"op":"arch.walls.rect","min":[0,0],"max":[10,8],"level":"1F","height":3.0,"thickness":0.2},
- {"op":"arch.wall.create","axis":[[6,0],[6,8]],"level":"1F","height":3.0,"thickness":0.15},
+ {"op":"arch.walls.rect","min":[0.1,0.1],"max":[9.9,7.9],"level":"1F","height":2.8,"thickness":0.2},
+ {"op":"arch.wall.create","axis":[[6,0.1],[6,7.9]],"level":"1F","height":2.8,"thickness":0.15},
  {"op":"arch.door.place","host":"$4.ids.0","offset":2.0,"width":1.0},
  {"op":"arch.door.place","host":"$5","offset":3.0,"width":0.9},
  {"op":"arch.window.place","host":"$4.ids.1","offset":3.0,"width":1.8,"sill":0.9},
  {"op":"arch.window.place","host":"$4.ids.2","offset":6.0,"width":1.8,"sill":0.9},
  {"op":"arch.stair.create","at":[1.0,2.0],"dir_deg":90,"rise":3.0,"width":1.0,"kind":"straight","level":"1F"},
 
- {"op":"arch.slab.create","outline":[[0,0],[10,0],[10,8],[0,8]],"holes":[[[0.4,1.8],[1.6,1.8],[1.6,7.0],[0.4,7.0]]],"level":"2F"},
- {"op":"arch.walls.rect","min":[0,0],"max":[10,8],"level":"2F","height":3.0,"thickness":0.2},
- {"op":"arch.wall.create","axis":[[5,0],[5,8]],"level":"2F","height":3.0,"thickness":0.15},
+ {"op":"arch.slab.create","outline":[[0,0],[10,0],[10,8],[0,8]],"holes":[[[0.4,1.8],[1.6,1.8],[1.6,6.76],[0.4,6.76]]],"level":"2F"},
+ {"op":"arch.walls.rect","min":[0.1,0.1],"max":[9.9,7.9],"level":"2F","height":3.0,"thickness":0.2},
+ {"op":"arch.wall.create","axis":[[5,0.1],[5,7.9]],"level":"2F","height":3.0,"thickness":0.15},
  {"op":"arch.door.place","host":"$13","offset":4.0,"width":0.9},
  {"op":"arch.window.place","host":"$12.ids.0","offset":1.5,"width":1.8,"sill":0.9},
  {"op":"arch.window.place","host":"$12.ids.1","offset":3.0,"width":1.8,"sill":0.9},
@@ -97,7 +97,9 @@ Look at the result before you say the work is done:
 
 - `house.png` needs a graphics device. Some agent sandboxes block it, and `render` then reports that it found no adapter. Ask for permission to run that one command outside the sandbox, or look at the drawings instead.
 - The drawing set never needs a graphics device. On macOS, `sips -s format png house-drawings.pdf --out page1.png` turns its first page into a picture. `"$CAD" draw house.sdz -o elevation.svg --kind elevation` writes SVG files.
-- `checks` in the output of `run` lists problems such as an opening outside its wall. An empty list is not proof that the design is right. Compare the stair length with the hole in the slab above it, and the door swings with the stairs. A straight stair is about `rise / 0.18 × 0.28` metres long.
+- `checks` in the output of `run` lists problems such as an opening outside its wall. An empty list is not proof that the design is right. Compare the stair length with the hole in the slab above it, and the door swings with the stairs. A straight stair is about `rise / 0.18 × 0.28` metres long. A `"kind":"u"` stair turns left on the way up.
+- Pieces from `library.place` sit with their front left corner at `at`, back to the north. `rotation_deg` 90 turns the back to the west. Treating `at` as the centre puts beds through walls.
+- To count things that run into each other, use [clash.py](https://github.com/dongyoun/hyperseven-cad-mcp/blob/main/houses/clash.py) on the IFC file.
 
 ## 3. Find other commands
 
