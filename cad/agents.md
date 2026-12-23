@@ -28,7 +28,7 @@ echo "$(plutil -extract mac.$A.zip.sha256 raw latest.json)  cad.zip" | shasum -a
 ditto -x -k cad.zip /Applications
 ```
 
-Windows, about 70 MB. The installer goes into the user's own folder and needs no administrator rights:
+Windows, about 70 MB. The installer goes into the user's own folder and needs no administrator rights. We have run every macOS command in this guide, but not yet these Windows ones, so check each step:
 
 ```powershell
 $j = Invoke-RestMethod https://hypersevenlabs.com/latest-cad.json
@@ -45,7 +45,7 @@ The command line is then at:
 
 ## 2. Build a two-storey house
 
-Units are metres and degrees. Plan north is +y. `$3` is the id made by op number 3, counting from 0. `$3.ids.0` is the first id when an op makes several. Walls from `arch.walls.rect` come in the order south, east, north, west, and each wall starts at its counterclockwise corner, so a door `offset` counts from there. `arch.wall.attach` carries walls up to the underside of a pitched roof; without it there is a gap under the roof. The whole file is applied together: if one op fails, nothing is saved, the exit code is 1, and the message names the op. A wall axis is the middle of the wall, so a 10 × 8 m house with 0.2 m walls has its axes at 0.1 and 9.9. The top of a slab is at its level, so walls below a 0.2 m slab are 0.2 m shorter than the storey.
+Units are metres and degrees. Plan north is +y. `$3` is the id made by op number 3, counting from 0. `$3.ids.0` is the first id when an op makes several. Walls from `arch.walls.rect` come in the order south, east, north, west, and each wall starts at its counterclockwise corner, so a door `offset` counts from there. `arch.wall.attach` carries walls up to the underside of a pitched roof; without it there is a gap under the roof. The whole file is applied together: if one op fails, nothing is saved, the exit code is 1, and the message names the op. A wall axis is the middle of the wall, so a 10 × 8 m house with 0.2 m walls has its axes at 0.1 and 9.9. The plan drawings measure from axis to axis too, so this house is marked 9800 × 7800 there. The top of a slab is at its level, so walls below a 0.2 m slab are 0.2 m shorter than the storey.
 
 Save this as `house.json`:
 
