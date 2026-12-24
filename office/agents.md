@@ -10,7 +10,7 @@ HyperSeven Office is an office app for macOS and Windows, made by HyperSeven Lab
 - convert HWP to HWPX, DOCX, PDF, text or Markdown, and PDF to an editable file
 - check an edited form against the original (`office_diff` in the MCP server)
 
-It does not fit macros, documents locked for distribution (배포용 문서, which stay read-only), saving old `.doc`, `.xls` or `.ppt` files in their old format, or Linux (there is no Linux build).
+It does not fit macros, documents locked for distribution (배포용 문서, which the command line and the MCP server do not open), saving old `.doc`, `.xls` or `.ppt` files in their old format, or Linux (there is no Linux build).
 
 ## 1. Install
 
@@ -35,6 +35,7 @@ The command line is then at:
 
 - macOS: `/Applications/HyperSeven Office.app/Contents/Resources/cli/hyperseven`
 - Windows: `%LOCALAPPDATA%\Programs\hyperseven-office\resources\cli\hyperseven.cmd`
+- Windows, installed from the Microsoft Store: `%USERPROFILE%\.hyperseven\hyperseven.cmd`. The app writes this file the first time it is opened.
 
 This guide was tested with version 3.5.20 on macOS. Older versions have fewer commands. Some labels in the output, such as `문단` (paragraphs) and `표` (tables), are in Korean. Commands and addresses are the same in every language.
 
@@ -85,7 +86,7 @@ Do not send formatting. New text takes the look that is already in that spot. If
 
 Look at the page pictures before you say the work is done. Text that is too long for its cell pushes the table down and can add a page.
 
-`convert` to PDF, `image` and reading a PDF start the installed app for a moment without a window. A sandbox that blocks apps stops them with `The app ended without an answer`. Ask for permission to run that one command outside the sandbox, or check the result with `read` and `outline` instead.
+`convert` to PDF, `image` and reading a PDF start the installed app for a moment without a window. A sandbox that blocks apps stops them with `The app ended without an answer`. Ask for permission to run that one command outside the sandbox, or check the result with `read` and `outline` instead. The MCP tools `office_preview` and `office_apply` also print the page count before and after, such as `Pages: 1 → 3`, without starting the app. A page more than before usually means that some text is too long for its place.
 
 ## 3. Excel, PowerPoint and PDF
 
@@ -106,7 +107,7 @@ echo '[{"op":"set_cells","sheet":"Sheet1","cells":{"A1":"Rent","B1":1200,"A2":"P
 ## 4. Connect it as a tool (MCP)
 
 ```bash
-claude mcp add hyperseven -- "/Applications/HyperSeven Office.app/Contents/Resources/cli/hyperseven" mcp
+claude mcp add --scope user hyperseven -- "/Applications/HyperSeven Office.app/Contents/Resources/cli/hyperseven" mcp
 codex mcp add hyperseven -- "/Applications/HyperSeven Office.app/Contents/Resources/cli/hyperseven" mcp
 ```
 
