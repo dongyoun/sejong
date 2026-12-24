@@ -105,6 +105,13 @@ html[data-field], [data-field] body { background: #fff }
 .v-files dl { margin-top: 18px } .v-files dl > div { display: grid; grid-template-columns: 104px 1fr; align-items: baseline; gap: 12px; padding: 15px 0; border-top: 1px solid var(--line) } .v-files dt { font-size: 15.5px; color: var(--dim) } .v-files dd { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 14px } .v-files i { font-style: normal; font-weight: 720; letter-spacing: -.01em } .v-files small { font-size: 13.5px; color: var(--dim) } .v-files small + i, .v-files small + i ~ i { font-weight: var(--w0); color: var(--body) }
 .v-pair:has(.v-files) { gap: clamp(28px, 5vw, 72px) }
 
+/* 게임: 프로그램 셋과 따로 둔 한 자리. 그림 한 장이 곧 링크다 */
+.v-dave { position: relative; display: block; border-radius: var(--r); overflow: hidden; background: #0b101a; color: #fff } .v-dave img { width: 100%; height: auto; aspect-ratio: 1100 / 540; object-fit: cover; object-position: 50% 62%; transition: transform 1.2s var(--ease) } .v-dave:hover img { transform: scale(1.02) }
+.v-dave picture::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgb(11 16 26 / .86), rgb(11 16 26 / .6) 36%, rgb(11 16 26 / 0) 64%) }
+.v-dave-t { position: absolute; inset: auto auto 0 0; display: block; max-width: 33em; padding: clamp(24px, 3.400vw, 44px) } .v-dave-t small { display: block; font-size: 15px; font-weight: 500; line-height: 1.4; color: rgb(255 255 255 / .84) } .v-dave h2 { margin: 10px 0 12px; font-size: clamp(31px, 3.200vw, 46px); line-height: 1.12; font-weight: var(--w1); letter-spacing: -.05em; white-space: nowrap } .v-dave p { font-size: 16.5px; color: rgb(255 255 255 / .9); text-wrap: pretty }
+.v-dave-t b { display: inline-flex; align-items: center; min-height: 48px; margin-top: 24px; padding: 0 22px; border-radius: var(--rs); background: #fff; color: #111215; font-size: 15.5px; font-weight: var(--w4); letter-spacing: -.034em } .v-dave:hover b { background: #e9edf5 }
+@media (max-width: 640px) { .v-dave img { aspect-ratio: 4 / 5.6; object-position: 50% 44% } .v-dave picture::after { background: linear-gradient(0deg, rgb(11 16 26 / .94), rgb(11 16 26 / .76) 38%, rgb(11 16 26 / 0) 60%) } .v-dave-t { padding: 22px } }
+
 /* 끝 */
 .v-end { margin-top: clamp(36px, 4.600vw, 68px); padding-block: clamp(88px, 9vw, 134px) } .v-go { display: flex; flex-wrap: wrap; gap: 8px; margin-top: clamp(30px, 3.200vw, 46px) !important } .v-go .v-dl { min-height: 54px; padding: 0 28px } 
 
