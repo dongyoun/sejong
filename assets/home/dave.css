@@ -24,7 +24,7 @@
 .d-hero > .wrap { display: flex; flex-direction: column; justify-content: space-between; gap: 44px }
 .d-city { position: absolute; inset: 0; z-index: -1 } .d-city :is(img, video) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 70% 50% } .d-city video { opacity: 0; transition: opacity .6s } .d-city video.on { opacity: 1 }
 /* 글이 놓이는 왼쪽만 어둡게 하고 데이브 앞에서 사라진다. 아래는 쪽 바탕으로 이어진다 */
-.d-city::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, var(--night), rgb(11 16 26 / 0) 30%), linear-gradient(180deg, rgb(11 16 26 / .5), rgb(11 16 26 / 0) 150px), linear-gradient(90deg, rgb(11 16 26 / .84), rgb(11 16 26 / .62) 34%, rgb(11 16 26 / 0) 62%) }
+.d-city::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, var(--night), rgb(11 16 26 / 0) 30%), linear-gradient(180deg, rgb(11 16 26 / .5), rgb(11 16 26 / 0) 150px), linear-gradient(90deg, rgb(11 16 26 / .84), rgb(11 16 26 / .62) 34%, rgb(11 16 26 / 0) 66%) }
 .d-name { display: block; font-size: clamp(62px, min(8.200vw, 15svh), 118px); line-height: .85; font-weight: 900; letter-spacing: -.045em; color: #fff } .d-name > span { display: block; white-space: nowrap } .dave h1 { margin-left: -.03em }
 .d-dots { display: block; height: .72em; width: auto; margin: .3em 0 0 .035em; overflow: visible; fill: none; stroke: var(--ice); stroke-width: 7; stroke-linecap: round; filter: drop-shadow(0 0 9px rgb(150 205 255 / .55)) }
 .d-say { max-width: 40em } .d-say p { font-size: clamp(16.500px, 1.300vw, 18.500px); line-height: 1.62; color: #dde4ef; text-wrap: pretty }
@@ -44,11 +44,11 @@
 .d-end { padding-bottom: clamp(84px, 9vw, 130px) } .d-end h2 { font-size: clamp(28px, 3vw, 42px); line-height: 1.2; font-weight: 810; letter-spacing: -.05em; color: var(--ink) }
 
 @media (max-aspect-ratio: 4/5) {
-  [data-page] .d-hero { min-height: min(100svh, 1100px) } .d-city :is(img, video) { top: 10svh; object-position: 50% 0; -webkit-mask-image: linear-gradient(transparent, #000 130px); mask-image: linear-gradient(transparent, #000 130px) } /* 데이브가 이름과 글 사이로 지나가게 내린다 */
-  .d-city::after { background: linear-gradient(0deg, var(--night), rgb(11 16 26 / .84) 28%, rgb(11 16 26 / .5) 38%, rgb(11 16 26 / 0) 50%), linear-gradient(180deg, rgb(11 16 26 / .6), rgb(11 16 26 / .34) 32%, rgb(11 16 26 / 0) 44%) }
+  [data-page] .d-hero { min-height: min(100svh, 1100px) } .d-city :is(img, video) { top: 5svh; object-position: 100% 0; -webkit-mask-image: linear-gradient(transparent, #000 130px); mask-image: linear-gradient(transparent, #000 130px) } /* 데이브가 점 글자의 오른쪽 옆에 오게 맞춘다 */
+  .d-city::after { background: linear-gradient(0deg, var(--night), rgb(11 16 26 / .84) 28%, rgb(11 16 26 / .5) 38%, rgb(11 16 26 / 0) 50%), linear-gradient(180deg, rgb(11 16 26 / .6), rgb(11 16 26 / .12) 22%, rgb(11 16 26 / 0) 40%), linear-gradient(90deg, rgb(11 16 26 / .56), rgb(11 16 26 / .4) 36%, rgb(11 16 26 / 0) 64%) }
 }
 @media (max-width: 640px) {
-  .d-name { font-size: clamp(56px, 19vw, 84px) } .d-say p br { display: none }
+  .d-name { font-size: clamp(56px, 19vw, 84px) }
   .d-rules { grid-template-columns: minmax(0, 1fr); gap: 32px } .d-mac { grid-template-columns: minmax(0, 1fr); gap: 32px }
   .d-hand { flex-wrap: wrap; gap: 32px 12px } .d-hand figure:nth-child(-n + 2) { flex: 1 1 40% } .d-hand figure:nth-child(3) { flex-basis: 20% } .d-hand figure:last-child { flex-basis: 34% }
 }
