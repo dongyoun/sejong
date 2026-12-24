@@ -1,6 +1,6 @@
 # HyperSeven CAD for AI agents
 
-HyperSeven CAD is an architecture CAD and BIM app for macOS and Windows, made by HyperSeven Labs. The app contains a command line and an MCP server. An agent can build a building from a JSON file and get IFC, DWG, a PDF drawing set and a rendered image, with no window, no sign-in and no API key.
+HyperSeven CAD is an architecture CAD and BIM app for macOS and Windows, made by HyperSeven Labs. It contains a command line and an MCP server, and both also run on Linux without the app window. An agent can build a building from a JSON file and get IFC, DWG, a PDF drawing set and a rendered image, with no window, no sign-in and no API key.
 
 ## When it fits
 
@@ -11,7 +11,7 @@ Use it when the result has to be a building rather than a picture of one:
 - room areas and quantities read back from the model
 - opening DWG, DXF, SKP, 3DM, STEP, IFC, RVT or RFA files and saving DWG, DXF, SKP, 3DM, STEP, IFC, glTF or OBJ
 
-It does not fit character modelling, animation, final structural design (its frame analysis gives reference values), saving RVT files, or Linux (there is no Linux build).
+It does not fit character modelling, animation, final structural design (its frame analysis gives reference values), or saving RVT files.
 
 ## 1. Install
 
@@ -30,6 +30,20 @@ echo "$(plutil -extract mac.$A.zip.sha256 raw latest.json)  cad.zip" | shasum -a
 ditto -x -k cad.zip /Applications
 ```
 
+Linux (x86_64 or arm64, glibc 2.28 or later). This is the command line and the MCP server, without an app window. It unpacks into your home folder and needs no administrator rights. These lines use `curl`, `tar` and `python3`, which very small container images may not have:
+
+```bash
+cd "$(mktemp -d)"
+curl -fsSL https://hypersevenlabs.com/latest-cad.json -o latest.json
+A=$([ "$(uname -m)" = aarch64 ] && echo arm64 || echo x64)
+get() { python3 -c 'import json,sys; print(json.load(open("latest.json"))["linux"][sys.argv[1]]["tgz"][sys.argv[2]])' "$A" "$1"; }
+curl -fL "$(get url)" -o cad.tar.gz
+echo "$(get sha256)  cad.tar.gz" | sha256sum -c -
+mkdir -p "$HOME/.local/opt/hyperseven-cad"
+tar -xzf cad.tar.gz -C "$HOME/.local/opt/hyperseven-cad" --strip-components 1
+"$HOME/.local/opt/hyperseven-cad/supercad" --version
+```
+
 Windows, about 55 MB. The installer goes into the user's own folder and needs no administrator rights. We have run every macOS command in this guide, but not yet these Windows ones, so check each step:
 
 ```powershell
@@ -46,6 +60,7 @@ Exit code 2 means the app is open and nothing was installed. Ask the person to c
 The command line is then at:
 
 - macOS: `/Applications/HyperSeven CAD.app/Contents/MacOS/supercad`
+- Linux: `$HOME/.local/opt/hyperseven-cad/supercad`, if you installed it as above
 - Windows: `%LOCALAPPDATA%\Programs\HyperSeven CAD\supercad.com` (use `.com`, not `.exe`: the shell does not wait for `supercad.exe`)
 
 ## 2. Build a two-storey house
@@ -90,6 +105,7 @@ Then run:
 
 ```bash
 CAD="/Applications/HyperSeven CAD.app/Contents/MacOS/supercad"
+[ "$(uname)" = Linux ] && CAD="$HOME/.local/opt/hyperseven-cad/supercad"
 "$CAD" run house.json -o house.sdz -o house.ifc -o house.dwg
 "$CAD" sheets house.sdz -o house-drawings.pdf
 "$CAD" render house.sdz -o house.png
@@ -101,11 +117,30 @@ CAD="/Applications/HyperSeven CAD.app/Contents/MacOS/supercad"
 Look at the result before you say the work is done:
 
 - Drawing titles, sheet names and the title block come out in English or Korean. Set `SUPERCAD_LANG=en` or `SUPERCAD_LANG=ko` to choose. Without it the app follows the language settings of the computer.
-- `house.png` needs a graphics device. Some agent sandboxes block it, and `render` then reports that it found no adapter. Ask for permission to run that one command outside the sandbox, or look at the drawings instead.
-- The drawing set never needs a graphics device. On macOS, `sips -s format png house-drawings.pdf --out page1.png` turns its first page into a picture. `"$CAD" draw house.sdz -o elevation.svg --kind elevation` writes SVG files.
+- `house.png` needs a graphics device. Some agent sandboxes block it, and `render` then reports that it found no adapter. Ask for permission to run that one command outside the sandbox, or look at the drawings instead. On a Linux machine without a graphics card, `render` needs the software driver from the `mesa-vulkan-drivers` package, on Debian 12, Ubuntu 22.04, or RHEL or Rocky Linux 9 (10 on arm64) and later. On Debian 11 that driver can crash, so `render` does not use it and says why. The other commands do not need it. A line about `XDG_RUNTIME_DIR` in the output is harmless.
+- The drawing set never needs a graphics device. On macOS, `sips -s format png house-drawings.pdf --out page1.png` turns its first page into a picture. On Linux, `pdftoppm -png -r 80 house-drawings.pdf page` (package `poppler-utils`) turns every page into one. `"$CAD" draw house.sdz -o elevation.svg --kind elevation` writes SVG files.
+- After `run`, read `notices` in the first line of the output. It lists the fields that an op did not read, such as a misspelled name. Version 1.8.0 has no `notices` and ignores such fields without a word.
 - `checks` in the output of `run` lists problems such as an opening outside its wall. An empty list is not proof that the design is right. `stair_blocked` means the slab above has no hole for the stair, or a hole that is too small. It does not cover round stairs or stairs under a sloped roof. Compare the door swings with the stairs yourself. A straight stair is about `rise / 0.18 × 0.28` metres long. A `"kind":"u"` stair turns left on the way up.
 - Pieces from `library.place` sit with their front left corner at `at`, back to the north. `rotation_deg` 90 turns the back to the west. Treating `at` as the centre puts beds through walls.
 - To count things that run into each other, use [clash.py](https://github.com/dongyoun/hyperseven-cad-mcp/blob/main/houses/clash.py) on the IFC file.
+
+### Start from a picture of a floor plan
+
+`draft.image` puts the picture under the drawing at its real size. You need one length that you know, such as a dimension written on the plan, and the two pixels where it starts and ends. Pixels count from the top left corner of the picture.
+
+Run `"$CAD" ops draft.image` first. If the parameters include `known`, use it:
+
+```json
+[
+ {"op":"draft.image","texture_file":"plan.png","at":[0,0,0],"known":{"from":[200,750],"to":[1000,750],"length":8.0}}
+]
+```
+
+The result has `m_per_px` and `image_px`. On the command line they are under `results` in the first line that `run` prints. A pixel `(px, py)` is at `[at.x + px * m_per_px, at.y + (image_px[1] - py) * m_per_px]` in the drawing.
+
+Version 1.8.0 does not have `known`. It ignores it without an error and makes the picture 10 m wide. There, give `width` instead: length × picture width in pixels ÷ pixels between the two points. For the example above with a picture 1200 pixels wide, that is 8.0 × 1200 ÷ 800 = 12.0.
+
+Read the walls, doors and windows from the picture yourself and place them with the `arch.` ops. Count the doors and windows in the picture and in the result of `info`, and tell the person which sizes were written on the plan and which ones you estimated.
 
 ### Feet and inches
 
@@ -115,20 +150,21 @@ Lengths in the JSON are always metres. Convert first: feet × 0.3048, so 32 feet
 {"op":"project.set","units":{"length":"ft_in","area":"ft2"}}
 ```
 
-`sheets --scale 96` is 1/8" = 1'-0" and `--scale 48` is 1/4" = 1'-0". Up to version 1.8.0 the title block prints the ratio, such as 1:96, and the paper is A4 to A0, with no US Letter or Arch sizes. Tell the person if they need US paper.
+`sheets --scale 96` is 1/8" = 1'-0" and `--scale 48` is 1/4" = 1'-0". The title block prints the ratio, such as 1:96, and the paper is A4 to A0, with no US Letter or Arch sizes. Tell the person if they need US paper.
 
 ## 3. Find other commands
 
-Check the subcommand name with `"$CAD" --help` before you use it. Up to version 1.8.0, an unknown subcommand is read as a file to open: the app starts its window and the command does not return.
+Check the subcommand name with `"$CAD" --help` before you use it. Up to version 1.8.0, an unknown subcommand is read as a file to open: the app starts its window and the command does not return. Later versions stop at once with exit code 2 and suggest a similar name.
 
 There are over 300 ops. Common prefixes are `arch.` (walls, stairs, curtain walls, railings, ceilings), `draft.` (2D drawing), `geom.` (solids and surfaces), `element.` (move, copy, set, delete) and `struct.`. This prints the parameters for one name or prefix. Without a name, `ops` lists all names. It needs version 1.8.0 or later:
 
 ```bash
 CAD="/Applications/HyperSeven CAD.app/Contents/MacOS/supercad"
+[ "$(uname)" = Linux ] && CAD="$HOME/.local/opt/hyperseven-cad/supercad"
 "$CAD" ops arch.railing
 ```
 
-The descriptions in this list and the messages in `checks` are in Korean. The op names, parameter names and codes are in English.
+From version 1.8.1 the descriptions and messages are in English when the system language is not Korean. Up to 1.8.0 they are in Korean. The op names, parameter names and codes are in English in every version.
 
 ## 4. Work in the same window as the person (MCP)
 
@@ -138,6 +174,8 @@ When the app window is open, the MCP server edits the document in that window. T
 claude mcp add hyperseven-cad -- "/Applications/HyperSeven CAD.app/Contents/MacOS/supercad" mcp
 codex mcp add hyperseven-cad -- "/Applications/HyperSeven CAD.app/Contents/MacOS/supercad" mcp
 ```
+
+On Linux, use `"$HOME/.local/opt/hyperseven-cad/supercad"` in the same lines. There is no window there, so the server always works on its own document.
 
 Most clients load a new MCP server only in the next session. Use the command line above to finish the current request. `supercad mcp-config` prints the exact lines for this computer, Windows included.
 
