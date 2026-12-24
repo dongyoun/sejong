@@ -1,10 +1,10 @@
 # HyperSeven Office for AI agents
 
-HyperSeven Office is an office app for macOS and Windows, made by HyperSeven Labs. It opens, edits and saves Korean Hangul files (HWP and HWPX) as well as Word, Excel, PowerPoint and PDF files. The app contains a command line and an MCP server, so an agent can change part of a file and leave the rest as it was. It needs no Hancom Office or Microsoft Office, no sign-in and no API key.
+HyperSeven Office is an office app for macOS and Windows, made by HyperSeven Labs. It opens, edits and saves Word, Excel, PowerPoint and PDF files, and Korean Hangul files (HWP and HWPX). The app contains a command line and an MCP server, so an agent can change part of a file and leave the rest as it was. It needs no Hancom Office or Microsoft Office, no sign-in and no API key.
 
 ## When it fits
 
-- fill in or edit a Korean `.hwp` or `.hwpx` form and save it in the same format
+- fill in a form in Word (`.docx`) or Korean Hangul (`.hwp`, `.hwpx`) and save it in the same format
 - change a few paragraphs, table cells or fields without rebuilding the document
 - handle HWP, HWPX, DOCX, XLSX, PPTX and PDF with one set of commands
 - convert HWP to HWPX, DOCX, PDF, text or Markdown, and PDF to an editable file
@@ -37,7 +37,7 @@ The command line is then at:
 - Windows: `%LOCALAPPDATA%\Programs\hyperseven-office\resources\cli\hyperseven.cmd`
 - Windows, installed from the Microsoft Store: `%USERPROFILE%\.hyperseven\hyperseven.cmd`. The app writes this file the first time it is opened.
 
-This guide was tested with version 3.5.20 on macOS. Older versions have fewer commands. Some labels in the output, such as `문단` (paragraphs) and `표` (tables), are in Korean. Commands and addresses are the same in every language.
+This guide was tested with version 3.5.21 on macOS. Older versions have fewer commands. The output is in Korean when `LANG` is Korean and in English otherwise. Up to version 3.5.20 some labels, such as `문단` (paragraphs) and `표` (tables), stay in Korean. Commands and addresses are the same in every language.
 
 ## 2. Edit part of a document
 
@@ -84,9 +84,9 @@ OFFICE="/Applications/HyperSeven Office.app/Contents/Resources/cli/hyperseven"
 
 Do not send formatting. New text takes the look that is already in that spot. If the person's file has a field (누름틀), use `{"op":"fill_field","field":"성명","text":"홍길동"}`.
 
-Look at the page pictures before you say the work is done. Text that is too long for its cell pushes the table down and can add a page.
+Look at the page pictures before you say the work is done. Text that is too long for its cell pushes the table down and can add a page. From version 3.5.21, `apply` also prints the page count, for example `Pages: 1 → 3`. If it grew and the person did not ask for that, look at the pages and tell the person. Up to version 3.5.20, a table made with `insert_table` whose rows wrap to several lines can run off the bottom of the page in HWP and HWPX files. The text stays in the file but the last rows are not drawn. If a page picture shows this, make two shorter tables instead of one.
 
-`convert` to PDF, `image` and reading a PDF start the installed app for a moment without a window. A sandbox that blocks apps stops them with `The app ended without an answer`. Ask for permission to run that one command outside the sandbox, or check the result with `read` and `outline` instead. If you could not make the page pictures, tell the person that the page layout was not checked. Do not rely on the page count that the MCP tools print: in 3.5.20 it can differ from the real one.
+`convert` to PDF, `image` and reading a PDF start the installed app for a moment without a window. A sandbox that blocks apps stops them with `The app cannot start inside a sandbox` or, in version 3.5.20 and on Windows, `The app ended without an answer`. Ask for permission to run that one command outside the sandbox, or check the result with `read` and `outline` instead. If you could not make the page pictures, tell the person that the page layout was not checked. In version 3.5.20 the page count that the MCP tools print can differ from the real one, so do not rely on it.
 
 ## 3. Excel, PowerPoint and PDF
 
@@ -106,12 +106,16 @@ echo '[{"op":"set_cells","sheet":"Sheet1","cells":{"A1":"Rent","B1":1200,"A2":"P
 
 ## 4. Connect it as a tool (MCP)
 
+From version 3.5.21 the person can do this in the app: Tools › Connect AI…, then Connect. It finds Claude Code, Claude Desktop and Codex on this computer, adds the MCP server, and gives Claude Code and Codex a short skill. Disconnect removes both. If the app came from the Microsoft Store, Claude Desktop is the exception: copy the settings shown in that window instead.
+
+Or from the command line on macOS:
+
 ```bash
 claude mcp add --scope user hyperseven -- "/Applications/HyperSeven Office.app/Contents/Resources/cli/hyperseven" mcp
 codex mcp add hyperseven -- "/Applications/HyperSeven Office.app/Contents/Resources/cli/hyperseven" mcp
 ```
 
-On Windows, open Tools › Connect AI (MCP)… in the app and copy the line it shows. Most clients load a new MCP server only in the next session, so use the command line to finish the current request.
+On Windows, copy the line under "Connect it yourself" in the same window. Most clients load a new MCP server only in the next session, so use the command line to finish the current request. When you have the `office_*` tools, prefer them: they run outside your command sandbox, so page pictures and PDF work even where the command line cannot start the app.
 
 ## Limits to tell the person
 

@@ -107,6 +107,16 @@ Look at the result before you say the work is done:
 - Pieces from `library.place` sit with their front left corner at `at`, back to the north. `rotation_deg` 90 turns the back to the west. Treating `at` as the centre puts beds through walls.
 - To count things that run into each other, use [clash.py](https://github.com/dongyoun/hyperseven-cad-mcp/blob/main/houses/clash.py) on the IFC file.
 
+### Feet and inches
+
+Lengths in the JSON are always metres. Convert first: feet × 0.3048, so 32 feet is `9.7536`. To print dimensions as `32'-0"` and areas in ft², add this op to the file:
+
+```json
+{"op":"project.set","units":{"length":"ft_in","area":"ft2"}}
+```
+
+`sheets --scale 96` is 1/8" = 1'-0" and `--scale 48` is 1/4" = 1'-0". Up to version 1.8.0 the title block prints the ratio, such as 1:96, and the paper is A4 to A0, with no US Letter or Arch sizes. Tell the person if they need US paper.
+
 ## 3. Find other commands
 
 Check the subcommand name with `"$CAD" --help` before you use it. Up to version 1.8.0, an unknown subcommand is read as a file to open: the app starts its window and the command does not return.

@@ -23,5 +23,8 @@
       "playStore": ""
     }
   },
-  "webAccount": true
+  "webAccount": true,
+  "verify": {
+    "google-site-verification": "wkoWrRZsDibrETesO2gaxx5NlfQxjyRj25LeMOwFz4M"
+  }
 }
