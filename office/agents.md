@@ -86,7 +86,7 @@ Do not send formatting. New text takes the look that is already in that spot. If
 
 Look at the page pictures before you say the work is done. Text that is too long for its cell pushes the table down and can add a page.
 
-`convert` to PDF, `image` and reading a PDF start the installed app for a moment without a window. A sandbox that blocks apps stops them with `The app ended without an answer`. Ask for permission to run that one command outside the sandbox, or check the result with `read` and `outline` instead. The MCP tools `office_preview` and `office_apply` also print the page count before and after, such as `Pages: 1 → 3`, without starting the app. A page more than before usually means that some text is too long for its place.
+`convert` to PDF, `image` and reading a PDF start the installed app for a moment without a window. A sandbox that blocks apps stops them with `The app ended without an answer`. Ask for permission to run that one command outside the sandbox, or check the result with `read` and `outline` instead. If you could not make the page pictures, tell the person that the page layout was not checked. Do not rely on the page count that the MCP tools print: in 3.5.20 it can differ from the real one.
 
 ## 3. Excel, PowerPoint and PDF
 
