@@ -212,7 +212,8 @@ code {
 .top :is(nav a, .acct-link, summary, .motion, .lang-list a):hover, .lang[open] summary {
   background: var(--hover);
 }
-@media (max-width: 960px) {
+/* 12-24 제품이 넷이 되어 영어·일본어 메뉴가 1010px 아래에서 겹친다 → 두 줄로 바뀌는 폭을 1040 으로 */
+@media (max-width: 1040px) {
   :root { --top-height: 98px }
   html { scroll-padding-top: 110px }
   .top .wrap { display: flex; flex-wrap: wrap; align-content: center; gap: 0 6px }

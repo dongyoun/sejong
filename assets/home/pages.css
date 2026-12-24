@@ -113,3 +113,5 @@
 }
 @media (max-width: 400px) { [data-page] .btn.os svg { display: none } [data-page] .btn.os { text-align: center } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto } [data-page] main * { transition: none !important; animation: none !important } }
+/* 게임 아이콘은 네모난 그림이라 다른 제품 아이콘과 같은 모서리로 */
+:is(.ptitle, .prod-switch) img[src*="dave"] { border-radius: 22.5% }
