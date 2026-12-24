@@ -1,6 +1,6 @@
 # HyperSeven CAD for AI agents
 
-HyperSeven CAD is a free architecture CAD and BIM app for macOS and Windows, made by HyperSeven Labs. The app contains a command line and an MCP server. An agent can build a building from a JSON file and get IFC, DWG, a PDF drawing set and a rendered image, with no window, no sign-in and no API key.
+HyperSeven CAD is an architecture CAD and BIM app for macOS and Windows, made by HyperSeven Labs. The app contains a command line and an MCP server. An agent can build a building from a JSON file and get IFC, DWG, a PDF drawing set and a rendered image, with no window, no sign-in and no API key.
 
 ## When it fits
 

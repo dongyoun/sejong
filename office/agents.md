@@ -1,6 +1,6 @@
 # HyperSeven Office for AI agents
 
-HyperSeven Office is a free office app for macOS and Windows, made by HyperSeven Labs. It opens, edits and saves Korean Hangul files (HWP and HWPX) as well as Word, Excel, PowerPoint and PDF files. The app contains a command line and an MCP server, so an agent can change part of a file and leave the rest as it was. It needs no Hancom Office or Microsoft Office, no sign-in and no API key.
+HyperSeven Office is an office app for macOS and Windows, made by HyperSeven Labs. It opens, edits and saves Korean Hangul files (HWP and HWPX) as well as Word, Excel, PowerPoint and PDF files. The app contains a command line and an MCP server, so an agent can change part of a file and leave the rest as it was. It needs no Hancom Office or Microsoft Office, no sign-in and no API key.
 
 ## When it fits
 
