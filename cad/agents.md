@@ -109,6 +109,8 @@ Look at the result before you say the work is done:
 
 ## 3. Find other commands
 
+Check the subcommand name with `"$CAD" --help` before you use it. Up to version 1.8.0, an unknown subcommand is read as a file to open: the app starts its window and the command does not return.
+
 There are over 300 ops. Common prefixes are `arch.` (walls, stairs, curtain walls, railings, ceilings), `draft.` (2D drawing), `geom.` (solids and surfaces), `element.` (move, copy, set, delete) and `struct.`. This prints the parameters for one name or prefix. Without a name, `ops` lists all names. It needs version 1.8.0 or later:
 
 ```bash
