@@ -18,7 +18,7 @@
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="canonical" href="https://hypersevenlabs.com/en/cad" />
   <meta property="og:url" content="https://hypersevenlabs.com/en/cad" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"HyperSeven CAD","alternateName":"하이퍼세븐 캐드","url":"https://hypersevenlabs.com/en/cad","description":"Open and edit DWG drawings and IFC models on Mac and Windows. Draw a wall in plan and see it in 3D. Drawings and schedules update as you change the BIM model.","inLanguage":"en","applicationCategory":"DesignApplication","operatingSystem":"macOS, Windows 10, Windows 11","softwareVersion":"1.8.0","image":"https://hypersevenlabs.com/assets/og-en.png","publisher":{"@type":"Organization","@id":"https://hypersevenlabs.com/#org","name":"HyperSeven Labs","alternateName":["하이퍼세븐랩스","하이퍼세븐","HyperSeven"],"url":"https://hypersevenlabs.com/","logo":"https://hypersevenlabs.com/assets/apple-touch-icon.png"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"HyperSeven CAD","alternateName":"하이퍼세븐 캐드","url":"https://hypersevenlabs.com/en/cad","description":"Open and edit DWG drawings and IFC models on Mac and Windows. Draw a wall in plan and see it in 3D. Drawings and schedules update as you change the BIM model.","inLanguage":"en","applicationCategory":"DesignApplication","operatingSystem":"macOS, Windows 10, Windows 11","softwareVersion":"1.8.1","image":"https://hypersevenlabs.com/assets/og-en.png","publisher":{"@type":"Organization","@id":"https://hypersevenlabs.com/#org","name":"HyperSeven Labs","alternateName":["하이퍼세븐랩스","하이퍼세븐","HyperSeven"],"url":"https://hypersevenlabs.com/","logo":"https://hypersevenlabs.com/assets/apple-touch-icon.png"}}]}</script>
   <link rel="alternate" hreflang="ko" href="https://hypersevenlabs.com/cad" />
   <link rel="alternate" hreflang="en" href="https://hypersevenlabs.com/en/cad" />
   <link rel="alternate" hreflang="ja" href="https://hypersevenlabs.com/ja/cad" />
@@ -74,17 +74,17 @@
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12" /><path d="m7 10 5 5 5-5" /><path d="M4 19h16" /></svg>
                 <span>Download for Windows<small>1.8.0 · Microsoft Store</small></span>
               </a>
-              <a class="get-alt" href="https://github.com/dongyoun/hyperseven-cad/releases/download/v1.8.0/HyperSeven-CAD-1.8.0-win-x64.exe">Installer (.exe)</a>
+              <a class="get-alt" href="https://github.com/dongyoun/hyperseven-cad/releases/download/v1.8.1/HyperSeven-CAD-1.8.1-win-x64.exe">Installer (.exe)</a>
             </div>
             <div class="get-os" data-os="mac">
-              <a class="btn os" href="https://github.com/dongyoun/hyperseven-cad/releases/download/v1.8.0/HyperSeven-CAD-1.8.0-arm64.dmg">
+              <a class="btn os" href="https://github.com/dongyoun/hyperseven-cad/releases/download/v1.8.1/HyperSeven-CAD-1.8.1-arm64.dmg">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12" /><path d="m7 10 5 5 5-5" /><path d="M4 19h16" /></svg>
-                <span>Download for Mac<small>1.8.0 · Apple Silicon</small></span>
+                <span>Download for Mac<small>1.8.1 · Apple Silicon</small></span>
               </a>
-              <a class="get-alt" href="https://github.com/dongyoun/hyperseven-cad/releases/download/v1.8.0/HyperSeven-CAD-1.8.0-x64.dmg">Intel Mac (.dmg)</a>
+              <a class="get-alt" href="https://github.com/dongyoun/hyperseven-cad/releases/download/v1.8.1/HyperSeven-CAD-1.8.1-x64.dmg">Intel Mac (.dmg)</a>
             </div>
           </div>
-          <p class="get-note"><a href="features.html#cad">Features</a> · <a href="https://github.com/dongyoun/hyperseven-cad/releases">Earlier versions</a></p>
+          <p class="get-note"><a href="features.html#cad">Features</a> · <a href="https://github.com/dongyoun/hyperseven-cad/releases">Earlier versions</a> · <a href="#linux">Linux</a></p>
         </div>
       </div>
     </section>
@@ -284,10 +284,11 @@
           <h3>AI helps, you decide</h3>
           <p>Ask AI in plain words inside the app, or connect agents over MCP. Build the tools you need with Python, plugins and AI. AI results stay suggestions until you confirm them.</p>
         </div>
-        <div class="card">
+        <div class="card" id="linux">
           <div class="kicker blue">Now</div>
-          <h3>1.8.0 for Windows and Mac</h3>
+          <h3>1.8.1 for Windows, Mac and Linux</h3>
           <p>On Windows, install it from the Microsoft Store; on Mac, download and install. The app tells you when a new version is out.</p>
+          <p>On Linux it is a command line and MCP server without an app window: <a href="https://github.com/dongyoun/hyperseven-cad/releases/download/v1.8.1/HyperSeven-CAD-1.8.1-linux-x64.tar.gz">x86_64</a> · <a href="https://github.com/dongyoun/hyperseven-cad/releases/download/v1.8.1/HyperSeven-CAD-1.8.1-linux-arm64.tar.gz">ARM64</a> (.tar.gz). It needs glibc 2.28 or later. For 3D pictures on a machine without a graphics card, install <code>mesa-vulkan-drivers</code> on Debian 12, Ubuntu 22.04, or RHEL or Rocky Linux 9 (10 on ARM64) or later.</p>
         </div>
       </div>
       <div class="wrap">
@@ -304,6 +305,10 @@
         </div>
       </div>
       <div class="wrap split">
+        <div class="card"><div class="kicker blue">1.8.1</div><h3>Linux, without a window</h3><p>The command line and MCP server now run on Linux for the first time. Build models, convert files, and produce drawings and PDFs.</p></div>
+        <div class="card"><div class="kicker blue">1.8.1</div><h3>Clear room names, whole dashed lines</h3><p>Room names keep clear of furniture and columns and sit in the middle of the room. Demolished and hidden lines go to DWG as one dashed line.</p></div>
+        <div class="card"><div class="kicker blue">1.8.1</div><h3>Steel sections and picture scale</h3><p>Pick beam and column sections from a list of steel shapes. Set the scale of a drawing picture from two points whose distance you know.</p></div>
+        <div class="card"><div class="kicker blue">1.8.1</div><h3>Connect Claude Code or Codex</h3><p>If Claude Code or Codex is on your computer, the app asks once whether to connect it. Connecting also adds the instructions the AI needs.</p></div>
         <div class="card"><div class="kicker blue">Files</div><h3>Save back only what you changed</h3><p>Edit and save DWG, 3DM, SKP and IFC files, and everything you did not touch stays as it was. DWG keeps its file version, layers, external references and dynamic blocks.</p></div>
         <div class="card"><div class="kicker blue">Plotting</div><h3>Several title blocks, one PDF</h3><p>A drawing with several title blocks plots to one PDF with a page for each. If the drawing holds a page setup, that is used.</p></div>
         <div class="card"><div class="kicker blue">Drawing</div><h3>Drafting starts on the ground floor</h3><p>CAD drafting opens the ground floor plan, and the level buttons take you to other floors. Walls trim and extend like lines.</p></div>
@@ -457,7 +462,7 @@
       </div>
     </div>
   </footer>
-  <script src="../assets/site.js?v=4230d0281e" data-root="../"></script>
+  <script src="../assets/site.js?v=72c7e916f7" data-root="../"></script>
   <script src="../assets/brand/hs7.js?v=53fdd6db13" defer></script>
   <script defer src="../assets/home/field.js?v=91c1a9ab70"></script>
 </body>
