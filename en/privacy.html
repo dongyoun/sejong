@@ -120,7 +120,7 @@
           <h2>Visit, update-check and sign-in counts</h2>
           <p>To see how much the website and apps are used, we count them. Counting uses no cookies and we store no IP addresses. The only value that could identify a device is the install number described below.</p>
           <ul>
-            <li><b>Website</b> — when a page is opened, its address and whether the visitor came from another site are added to that day’s totals.</li>
+            <li><b>Website</b> — when a page is opened, its address, whether the visitor came from another site and the country of the visit are added to that day’s totals. When a download button is pressed, the button and the country are added too.</li>
             <li><b>Update checks</b> — when an app downloads its update file (<code>latest.json</code> or <code>latest-cad.json</code>), the app version and operating system (Mac or Windows), read from the user agent the app sends, are added to that day’s totals. When the app checks for a new version, it attaches flags saying whether this is the first check of the day, week or month, whether this is the first run after installing, whether it is the Store version, and whether you are signed in (Office 3.5.13 and later). These flags are also added to that day’s totals.</li>
             <li><b>Install number</b> (Office 3.5.13 and later) — the first time the app starts, it makes a random install number and sends it with the first update check of each day. The server does not keep the number itself; under a transformed value (hash) it keeps, for each install, the first and last check dates, the number of days checked, the last version and operating system, whether it is the Store version and whether you were signed in. It is used only to count active installs without double counting and is not linked to your HyperSeven account. Deleting the <code>install-id</code> file in the app’s data folder makes it count as a new install. Records are deleted one year after the last check.</li>
             <li><b>Sign-in</b> — the number of sign-ins started, completed, first-time, cancelled and failed, by app or website and sign-in provider, is added to that day’s totals.</li>
@@ -247,7 +247,7 @@
       </div>
     </div>
   </footer>
-  <script src="../assets/site.js?v=a1f40c8e18" data-root="../"></script>
+  <script src="../assets/site.js?v=4230d0281e" data-root="../"></script>
   <script src="../assets/brand/hs7.js?v=53fdd6db13" defer></script>
   <script src="../assets/seven.js?v=462602d61c" defer></script>
 </body>

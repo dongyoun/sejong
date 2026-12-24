@@ -4,7 +4,7 @@ const ROOT = (document.currentScript && document.currentScript.dataset.root) || 
 const LANG = (document.documentElement.lang || 'ko').slice(0, 2);
 // 쪽 보기 세기 (2026-11-21, 개인정보 처리방침 '방문·새 판 확인 횟수'): 대표 주소 hypersevenlabs.com 에서만 — 옛 주소(pages.dev)의 쪽은 머리에서
 // 새 주소로 넘기므로 거기서도 세면 한 사람이 두 번 잡힌다. 쿠키·저장소 없이 쪽 경로와
-// '다른 사이트에서 들어왔는지'만 보낸다 — 서버(/api/pv)는 날짜별 합계만 남긴다.
+// '다른 사이트에서 들어왔는지'만 보낸다 — 서버(/api/pv)는 (들어온 나라까지) 날짜별 합계만 남긴다.
 // 주소에 채널 꼬리표 ?s=… 가 붙어 있으면(홍보 링크, 2026-11-24 사용자 "달고 세라") 그 값도 함께 — 서버가 알려진 값만 남기고 나머지는 'other'.
 const PV_ON = /^(www\.)?hypersevenlabs\.com$/.test(location.hostname) && !!navigator.sendBeacon;
 // ?s= 가 없으면 utm_source(스레드 등이 링크에 저절로 붙이는 것, 11-24)를 u= 로 — 서버가 같은 이름(th·ig·fb…)으로 바꾼다.
@@ -56,18 +56,17 @@ const primary = (os) =>
     (el.matches('.btn') ? [el] : el.querySelectorAll('.btn')).forEach((b) => b.classList.toggle('ghost', !mine));
   });
 primary(OS);
-// 받기 단추 누른 수 (쪽·윈도우/맥·꼬리표의 날짜별 합계) — 처리방침 #counts 에 한 줄을 더한 뒤에만 켠다(지금 꺼 둠). 서버 pv.js 의 DL_ON 도 함께 켤 것.
-const DL_ON = false;
-if (DL_ON && PV_ON)
-  document.querySelectorAll('.get-btns [data-os] a[href]').forEach((a) =>
-    a.addEventListener('click', () => {
-      try {
-        const os = a.closest('[data-os]').dataset.os;
-        const via = /apps\.microsoft\.com/.test(a.href) ? 'store' : 'file';
-        navigator.sendBeacon('/api/pv?dl=' + encodeURIComponent(os + '-' + via) + '&p=' + encodeURIComponent(location.pathname) + (PV_S ? '&' + PV_S : ''));
-      } catch (e) {}
-    }),
-  );
+// 받기 단추 누른 수 (쪽·앱·운영체제·꼬리표·나라의 날짜별 합계, 2026-12-24~) — 처리방침 #counts. 누른 자리만 보내고 받기는 그대로 간다.
+if (PV_ON)
+  document.addEventListener('click', (e) => {
+    try {
+      const a = e.target.closest && e.target.closest('a[href]');
+      const h = a ? a.href : '';
+      const app = /9NZLHSVCKQ55|id6849680558|\/HyperSeven-Office-\d/.test(h) ? 'office' : /9N3V14L2F5MW|id6851400660|\/HyperSeven-CAD-\d/.test(h) ? 'cad' : '';
+      const via = /apps\.microsoft\.com/.test(h) ? 'win-store' : /apps\.apple\.com/.test(h) ? 'ios-store' : /\.exe$/.test(h) ? 'win-file' : /\.dmg$/.test(h) ? 'mac-file' : '';
+      if (app && via) navigator.sendBeacon('/api/pv?dl=' + app + '-' + via + '&p=' + encodeURIComponent(location.pathname) + (PV_S ? '&' + PV_S : ''));
+    } catch (e) {}
+  });
 // 복사 단추: 누르면 data-copy 를 클립보드로, 잠깐 data-done 글로 바꿨다가 되돌린다
 document.querySelectorAll('[data-copy]').forEach((b) =>
   b.addEventListener('click', async () => {
