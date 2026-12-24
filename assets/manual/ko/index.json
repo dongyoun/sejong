@@ -115,15 +115,15 @@
   "guide": "ai-mcp",
   "name": "connect",
   "file": "ai-mcp-connect.webp",
-  "w": 648,
-  "h": 735
+  "w": 588,
+  "h": 300
  },
  {
   "guide": "ai-mcp",
   "name": "result",
   "file": "ai-mcp-result.webp",
-  "w": 355,
-  "h": 109
+  "w": 521,
+  "h": 142
  },
  {
   "guide": "report",

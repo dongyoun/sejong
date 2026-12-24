@@ -17,7 +17,7 @@ claude mcp add hyperseven -- "/Applications/HyperSeven Office.app/Contents/Resou
 claude mcp add hyperseven-cad -- "/Applications/HyperSeven CAD.app/Contents/MacOS/supercad" mcp
 ```
 
-윈도우 명령은 앱 안에서 바로 복사할 수 있습니다. 오피스는 도구 › AI 연결 (MCP) 창, 캐드는 AI 탭의 '연결 방법'에 있습니다. 도구 목록과 쓰는 순서는 [llms.txt](https://hypersevenlabs.com/llms.txt)와 [매뉴얼](https://hypersevenlabs.com/manual#agents)에 있습니다.
+윈도우 명령은 앱 안에서 바로 복사할 수 있습니다. 오피스는 도구 › AI 연결… 의 직접 연결하기, 캐드는 AI 탭의 '연결 방법'에 있습니다. 도구 목록과 쓰는 순서는 [llms.txt](https://hypersevenlabs.com/llms.txt)와 [매뉴얼](https://hypersevenlabs.com/manual#agents)에 있습니다.
 
 ## Using it with AI agents (MCP)
 
