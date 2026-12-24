@@ -17,13 +17,17 @@
 ## 하이퍼세븐 오피스 — 에이전트 연결 · Office for agents
 
 - Start here (install, edit a form, connect): https://hypersevenlabs.com/office/agents.md
+- 앱 없이(맥·윈도우·리눅스, Node.js 20 이상) · Without the app: `npx -y hyperseven-office help` — https://www.npmjs.com/package/hyperseven-office
+  - Claude Code: `claude mcp add --scope user hyperseven "--" npx -y hyperseven-office mcp`
+  - Codex: `codex mcp add hyperseven "--" npx -y hyperseven-office mcp`
+  - PDF 로 저장·PDF 읽기·쪽 그림은 앱이 있어야 한다. Saving as PDF, reading PDF and page pictures need the app.
 - MCP 서버(stdio), 맥: `"/Applications/HyperSeven Office.app/Contents/Resources/cli/hyperseven" mcp`
   - Claude Code: `claude mcp add hyperseven -- "/Applications/HyperSeven Office.app/Contents/Resources/cli/hyperseven" mcp`
 - 윈도우(사용자별 설치 `%LOCALAPPDATA%\Programs\hyperseven-office`): 앱 실행 파일을 Node 로 돌려 스크립트를 넘긴다.
   - command `<설치 폴더>\HyperSeven Office.exe`
   - args `["<설치 폴더>\resources\cli\hyperseven.cjs", "mcp"]`
   - env `ELECTRON_RUN_AS_NODE=1`
-  - Claude Code: `claude mcp add hyperseven -e ELECTRON_RUN_AS_NODE=1 -- "<설치 폴더>\HyperSeven Office.exe" "<설치 폴더>\resources\cli\hyperseven.cjs" mcp`
+  - Claude Code: `claude mcp add hyperseven -e ELECTRON_RUN_AS_NODE=1 "--" "<설치 폴더>\HyperSeven Office.exe" "<설치 폴더>\resources\cli\hyperseven.cjs" mcp`
   - 터미널용 명령줄은 `<설치 폴더>\resources\cli\hyperseven.cmd`.
   - 앱의 도구 › AI 연결… 에서 [연결]을 누르면 이 컴퓨터의 Claude Desktop·Claude Code·Codex 에 바로 이어진다(3.5.21부터). Microsoft Store 판의 Claude Desktop 은 창에 나오는 설정을 복사해 넣는다. 실제 경로로 채운 명령은 같은 창의 직접 연결하기에 있다.
 - 도구 순서: office_outline(구조만) → office_read(문단 범위, 주소 p0.12) → office_find · office_table → office_preview / office_apply(ops) → office_save(hwp·hwpx·docx·txt·md·json) · office_convert · office_export · office_close

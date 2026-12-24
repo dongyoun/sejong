@@ -30,7 +30,7 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <link rel="stylesheet" href="../assets/style.css?v=d32af5f73d" />
   <link rel="stylesheet" href="../assets/home/field.css?v=78922dde84" />
-  <link rel="stylesheet" href="../assets/home/pages.css?v=8c9ff8206a" />
+  <link rel="stylesheet" href="../assets/home/pages.css?v=fa1bfe633f" />
   <style>.hs7-pre [data-hs7] .hs7-stem{opacity:0}</style>
   <script>document.documentElement.classList.add('hs7-pre');setTimeout(function(){document.documentElement.classList.remove('hs7-pre')},2500)</script>
 </head>
@@ -347,6 +347,25 @@
         </div>
         <p class="note">接続方法とコマンドの一覧は、<a href="../en/manual.html#agents">機能ガイド（英語）</a>と <a href="../llms.txt">llms.txt</a> でご覧いただけます。</p>
       </div>
+      <div class="wrap" id="ai-npx">
+        <div class="sec-head sub">
+          <h3>アプリなしでAIにつなぐ</h3>
+          <p>ターミナルに1行を貼り付けて、新しいチャットを開いてください。macOS・Windows・Linuxで動作し、<a href="https://nodejs.org" target="_blank" rel="noopener">Node.js</a> 20以降が必要です。</p>
+        </div>
+      </div>
+      <div class="wrap split">
+        <div class="paste cmd">
+          <h3>Claude Code</h3>
+          <code>claude mcp add <span class="nb">--scope</span> user hyperseven &quot;--&quot; <span class="nb">npx -y</span> <span class="nb">hyperseven-office</span> mcp</code>
+          <button type="button" class="btn ghost" data-copy="claude mcp add --scope user hyperseven &quot;--&quot; npx -y hyperseven-office mcp" data-done="コピーしました">コマンドをコピー</button>
+        </div>
+        <div class="paste cmd">
+          <h3>Codex</h3>
+          <code>codex mcp add hyperseven &quot;--&quot; <span class="nb">npx -y</span> <span class="nb">hyperseven-office</span> mcp</code>
+          <button type="button" class="btn ghost" data-copy="codex mcp add hyperseven &quot;--&quot; npx -y hyperseven-office mcp" data-done="コピーしました">コマンドをコピー</button>
+        </div>
+      </div>
+      <div class="wrap"><p class="note">PDFへの保存、PDFの読み取り、ページの画像化には、MacまたはWindowsにアプリが必要です。アプリをお使いの場合は、<b>Tools › Connect AI…</b> からつないでください。<a href="https://www.npmjs.com/package/hyperseven-office" target="_blank" rel="noopener">npmで見る</a></p></div>
     </section>
 
     <section class="sec soft" id="install">

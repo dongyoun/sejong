@@ -30,7 +30,7 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <link rel="stylesheet" href="../assets/style.css?v=d32af5f73d" />
   <link rel="stylesheet" href="../assets/home/field.css?v=78922dde84" />
-  <link rel="stylesheet" href="../assets/home/pages.css?v=8c9ff8206a" />
+  <link rel="stylesheet" href="../assets/home/pages.css?v=fa1bfe633f" />
   <style>.hs7-pre [data-hs7] .hs7-stem{opacity:0}</style>
   <script>document.documentElement.classList.add('hs7-pre');setTimeout(function(){document.documentElement.classList.remove('hs7-pre')},2500)</script>
 </head>
@@ -347,6 +347,25 @@
         </div>
         <p class="note">You'll find setup steps and the full command list in the <a href="manual.html#agents">guide</a> and <a href="../llms.txt">llms.txt</a>.</p>
       </div>
+      <div class="wrap" id="ai-npx">
+        <div class="sec-head sub">
+          <h3>Connect your AI without the app</h3>
+          <p>Paste one line into a terminal, then start a new chat. It works on macOS, Windows and Linux with <a href="https://nodejs.org" target="_blank" rel="noopener">Node.js</a> 20 or later.</p>
+        </div>
+      </div>
+      <div class="wrap split">
+        <div class="paste cmd">
+          <h3>Claude Code</h3>
+          <code>claude mcp add <span class="nb">--scope</span> user hyperseven &quot;--&quot; <span class="nb">npx -y</span> <span class="nb">hyperseven-office</span> mcp</code>
+          <button type="button" class="btn ghost" data-copy="claude mcp add --scope user hyperseven &quot;--&quot; npx -y hyperseven-office mcp" data-done="Copied">Copy command</button>
+        </div>
+        <div class="paste cmd">
+          <h3>Codex</h3>
+          <code>codex mcp add hyperseven &quot;--&quot; <span class="nb">npx -y</span> <span class="nb">hyperseven-office</span> mcp</code>
+          <button type="button" class="btn ghost" data-copy="codex mcp add hyperseven &quot;--&quot; npx -y hyperseven-office mcp" data-done="Copied">Copy command</button>
+        </div>
+      </div>
+      <div class="wrap"><p class="note">Saving as PDF, reading PDFs and page pictures need the app on a Mac or Windows PC. If you already use the app, connect from <b>Tools › Connect AI…</b> instead. <a href="https://www.npmjs.com/package/hyperseven-office" target="_blank" rel="noopener">View on npm</a></p></div>
     </section>
 
     <section class="sec soft" id="install">

@@ -27,7 +27,7 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <link rel="stylesheet" href="assets/style.css?v=d32af5f73d" />
   <link rel="stylesheet" href="assets/home/field.css?v=78922dde84" />
-  <link rel="stylesheet" href="assets/home/pages.css?v=8c9ff8206a" />
+  <link rel="stylesheet" href="assets/home/pages.css?v=fa1bfe633f" />
   <style>.hs7-pre [data-hs7] .hs7-stem{opacity:0}</style>
   <script>document.documentElement.classList.add('hs7-pre');setTimeout(function(){document.documentElement.classList.remove('hs7-pre')},2500)</script>
 </head>
@@ -569,6 +569,13 @@
   "args": ["mcp"]
 }</pre>
           <p>윈도우에서 직접 넣을 때는 <b>직접 연결하기</b>에 나오는 명령을 그대로 복사합니다. 앱 실행 파일(<code>HyperSeven Office.exe</code>)에 <code>ELECTRON_RUN_AS_NODE=1</code> 을 붙여 <code>resources\cli\hyperseven.cjs</code> 를 넘기는 모양입니다 — 많은 에이전트가 <code>.cmd</code> 파일을 바로 띄우지 못해서입니다. 사람이 쓰는 명령줄은 설치 폴더의 <code>resources\cli\hyperseven.cmd</code> 입니다.</p>
+          <h3>앱 없이 붙이기</h3>
+          <p>앱이 없는 컴퓨터나 리눅스에서는 Node.js 20 이상이 있으면 아래 한 줄로 붙입니다. 새 대화부터 도구가 보입니다.</p>
+          <pre class="code">claude mcp add --scope user hyperseven "--" npx -y hyperseven-office mcp
+codex mcp add hyperseven "--" npx -y hyperseven-office mcp</pre>
+          <p>다른 앱은 MCP 설정에 이렇게 넣습니다.</p>
+          <pre class="code">"hyperseven": { "command": "npx", "args": ["-y", "hyperseven-office", "mcp"] }</pre>
+          <p>명령줄도 <code>hyperseven</code> 대신 <code>npx -y hyperseven-office</code> 로 부르면 같습니다. PDF로 저장하기, PDF 읽기, 쪽을 그림으로 보기는 맥이나 윈도우에 앱이 있어야 합니다.</p>
           <h3>도구와 순서</h3>
           <p><code>office_outline</code>(구조만) → <code>office_read</code>(문단 범위, 주소 <code>p0.12</code>) → <code>office_find</code> · <code>office_table</code> → <code>office_preview</code> / <code>office_apply</code>(명령) → <code>office_save</code>. 그 밖에 <code>office_new</code>(새 파일) · <code>office_pdf</code>(PDF 합치기·쪽 빼기) · <code>office_page_image</code>(쪽을 그림으로) · <code>office_diff</code>(두 문서 비교) · <code>office_guide</code>(쓸 수 있는 명령) · <code>office_export</code> · <code>office_convert</code> · <code>office_close</code>.</p>
           <p>글 문서 명령은 <code>replace_text</code> · <code>set_paragraph</code> · <code>insert_paragraphs</code> · <code>fill_field</code> · <code>set_cell</code> 입니다. 서식은 보내지 않고, 그 자리 서식이 그대로 남습니다. 엑셀·파워포인트도 같은 도구로 다루고(<code>set_cells</code> · <code>add_sheet</code> · <code>add_slide</code> · <code>set_shape_text</code> 등), 암호 파일은 <code>password</code> 를 넘깁니다.</p>

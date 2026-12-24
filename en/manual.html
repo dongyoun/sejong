@@ -27,7 +27,7 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <link rel="stylesheet" href="../assets/style.css?v=d32af5f73d" />
   <link rel="stylesheet" href="../assets/home/field.css?v=78922dde84" />
-  <link rel="stylesheet" href="../assets/home/pages.css?v=8c9ff8206a" />
+  <link rel="stylesheet" href="../assets/home/pages.css?v=fa1bfe633f" />
   <style>.hs7-pre [data-hs7] .hs7-stem{opacity:0}</style>
   <script>document.documentElement.classList.add('hs7-pre');setTimeout(function(){document.documentElement.classList.remove('hs7-pre')},2500)</script>
 </head>
@@ -558,6 +558,13 @@
   "args": ["mcp"]
 }</pre>
           <p>To set it up by hand on Windows, copy the command shown under <b>Connect it yourself</b>. It runs the app (<code>HyperSeven Office.exe</code>) with <code>ELECTRON_RUN_AS_NODE=1</code> and passes it <code>resources\cli\hyperseven.cjs</code>, because many agents can't start a <code>.cmd</code> file directly. For your own terminal, use <code>resources\cli\hyperseven.cmd</code> in the install folder.</p>
+          <h3>Connecting without the app</h3>
+          <p>On a computer without the app, or on Linux, one line is enough if you have Node.js 20 or later. The tools appear in your next chat.</p>
+          <pre class="code">claude mcp add --scope user hyperseven "--" npx -y hyperseven-office mcp
+codex mcp add hyperseven "--" npx -y hyperseven-office mcp</pre>
+          <p>For other apps, add this to their MCP settings:</p>
+          <pre class="code">"hyperseven": { "command": "npx", "args": ["-y", "hyperseven-office", "mcp"] }</pre>
+          <p>The command line works the same way: use <code>npx -y hyperseven-office</code> in place of <code>hyperseven</code>. Saving as PDF, reading PDFs and page pictures need the app on a Mac or Windows PC.</p>
           <h3>Tools, in order</h3>
           <p><code>office_outline</code> (structure only) → <code>office_read</code> (a paragraph range, addresses like <code>p0.12</code>) → <code>office_find</code> · <code>office_table</code> → <code>office_preview</code> / <code>office_apply</code> (edit operations) → <code>office_save</code>. Also <code>office_new</code> (a new file), <code>office_pdf</code> (merge PDFs or take out pages), <code>office_page_image</code> (pages as pictures), <code>office_diff</code> (compare two documents), <code>office_guide</code> (available edits), <code>office_export</code>, <code>office_convert</code> and <code>office_close</code>.</p>
           <p>Document edits are <code>replace_text</code>, <code>set_paragraph</code>, <code>insert_paragraphs</code>, <code>fill_field</code> and <code>set_cell</code>. Formatting is never sent; whatever formatting is in place stays. Excel and PowerPoint use the same tools (<code>set_cells</code>, <code>add_sheet</code>, <code>add_slide</code>, <code>set_shape_text</code> and more), and protected files take a <code>password</code>.</p>

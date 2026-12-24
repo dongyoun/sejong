@@ -30,7 +30,7 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <link rel="stylesheet" href="assets/style.css?v=d32af5f73d" />
   <link rel="stylesheet" href="assets/home/field.css?v=78922dde84" />
-  <link rel="stylesheet" href="assets/home/pages.css?v=8c9ff8206a" />
+  <link rel="stylesheet" href="assets/home/pages.css?v=fa1bfe633f" />
   <style>.hs7-pre [data-hs7] .hs7-stem{opacity:0}</style>
   <script>document.documentElement.classList.add('hs7-pre');setTimeout(function(){document.documentElement.classList.remove('hs7-pre')},2500)</script>
 </head>
@@ -347,6 +347,25 @@
         </div>
         <p class="note">연결 방법과 명령 목록은 <a href="manual.html#agents">따라 하기</a>와 <a href="llms.txt">llms.txt</a>에 있습니다.</p>
       </div>
+      <div class="wrap" id="ai-npx">
+        <div class="sec-head sub">
+          <h3>앱 없이 AI에 연결하기</h3>
+          <p>터미널에 한 줄을 붙여 넣고 새 대화를 여세요. 맥·윈도우·리눅스에서 되며, <a href="https://nodejs.org" target="_blank" rel="noopener">Node.js</a> 20 이상이 필요합니다.</p>
+        </div>
+      </div>
+      <div class="wrap split">
+        <div class="paste cmd">
+          <h3>Claude Code</h3>
+          <code>claude mcp add <span class="nb">--scope</span> user hyperseven &quot;--&quot; <span class="nb">npx -y</span> <span class="nb">hyperseven-office</span> mcp</code>
+          <button type="button" class="btn ghost" data-copy="claude mcp add --scope user hyperseven &quot;--&quot; npx -y hyperseven-office mcp" data-done="복사했습니다">명령 복사</button>
+        </div>
+        <div class="paste cmd">
+          <h3>Codex</h3>
+          <code>codex mcp add hyperseven &quot;--&quot; <span class="nb">npx -y</span> <span class="nb">hyperseven-office</span> mcp</code>
+          <button type="button" class="btn ghost" data-copy="codex mcp add hyperseven &quot;--&quot; npx -y hyperseven-office mcp" data-done="복사했습니다">명령 복사</button>
+        </div>
+      </div>
+      <div class="wrap"><p class="note">PDF로 저장하기, PDF 읽기, 쪽을 그림으로 보기는 맥이나 윈도우에 앱이 있어야 합니다. 앱을 쓰고 있다면 <b>도구 › AI 연결</b>에서 연결하세요. <a href="https://www.npmjs.com/package/hyperseven-office" target="_blank" rel="noopener">npm에서 보기</a></p></div>
     </section>
 
     <section class="sec" id="install">
