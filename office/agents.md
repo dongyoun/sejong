@@ -1,0 +1,121 @@
+# HyperSeven Office for AI agents
+
+HyperSeven Office is a free office app for macOS and Windows, made by HyperSeven Labs. It opens, edits and saves Korean Hangul files (HWP and HWPX) as well as Word, Excel, PowerPoint and PDF files. The app contains a command line and an MCP server, so an agent can change part of a file and leave the rest as it was. It needs no Hancom Office or Microsoft Office, no sign-in and no API key.
+
+## When it fits
+
+- fill in or edit a Korean `.hwp` or `.hwpx` form and save it in the same format
+- change a few paragraphs, table cells or fields without rebuilding the document
+- handle HWP, HWPX, DOCX, XLSX, PPTX and PDF with one set of commands
+- convert HWP to HWPX, DOCX, PDF, text or Markdown, and PDF to an editable file
+- check an edited form against the original (`office_diff` in the MCP server)
+
+It does not fit macros, documents locked for distribution (배포용 문서, which stay read-only), saving old `.doc`, `.xls` or `.ppt` files in their old format, or Linux (there is no Linux build).
+
+## 1. Install
+
+Ask the person before you install anything. Skip this step if the app is already there.
+
+Our site answers 403 to Python's built-in `urllib`. The version file is also at https://dongyoun.github.io/sejong/latest.json.
+
+macOS. This reads the current version, checks the SHA-256 and unpacks the app:
+
+```bash
+cd "$(mktemp -d)"
+curl -fsSL https://hypersevenlabs.com/latest.json -o latest.json
+A=$([ "$(uname -m)" = arm64 ] && echo arm64 || echo x64)
+curl -fL "$(plutil -extract mac.$A.zip.url raw latest.json)" -o office.zip
+echo "$(plutil -extract mac.$A.zip.sha256 raw latest.json)  office.zip" | shasum -a 256 -c -
+ditto -x -k office.zip /Applications
+```
+
+Windows: get the installer from https://hypersevenlabs.com/en/office. It goes into the user's own folder.
+
+The command line is then at:
+
+- macOS: `/Applications/HyperSeven Office.app/Contents/Resources/cli/hyperseven`
+- Windows: `%LOCALAPPDATA%\Programs\hyperseven-office\resources\cli\hyperseven.cmd`
+
+This guide was tested with version 3.5.20 on macOS. Older versions have fewer commands. Some labels in the output, such as `문단` (paragraphs) and `표` (tables), are in Korean. Commands and addresses are the same in every language.
+
+## 2. Edit part of a document
+
+The order is always the same: look at the structure, read only what you need, try the change, save a copy, compare.
+
+To try it without a file of your own, save this as `content.json`:
+
+```json
+[
+ {"op":"insert_markdown","markdown":"# Request form\n\n| Item | Entry |\n|---|---|\n| Name |  |\n| Department |  |\n| Date |  |\n\nPlease submit this form by Friday."}
+]
+```
+
+and make a form out of it:
+
+```bash
+OFFICE="/Applications/HyperSeven Office.app/Contents/Resources/cli/hyperseven"
+"$OFFICE" new blank.hwpx
+"$OFFICE" apply blank.hwpx content.json -o form.hwp
+"$OFFICE" outline form.hwp
+"$OFFICE" read form.hwp
+```
+
+`outline` prints the address of every table and field. `read` prints paragraphs with theirs. A paragraph is `p<section>.<number>`, a table is `t<section>.<paragraph>.<number>`, and a field is `f<number>` or its name. Table rows and columns count from 0.
+
+Save the edits as `edits.json`. Use the table address that `outline` printed:
+
+```json
+[
+ {"op":"set_cell","table":"TABLE","row":1,"col":1,"text":"Jane Doe"},
+ {"op":"set_cell","table":"TABLE","row":2,"col":1,"text":"Planning"},
+ {"op":"replace_text","find":"Friday","replace":"Monday"}
+]
+```
+
+```bash
+OFFICE="/Applications/HyperSeven Office.app/Contents/Resources/cli/hyperseven"
+"$OFFICE" apply form.hwp edits.json -o filled.hwp --dry
+"$OFFICE" apply form.hwp edits.json -o filled.hwp
+"$OFFICE" convert filled.hwp filled.docx
+"$OFFICE" convert filled.hwp filled.pdf
+"$OFFICE" image filled.hwp -o pages
+```
+
+Do not send formatting. New text takes the look that is already in that spot. If the person's file has a field (누름틀), use `{"op":"fill_field","field":"성명","text":"홍길동"}`.
+
+Look at the page pictures before you say the work is done. Text that is too long for its cell pushes the table down and can add a page.
+
+`convert` to PDF, `image` and reading a PDF start the installed app for a moment without a window. A sandbox that blocks apps stops them with `The app ended without an answer`. Ask for permission to run that one command outside the sandbox, or check the result with `read` and `outline` instead.
+
+## 3. Excel, PowerPoint and PDF
+
+```bash
+OFFICE="/Applications/HyperSeven Office.app/Contents/Resources/cli/hyperseven"
+"$OFFICE" new book.xlsx
+echo '[{"op":"set_cells","sheet":"Sheet1","cells":{"A1":"Rent","B1":1200,"A2":"Power","B2":90,"A3":"Total","B3":"=SUM(B1:B2)"}}]' > cells.json
+"$OFFICE" apply book.xlsx cells.json -o budget.xlsx
+"$OFFICE" read budget.xlsx --sheet Sheet1 --range A1:B3
+"$OFFICE" new deck.pptx --title "Weekly report"
+"$OFFICE" outline deck.pptx
+"$OFFICE" read filled.pdf
+"$OFFICE" pdf filled.pdf:1 filled.pdf:1 -o joined.pdf
+```
+
+`"$OFFICE" guide doc`, `guide sheet` and `guide slides` print every edit command with its fields. Read the one you need before a larger job.
+
+## 4. Connect it as a tool (MCP)
+
+```bash
+claude mcp add hyperseven -- "/Applications/HyperSeven Office.app/Contents/Resources/cli/hyperseven" mcp
+codex mcp add hyperseven -- "/Applications/HyperSeven Office.app/Contents/Resources/cli/hyperseven" mcp
+```
+
+On Windows, open Tools › Connect AI (MCP)… in the app and copy the line it shows. Most clients load a new MCP server only in the next session, so use the command line to finish the current request.
+
+## Limits to tell the person
+
+- `apply` writes to the file you name with `-o`. Keep the original.
+- Page breaks can differ from Hancom Office or Microsoft Office when a font is missing on this computer.
+- Documents may hold personal data. The command line works on this computer, but what `read` prints goes to the AI service you run on.
+
+Contact: hypersevenlabs@gmail.com · https://hypersevenlabs.com/en/office
