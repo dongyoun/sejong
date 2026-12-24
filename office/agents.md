@@ -1,24 +1,33 @@
 # HyperSeven Office for AI agents
 
-HyperSeven Office is an office app for macOS and Windows, made by HyperSeven Labs. It opens, edits and saves Word, Excel, PowerPoint and PDF files, and Korean Hangul files (HWP and HWPX). The app contains a command line and an MCP server, so an agent can change part of a file and leave the rest as it was. It needs no Hancom Office or Microsoft Office, no sign-in and no API key.
+HyperSeven Office opens, edits and saves Word, Excel, PowerPoint and PDF files, and Korean Hangul files (HWP and HWPX). It is made by HyperSeven Labs. An agent can use it through a command line or an MCP server to change part of a file and leave the rest as it was. It needs no Hancom Office or Microsoft Office, no sign-in and no API key.
+
+There are two ways to get it:
+
+- **npm package `hyperseven-office`**: the command line and the MCP server, on macOS, Windows and Linux. It needs Node.js 20 or later and nothing else.
+- **the app**, on macOS and Windows: the same command line, and the parts that draw pages: saving as PDF, reading a PDF and page pictures.
 
 ## When it fits
 
 - fill in a form in Word (`.docx`) or Korean Hangul (`.hwp`, `.hwpx`) and save it in the same format
 - change a few paragraphs, table cells or fields without rebuilding the document
-- handle HWP, HWPX, DOCX, XLSX, PPTX and PDF with one set of commands
-- convert HWP to HWPX, DOCX, PDF, text or Markdown, and PDF to an editable file
+- handle HWP, HWPX, DOCX, XLSX and PPTX with one set of commands
+- convert HWP to HWPX, DOCX, text or Markdown, and with the app to PDF
 - check an edited form against the original (`office_diff` in the MCP server)
 
-It does not fit macros, documents locked for distribution (배포용 문서, which the command line and the MCP server do not open), saving old `.doc`, `.xls` or `.ppt` files in their old format, or Linux (there is no Linux build).
+It does not fit macros, documents locked for distribution (배포용 문서, which the command line and the MCP server do not open), or saving old `.doc`, `.xls` or `.ppt` files in their old format.
 
-## 1. Install
+## 1. Get it
 
-Ask the person before you install anything. Skip this step if the app is already there.
+Check for Node.js with `node --version`. With version 20 or later there is nothing to install. `npx` downloads the package from npm (1.2 MB) the first time and keeps it in its cache, so ask the person first:
 
-Our site answers 403 to Python's built-in `urllib`. The version file is also at https://dongyoun.github.io/sejong/latest.json.
+```bash
+npx -y hyperseven-office help
+```
 
-macOS. This reads the current version, checks the SHA-256 and unpacks the app:
+Every command below starts with `npx -y hyperseven-office`. The lines are the same in bash, zsh, PowerShell and the Windows command prompt. If PowerShell answers `running scripts is disabled on this system`, write `npx.cmd` in place of `npx`.
+
+Without Node.js, or when the person needs a PDF or page pictures, use the app. Ask before you install it, and skip this if it is already there. Windows: get the installer from https://hypersevenlabs.com/en/office. macOS: this reads the current version, checks the SHA-256 and unpacks the app.
 
 ```bash
 cd "$(mktemp -d)"
@@ -29,15 +38,17 @@ echo "$(plutil -extract mac.$A.zip.sha256 raw latest.json)  office.zip" | shasum
 ditto -x -k office.zip /Applications
 ```
 
-Windows: get the installer from https://hypersevenlabs.com/en/office. It goes into the user's own folder.
+Our site answers 403 to Python's built-in `urllib`. The version file is also at https://dongyoun.github.io/sejong/latest.json.
 
-The command line is then at:
+The npm command finds the app by itself, except when it came from the Microsoft Store. The app also has the command line inside. Without Node.js, use this path in place of `npx -y hyperseven-office`:
 
-- macOS: `/Applications/HyperSeven Office.app/Contents/Resources/cli/hyperseven`
-- Windows: `%LOCALAPPDATA%\Programs\hyperseven-office\resources\cli\hyperseven.cmd`
-- Windows, installed from the Microsoft Store: `%USERPROFILE%\.hyperseven\hyperseven.cmd`. The app writes this file the first time it is opened.
+- macOS: `"/Applications/HyperSeven Office.app/Contents/Resources/cli/hyperseven"`
+- Windows: `"%LOCALAPPDATA%\Programs\hyperseven-office\resources\cli\hyperseven.cmd"`
+- Windows, installed from the Microsoft Store: `"%USERPROFILE%\.hyperseven\hyperseven.cmd"`. The app writes this file the first time it is opened.
 
-This guide was tested with version 3.5.21 on macOS. Older versions have fewer commands. The output is in Korean when `LANG` is Korean and in English otherwise. Up to version 3.5.20 some labels, such as `문단` (paragraphs) and `표` (tables), stay in Korean. Commands and addresses are the same in every language.
+Versions: PDF and page pictures need the app in version 3.5.20 or later, and Connect AI needs 3.5.21 or later. If the person has an app older than 3.5.21, use the npm command or ask them to update. With the older command line, page counts can be wrong, and a long table made with `insert_table` can run off the bottom of the page in HWP and HWPX files.
+
+We ran the commands in sections 2 and 3 as written with version 3.5.22: on macOS with the app, and on Windows (PowerShell) and Linux (Ubuntu) without it. The output is in Korean when `LANG` is Korean and in English otherwise. Commands and addresses are the same in every language.
 
 ## 2. Edit part of a document
 
@@ -54,11 +65,10 @@ To try it without a file of your own, save this as `content.json`:
 and make a form out of it:
 
 ```bash
-OFFICE="/Applications/HyperSeven Office.app/Contents/Resources/cli/hyperseven"
-"$OFFICE" new blank.hwpx
-"$OFFICE" apply blank.hwpx content.json -o form.hwp
-"$OFFICE" outline form.hwp
-"$OFFICE" read form.hwp
+npx -y hyperseven-office new blank.hwpx
+npx -y hyperseven-office apply blank.hwpx content.json -o form.hwp
+npx -y hyperseven-office outline form.hwp
+npx -y hyperseven-office read form.hwp
 ```
 
 `outline` prints the address of every table and field. `read` prints paragraphs with theirs. A paragraph is `p<section>.<number>`, a table is `t<section>.<paragraph>.<number>`, and a field is `f<number>` or its name. Table rows and columns count from 0.
@@ -74,48 +84,66 @@ Save the edits as `edits.json`. Use the table address that `outline` printed:
 ```
 
 ```bash
-OFFICE="/Applications/HyperSeven Office.app/Contents/Resources/cli/hyperseven"
-"$OFFICE" apply form.hwp edits.json -o filled.hwp --dry
-"$OFFICE" apply form.hwp edits.json -o filled.hwp
-"$OFFICE" convert filled.hwp filled.docx
-"$OFFICE" convert filled.hwp filled.pdf
-"$OFFICE" image filled.hwp -o pages
+npx -y hyperseven-office apply form.hwp edits.json -o filled.hwp --dry
+npx -y hyperseven-office apply form.hwp edits.json -o filled.hwp
+npx -y hyperseven-office read filled.hwp
+npx -y hyperseven-office convert filled.hwp filled.docx
 ```
 
 Do not send formatting. New text takes the look that is already in that spot. If the person's file has a field (누름틀), use `{"op":"fill_field","field":"성명","text":"홍길동"}`.
 
-Look at the page pictures before you say the work is done. Text that is too long for its cell pushes the table down and can add a page. From version 3.5.21, `apply` also prints the page count, for example `Pages: 1 → 3`. If it grew and the person did not ask for that, look at the pages and tell the person. Up to version 3.5.20, a table made with `insert_table` whose rows wrap to several lines can run off the bottom of the page in HWP and HWPX files. The text stays in the file but the last rows are not drawn. If a page picture shows this, make two shorter tables instead of one.
+`apply` prints the page count, for example `Pages: 1 → 3`. Text that is too long for its cell pushes the table down and can add a page. The count also works without the app. If it grew and the person did not ask for that, tell the person.
 
-`convert` to PDF, `image` and reading a PDF start the installed app for a moment without a window. A sandbox that blocks apps stops them with `The app cannot start inside a sandbox` or, in version 3.5.20 and on Windows, `The app ended without an answer`. Ask for permission to run that one command outside the sandbox, or check the result with `read` and `outline` instead. If you could not make the page pictures, tell the person that the page layout was not checked. In version 3.5.20 the page count that the MCP tools print can differ from the real one, so do not rely on it.
+### See the page (needs the app)
 
-## 3. Excel, PowerPoint and PDF
+With the app on this computer, save a PDF and look at the page pictures before you say the work is done:
 
 ```bash
-OFFICE="/Applications/HyperSeven Office.app/Contents/Resources/cli/hyperseven"
-"$OFFICE" new book.xlsx
-echo '[{"op":"set_cells","sheet":"Sheet1","cells":{"A1":"Rent","B1":1200,"A2":"Power","B2":90,"A3":"Total","B3":"=SUM(B1:B2)"}}]' > cells.json
-"$OFFICE" apply book.xlsx cells.json -o budget.xlsx
-"$OFFICE" read budget.xlsx --sheet Sheet1 --range A1:B3
-"$OFFICE" new deck.pptx --title "Weekly report"
-"$OFFICE" outline deck.pptx
-"$OFFICE" read filled.pdf
-"$OFFICE" pdf filled.pdf:1 filled.pdf:1 -o joined.pdf
+npx -y hyperseven-office convert filled.hwp filled.pdf
+npx -y hyperseven-office image filled.hwp -o pages
+npx -y hyperseven-office read filled.pdf
 ```
 
-`"$OFFICE" guide doc`, `guide sheet` and `guide slides` print every edit command with its fields. Read the one you need before a larger job.
+These three start the app for a moment without a window. A sandbox that blocks apps stops them with `The app cannot start inside a sandbox` or `The app ended without an answer`. Ask for permission to run that one command outside the sandbox. If you could not make the page pictures, tell the person that the page layout was not checked.
+
+## 3. Excel and PowerPoint
+
+Save this as `cells.json`:
+
+```json
+[
+ {"op":"set_cells","sheet":"Sheet1","cells":{"A1":"Rent","B1":1200,"A2":"Power","B2":90,"A3":"Total","B3":"=SUM(B1:B2)"}}
+]
+```
+
+```bash
+npx -y hyperseven-office new book.xlsx
+npx -y hyperseven-office apply book.xlsx cells.json -o budget.xlsx
+npx -y hyperseven-office read budget.xlsx --sheet Sheet1 --range A1:B3
+npx -y hyperseven-office new deck.pptx --title "Weekly report"
+npx -y hyperseven-office outline deck.pptx
+```
+
+`guide doc`, `guide sheet` and `guide slides` print every edit command with its fields. Read the one you need before a larger job. `pdf a.pdf b.pdf:1-3 -o joined.pdf` joins PDF files or takes pages out of them, and works without the app.
 
 ## 4. Connect it as a tool (MCP)
 
-From version 3.5.21 the person can do this in the app: Tools › Connect AI…, then Connect. It finds Claude Code, Claude Desktop and Codex on this computer, adds the MCP server, and gives Claude Code and Codex a short skill. Disconnect removes both. If the app came from the Microsoft Store, Claude Desktop is the exception: copy the settings shown in that window instead.
-
-Or from the command line on macOS:
+On macOS, Windows or Linux with Node.js 20 or later:
 
 ```bash
-claude mcp add --scope user hyperseven -- "/Applications/HyperSeven Office.app/Contents/Resources/cli/hyperseven" mcp
-codex mcp add hyperseven -- "/Applications/HyperSeven Office.app/Contents/Resources/cli/hyperseven" mcp
+claude mcp add --scope user hyperseven "--" npx -y hyperseven-office mcp
+codex mcp add hyperseven "--" npx -y hyperseven-office mcp
 ```
 
-On Windows, copy the line under "Connect it yourself" in the same window. Most clients load a new MCP server only in the next session, so use the command line to finish the current request. When you have the `office_*` tools, prefer them: they run outside your command sandbox, so page pictures and PDF work even where the command line cannot start the app.
+Keep the quotes around `--`. PowerShell can drop it otherwise. For other clients:
+
+```json
+{ "mcpServers": { "hyperseven": { "command": "npx", "args": ["-y", "hyperseven-office", "mcp"] } } }
+```
+
+A person who has the app (3.5.21 or later) can use Tools › Connect AI… in the app instead. It finds Claude Code, Claude Desktop and Codex on this computer, adds the MCP server, and gives Claude Code and Codex a short skill. Disconnect removes both. If the app came from the Microsoft Store, Claude Desktop is the exception: copy the settings shown in that window.
+
+Most clients load a new MCP server only in the next session, so use the command line to finish the current request. When you have the `office_*` tools, prefer them: they run outside your command sandbox, so page pictures and PDF work even where the command line cannot start the app. Without the app the page picture tool is not in the list.
 
 ## Limits to tell the person
 
