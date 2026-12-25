@@ -16,7 +16,7 @@
     "env": "production",
     "token": "live_cabb4139eaefc5352ff10633596"
   },
-  "storeVersion": "3.5.21",
+  "storeVersion": "3.5.22",
   "mobile": {
     "office": {
       "appStore": "https://apps.apple.com/app/id6849680558",
