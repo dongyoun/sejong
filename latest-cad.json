@@ -1,64 +1,64 @@
 {
   "product": "hyperseven-cad",
-  "version": "1.8.1",
-  "date": "2026-12-24",
+  "version": "1.8.2",
+  "date": "2026-12-25",
   "minVersion": "0.0.0",
-  "page": "https://github.com/dongyoun/hyperseven-cad/releases/tag/v1.8.1",
-  "notes": "리눅스에서 창 없이 도는 명령줄과 AI 연결(MCP) 서버를 처음 냅니다. 평면의 실 이름이 가구와 기둥을 비켜 방 가운데에 앉고, 뷰를 DWG 로 내보내면 끊은 선이 한 줄로 나갑니다. 보와 기둥의 단면은 형강 목록에서 고르고, 도면 그림은 길이를 아는 두 점으로 축척을 맞춥니다. Claude Code 나 Codex 가 컴퓨터에 있으면 연결할지 한 번 묻습니다.",
-  "notes_en": "The first Linux release: a command line and an MCP server that run without a window. Room names in plans keep clear of furniture and columns, and dashed lines go to DWG as one line. Pick beam and column sections from a list of steel shapes, and set the scale of a drawing picture from two known points. If Claude Code or Codex is on your computer, the app asks once whether to connect it.",
+  "page": "https://github.com/dongyoun/hyperseven-cad/releases/tag/v1.8.2",
+  "notes": "화면에서 절반 굵기로 그려지던 가는 선을 제 굵기로 그려 치수선과 그리드, 단면선이 또렷하게 보입니다. 피트 · 인치 프로젝트는 미국 용지와 1/8\" = 1'-0\" 축척을 씁니다. 원통 같은 닫힌 곡면을 평면으로 어디서나 끊김 없이 자릅니다. 윈도우 스토어판은 터미널에서 supercad 명령을 칠 때 끝날 때까지 기다리고 결과를 차례대로 보여 줍니다. 글자를 지나치게 크게 그릴 때 앱이 꺼지던 문제를 고쳤습니다.",
+  "notes_en": "Thin lines that were drawn at half their weight now have their full weight, so dimension lines, grids and section lines are easy to see. Projects in feet and inches use US paper and scales such as 1/8\" = 1'-0\". A plane cuts closed surfaces such as cylinders cleanly wherever it crosses. In the Microsoft Store version, the supercad command waits for the work to finish. The app no longer closes when text would be drawn extremely large.",
   "mac": {
     "arm64": {
       "dmg": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.8.1/HyperSeven-CAD-1.8.1-arm64.dmg",
-        "size": 66898257,
-        "sha256": "b07110a4a34d0f0c48fb30c971dadd3ec68c73de446416d7da61cc40eb1fe3f3"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.8.2/HyperSeven-CAD-1.8.2-arm64.dmg",
+        "size": 67049302,
+        "sha256": "88d87267ef4a17048db9fa4e6487be53966c29fc365e92f89685d0f9f658cbf7"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.8.1/HyperSeven-CAD-1.8.1-arm64.zip",
-        "size": 60310316,
-        "sha256": "7ea58ab816088a4b8e525d19ddd26f5dbb708564efa9acb0430655d021897d19"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.8.2/HyperSeven-CAD-1.8.2-arm64.zip",
+        "size": 60427370,
+        "sha256": "1c18c329d34e84730c5d502885db21eaaa29c1dc1c0e98963aab35fee5c155f2"
       }
     },
     "x64": {
       "dmg": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.8.1/HyperSeven-CAD-1.8.1-x64.dmg",
-        "size": 76159456,
-        "sha256": "91d6e3933b87f9fa692a77c6114335e7389f11c4cb3f778581e41a743b406996"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.8.2/HyperSeven-CAD-1.8.2-x64.dmg",
+        "size": 76142009,
+        "sha256": "af63b66cec9b5a2e90c2098e8e2d5f0086ec041a135008e97298e371991057ff"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.8.1/HyperSeven-CAD-1.8.1-x64.zip",
-        "size": 67856981,
-        "sha256": "db7ec7f7fffc9427d8c886a6ddaab1e6967b31e45f72b97d5e6acf1fc5c58efb"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.8.2/HyperSeven-CAD-1.8.2-x64.zip",
+        "size": 67793206,
+        "sha256": "c86155cd7e54b5478d96ecde115c62772c52b9a8cdd968a47cec6bfd978261e2"
       }
     }
   },
   "win": {
     "x64": {
       "zip": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.8.1/HyperSeven-CAD-1.8.1-win-x64.zip",
-        "size": 79352046,
-        "sha256": "ed4e18d0154268f6cee8118970eafad1c4174c8970dd73fb3d9dd72cd8966ffa"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.8.2/HyperSeven-CAD-1.8.2-win-x64.zip",
+        "size": 79247298,
+        "sha256": "3c0abddf15bc27ee4fa19dfeb4f8b761974663f84a3cf9943f5fdd5934b18b53"
       },
       "exe": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.8.1/HyperSeven-CAD-1.8.1-win-x64.exe",
-        "size": 53560556,
-        "sha256": "383f5ed957cd553e971af141d04960fd0302c4a74b9901843353971940defb28"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.8.2/HyperSeven-CAD-1.8.2-win-x64.exe",
+        "size": 53520284,
+        "sha256": "bd2f603daaa2eb4d46e2dc69f221e3e4c941e0f4a0b45487535f4c5d041a6b19"
       }
     }
   },
   "linux": {
     "x64": {
       "tgz": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.8.1/HyperSeven-CAD-1.8.1-linux-x64.tar.gz",
-        "size": 50170241,
-        "sha256": "00f1f3c599ec1a048edc719806f9ac9db79b4d0518ad9e589ecd1703d73bf83a"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.8.2/HyperSeven-CAD-1.8.2-linux-x64.tar.gz",
+        "size": 49936047,
+        "sha256": "52a7350acae983dfd899ebd131d0a1ce94fa0732045a9df45ec646422772fa97"
       }
     },
     "arm64": {
       "tgz": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.8.1/HyperSeven-CAD-1.8.1-linux-arm64.tar.gz",
-        "size": 45183744,
-        "sha256": "51c7cd347429df3186b892d39018ab81060be0b4007273221b1419361dfe2356"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.8.2/HyperSeven-CAD-1.8.2-linux-arm64.tar.gz",
+        "size": 45045545,
+        "sha256": "a53cba47ee7faaef0aa153d7130e9b6b692e40c2f8dedee8762a21e65c6d0cdf"
       }
     }
   }
