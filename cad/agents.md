@@ -17,7 +17,7 @@ It does not fit character modelling, animation, final structural design (its fra
 
 Ask the person before you install anything. Skip this step if the app is already there.
 
-Our site answers 403 to Python's built-in `urllib`. The same files are at https://dongyoun.github.io/sejong/latest-cad.json and https://dongyoun.github.io/sejong/cad/agents.md.
+Our site answers 403 to Python's built-in `urllib`. The same files are on a copy that opens: in any address in this guide, replace `https://hypersevenlabs.com/` with `https://dongyoun.github.io/sejong/`. For example, https://dongyoun.github.io/sejong/latest-cad.json and https://dongyoun.github.io/sejong/cad/agents.md.
 
 macOS, about 60 to 70 MB. This reads the current version, checks the SHA-256 and unpacks the app:
 
@@ -153,7 +153,7 @@ If no length is written on the plan, ask the person for one before you build. A 
 
 Read the walls, doors and windows from the picture yourself and place them with the `arch.` ops. Count the doors and windows in the picture and in the result of `info`, and tell the person which sizes were written on the plan and which ones you estimated. Give the person the `.sdz` together with the IFC, because the `.sdz` is the file to keep editing.
 
-To practise, use [this plan](https://hypersevenlabs.com/examples/cad/plan/plan.png). The house is 11.6 m wide overall, its walls are 2.7 m high, and the plan shows 4 doors and 7 windows. [One finished result](https://github.com/dongyoun/hyperseven-cad-mcp/tree/main/examples/plan) lists what the agent got right and what it could not know.
+To practise, use [this plan](https://hypersevenlabs.com/examples/cad/plan/plan.png), or [the same file on the copy](https://dongyoun.github.io/sejong/examples/cad/plan/plan.png). The house is 11.6 m wide overall, its walls are 2.7 m high, and the plan shows 4 doors and 7 windows. [One finished result](https://github.com/dongyoun/hyperseven-cad-mcp/tree/main/examples/plan) lists what the agent got right and what it could not know. Its files are in the same folder as the plan: `house.sdz`, `house.ifc`, `house.json` and `drawings.pdf`.
 
 ### Feet and inches
 

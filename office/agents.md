@@ -38,7 +38,7 @@ echo "$(plutil -extract mac.$A.zip.sha256 raw latest.json)  office.zip" | shasum
 ditto -x -k office.zip /Applications
 ```
 
-Our site answers 403 to Python's built-in `urllib`. The version file is also at https://dongyoun.github.io/sejong/latest.json, and this guide at https://dongyoun.github.io/sejong/office/agents.md.
+Our site answers 403 to Python's built-in `urllib`. The same files are on a copy that opens: in any address in this guide, replace `https://hypersevenlabs.com/` with `https://dongyoun.github.io/sejong/`. For example, https://dongyoun.github.io/sejong/latest.json and https://dongyoun.github.io/sejong/office/agents.md.
 
 The npm command finds the app by itself, except when it came from the Microsoft Store. The app also has the command line inside. Without Node.js, use this path in place of `npx -y hyperseven-office`:
 
@@ -125,6 +125,8 @@ npx -y hyperseven-office outline deck.pptx
 ```
 
 `guide doc`, `guide sheet` and `guide slides` print every edit command with its fields. Read the one you need before a larger job. `pdf a.pdf b.pdf:1-3 -o joined.pdf` joins PDF files or takes pages out of them, and works without the app.
+
+A finished example: the 59.84 m² floor area of [studio.ifc](https://hypersevenlabs.com/examples/office/studio/studio.ifc) times a sample rate of KRW 85,000, as an [Excel sheet](https://hypersevenlabs.com/examples/office/studio/finish-85000.xlsx) and a [Hangul memo](https://hypersevenlabs.com/examples/office/studio/memo-85000.hwpx) with the same total. The rate is a sample, not a quote. If those do not open, the same files are at https://dongyoun.github.io/sejong/examples/office/studio/studio.ifc, https://dongyoun.github.io/sejong/examples/office/studio/finish-85000.xlsx and https://dongyoun.github.io/sejong/examples/office/studio/memo-85000.hwpx.
 
 ## 4. Connect it as a tool (MCP)
 
