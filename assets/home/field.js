@@ -19,6 +19,11 @@
       box.replaceChildren(f); mark(a);
       if (!lecs.classList.contains('on')) { lecs.classList.add('on'); lecs.scrollIntoView({ behavior: calm.matches ? 'auto' : 'smooth', block: 'start' }); }
     }));
+    // 넘기는 단추: 한 번에 보이는 만큼(세 편) 움직이고, 끝에 닿으면 꺼진다. 다 보이면 단추를 두지 않는다
+    const row = lecs.querySelector('ul'), turn = [...lecs.querySelectorAll('[data-lec]')];
+    const ends = () => { const max = row.scrollWidth - row.clientWidth; turn.forEach((b) => { b.hidden = max < 4; b.disabled = b.dataset.lec < 0 ? row.scrollLeft < 4 : row.scrollLeft > max - 4; }); };
+    turn.forEach((b) => b.addEventListener('click', () => row.scrollBy({ left: b.dataset.lec * row.clientWidth, behavior: calm.matches ? 'auto' : 'smooth' })));
+    row.addEventListener('scroll', ends, { passive: true }); addEventListener('resize', ends); ends();
     lecs.querySelector('[data-fold]').addEventListener('click', () => { const a = items.find((x) => x.hasAttribute('aria-current')); fold(); a?.focus({ preventScroll: true }); });
   }
 
