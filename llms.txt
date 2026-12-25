@@ -6,17 +6,18 @@
 
 ## 이럴 때 쓰면 좋다 · When to use it
 
-- 사용자가 HWP·HWPX·DOCX·XLSX·PPTX 파일을 **서식을 지킨 채** 일부만 고쳐 달라고 할 때 (문단 몇 개, 표 칸 몇 개, 누름틀 채우기)
+- 사용자가 HWP·HWPX·DOCX·XLSX·PPTX 파일의 일부만 고쳐 달라고 할 때 (문단 몇 개, 표 칸 몇 개, 누름틀 채우기)
 - 같은 양식의 파일 여러 개를 한꺼번에 고치거나, 표를 모아 하나로 만들 때
 - HWP ↔ DOCX 처럼 형식을 바꿔 저장해야 할 때
 - DWG·IFC 모델에서 요소를 찾고 고치거나, 벽·문·창·슬래브로 BIM 을 짓고 도면을 낼 때
-- Use it when a user wants part of an HWP/DOCX/XLSX/PPTX file changed without losing its formatting, when the same edit must run across many files, when a document must be converted between HWP and DOCX, or when a DWG/IFC model needs inspecting, editing or building out as BIM.
+- Use it when a user wants part of an HWP/DOCX/XLSX/PPTX file changed without rebuilding the file, when the same edit must run across many files, when a document must be converted between HWP and DOCX, or when a DWG/IFC model needs inspecting, editing or building out as BIM.
 
 파일을 통째로 다시 쓰지 않으므로 토큰이 적게 든다. 예: 10쪽 보고서에서 표 두 칸 고치기 ≈ 600 토큰 (outline ≈300 → table ≈180 → apply ≈90 → save ≈20).
 
 ## 하이퍼세븐 오피스 — 에이전트 연결 · Office for agents
 
 - Start here (install, edit a form, connect): https://hypersevenlabs.com/office/agents.md
+  - 안 열리면 같은 글의 사본 · Same guide if that does not open: https://dongyoun.github.io/sejong/office/agents.md
 - 앱 없이(맥·윈도우·리눅스, Node.js 20 이상) · Without the app: `npx -y hyperseven-office help` — https://www.npmjs.com/package/hyperseven-office
   - Claude Code: `claude mcp add --scope user hyperseven "--" npx -y hyperseven-office mcp`
   - Codex: `codex mcp add hyperseven "--" npx -y hyperseven-office mcp`
@@ -31,7 +32,7 @@
   - 터미널용 명령줄은 `<설치 폴더>\resources\cli\hyperseven.cmd`.
   - 앱의 도구 › AI 연결… 에서 [연결]을 누르면 이 컴퓨터의 Claude Desktop·Claude Code·Codex 에 바로 이어진다(3.5.21부터). Microsoft Store 판의 Claude Desktop 은 창에 나오는 설정을 복사해 넣는다. 실제 경로로 채운 명령은 같은 창의 직접 연결하기에 있다.
 - 도구 순서: office_outline(구조만) → office_read(문단 범위, 주소 p0.12) → office_find · office_table → office_preview / office_apply(ops) → office_save(hwp·hwpx·docx·txt·md·json) · office_convert · office_export · office_close
-- 명령(ops): replace_text · set_paragraph · insert_paragraphs · fill_field · set_cell. 서식은 보내지 않는다 — 그 자리 서식이 그대로 남는다.
+- 명령(ops): replace_text · set_paragraph · insert_paragraphs · fill_field · set_cell. 서식은 보내지 않는다. 새 글은 그 자리의 글자 모양을 따른다. 워드(DOCX) 표의 칸을 고치면 표 스타일 연결이 풀리고 열 너비가 고정될 수 있으니(3.5.22에서 확인) 원본과 비교한다. · After editing a cell in a DOCX table, compare it with the original: the table can lose its style link and get fixed column widths (seen in 3.5.22).
 - 엑셀(.xlsx·.xls·.ods·.csv)·파워포인트(.pptx·.ppt)도 같은 도구로 다룬다(옛 형식은 읽어서 새 형식으로 저장).
   - 시트: set_cells · insert_rows · add_sheet · add_chart 등
   - 발표: add_slide · set_shape_text · set_notes · animate 등
@@ -41,6 +42,8 @@
 ## 하이퍼세븐 캐드 — 에이전트 연결 · CAD for agents
 
 - Start here (install, build a house, connect): https://hypersevenlabs.com/cad/agents.md
+  - 안 열리면 같은 글의 사본 · Same guide if that does not open: https://dongyoun.github.io/sejong/cad/agents.md
+- 평면도 그림 한 장에서 BIM 초안까지의 예제(그림·SDZ·IFC·도면) · A worked example from one floor plan picture: https://hypersevenlabs.com/en/agents#plan
 - Examples and plugin: https://github.com/dongyoun/hyperseven-cad-mcp
 - No window needed: `supercad run house.json -o house.sdz -o house.ifc` builds a model from JSON; `supercad sheets house.sdz -o set.pdf` writes the drawing set. macOS, Windows and Linux. The Linux build (x86_64, arm64, glibc 2.28+) is the command line and MCP server without an app window: https://hypersevenlabs.com/latest-cad.json → `linux.x64.tgz` / `linux.arm64.tgz`.
 - MCP 서버, 맥: `claude mcp add hyperseven-cad -- "/Applications/HyperSeven CAD.app/Contents/MacOS/supercad" mcp`

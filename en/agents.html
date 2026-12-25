@@ -68,12 +68,44 @@
         </div>
         <div class="actions">
           <div class="paste">
-            <code>Read https://hypersevenlabs.com/cad/agents.md<br>and model a two-storey house, 10 by 8 metres, with a gable roof.<br>Give me the IFC, the drawing set and a picture. Ask me before you install anything.</code>
-            <button type="button" class="btn" data-copy="Read https://hypersevenlabs.com/cad/agents.md&#10;and model a two-storey house, 10 by 8 metres, with a gable roof.&#10;Give me the IFC, the drawing set and a picture. Ask me before you install anything." data-done="Copied">Copy message</button>
+            <code>Read https://hypersevenlabs.com/cad/agents.md first. If it does not open, read https://dongyoun.github.io/sejong/cad/agents.md instead.<br>Then model a two-storey house, 10 by 8 metres, with a gable roof.<br>Give me the IFC, the drawing set and a picture. Ask me before you install anything.</code>
+            <button type="button" class="btn" data-copy="Read https://hypersevenlabs.com/cad/agents.md first. If it does not open, read https://dongyoun.github.io/sejong/cad/agents.md instead.&#10;Then model a two-storey house, 10 by 8 metres, with a gable roof.&#10;Give me the IFC, the drawing set and a picture. Ask me before you install anything." data-done="Copied">Copy message</button>
           </div>
-          <p class="get-note"><a href="../cad/agents.md">The guide your AI reads</a> · <a href="https://github.com/dongyoun/hyperseven-cad-mcp" target="_blank" rel="noopener">Examples and plugin</a> · <a href="cad.html#download">Get CAD</a></p>
+          <p class="get-note"><a href="../cad/agents.md">The CAD guide your AI reads</a> · <a href="https://dongyoun.github.io/sejong/cad/agents.md" target="_blank" rel="noopener">Copy of the guide</a> · <a href="https://github.com/dongyoun/hyperseven-cad-mcp" target="_blank" rel="noopener">Examples and plugin</a> · <a href="cad.html#download">Get CAD</a></p>
         </div>
       </div>
+    </section>
+    <section class="sec" id="plan">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>A house built from one picture of a floor plan</h2>
+          <p>We gave Codex a picture of a floor plan with one dimension on it, plus the wall height, and asked for the house. The 4 doors and 7 windows on the plan ended up where the plan shows them. You can open the drawings without installing anything.</p>
+        </div>
+      </div>
+      <div class="wrap lib-pair">
+        <div class="window"><img src="../examples/cad/plan/standing.jpg" alt="A single-storey house an AI built on top of the floor plan picture, with the roof taken off to show the walls, doors and windows" width="1400" height="1400" loading="lazy" /></div>
+        <div class="cbox cad">
+          <dl class="crows" aria-label="The files">
+            <div><dt>Floor plan</dt><dd><a href="../examples/cad/plan/plan.png"><span class="fmt">PNG</span></a><span class="via">The picture the AI got</span></dd></div>
+            <div><dt>Drawings</dt><dd><a href="../examples/cad/plan/drawings.pdf"><span class="fmt">PDF</span></a><span class="via">9 sheets of plans, sections, elevations and schedules, dimensioned to wall centres</span></dd></div>
+            <div><dt>Source</dt><dd><a href="../examples/cad/plan/house.sdz" download><span class="fmt">SDZ</span></a><span class="via">Keep editing it in HyperSeven CAD</span></dd></div>
+            <div><dt>Model</dt><dd><a href="../examples/cad/plan/house.ifc" download><span class="fmt">IFC</span></a><span class="via">Opens in other BIM software</span></dd></div>
+            <div><dt>What the AI wrote</dt><dd><a href="../examples/cad/plan/house.json" download><span class="fmt">JSON</span></a><span class="via">Change the numbers and build it again</span></dd></div>
+          </dl>
+        </div>
+      </div>
+      <div class="wrap split">
+        <div class="paste">
+          <h3>Tell the AI what a plan cannot show</h3>
+          <p>A floor plan does not show window heights or windows set high in a wall. In this house, the high bathroom window is missing, and the large living-room window came out 1.2&nbsp;m high instead of 1.9&nbsp;m. Give the AI these sizes at the start. We made this example from a clean plan drawn in CAD.</p>
+        </div>
+        <div class="paste">
+          <h3>Try it with a floor plan</h3>
+          <code>Read https://hypersevenlabs.com/cad/agents.md first. If it does not open, read https://dongyoun.github.io/sejong/cad/agents.md instead.<br>Turn the attached floor plan into a BIM draft at its real size. The house is 11,600 mm wide overall and the walls are 2,700 mm high.<br>Do not guess window heights or windows the plan does not show. Ask me.<br>Give me the SDZ, the IFC and the drawings as a PDF. Ask me before you install anything.</code>
+          <button type="button" class="btn ghost" data-copy="Read https://hypersevenlabs.com/cad/agents.md first. If it does not open, read https://dongyoun.github.io/sejong/cad/agents.md instead.&#10;Turn the attached floor plan into a BIM draft at its real size. The house is 11,600 mm wide overall and the walls are 2,700 mm high.&#10;Do not guess window heights or windows the plan does not show. Ask me.&#10;Give me the SDZ, the IFC and the drawings as a PDF. Ask me before you install anything." data-done="Copied">Copy message</button>
+        </div>
+      </div>
+      <div class="wrap"><p class="note">Download the floor plan above and attach it. With your own plan, replace the two numbers with a length you know and your wall height.</p></div>
     </section>
     <section class="sec soft" id="library">
       <div class="wrap">
@@ -96,7 +128,47 @@
         </div>
       </div>
     </section>
-    <section class="sec" id="connect">
+    <section class="sec" id="documents">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>It can work on documents too</h2>
+          <p>With the HyperSeven Office guide, an AI changes only the parts you name in Word, Excel, PowerPoint and Korean Hangul files. With Node.js 20 or later it works without the app.</p>
+        </div>
+      </div>
+      <div class="wrap split">
+        <div class="paste">
+          <h3>Fill in a form</h3>
+          <code>Read https://hypersevenlabs.com/office/agents.md first. If it does not open, read https://dongyoun.github.io/sejong/office/agents.md instead.<br>Fill in the blanks in the attached form. If you do not know an entry, leave it blank and ask me.<br>Keep the original and save a copy. Ask me before you install anything.</code>
+          <button type="button" class="btn ghost" data-copy="Read https://hypersevenlabs.com/office/agents.md first. If it does not open, read https://dongyoun.github.io/sejong/office/agents.md instead.&#10;Fill in the blanks in the attached form. If you do not know an entry, leave it blank and ask me.&#10;Keep the original and save a copy. Ask me before you install anything." data-done="Copied">Copy message</button>
+        </div>
+        <div class="paste">
+          <h3>Price a floor from a model</h3>
+          <code>Read https://hypersevenlabs.com/cad/agents.md first. If it does not open, read https://dongyoun.github.io/sejong/cad/agents.md instead.<br>Read https://hypersevenlabs.com/office/agents.md first. If it does not open, read https://dongyoun.github.io/sejong/office/agents.md instead.<br>Check the net floor area in the attached studio.ifc and price it at KRW 85,000 per m².<br>Make an Excel sheet with the formula and a memo in Hangul (HWPX). Compare the two totals, and stop and tell me if they differ. Ask me before you install anything.</code>
+          <button type="button" class="btn ghost" data-copy="Read https://hypersevenlabs.com/cad/agents.md first. If it does not open, read https://dongyoun.github.io/sejong/cad/agents.md instead.&#10;Read https://hypersevenlabs.com/office/agents.md first. If it does not open, read https://dongyoun.github.io/sejong/office/agents.md instead.&#10;Check the net floor area in the attached studio.ifc and price it at KRW 85,000 per m².&#10;Make an Excel sheet with the formula and a memo in Hangul (HWPX). Compare the two totals, and stop and tell me if they differ. Ask me before you install anything." data-done="Copied">Copy message</button>
+        </div>
+      </div>
+      <div class="wrap">
+        <p class="get-note"><a href="../office/agents.md">The Office guide your AI reads</a> · <a href="https://dongyoun.github.io/sejong/office/agents.md" target="_blank" rel="noopener">Copy of the guide</a> · <a href="https://github.com/dongyoun/hyperseven-office-mcp" target="_blank" rel="noopener">Examples and plugin</a> · <a href="office.html#download">Get Office</a></p>
+        <p class="note">After editing a Word table, compare how it looks with the original.</p>
+        <div class="sec-head sub" id="studio">
+          <h3>Floor finish for a studio</h3>
+          <p>This is a different building from the house above: a studio of 9 by 7 metres. We multiplied the 59.84 m² floor area from the CAD model by three sample rates and made an Excel sheet and a Korean memo for each. The two totals match at every rate.</p>
+        </div>
+      </div>
+      <div class="wrap lib-pair">
+        <div class="window"><img src="../examples/office/studio/studio.jpg" alt="The 9 by 7 metre studio, a different building from the house above, with a gable roof and three large windows" width="1600" height="1000" loading="lazy" /></div>
+        <div class="cbox office">
+          <dl class="crows" aria-label="The files">
+            <div><dt>KRW 40,000/m²</dt><dd><a href="../examples/office/studio/finish-40000.xlsx" download><span class="fmt">Excel</span></a> <a href="../examples/office/studio/memo-40000.hwpx" download><span class="fmt">Hangul</span></a><span class="via">KRW 2,393,600</span></dd></div>
+            <div><dt>KRW 85,000/m²</dt><dd><a href="../examples/office/studio/finish-85000.xlsx" download><span class="fmt">Excel</span></a> <a href="../examples/office/studio/memo-85000.hwpx" download><span class="fmt">Hangul</span></a><span class="via">KRW 5,086,400</span></dd></div>
+            <div><dt>KRW 150,000/m²</dt><dd><a href="../examples/office/studio/finish-150000.xlsx" download><span class="fmt">Excel</span></a> <a href="../examples/office/studio/memo-150000.hwpx" download><span class="fmt">Hangul</span></a><span class="via">KRW 8,976,000</span></dd></div>
+            <div><dt>Studio model</dt><dd><a href="../examples/office/studio/studio.ifc" download><span class="fmt">IFC</span></a> <a href="../examples/office/studio/studio.pdf"><span class="fmt">PDF</span></a><span class="via">IFC model and 9 drawing sheets</span></dd></div>
+          </dl>
+        </div>
+      </div>
+      <div class="wrap"><p class="note">The rates are samples. They leave out waste allowance and labour, so do not use the totals as a quote.</p></div>
+    </section>
+    <section class="sec soft" id="connect">
       <div class="wrap">
         <div class="sec-head">
           <h2>Connect the AI you use</h2>

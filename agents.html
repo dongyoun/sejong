@@ -68,12 +68,44 @@
         </div>
         <div class="actions">
           <div class="paste">
-            <code>https://hypersevenlabs.com/cad/agents.md 를 읽고<br>가로 10미터, 세로 8미터인 2층 주택을 박공지붕으로 만들어 줘.<br>IFC 파일과 도면 PDF, 그림 한 장을 줘. 설치하기 전에는 나에게 먼저 물어봐 줘.</code>
-            <button type="button" class="btn" data-copy="https://hypersevenlabs.com/cad/agents.md 를 읽고&#10;가로 10미터, 세로 8미터인 2층 주택을 박공지붕으로 만들어 줘.&#10;IFC 파일과 도면 PDF, 그림 한 장을 줘. 설치하기 전에는 나에게 먼저 물어봐 줘." data-done="복사했습니다">글 복사</button>
+            <code>https://hypersevenlabs.com/cad/agents.md 를 읽어 줘. 안 열리면 https://dongyoun.github.io/sejong/cad/agents.md 를 읽어 줘.<br>가로 10미터, 세로 8미터인 2층 주택을 박공지붕으로 만들어 줘.<br>IFC 파일과 도면 PDF, 그림 한 장을 줘. 설치하기 전에는 나에게 먼저 물어봐 줘.</code>
+            <button type="button" class="btn" data-copy="https://hypersevenlabs.com/cad/agents.md 를 읽어 줘. 안 열리면 https://dongyoun.github.io/sejong/cad/agents.md 를 읽어 줘.&#10;가로 10미터, 세로 8미터인 2층 주택을 박공지붕으로 만들어 줘.&#10;IFC 파일과 도면 PDF, 그림 한 장을 줘. 설치하기 전에는 나에게 먼저 물어봐 줘." data-done="복사했습니다">글 복사</button>
           </div>
-          <p class="get-note"><a href="cad/agents.md">AI가 읽는 안내</a> · <a href="https://github.com/dongyoun/hyperseven-cad-mcp" target="_blank" rel="noopener">예제와 플러그인</a> · <a href="cad.html#download">캐드 다운로드</a></p>
+          <p class="get-note"><a href="cad/agents.md">AI가 읽는 캐드 안내</a> · <a href="https://dongyoun.github.io/sejong/cad/agents.md" target="_blank" rel="noopener">안내 사본</a> · <a href="https://github.com/dongyoun/hyperseven-cad-mcp" target="_blank" rel="noopener">예제와 플러그인</a> · <a href="cad.html#download">캐드 다운로드</a></p>
         </div>
       </div>
+    </section>
+    <section class="sec" id="plan">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>평면도 그림 한 장으로 세운 집</h2>
+          <p>Codex에게 치수 하나가 적힌 평면도 그림과 벽 높이를 주고 집을 세워 달라고 했습니다. 그림에 보이는 문 4개와 창 7개가 제자리에 들어갔습니다. 도면 PDF는 설치하지 않아도 바로 볼 수 있습니다.</p>
+        </div>
+      </div>
+      <div class="wrap lib-pair">
+        <div class="window"><img src="examples/cad/plan/standing.jpg" alt="AI가 평면도 그림 위에 세운 단층 주택. 지붕을 걷어 벽과 문, 창이 보인다" width="1400" height="1400" loading="lazy" /></div>
+        <div class="cbox cad">
+          <dl class="crows" aria-label="받은 파일">
+            <div><dt>평면도</dt><dd><a href="examples/cad/plan/plan.png"><span class="fmt">PNG</span></a><span class="via">AI에게 준 그림</span></dd></div>
+            <div><dt>도면</dt><dd><a href="examples/cad/plan/drawings.pdf"><span class="fmt">PDF</span></a><span class="via">평면·단면·입면·일람표 9장, 치수는 벽 중심 기준</span></dd></div>
+            <div><dt>원본</dt><dd><a href="examples/cad/plan/house.sdz" download><span class="fmt">SDZ</span></a><span class="via">하이퍼세븐 캐드에서 이어 고치는 파일</span></dd></div>
+            <div><dt>모델</dt><dd><a href="examples/cad/plan/house.ifc" download><span class="fmt">IFC</span></a><span class="via">다른 BIM 프로그램에서 여는 파일</span></dd></div>
+            <div><dt>AI가 쓴 글</dt><dd><a href="examples/cad/plan/house.json" download><span class="fmt">JSON</span></a><span class="via">숫자를 고쳐 다시 만드는 설계 내용</span></dd></div>
+          </dl>
+        </div>
+      </div>
+      <div class="wrap split">
+        <div class="paste">
+          <h3>평면도에 없는 것은 알려 주세요</h3>
+          <p>창 높이와 높이 달린 창은 평면도에 나오지 않습니다. 이 집도 욕실의 높은 창 하나가 빠졌고, 높이가 1.9미터인 거실 큰 창은 1.2미터로 들어갔습니다. 이런 치수는 처음에 함께 적어 주면 됩니다. 이 예는 캐드로 그린 깨끗한 평면도로 만들었습니다.</p>
+        </div>
+        <div class="paste">
+          <h3>평면도로 해 보기</h3>
+          <code>https://hypersevenlabs.com/cad/agents.md 를 읽어 줘. 안 열리면 https://dongyoun.github.io/sejong/cad/agents.md 를 읽어 줘.<br>첨부한 평면도를 실제 크기의 BIM 초안으로 만들어 줘. 집의 전체 가로는 11,600mm, 벽 높이는 2,700mm야.<br>창 높이와 그림에 안 보이는 창은 짐작하지 말고 나에게 물어봐 줘.<br>SDZ, IFC, 도면 PDF로 줘. 설치하기 전에도 먼저 물어봐 줘.</code>
+          <button type="button" class="btn ghost" data-copy="https://hypersevenlabs.com/cad/agents.md 를 읽어 줘. 안 열리면 https://dongyoun.github.io/sejong/cad/agents.md 를 읽어 줘.&#10;첨부한 평면도를 실제 크기의 BIM 초안으로 만들어 줘. 집의 전체 가로는 11,600mm, 벽 높이는 2,700mm야.&#10;창 높이와 그림에 안 보이는 창은 짐작하지 말고 나에게 물어봐 줘.&#10;SDZ, IFC, 도면 PDF로 줘. 설치하기 전에도 먼저 물어봐 줘." data-done="복사했습니다">글 복사</button>
+        </div>
+      </div>
+      <div class="wrap"><p class="note">위의 평면도 그림을 받아 함께 붙여 넣으세요. 내 평면도로 할 때는 두 숫자를 아는 길이와 벽 높이로 바꾸면 됩니다.</p></div>
     </section>
     <section class="sec soft" id="library">
       <div class="wrap">
@@ -96,7 +128,47 @@
         </div>
       </div>
     </section>
-    <section class="sec" id="connect">
+    <section class="sec" id="documents">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>문서도 맡길 수 있습니다</h2>
+          <p>하이퍼세븐 오피스 안내를 읽은 AI는 한글·워드·엑셀·파워포인트 파일에서 바꿀 곳만 고칩니다. Node.js 20 이상이 있으면 앱 없이도 됩니다.</p>
+        </div>
+      </div>
+      <div class="wrap split">
+        <div class="paste">
+          <h3>양식 채우기</h3>
+          <code>https://hypersevenlabs.com/office/agents.md 를 읽어 줘. 안 열리면 https://dongyoun.github.io/sejong/office/agents.md 를 읽어 줘.<br>첨부한 양식의 빈칸을 채워 줘. 모르는 칸은 비워 두고 나에게 물어봐 줘.<br>원본은 그대로 두고 사본으로 저장해 줘. 설치하기 전에도 먼저 물어봐 줘.</code>
+          <button type="button" class="btn ghost" data-copy="https://hypersevenlabs.com/office/agents.md 를 읽어 줘. 안 열리면 https://dongyoun.github.io/sejong/office/agents.md 를 읽어 줘.&#10;첨부한 양식의 빈칸을 채워 줘. 모르는 칸은 비워 두고 나에게 물어봐 줘.&#10;원본은 그대로 두고 사본으로 저장해 줘. 설치하기 전에도 먼저 물어봐 줘." data-done="복사했습니다">글 복사</button>
+        </div>
+        <div class="paste">
+          <h3>모델 면적으로 금액 내기</h3>
+          <code>https://hypersevenlabs.com/cad/agents.md 를 읽어 줘. 안 열리면 https://dongyoun.github.io/sejong/cad/agents.md 를 읽어 줘.<br>https://hypersevenlabs.com/office/agents.md 를 읽어 줘. 안 열리면 https://dongyoun.github.io/sejong/office/agents.md 를 읽어 줘.<br>첨부한 studio.ifc의 순바닥 면적을 확인하고 ㎡당 85,000원으로 계산해 줘.<br>엑셀 계산표와 한글 메모를 만들어 줘. 두 파일의 총액을 대조하고, 다르면 멈추고 알려 줘. 설치하기 전에도 먼저 물어봐 줘.</code>
+          <button type="button" class="btn ghost" data-copy="https://hypersevenlabs.com/cad/agents.md 를 읽어 줘. 안 열리면 https://dongyoun.github.io/sejong/cad/agents.md 를 읽어 줘.&#10;https://hypersevenlabs.com/office/agents.md 를 읽어 줘. 안 열리면 https://dongyoun.github.io/sejong/office/agents.md 를 읽어 줘.&#10;첨부한 studio.ifc의 순바닥 면적을 확인하고 ㎡당 85,000원으로 계산해 줘.&#10;엑셀 계산표와 한글 메모를 만들어 줘. 두 파일의 총액을 대조하고, 다르면 멈추고 알려 줘. 설치하기 전에도 먼저 물어봐 줘." data-done="복사했습니다">글 복사</button>
+        </div>
+      </div>
+      <div class="wrap">
+        <p class="get-note"><a href="office/agents.md">AI가 읽는 오피스 안내</a> · <a href="https://dongyoun.github.io/sejong/office/agents.md" target="_blank" rel="noopener">안내 사본</a> · <a href="https://github.com/dongyoun/hyperseven-office-mcp" target="_blank" rel="noopener">예제와 플러그인</a> · <a href="office.html#download">오피스 다운로드</a></p>
+        <p class="note">워드 표를 고친 뒤에는 표 모양을 원본과 한번 비교해 보세요.</p>
+        <div class="sec-head sub" id="studio">
+          <h3>작업실 바닥 마감비</h3>
+          <p>위의 집과 다른 9×7미터 작업실입니다. 캐드 모델의 바닥 면적 59.84㎡에 예시 단가를 곱해 엑셀과 한글 메모를 만들었습니다. 단가마다 두 파일의 금액이 같습니다.</p>
+        </div>
+      </div>
+      <div class="wrap lib-pair">
+        <div class="window"><img src="examples/office/studio/studio.jpg" alt="앞의 집과 다른 건물인 9×7미터 작업실. 박공지붕과 큰 창 세 개" width="1600" height="1000" loading="lazy" /></div>
+        <div class="cbox office">
+          <dl class="crows" aria-label="받은 파일">
+            <div><dt>㎡당 40,000원</dt><dd><a href="examples/office/studio/finish-40000.xlsx" download><span class="fmt">엑셀</span></a> <a href="examples/office/studio/memo-40000.hwpx" download><span class="fmt">한글</span></a><span class="via">2,393,600원</span></dd></div>
+            <div><dt>㎡당 85,000원</dt><dd><a href="examples/office/studio/finish-85000.xlsx" download><span class="fmt">엑셀</span></a> <a href="examples/office/studio/memo-85000.hwpx" download><span class="fmt">한글</span></a><span class="via">5,086,400원</span></dd></div>
+            <div><dt>㎡당 150,000원</dt><dd><a href="examples/office/studio/finish-150000.xlsx" download><span class="fmt">엑셀</span></a> <a href="examples/office/studio/memo-150000.hwpx" download><span class="fmt">한글</span></a><span class="via">8,976,000원</span></dd></div>
+            <div><dt>작업실 모델</dt><dd><a href="examples/office/studio/studio.ifc" download><span class="fmt">IFC</span></a> <a href="examples/office/studio/studio.pdf"><span class="fmt">PDF</span></a><span class="via">IFC 모델과 도면 9장</span></dd></div>
+          </dl>
+        </div>
+      </div>
+      <div class="wrap"><p class="note">예시 단가입니다. 자재 할증과 인건비가 빠져 있어 실제 견적으로 쓸 수 없습니다.</p></div>
+    </section>
+    <section class="sec soft" id="connect">
       <div class="wrap">
         <div class="sec-head">
           <h2>쓰던 AI에 연결하기</h2>

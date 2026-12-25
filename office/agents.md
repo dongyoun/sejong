@@ -1,6 +1,6 @@
 # HyperSeven Office for AI agents
 
-HyperSeven Office opens, edits and saves Word, Excel, PowerPoint and PDF files, and Korean Hangul files (HWP and HWPX). It is made by HyperSeven Labs. An agent can use it through a command line or an MCP server to change part of a file and leave the rest as it was. It needs no Hancom Office or Microsoft Office, no sign-in and no API key.
+HyperSeven Office opens, edits and saves Word, Excel, PowerPoint and PDF files, and Korean Hangul files (HWP and HWPX). It is made by HyperSeven Labs. An agent can use it through a command line or an MCP server to change the paragraphs and cells you name without rebuilding the file. It needs no Hancom Office or Microsoft Office, no sign-in and no API key.
 
 There are two ways to get it:
 
@@ -38,7 +38,7 @@ echo "$(plutil -extract mac.$A.zip.sha256 raw latest.json)  office.zip" | shasum
 ditto -x -k office.zip /Applications
 ```
 
-Our site answers 403 to Python's built-in `urllib`. The version file is also at https://dongyoun.github.io/sejong/latest.json.
+Our site answers 403 to Python's built-in `urllib`. The version file is also at https://dongyoun.github.io/sejong/latest.json, and this guide at https://dongyoun.github.io/sejong/office/agents.md.
 
 The npm command finds the app by itself, except when it came from the Microsoft Store. The app also has the command line inside. Without Node.js, use this path in place of `npx -y hyperseven-office`:
 
@@ -148,6 +148,7 @@ Most clients load a new MCP server only in the next session, so use the command 
 ## Limits to tell the person
 
 - `apply` writes to the file you name with `-o`. Keep the original.
+- In a Word (`.docx`) table, editing one cell can drop the link between the table and its style and change automatic column widths to fixed ones. The borders are kept on each cell. We saw this in version 3.5.22, and `office_diff` still answers `Table structure: same`. Compare how the table looks with the original, and tell the person about the change.
 - Page breaks can differ from Hancom Office or Microsoft Office when a font is missing on this computer.
 - Documents may hold personal data. The command line works on this computer, but what `read` prints goes to the AI service you run on.
 

@@ -149,7 +149,11 @@ The result has `m_per_px` and `image_px`. On the command line they are under `re
 
 Version 1.8.0 does not have `known`. It ignores it without an error and makes the picture 10 m wide. There, give `width` instead: length × picture width in pixels ÷ pixels between the two points. For the example above with a picture 1200 pixels wide, that is 8.0 × 1200 ÷ 800 = 12.0.
 
-Read the walls, doors and windows from the picture yourself and place them with the `arch.` ops. Count the doors and windows in the picture and in the result of `info`, and tell the person which sizes were written on the plan and which ones you estimated.
+If no length is written on the plan, ask the person for one before you build. A plan does not show window heights, sills, or windows above the height where it is cut. Ask for them. If the person does not know, use an estimate and say that it is one.
+
+Read the walls, doors and windows from the picture yourself and place them with the `arch.` ops. Count the doors and windows in the picture and in the result of `info`, and tell the person which sizes were written on the plan and which ones you estimated. Give the person the `.sdz` together with the IFC, because the `.sdz` is the file to keep editing.
+
+To practise, use [this plan](https://hypersevenlabs.com/examples/cad/plan/plan.png). The house is 11.6 m wide overall, its walls are 2.7 m high, and the plan shows 4 doors and 7 windows. [One finished result](https://github.com/dongyoun/hyperseven-cad-mcp/tree/main/examples/plan) lists what the agent got right and what it could not know.
 
 ### Feet and inches
 

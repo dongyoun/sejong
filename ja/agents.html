@@ -68,12 +68,44 @@
         </div>
         <div class="actions">
           <div class="paste">
-            <code>https://hypersevenlabs.com/cad/agents.md を読んで、<br>幅10メートル、奥行き8メートルの2階建て住宅を切妻屋根で作ってください。<br>IFCファイル、図面PDF、画像を1枚ください。インストールする前には必ず私に確認してください。</code>
-            <button type="button" class="btn" data-copy="https://hypersevenlabs.com/cad/agents.md を読んで、&#10;幅10メートル、奥行き8メートルの2階建て住宅を切妻屋根で作ってください。&#10;IFCファイル、図面PDF、画像を1枚ください。インストールする前には必ず私に確認してください。" data-done="コピーしました">文章をコピー</button>
+            <code>https://hypersevenlabs.com/cad/agents.md を読んでください。開けないときは https://dongyoun.github.io/sejong/cad/agents.md を読んでください。<br>そのうえで、幅10メートル、奥行き8メートルの2階建て住宅を切妻屋根で作ってください。<br>IFCファイル、図面PDF、画像を1枚ください。インストールする前には必ず私に確認してください。</code>
+            <button type="button" class="btn" data-copy="https://hypersevenlabs.com/cad/agents.md を読んでください。開けないときは https://dongyoun.github.io/sejong/cad/agents.md を読んでください。&#10;そのうえで、幅10メートル、奥行き8メートルの2階建て住宅を切妻屋根で作ってください。&#10;IFCファイル、図面PDF、画像を1枚ください。インストールする前には必ず私に確認してください。" data-done="コピーしました">文章をコピー</button>
           </div>
-          <p class="get-note"><a href="../cad/agents.md">AIが読むガイド</a> · <a href="https://github.com/dongyoun/hyperseven-cad-mcp" target="_blank" rel="noopener">サンプルとプラグイン</a> · <a href="cad.html#download">CADをダウンロード</a></p>
+          <p class="get-note"><a href="../cad/agents.md">AIが読むCADガイド</a> · <a href="https://dongyoun.github.io/sejong/cad/agents.md" target="_blank" rel="noopener">ガイドの写し</a> · <a href="https://github.com/dongyoun/hyperseven-cad-mcp" target="_blank" rel="noopener">サンプルとプラグイン</a> · <a href="cad.html#download">CADをダウンロード</a></p>
         </div>
       </div>
+    </section>
+    <section class="sec" id="plan">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>平面図1枚から建てた家</h2>
+          <p>寸法がひとつ書かれた平面図の画像と壁の高さを Codex に渡し、家を建てるよう頼みました。図に見えるドア4か所と窓7か所が、図のとおりの位置に入りました。図面PDFは、何もインストールせずに見られます。</p>
+        </div>
+      </div>
+      <div class="wrap lib-pair">
+        <div class="window"><img src="../examples/cad/plan/standing.jpg" alt="AIが平面図の画像の上に建てた平屋の家。屋根を外して壁とドアと窓を見せている" width="1400" height="1400" loading="lazy" /></div>
+        <div class="cbox cad">
+          <dl class="crows" aria-label="できたファイル">
+            <div><dt>平面図</dt><dd><a href="../examples/cad/plan/plan.png"><span class="fmt">PNG</span></a><span class="via">AIに渡した画像</span></dd></div>
+            <div><dt>図面</dt><dd><a href="../examples/cad/plan/drawings.pdf"><span class="fmt">PDF</span></a><span class="via">平面・断面・立面・建具表など9枚、寸法は壁の中心が基準</span></dd></div>
+            <div><dt>元データ</dt><dd><a href="../examples/cad/plan/house.sdz" download><span class="fmt">SDZ</span></a><span class="via">HyperSeven CAD で続きを編集するファイル</span></dd></div>
+            <div><dt>モデル</dt><dd><a href="../examples/cad/plan/house.ifc" download><span class="fmt">IFC</span></a><span class="via">ほかのBIMソフトで開くファイル</span></dd></div>
+            <div><dt>AIが書いた内容</dt><dd><a href="../examples/cad/plan/house.json" download><span class="fmt">JSON</span></a><span class="via">数字を直して作り直せる設計データ</span></dd></div>
+          </dl>
+        </div>
+      </div>
+      <div class="wrap split">
+        <div class="paste">
+          <h3>平面図にないことは伝えてください</h3>
+          <p>窓の高さや、高い位置にある窓は平面図に出ません。この家でも浴室の高い窓が1か所抜け、高さ1.9メートルの居間の大きな窓は1.2メートルになりました。こうした寸法は、はじめに一緒に書いてください。この例は、CADで描いたきれいな平面図から作りました。</p>
+        </div>
+        <div class="paste">
+          <h3>平面図で試す</h3>
+          <code>https://hypersevenlabs.com/cad/agents.md を読んでください。開けないときは https://dongyoun.github.io/sejong/cad/agents.md を読んでください。<br>添付した平面図を、実寸のBIMの下書きにしてください。家全体の幅は11,600mm、壁の高さは2,700mmです。<br>窓の高さと、図に見えない窓は推測せず、私に聞いてください。<br>SDZ、IFC、図面PDFでください。インストールする前にも必ず確認してください。</code>
+          <button type="button" class="btn ghost" data-copy="https://hypersevenlabs.com/cad/agents.md を読んでください。開けないときは https://dongyoun.github.io/sejong/cad/agents.md を読んでください。&#10;添付した平面図を、実寸のBIMの下書きにしてください。家全体の幅は11,600mm、壁の高さは2,700mmです。&#10;窓の高さと、図に見えない窓は推測せず、私に聞いてください。&#10;SDZ、IFC、図面PDFでください。インストールする前にも必ず確認してください。" data-done="コピーしました">文章をコピー</button>
+        </div>
+      </div>
+      <div class="wrap"><p class="note">上の平面図の画像をダウンロードして、一緒に添付してください。自分の平面図を使うときは、2つの数字を、わかっている長さと壁の高さに変えてください。</p></div>
     </section>
     <section class="sec soft" id="library">
       <div class="wrap">
@@ -96,7 +128,47 @@
         </div>
       </div>
     </section>
-    <section class="sec" id="connect">
+    <section class="sec" id="documents">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>文書もまかせられます</h2>
+          <p>HyperSeven Office のガイドを読んだAIは、Word・Excel・PowerPointと韓国語のHangulファイルで、必要な箇所だけを直します。Node.js 20以上があれば、アプリがなくても使えます。</p>
+        </div>
+      </div>
+      <div class="wrap split">
+        <div class="paste">
+          <h3>書類の空欄を埋める</h3>
+          <code>https://hypersevenlabs.com/office/agents.md を読んでください。開けないときは https://dongyoun.github.io/sejong/office/agents.md を読んでください。<br>添付した書類の空欄を埋めてください。わからない欄は空けたまま、私に聞いてください。<br>元のファイルは残し、コピーに保存してください。インストールする前にも必ず確認してください。</code>
+          <button type="button" class="btn ghost" data-copy="https://hypersevenlabs.com/office/agents.md を読んでください。開けないときは https://dongyoun.github.io/sejong/office/agents.md を読んでください。&#10;添付した書類の空欄を埋めてください。わからない欄は空けたまま、私に聞いてください。&#10;元のファイルは残し、コピーに保存してください。インストールする前にも必ず確認してください。" data-done="コピーしました">文章をコピー</button>
+        </div>
+        <div class="paste">
+          <h3>モデルの面積から金額を出す</h3>
+          <code>https://hypersevenlabs.com/cad/agents.md を読んでください。開けないときは https://dongyoun.github.io/sejong/cad/agents.md を読んでください。<br>https://hypersevenlabs.com/office/agents.md を読んでください。開けないときは https://dongyoun.github.io/sejong/office/agents.md を読んでください。<br>添付した studio.ifc の正味床面積を確かめ、1㎡あたり85,000ウォンで計算してください。<br>Excelの計算表とHangul（HWPX）のメモを作ってください。2つの合計を照らし合わせ、違っていたら止めて知らせてください。インストールする前にも必ず確認してください。</code>
+          <button type="button" class="btn ghost" data-copy="https://hypersevenlabs.com/cad/agents.md を読んでください。開けないときは https://dongyoun.github.io/sejong/cad/agents.md を読んでください。&#10;https://hypersevenlabs.com/office/agents.md を読んでください。開けないときは https://dongyoun.github.io/sejong/office/agents.md を読んでください。&#10;添付した studio.ifc の正味床面積を確かめ、1㎡あたり85,000ウォンで計算してください。&#10;Excelの計算表とHangul（HWPX）のメモを作ってください。2つの合計を照らし合わせ、違っていたら止めて知らせてください。インストールする前にも必ず確認してください。" data-done="コピーしました">文章をコピー</button>
+        </div>
+      </div>
+      <div class="wrap">
+        <p class="get-note"><a href="../office/agents.md">AIが読むOfficeガイド</a> · <a href="https://dongyoun.github.io/sejong/office/agents.md" target="_blank" rel="noopener">ガイドの写し</a> · <a href="https://github.com/dongyoun/hyperseven-office-mcp" target="_blank" rel="noopener">サンプルとプラグイン</a> · <a href="office.html#download">Officeをダウンロード</a></p>
+        <p class="note">Wordの表を直したあとは、表の見た目を元のファイルと見比べてください。</p>
+        <div class="sec-head sub" id="studio">
+          <h3>アトリエの床仕上げ費</h3>
+          <p>上の家とは別の、9×7メートルのアトリエです。CADモデルの床面積59.84㎡に例の単価を掛けて、Excelと韓国語のメモを作りました。どの単価でも、2つのファイルの金額は同じです。</p>
+        </div>
+      </div>
+      <div class="wrap lib-pair">
+        <div class="window"><img src="../examples/office/studio/studio.jpg" alt="上の家とは別の建物、9×7メートルのアトリエ。切妻屋根と大きな窓が3つ" width="1600" height="1000" loading="lazy" /></div>
+        <div class="cbox office">
+          <dl class="crows" aria-label="できたファイル">
+            <div><dt>1㎡ 40,000ウォン</dt><dd><a href="../examples/office/studio/finish-40000.xlsx" download><span class="fmt">Excel</span></a> <a href="../examples/office/studio/memo-40000.hwpx" download><span class="fmt">Hangul</span></a><span class="via">2,393,600ウォン</span></dd></div>
+            <div><dt>1㎡ 85,000ウォン</dt><dd><a href="../examples/office/studio/finish-85000.xlsx" download><span class="fmt">Excel</span></a> <a href="../examples/office/studio/memo-85000.hwpx" download><span class="fmt">Hangul</span></a><span class="via">5,086,400ウォン</span></dd></div>
+            <div><dt>1㎡ 150,000ウォン</dt><dd><a href="../examples/office/studio/finish-150000.xlsx" download><span class="fmt">Excel</span></a> <a href="../examples/office/studio/memo-150000.hwpx" download><span class="fmt">Hangul</span></a><span class="via">8,976,000ウォン</span></dd></div>
+            <div><dt>アトリエのモデル</dt><dd><a href="../examples/office/studio/studio.ifc" download><span class="fmt">IFC</span></a> <a href="../examples/office/studio/studio.pdf"><span class="fmt">PDF</span></a><span class="via">IFCモデルと図面9枚</span></dd></div>
+          </dl>
+        </div>
+      </div>
+      <div class="wrap"><p class="note">単価は例です。材料の割増と人件費は入っていないので、実際の見積もりには使えません。</p></div>
+    </section>
+    <section class="sec soft" id="connect">
       <div class="wrap">
         <div class="sec-head">
           <h2>使っているAIにつなぐ</h2>
