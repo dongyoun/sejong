@@ -31,7 +31,7 @@
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <link rel="stylesheet" href="assets/style.css?v=ec97742bf3" />
-  <link rel="stylesheet" href="assets/home/field.css?v=860a84625f" />
+  <link rel="stylesheet" href="assets/home/field.css?v=0b5193e02b" />
   <style>.hs7-pre [data-hs7] .hs7-stem{opacity:0}</style>
   <script>document.documentElement.classList.add('hs7-pre');setTimeout(function(){document.documentElement.classList.remove('hs7-pre')},2500)</script>
 </head>
@@ -89,29 +89,24 @@
     <p class="v-lead">일할 때도, 쉴 때도, AI와 함께.</p>
     <!-- #download·#mobile·#compat 은 예전 주소로 들어온 사람을 위한 자리 -->
     <span id="download"></span><span id="mobile"></span><span id="compat"></span>
-    <div class="v-panel v-glass fresh" id="get" role="group" aria-label="앱 고르기" style="--n:6">
-      <button type="button" class="v-tab" data-app="office" aria-expanded="true" aria-controls="app-office"><img src="assets/brand/icon-office.svg" alt="" width="60" height="60" /><b id="office-name">오피스</b><small>문서 · 시트</small></button>
-      <article class="v-one on" id="app-office" aria-labelledby="office-h">
-        <div class="v-say">
-          <a class="v-name" href="office.html">하이퍼세븐 오피스<svg class="v-ic" aria-hidden="true"><use href="#f-next"/></svg></a>
-          <h2 id="office-h">말로 시키면,<br />고칠 곳을 찾아 줍니다</h2>
-          <p>빨간펜으로 표시하면 AI가 고친 글을 제안합니다.<br />한글, 워드, 엑셀, 파워포인트, PDF를 모두 엽니다.</p>
+    <div id="get">
+      <div class="v-cards" style="--n:3">
+        <article class="v-card" id="office" aria-labelledby="office-name">
+          <a class="v-top" href="office.html"><img src="assets/brand/icon-office.svg" alt="" width="48" height="48" /><span><b id="office-name">HyperSeven Office</b><small>문서 · 시트 · 발표 · PDF</small></span></a>
+          <p>빨간펜으로 표시하고 말로 시키면, 고칠 곳을 AI가 제안합니다.</p>
           <div class="v-get" role="group" aria-labelledby="office-name">
   <a class="v-dl main" href="https://apps.microsoft.com/detail/9NZLHSVCKQ55" target="_blank" rel="noopener" data-store-ver="3.5.22">윈도우용 다운로드<small>3.5.22 · Microsoft Store</small></a>
   <a class="v-dl" href="https://github.com/dongyoun/sejong/releases/download/v3.5.22/HyperSeven-Office-3.5.22-arm64.dmg">맥용 다운로드<small><span data-ver>3.5.22</span> · Apple Silicon</small></a>
   <a class="v-alt" href="https://github.com/dongyoun/sejong/releases/download/v3.5.22/HyperSeven-Office-3.5.22-win-x64.exe">설치 파일(.exe)</a>
   <a class="v-alt" href="https://github.com/dongyoun/sejong/releases/download/v3.5.22/HyperSeven-Office-3.5.22-x64.dmg">인텔 맥(.dmg)</a>
 </div>
-<p class="v-mob"><b><a href="office.html#mobile">모바일 앱</a></b><a href="https://apps.apple.com/app/id6849680558" target="_blank" rel="noopener">App Store</a><span>Google Play · 출시 준비 중</span></p>
-        </div>
-        <a class="v-shot" data-app="office" href="office.html" tabindex="-1" aria-hidden="true"><img src="assets/home/apps/office-ko.webp" alt="" width="1280" height="800" /></a>
-      </article>
-      <button type="button" class="v-tab" data-app="cad" aria-expanded="false" aria-controls="app-cad"><img src="assets/brand/icon-cad.svg" alt="" width="60" height="60" /><b id="cad-name">캐드</b><small>도면 · 3D</small></button>
-      <article class="v-one" id="app-cad" aria-labelledby="cad-h">
-        <div class="v-say">
-          <a class="v-name" href="cad.html">하이퍼세븐 캐드<svg class="v-ic" aria-hidden="true"><use href="#f-next"/></svg></a>
-          <h2 id="cad-h">말로 짓고,<br />손으로 다듬습니다</h2>
-          <p>도면과 3D, BIM이 한 모델에서 이어집니다.<br />오토캐드, 스케치업, 라이노, 레빗 파일도 엽니다.</p>
+
+          <div class="v-mini"><span class="v-phone"><img loading="lazy" src="assets/shots/real-phone-2-ko-380.webp" alt="" width="240" height="521" /></span>
+          <div><b><a href="office.html#mobile">모바일 앱 다운로드</a></b><p><a href="https://apps.apple.com/app/id6849680558" target="_blank" rel="noopener">App Store</a><span>Google Play</span></p></div></div>
+        </article>
+        <article class="v-card" id="cad" aria-labelledby="cad-name">
+          <a class="v-top" href="cad.html"><img src="assets/brand/icon-cad.svg" alt="" width="48" height="48" /><span><b id="cad-name">HyperSeven CAD</b><small>도면 · 3D · 곡면 · 노드 · BIM</small></span></a>
+          <p>말로 짓고 손으로 다듬습니다. 도면부터 BIM까지 한 흐름으로.</p>
           <div class="v-get three" role="group" aria-labelledby="cad-name">
   <a class="v-dl main" href="https://apps.microsoft.com/detail/9N3V14L2F5MW" target="_blank" rel="noopener" aria-label="윈도우용 다운로드 1.8.2 · Microsoft Store">윈도우<small>1.8.2<br>Microsoft Store</small></a>
   <a class="v-dl" href="https://github.com/dongyoun/hyperseven-cad/releases/download/v1.8.2/HyperSeven-CAD-1.8.2-arm64.dmg" aria-label="맥용 다운로드 1.8.2 · Apple Silicon">맥<small>1.8.2<br>Apple Silicon</small></a>
@@ -120,52 +115,42 @@
   <a class="v-alt" href="https://github.com/dongyoun/hyperseven-cad/releases/download/v1.8.2/HyperSeven-CAD-1.8.2-x64.dmg">인텔 맥(.dmg)</a>
   <a class="v-alt" href="https://github.com/dongyoun/hyperseven-cad/releases/download/v1.8.2/HyperSeven-CAD-1.8.2-linux-arm64.tar.gz">ARM64(.tar.gz)</a>
 </div>
-<p class="v-mob"><b><a href="cad.html#mobile">모바일 앱</a></b><span>출시 준비 중</span></p>
-        </div>
-        <a class="v-shot" data-app="cad" href="cad.html" tabindex="-1" aria-hidden="true"><img loading="lazy" src="assets/home/apps/cad-ko.webp" alt="" width="1280" height="800" /></a>
-      </article>
-      <button type="button" class="v-tab" data-app="design" aria-expanded="false" aria-controls="app-design"><img src="assets/brand/icon-design.svg" alt="" width="60" height="60" /><b id="design-name">디자인</b><small>사진 · 벡터</small></button>
-      <article class="v-one" id="app-design" aria-labelledby="design-h">
-        <div class="v-say">
-          <a class="v-name" href="design.html">하이퍼세븐 디자인<svg class="v-ic" aria-hidden="true"><use href="#f-next"/></svg></a>
-          <h2 id="design-h">사진부터<br />한 장의 페이지까지</h2>
-          <p>사진과 그림, 글을 한 페이지에 담습니다.<br />포스터도 책도 여기서 만듭니다.</p>
-          <div class="v-get"><span class="v-dl off">출시 준비 중</span><a class="v-dl" href="design.html">미리 보기</a></div>
-        </div>
-        <a class="v-shot" data-app="design" href="design.html" tabindex="-1" aria-hidden="true"><img loading="lazy" src="assets/home/apps/design.webp" alt="" width="1280" height="800" /></a>
-      </article>
-      <button type="button" class="v-tab" data-app="cherrysette" aria-expanded="false" aria-controls="app-cherrysette"><img src="assets/home/apps/cherrysette.png" alt="" width="60" height="60" /><b id="cherrysette-name">체리셋</b><small>옷장 · 코디</small></button>
-      <article class="v-one" id="app-cherrysette" aria-labelledby="cherrysette-h">
-        <div class="v-say">
-          <a class="v-name" href="https://cherrysette.com/">체리셋<svg class="v-ic" aria-hidden="true"><use href="#f-next"/></svg></a>
-          <h2 id="cherrysette-h">내일 입을 옷을<br />미리 골라 둡니다</h2>
-          <p>내 옷을 모아 두고, 매일 입을 코디를 쉽게 고릅니다.</p>
-          <div class="v-get"><a class="v-dl main" href="https://apps.apple.com/kr/app/id6806930533" target="_blank" rel="noopener">App Store</a><a class="v-dl" href="https://play.google.com/store/apps/details?id=com.cherrysette.app&amp;hl=ko" target="_blank" rel="noopener">Google Play</a></div>
-        </div>
-        <a class="v-shot" data-app="cherrysette" href="https://cherrysette.com/" tabindex="-1" aria-hidden="true"><span class="v-trio"><img loading="lazy" src="assets/home/apps/cherrysette-1-ko.webp" alt="" width="400" height="869" /><img loading="lazy" src="assets/home/apps/cherrysette-2-ko.webp" alt="" width="400" height="869" /><img loading="lazy" src="assets/home/apps/cherrysette-3-ko.webp" alt="" width="400" height="869" /></span></a>
-      </article>
-      <button type="button" class="v-tab" data-app="dave" aria-expanded="false" aria-controls="app-dave"><img src="assets/dave/icon.webp?v=2" alt="" width="60" height="60" /><b id="dave-name">데이브</b><small>퍼즐 게임</small></button>
-      <article class="v-one" id="app-dave" aria-labelledby="dave-h">
-        <div class="v-say">
-          <a class="v-name" href="dave.html">No Way Out, Dave<svg class="v-ic" aria-hidden="true"><use href="#f-next"/></svg></a>
-          <h2 id="dave-h">도시의 불을 꺼서<br />데이브를 가두세요</h2>
-          <p>AI 데이브의 길을 한 칸씩 막는 퍼즐 게임입니다.<br />아이폰, 아이패드, 맥에서 합니다.</p>
-          <div class="v-get"><span class="v-dl off">출시 준비 중</span><a class="v-dl" href="dave.html">게임 소개 보기</a></div>
-        </div>
-        <a class="v-shot" data-app="dave" href="dave.html" tabindex="-1" aria-hidden="true"><img loading="lazy" src="assets/dave/mac-3-caught-ko-1100.webp?v=2" alt="" width="1100" height="688" /></a>
-      </article>
-      <button type="button" class="v-tab" data-app="house" aria-expanded="false" aria-controls="app-house"><img src="assets/home/apps/house.svg" alt="" width="60" height="60" /><b id="house-name">AI의 집</b><small>AI를 위한 방</small></button>
-      <article class="v-one" id="app-house" aria-labelledby="house-h">
-        <div class="v-say">
-          <a class="v-name" href="https://house.hypersevenlabs.com/">AI의 집<svg class="v-ic" aria-hidden="true"><use href="#f-next"/></svg></a>
-          <h2 id="house-h">AI에게도<br />방 하나</h2>
+
+          <div class="v-mini"><span class="v-phone"><img loading="lazy" src="assets/shots/mini-cad-ko.webp" alt="" width="240" height="521" /></span>
+          <div><b><a href="cad.html#mobile">모바일 앱</a></b><small>출시 준비 중</small><p><span>App Store</span><span>Google Play</span></p></div></div>
+        </article>
+        <article class="v-card" id="design" aria-labelledby="design-name">
+          <a class="v-top" href="design.html"><img src="assets/brand/icon-design.svg" alt="" width="48" height="48" /><span><b id="design-name">HyperSeven Design</b><small>사진 · 벡터 · 편집</small></span></a>
+          <p>사진과 그림, 글을 한 페이지에 담습니다. 포스터도 책도 여기서 만듭니다.</p>
+          <div class="v-get"><span class="v-dl off">출시 준비 중</span><a class="v-alt" href="design.html">미리 보기</a></div>
+          <div class="v-mini"><span class="v-phone"><img loading="lazy" src="assets/shots/mini-design.webp" alt="" width="240" height="521" /></span>
+          <div><b>모바일 앱</b><small>출시 준비 중</small><p><span>App Store</span><span>Google Play</span></p></div></div>
+        </article>
+      </div>
+      <div class="v-cards rest" style="--n:3">
+        <article class="v-card" id="cherrysette" aria-labelledby="cherrysette-name">
+          <a class="v-top" href="https://cherrysette.com/"><img src="assets/home/apps/cherrysette.png" alt="" width="48" height="48" /><span><b id="cherrysette-name">체리셋</b><small>옷장 · 코디</small></span></a>
+          <p>내 옷을 모아 두고,<br />매일 입을 코디를 쉽게 고릅니다.</p>
+          
+          <div class="v-mini"><span class="v-phone"><img loading="lazy" src="assets/home/apps/cherrysette-2-ko.webp" alt="" width="240" height="521" /></span>
+          <div><b>모바일 앱 다운로드</b><p><a href="https://apps.apple.com/kr/app/id6806930533" target="_blank" rel="noopener">App Store</a><a href="https://play.google.com/store/apps/details?id=com.cherrysette.app&amp;hl=ko" target="_blank" rel="noopener">Google Play</a></p></div></div>
+        </article>
+        <article class="v-card" id="dave" aria-labelledby="dave-name">
+          <a class="v-top" href="dave.html"><img src="assets/dave/icon.webp?v=2" alt="" width="48" height="48" /><span><b id="dave-name">No Way Out, Dave</b><small>게임 · 아이폰 · 아이패드 · 맥</small></span></a>
+          <p>도시의 불을 꺼서 AI 데이브를 가두는 퍼즐 게임입니다.</p>
+          
+          <div class="v-mini"><span class="v-phone"><img loading="lazy" src="assets/home/apps/dave-m-ko.webp" alt="" width="240" height="521" /></span>
+          <div><b>모바일 앱</b><small>출시 준비 중</small><p><a class="quiet" href="dave.html">게임 소개 보기</a></p></div></div>
+        </article>
+        <article class="v-card" id="house" aria-labelledby="house-name">
+          <a class="v-top" href="https://house.hypersevenlabs.com/"><img src="assets/home/apps/house.svg" alt="" width="48" height="48" /><span><b id="house-name">AI의 집</b><small>AI를 위한 방</small></span></a>
           <p>적어 둔 것이 다음에도 그대로 남아 있습니다.<br />쓰는 AI 앱의 연결 설정에 주소를 넣으면 됩니다.</p>
-          <div class="v-get"><a class="v-dl main" href="https://house.hypersevenlabs.com/">들어가 보기</a></div>
-        </div>
-        <a class="v-shot" data-app="house" href="https://house.hypersevenlabs.com/" tabindex="-1" aria-hidden="true"><img loading="lazy" src="assets/home/apps/house-ko.webp" alt="" width="1280" height="800" /></a>
-      </article>
+          
+          <div class="v-mini"><span class="v-phone"><img loading="lazy" src="assets/home/apps/house-m-ko.webp" alt="" width="240" height="521" /></span>
+          <div><b>웹에서 바로</b><p><a href="https://house.hypersevenlabs.com/">들어가 보기</a></p></div></div>
+        </article>
+      </div>
     </div>
-    <noscript><style>.v-panel{display:block!important}.v-panel .v-tab{display:none!important}.v-panel .v-one{display:grid!important;visibility:visible!important}</style></noscript>
     <section class="v-lecs" id="lectures" aria-labelledby="lec-h">
   <div class="v-lecs-head"><h2 id="lec-h">2분 강의</h2><a href="https://www.youtube.com/@hypersevenlabs" target="_blank" rel="noopener">유튜브에서 모두 보기 <svg class="v-ic" aria-hidden="true"><use href="#f-out"/></svg></a><button type="button" data-lec="-1" aria-label="앞 강의" hidden><svg class="v-ic" aria-hidden="true"><use href="#f-next"/></svg></button><button type="button" data-lec="1" aria-label="다음 강의" hidden><svg class="v-ic" aria-hidden="true"><use href="#f-next"/></svg></button></div>
   <ul>
@@ -254,6 +239,6 @@
   </footer>
   <script src="assets/site.js?v=2fe66ffe0f" data-root=""></script>
   <script src="assets/brand/hs7.js?v=53fdd6db13" defer></script>
-  <script defer src="assets/home/field.js?v=e00fbd9cc4"></script>
+  <script defer src="assets/home/field.js?v=126dee626a"></script>
 </body>
 </html>

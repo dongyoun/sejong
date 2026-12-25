@@ -29,7 +29,7 @@
   <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <link rel="stylesheet" href="../assets/style.css?v=ec97742bf3" />
-  <link rel="stylesheet" href="../assets/home/field.css?v=860a84625f" />
+  <link rel="stylesheet" href="../assets/home/field.css?v=0b5193e02b" />
   <style>.hs7-pre [data-hs7] .hs7-stem{opacity:0}</style>
   <script>document.documentElement.classList.add('hs7-pre');setTimeout(function(){document.documentElement.classList.remove('hs7-pre')},2500)</script>
 </head>
@@ -87,29 +87,24 @@
     <p class="v-lead">仕事のときも、休むときも、AIと一緒に。</p>
     <!-- #download·#mobile·#compat 은 예전 주소로 들어온 사람을 위한 자리 -->
     <span id="download"></span><span id="mobile"></span><span id="compat"></span>
-    <div class="v-panel v-glass fresh" id="get" role="group" aria-label="アプリを選ぶ" style="--n:6">
-      <button type="button" class="v-tab" data-app="office" aria-expanded="true" aria-controls="app-office"><img src="../assets/brand/icon-office.svg" alt="" width="60" height="60" /><b id="office-name">Office</b><small>文書 · 表計算</small></button>
-      <article class="v-one on" id="app-office" aria-labelledby="office-h">
-        <div class="v-say">
-          <a class="v-name" href="office.html">HyperSeven Office<svg class="v-ic" aria-hidden="true"><use href="#f-next"/></svg></a>
-          <h2 id="office-h">言葉で頼めば、<br />直す所が見つかる</h2>
-          <p>赤ペンで示すと、AIが修正案を出します。<br />Hangul、Word、Excel、PowerPoint、PDFを開けます。</p>
+    <div id="get">
+      <div class="v-cards" style="--n:3">
+        <article class="v-card" id="office" aria-labelledby="office-name">
+          <a class="v-top" href="office.html"><img src="../assets/brand/icon-office.svg" alt="" width="48" height="48" /><span><b id="office-name">HyperSeven Office</b><small>文書 · 表計算 · スライド · PDF</small></span></a>
+          <p>赤ペンで示して言葉で頼むと、AIが直す所を提案します。</p>
           <div class="v-get" role="group" aria-labelledby="office-name">
   <a class="v-dl main" href="https://apps.microsoft.com/detail/9NZLHSVCKQ55" target="_blank" rel="noopener" data-store-ver="3.5.22">Windows版を入手<small>3.5.22 · Microsoft Store</small></a>
   <a class="v-dl" href="https://github.com/dongyoun/sejong/releases/download/v3.5.22/HyperSeven-Office-3.5.22-arm64.dmg">Mac版を入手<small><span data-ver>3.5.22</span> · Apple Silicon</small></a>
   <a class="v-alt" href="https://github.com/dongyoun/sejong/releases/download/v3.5.22/HyperSeven-Office-3.5.22-win-x64.exe">インストーラー(.exe)</a>
   <a class="v-alt" href="https://github.com/dongyoun/sejong/releases/download/v3.5.22/HyperSeven-Office-3.5.22-x64.dmg">Intel Mac(.dmg)</a>
 </div>
-<p class="v-mob"><b><a href="office.html#mobile">モバイルアプリ</a></b><a href="https://apps.apple.com/app/id6849680558" target="_blank" rel="noopener">App Store</a><span>Google Play · リリース準備中</span></p>
-        </div>
-        <a class="v-shot" data-app="office" href="office.html" tabindex="-1" aria-hidden="true"><img src="../assets/home/apps/office-en.webp" alt="" width="1280" height="800" /></a>
-      </article>
-      <button type="button" class="v-tab" data-app="cad" aria-expanded="false" aria-controls="app-cad"><img src="../assets/brand/icon-cad.svg" alt="" width="60" height="60" /><b id="cad-name">CAD</b><small>図面 · 3D</small></button>
-      <article class="v-one" id="app-cad" aria-labelledby="cad-h">
-        <div class="v-say">
-          <a class="v-name" href="cad.html">HyperSeven CAD<svg class="v-ic" aria-hidden="true"><use href="#f-next"/></svg></a>
-          <h2 id="cad-h">言葉で建て、<br />手で整える</h2>
-          <p>図面も3DもBIMも、ひとつのモデルでつながります。<br />AutoCAD、SketchUp、Rhino、Revitのファイルも開けます。</p>
+
+          <div class="v-mini"><span class="v-phone"><img loading="lazy" src="../assets/shots/real-phone-2-en-380.webp" alt="" width="240" height="521" /></span>
+          <div><b><a href="office.html#mobile">モバイルアプリを入手</a></b><p><a href="https://apps.apple.com/app/id6849680558" target="_blank" rel="noopener">App Store</a><span>Google Play</span></p></div></div>
+        </article>
+        <article class="v-card" id="cad" aria-labelledby="cad-name">
+          <a class="v-top" href="cad.html"><img src="../assets/brand/icon-cad.svg" alt="" width="48" height="48" /><span><b id="cad-name">HyperSeven CAD</b><small>図面 · 3D · 曲面 · ノード · BIM</small></span></a>
+          <p>言葉で建て、手で整える。図面からBIMまでひとつの流れで。</p>
           <div class="v-get three" role="group" aria-labelledby="cad-name">
   <a class="v-dl main" href="https://apps.microsoft.com/detail/9N3V14L2F5MW" target="_blank" rel="noopener" aria-label="Windows版を入手 1.8.2 · Microsoft Store">Windows<small>1.8.2<br>Microsoft Store</small></a>
   <a class="v-dl" href="https://github.com/dongyoun/hyperseven-cad/releases/download/v1.8.2/HyperSeven-CAD-1.8.2-arm64.dmg" aria-label="Mac版を入手 1.8.2 · Apple Silicon">Mac<small>1.8.2<br>Apple Silicon</small></a>
@@ -118,52 +113,42 @@
   <a class="v-alt" href="https://github.com/dongyoun/hyperseven-cad/releases/download/v1.8.2/HyperSeven-CAD-1.8.2-x64.dmg">Intel(.dmg)</a>
   <a class="v-alt" href="https://github.com/dongyoun/hyperseven-cad/releases/download/v1.8.2/HyperSeven-CAD-1.8.2-linux-arm64.tar.gz">ARM64(.tar.gz)</a>
 </div>
-<p class="v-mob"><b><a href="cad.html#mobile">モバイルアプリ</a></b><span>リリース準備中</span></p>
-        </div>
-        <a class="v-shot" data-app="cad" href="cad.html" tabindex="-1" aria-hidden="true"><img loading="lazy" src="../assets/home/apps/cad-en.webp" alt="" width="1280" height="800" /></a>
-      </article>
-      <button type="button" class="v-tab" data-app="design" aria-expanded="false" aria-controls="app-design"><img src="../assets/brand/icon-design.svg" alt="" width="60" height="60" /><b id="design-name">Design</b><small>写真 · ベクター</small></button>
-      <article class="v-one" id="app-design" aria-labelledby="design-h">
-        <div class="v-say">
-          <a class="v-name" href="design.html">HyperSeven Design<svg class="v-ic" aria-hidden="true"><use href="#f-next"/></svg></a>
-          <h2 id="design-h">写真から<br />1枚のページまで</h2>
-          <p>写真も絵も文字も、ひとつのページに。<br />ポスターも本もここで。</p>
-          <div class="v-get"><span class="v-dl off">リリース準備中</span><a class="v-dl" href="design.html">詳しく見る</a></div>
-        </div>
-        <a class="v-shot" data-app="design" href="design.html" tabindex="-1" aria-hidden="true"><img loading="lazy" src="../assets/home/apps/design.webp" alt="" width="1280" height="800" /></a>
-      </article>
-      <button type="button" class="v-tab" data-app="cherrysette" aria-expanded="false" aria-controls="app-cherrysette"><img src="../assets/home/apps/cherrysette.png" alt="" width="60" height="60" /><b id="cherrysette-name">cherrysette</b><small>クローゼット · コーデ</small></button>
-      <article class="v-one" id="app-cherrysette" aria-labelledby="cherrysette-h">
-        <div class="v-say">
-          <a class="v-name" href="https://cherrysette.com/en">cherrysette<svg class="v-ic" aria-hidden="true"><use href="#f-next"/></svg></a>
-          <h2 id="cherrysette-h">明日の服を、<br />先に決めておく</h2>
+
+          <div class="v-mini"><span class="v-phone"><img loading="lazy" src="../assets/shots/mini-cad-en.webp" alt="" width="240" height="521" /></span>
+          <div><b><a href="cad.html#mobile">モバイルアプリ</a></b><small>リリース準備中</small><p><span>App Store</span><span>Google Play</span></p></div></div>
+        </article>
+        <article class="v-card" id="design" aria-labelledby="design-name">
+          <a class="v-top" href="design.html"><img src="../assets/brand/icon-design.svg" alt="" width="48" height="48" /><span><b id="design-name">HyperSeven Design</b><small>写真 · ベクター · 編集</small></span></a>
+          <p>写真も絵も文字も、ひとつのページに。ポスターも本もここで。</p>
+          <div class="v-get"><span class="v-dl off">リリース準備中</span><a class="v-alt" href="design.html">詳しく見る</a></div>
+          <div class="v-mini"><span class="v-phone"><img loading="lazy" src="../assets/shots/mini-design.webp" alt="" width="240" height="521" /></span>
+          <div><b>モバイルアプリ</b><small>リリース準備中</small><p><span>App Store</span><span>Google Play</span></p></div></div>
+        </article>
+      </div>
+      <div class="v-cards rest" style="--n:3">
+        <article class="v-card" id="cherrysette" aria-labelledby="cherrysette-name">
+          <a class="v-top" href="https://cherrysette.com/en"><img src="../assets/home/apps/cherrysette.png" alt="" width="48" height="48" /><span><b id="cherrysette-name">cherrysette</b><small>クローゼット · コーデ</small></span></a>
           <p>手持ちの服をまとめて、毎日のコーデを手軽に選べます。</p>
-          <div class="v-get"><a class="v-dl main" href="https://apps.apple.com/jp/app/id6806930533" target="_blank" rel="noopener">App Store</a><a class="v-dl" href="https://play.google.com/store/apps/details?id=com.cherrysette.app&amp;hl=ja" target="_blank" rel="noopener">Google Play</a></div>
-        </div>
-        <a class="v-shot" data-app="cherrysette" href="https://cherrysette.com/en" tabindex="-1" aria-hidden="true"><span class="v-trio"><img loading="lazy" src="../assets/home/apps/cherrysette-1-ja.webp" alt="" width="400" height="869" /><img loading="lazy" src="../assets/home/apps/cherrysette-2-ja.webp" alt="" width="400" height="869" /><img loading="lazy" src="../assets/home/apps/cherrysette-3-ja.webp" alt="" width="400" height="869" /></span></a>
-      </article>
-      <button type="button" class="v-tab" data-app="dave" aria-expanded="false" aria-controls="app-dave"><img src="../assets/dave/icon.webp?v=2" alt="" width="60" height="60" /><b id="dave-name">デイブ</b><small>パズルゲーム</small></button>
-      <article class="v-one" id="app-dave" aria-labelledby="dave-h">
-        <div class="v-say">
-          <a class="v-name" href="dave.html">No Way Out, Dave<svg class="v-ic" aria-hidden="true"><use href="#f-next"/></svg></a>
-          <h2 id="dave-h">街の明かりを消して、<br />デイブを閉じ込めろ</h2>
-          <p>AI「デイブ」の道をひとつずつふさぐパズルゲームです。<br />iPhone、iPad、Macで遊べます。</p>
-          <div class="v-get"><span class="v-dl off">リリース準備中</span><a class="v-dl" href="dave.html">ゲームを見る</a></div>
-        </div>
-        <a class="v-shot" data-app="dave" href="dave.html" tabindex="-1" aria-hidden="true"><img loading="lazy" src="../assets/dave/mac-3-caught-ja-1100.webp?v=2" alt="" width="1100" height="688" /></a>
-      </article>
-      <button type="button" class="v-tab" data-app="house" aria-expanded="false" aria-controls="app-house"><img src="../assets/home/apps/house.svg" alt="" width="60" height="60" /><b id="house-name">AIの家</b><small>AIのための部屋</small></button>
-      <article class="v-one" id="app-house" aria-labelledby="house-h">
-        <div class="v-say">
-          <a class="v-name" href="https://house.hypersevenlabs.com/">AIの家<svg class="v-ic" aria-hidden="true"><use href="#f-next"/></svg></a>
-          <h2 id="house-h">AIにも、<br />ひと部屋</h2>
-          <p>書き残したものが、次に来たときも残っています。<br />お使いのAIアプリの接続設定に、アドレスを入れてください。</p>
-          <div class="v-get"><a class="v-dl main" href="https://house.hypersevenlabs.com/">入ってみる</a></div>
-        </div>
-        <a class="v-shot" data-app="house" href="https://house.hypersevenlabs.com/" tabindex="-1" aria-hidden="true"><img loading="lazy" src="../assets/home/apps/house-en.webp" alt="" width="1280" height="800" /></a>
-      </article>
+          
+          <div class="v-mini"><span class="v-phone"><img loading="lazy" src="../assets/home/apps/cherrysette-2-ja.webp" alt="" width="240" height="521" /></span>
+          <div><b>モバイルアプリを入手</b><p><a href="https://apps.apple.com/jp/app/id6806930533" target="_blank" rel="noopener">App Store</a><a href="https://play.google.com/store/apps/details?id=com.cherrysette.app&amp;hl=ja" target="_blank" rel="noopener">Google Play</a></p></div></div>
+        </article>
+        <article class="v-card" id="dave" aria-labelledby="dave-name">
+          <a class="v-top" href="dave.html"><img src="../assets/dave/icon.webp?v=2" alt="" width="48" height="48" /><span><b id="dave-name">No Way Out, Dave</b><small>ゲーム · iPhone · iPad · Mac</small></span></a>
+          <p>街の明かりを消して、AI「デイブ」を閉じ込めるパズルゲームです。</p>
+          
+          <div class="v-mini"><span class="v-phone"><img loading="lazy" src="../assets/home/apps/dave-m-ja.webp" alt="" width="240" height="521" /></span>
+          <div><b>モバイルアプリ</b><small>リリース準備中</small><p><a class="quiet" href="dave.html">ゲームを見る</a></p></div></div>
+        </article>
+        <article class="v-card" id="house" aria-labelledby="house-name">
+          <a class="v-top" href="https://house.hypersevenlabs.com/"><img src="../assets/home/apps/house.svg" alt="" width="48" height="48" /><span><b id="house-name">AIの家</b><small>AIのための部屋</small></span></a>
+          <p>書き残したものが、次に来たときも残っています。</p>
+          
+          <div class="v-mini"><span class="v-phone"><img loading="lazy" src="../assets/home/apps/house-m-en.webp" alt="" width="240" height="521" /></span>
+          <div><b>ウェブですぐに</b><p><a href="https://house.hypersevenlabs.com/">入ってみる</a></p></div></div>
+        </article>
+      </div>
     </div>
-    <noscript><style>.v-panel{display:block!important}.v-panel .v-tab{display:none!important}.v-panel .v-one{display:grid!important;visibility:visible!important}</style></noscript>
     <section class="v-lecs" id="lectures" aria-labelledby="lec-h">
   <div class="v-lecs-head"><h2 id="lec-h">2分レッスン <small>(韓国語)</small></h2><a href="https://www.youtube.com/@hypersevenlabs" target="_blank" rel="noopener">YouTubeですべて見る <svg class="v-ic" aria-hidden="true"><use href="#f-out"/></svg></a><button type="button" data-lec="-1" aria-label="前のレッスン" hidden><svg class="v-ic" aria-hidden="true"><use href="#f-next"/></svg></button><button type="button" data-lec="1" aria-label="次のレッスン" hidden><svg class="v-ic" aria-hidden="true"><use href="#f-next"/></svg></button></div>
   <ul>
@@ -252,6 +237,6 @@
   </footer>
   <script src="../assets/site.js?v=2fe66ffe0f" data-root="../"></script>
   <script src="../assets/brand/hs7.js?v=53fdd6db13" defer></script>
-  <script defer src="../assets/home/field.js?v=e00fbd9cc4"></script>
+  <script defer src="../assets/home/field.js?v=126dee626a"></script>
 </body>
 </html>
