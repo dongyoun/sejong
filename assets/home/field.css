@@ -137,3 +137,9 @@ html[data-field], [data-field] body { background: #fff }
 }
 @media (max-width: 340px) { .v-top small { white-space: normal } [data-field] .top .wrap { width: calc(100% - 24px) } [data-field] .top .top-tools :is(a, summary, button) { width: 36px; min-width: 0; padding-inline: 0; justify-content: center } .v-get:not(.three) { grid-template-columns: minmax(0, 1fr) } .v-get:not(.three) > :nth-child(2):not(.v-alt) { order: 1 } .v-get:not(.three) > :nth-child(4) { order: 2 } }
 @media (prefers-reduced-motion: reduce) { .field *, .field *::before { transition: none !important; animation: none !important } }
+/* 회사 문의 한 줄 (2026-12-25) — 같은 모양이 pages.css 에도 있다 */
+.v-firm { margin-top: clamp(56px, 6vw, 88px) }
+.firm { display: flex; align-items: center; justify-content: space-between; gap: 18px 32px; padding: 24px 28px; border-radius: var(--r); background: #fbf6f4 }
+.firm p { min-width: 0; margin: 0; font-size: 16px; line-height: 1.55; color: var(--body); text-wrap: pretty } .firm b { display: block; text-wrap: balance; font-size: 19px; line-height: 1.4; font-weight: var(--w3); letter-spacing: -.04em; color: var(--ink) }
+.firm a { flex: none; display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 8px 22px; border-radius: var(--rs); background: var(--tint); color: var(--ink); font-size: 15.5px; font-weight: var(--w4); letter-spacing: -.034em } .firm a:hover { background: rgb(70 32 48 / .11) }
+@media (max-width: 640px) { .firm { flex-direction: column; align-items: stretch } }
