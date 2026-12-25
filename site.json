@@ -21,6 +21,10 @@
     "office": {
       "appStore": "https://apps.apple.com/app/id6849680558",
       "playStore": ""
+    },
+    "cad": {
+      "appStore": "https://apps.apple.com/app/id6851400660",
+      "playStore": ""
     }
   },
   "webAccount": true,
