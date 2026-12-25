@@ -52,7 +52,7 @@
     <div class="wrap doc-head">
       <div class="kicker">HyperSeven</div>
       <h1>Privacy Policy</h1>
-      <p>Effective December 24, 2026. This is a translation; the <a href="../privacy.html">Korean version</a> governs.</p>
+      <p>Effective December 25, 2026. This is a translation; the <a href="../privacy.html">Korean version</a> governs.</p>
     </div>
     <div class="wrap">
       <article class="manual policy">
@@ -69,6 +69,7 @@
           <h3>Checking for updates</h3>
           <p>When the app starts, and every 6 hours while it's open, it downloads one public file from the website (<code>latest.json</code>). This request carries no document content. Requests are counted as daily totals, and from version 3.5.13 the first request of the day also carries activity flags and an install number (<a href="#counts">below</a>). Cloudflare and GitHub, which host the website, may process connection data such as your IP address, as with any web request. Installers and update files are downloaded from GitHub (GitHub, Inc., US); connection data at that point is handled under GitHub's privacy statement. If you installed the app from the Microsoft Store, the Store keeps it up to date.</p>
           <p>When the app starts, it also asks the website once whether HyperSeven account sign-in is available. This request carries no personal information or document content either.</p>
+          <p>On days when an app is used through an AI connection or the command line, it also sends a once-a-day usage flag (<a href="#counts">below</a>).</p>
           <h3>AI assistant (only if you turn it on)</h3>
           <p>Only when you use your own Anthropic API key and agree, each request you send — together with as much of the open document's text as it needs and, if you marked up the document, pictures of the marked spots — goes to Anthropic, which handles it under Anthropic's privacy policy. Your API key is encrypted with your operating system's keychain on this computer and is never sent to HyperSeven. If you choose a model on your own computer, requests stay on your computer.</p>
           <h3>Problem reports (only when you send one)</h3>
@@ -124,6 +125,7 @@
             <li><b>Update checks</b> — when an app downloads its update file (<code>latest.json</code> or <code>latest-cad.json</code>), the app version and operating system (Mac or Windows), read from the user agent the app sends, are added to that day’s totals. When the app checks for a new version, it attaches flags saying whether this is the first check of the day, week or month, whether this is the first run after installing, whether it is the Store version, and whether you are signed in (Office 3.5.13 and later). These flags are also added to that day’s totals.</li>
             <li><b>Install number</b> (Office 3.5.13 and later) — the first time the app starts, it makes a random install number and sends it with the first update check of each day. The server does not keep the number itself; under a transformed value (hash) it keeps, for each install, the first and last check dates, the number of days checked, the last version and operating system, whether it is the Store version and whether you were signed in. It is used only to count active installs without double counting and is not linked to your HyperSeven account. Deleting the <code>install-id</code> file in the app’s data folder makes it count as a new install. Records are deleted one year after the last check.</li>
             <li><b>Sign-in</b> — the number of sign-ins started, completed, first-time, cancelled and failed, by app or website and sign-in provider, is added to that day’s totals.</li>
+            <li><b>AI connections and command line</b> — on a day when an AI tool (such as Claude or Codex) connects to an app, or the app is used from the command line, the app sends the following once per tool: its version, operating system and source (website, Store or npm), how it was used, the AI tool's name from a fixed list (“other” if unknown), and whether this is the first use of that day, week or month. These are added to that day's totals. Document and drawing contents, file names, what you say to the AI and the install number are not sent. To turn this off, create an empty file <code>.hyperseven/no-count</code> in your home folder, or set the environment variable <code>HYPERSEVEN_NO_COUNT=1</code> for the command line or in the env of the MCP settings.</li>
           </ul>
           <p>The totals and install records are kept in a database at Cloudflare (our processor). Because the daily totals cannot identify anyone, they have no separate deletion period.</p>
         </section>
