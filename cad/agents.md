@@ -30,13 +30,15 @@ echo "$(plutil -extract mac.$A.zip.sha256 raw latest.json)  cad.zip" | shasum -a
 ditto -x -k cad.zip /Applications
 ```
 
-Linux (x86_64 or arm64, glibc 2.28 or later). This is the command line and the MCP server, without an app window. It unpacks into your home folder and needs no administrator rights. With Node.js 18 or later, one command downloads it, checks the SHA-256 and unpacks it. Run it again to update:
+Linux (x86_64 or arm64, glibc 2.28 or later). This is the command line and the MCP server, without an app window. With Node.js 18 or later there is no install step. This command brings the app from the npm registry, about 50 MB the first time, and runs it:
 
 ```bash
-npx -y hyperseven-cad install
+npx -y hyperseven-cad@latest --version
 ```
 
-Without Node.js, these lines do the same. They use `curl`, `tar` and `python3`, which very small container images may not have:
+After that, `npx -y hyperseven-cad` runs the copy that npm kept. Write `@latest` again to update it. This also works on machines that can reach the npm registry and nothing else. It needs no administrator rights. If a script or an MCP client needs a fixed path, `npx -y hyperseven-cad install` puts the app into `~/.local/opt/hyperseven-cad`.
+
+Without Node.js, these lines put it into the same folder. They use `curl`, `tar` and `python3`, which very small container images may not have:
 
 ```bash
 cd "$(mktemp -d)"
@@ -66,11 +68,11 @@ Exit code 2 means the app is open and nothing was installed. Ask the person to c
 The command line is then at:
 
 - macOS: `/Applications/HyperSeven CAD.app/Contents/MacOS/supercad`
-- Linux: `$HOME/.local/opt/hyperseven-cad/supercad`, if you installed it as above
+- Linux: `npx -y hyperseven-cad`, or `$HOME/.local/opt/hyperseven-cad/supercad` if you installed it there
 - Windows: `%LOCALAPPDATA%\Programs\HyperSeven CAD\supercad.com` (use `.com`, not `.exe`: the shell does not wait for `supercad.exe`)
 - Windows, installed from the Microsoft Store: `supercad`, which is `%LOCALAPPDATA%\Microsoft\WindowsApps\supercad.exe`. It works for commands from version 1.8.2. Run `supercad --version` first. If it prints nothing or an older version, the shell does not wait for commands to finish: ask the person to update the app in the Store.
 
-With Node.js 18 or later, `npx -y hyperseven-cad` finds the app in any of these places and passes the rest of the line on to it, for example `npx -y hyperseven-cad run house.json -o house.ifc`. `npx -y hyperseven-cad where` prints the path it found. If PowerShell answers that running scripts is disabled, write `npx.cmd`.
+With Node.js 18 or later, `npx -y hyperseven-cad` works on macOS and Windows too. It finds the installed app in any of these places and passes the rest of the line on to it, for example `npx -y hyperseven-cad run house.json -o house.ifc`. `npx -y hyperseven-cad where` prints the path it found. If PowerShell answers that running scripts is disabled, write `npx.cmd`.
 
 ## 2. Build a two-storey house
 
@@ -223,7 +225,7 @@ claude mcp add hyperseven-cad -- "/Applications/HyperSeven CAD.app/Contents/MacO
 codex mcp add hyperseven-cad -- "/Applications/HyperSeven CAD.app/Contents/MacOS/supercad" mcp
 ```
 
-On Linux, use `"$HOME/.local/opt/hyperseven-cad/supercad"` in the same lines, or `npx -y hyperseven-cad mcp` as the command. There is no window there, so the server always works on its own document.
+On Linux, use `npx -y hyperseven-cad mcp` as the command, or `"$HOME/.local/opt/hyperseven-cad/supercad"` in the same lines if you installed it there. There is no window there, so the server always works on its own document.
 
 Most clients load a new MCP server only in the next session. Use the command line above to finish the current request. `supercad mcp-config` prints the exact lines for this computer, Windows included.
 

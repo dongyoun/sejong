@@ -50,7 +50,7 @@
   - 안 열리면 같은 파일의 사본 · Same files if those do not open: https://dongyoun.github.io/sejong/examples/cad/plan/plan.png
 - Examples and plugin: https://github.com/dongyoun/hyperseven-cad-mcp
 - No window needed: `supercad run house.json -o house.sdz -o house.ifc` builds a model from JSON; `supercad sheets house.sdz -o set.pdf` writes the drawing set. macOS, Windows and Linux. The Linux build (x86_64, arm64, glibc 2.28+) is the command line and MCP server without an app window: https://hypersevenlabs.com/latest-cad.json → `linux.x64.tgz` / `linux.arm64.tgz`.
-- 명령 한 줄로(Node.js 18 이상) · With Node.js: Linux `npx -y hyperseven-cad install`, then `npx -y hyperseven-cad run house.json -o house.ifc`. On macOS and Windows install the app first; the same command then finds it — https://www.npmjs.com/package/hyperseven-cad
+- 명령 한 줄로(Node.js 18 이상) · With Node.js: `npx -y hyperseven-cad run house.json -o house.ifc`. On Linux there is no install step: npm brings the app, about 50 MB the first time. On macOS and Windows install the app first; the same command then finds it — https://www.npmjs.com/package/hyperseven-cad
 - 받은 IFC 의 창·문 크기 바꾸기(1.8.3 이상) · Change a window or door in an IFC file you received, from version 1.8.3: "Change an IFC file you received" in https://hypersevenlabs.com/cad/agents.md
 - MCP 서버, 맥: `claude mcp add hyperseven-cad -- "/Applications/HyperSeven CAD.app/Contents/MacOS/supercad" mcp`
 - 정확한 명령은 앱 오른쪽 **AI** 탭의 '연결 방법'(복사 단추)이나 `supercad mcp-config` 가 알려 준다(윈도우 포함).
