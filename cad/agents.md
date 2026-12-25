@@ -65,7 +65,7 @@ The command line is then at:
 
 ## 2. Build a two-storey house
 
-Units are metres and degrees. Plan north is +y. `$3` is the id made by op number 3, counting from 0. `$3.ids.0` is the first id when an op makes several. Walls from `arch.walls.rect` come in the order south, east, north, west, and each wall starts at its counterclockwise corner, so an `offset` counts from there to the near edge of the door or window. `arch.wall.attach` carries walls up to the underside of a pitched roof; without it there is a gap under the roof. The whole file is applied together: if one op fails, nothing is saved, the exit code is 1, and the message names the op. A wall axis is the middle of the wall, so a 10 × 8 m house with 0.2 m walls has its axes at 0.1 and 9.9. The plan drawings measure from axis to axis too, so this house is marked 9800 × 7800 there. The top of a slab is at its level, so walls below a 0.2 m slab are 0.2 m shorter than the storey.
+Units are metres and degrees. From version 1.8.2 a length can also carry its unit as text, such as `"300mm"` or `"12'-6\""`. Plan north is +y. `$3` is the id made by op number 3, counting from 0. `$3.ids.0` is the first id when an op makes several. Walls from `arch.walls.rect` come in the order south, east, north, west, and each wall starts at its counterclockwise corner, so an `offset` counts from there to the near edge of the door or window. `arch.wall.attach` carries walls up to the underside of a pitched roof; without it there is a gap under the roof. The whole file is applied together: if one op fails, nothing is saved, the exit code is 1, and the message names the op. A wall axis is the middle of the wall, so a 10 × 8 m house with 0.2 m walls has its axes at 0.1 and 9.9. The plan drawings measure from axis to axis too, so this house is marked 9800 × 7800 there. The top of a slab is at its level, so walls below a 0.2 m slab are 0.2 m shorter than the storey.
 
 Save this as `house.json`:
 
@@ -127,9 +127,9 @@ Look at the result before you say the work is done:
 - Drawing titles, sheet names and the title block come out in English or Korean. Set `SUPERCAD_LANG=en` or `SUPERCAD_LANG=ko` to choose. Without it the app follows the language settings of the computer.
 - `house.png` needs a graphics device. Some agent sandboxes block it, and `render` then reports that it found no adapter. Ask for permission to run that one command outside the sandbox, or look at the drawings instead. On a Linux machine without a graphics card, `render` needs the software driver from the `mesa-vulkan-drivers` package, on Debian 12, Ubuntu 22.04, or RHEL or Rocky Linux 9 (10 on arm64) and later. On Debian 11 that driver can crash, so `render` does not use it and says why. The other commands do not need it. A line about `XDG_RUNTIME_DIR` in the output is harmless.
 - The drawing set never needs a graphics device. On macOS, `sips -s format png house-drawings.pdf --out page1.png` turns its first page into a picture. On Linux, `pdftoppm -png -r 80 house-drawings.pdf page` (package `poppler-utils`) turns every page into one. `"$CAD" draw house.sdz -o elevation.svg --kind elevation` writes SVG files.
-- After `run`, read `notices` in the first line of the output. It lists the fields that an op did not read, such as a misspelled name. Version 1.8.0 has no `notices` and ignores such fields without a word.
+- After `run`, read `notices` in the first line of the output. It lists the fields that an op did not read, such as a misspelled name. From version 1.8.2 it also lists values that an op does not know, with the ones you can use. The op is still built with the default value. Version 1.8.0 has no `notices` and ignores such fields without a word.
 - `checks` in the output of `run` lists problems such as an opening outside its wall. An empty list is not proof that the design is right. `stair_blocked` means the slab above has no hole for the stair, or a hole that is too small. It does not cover round stairs or stairs under a sloped roof. Compare the door swings with the stairs yourself. A straight stair is about `rise / 0.18 × 0.28` metres long. A `"kind":"u"` stair turns left on the way up.
-- The MCP tool `supercad_checks` also suggests a `fix`. Read it before you apply it. In version 1.8.1, `identical` also reports columns that stand on top of each other, and `wall_overlap` also reports walls that share only part of their height. The `fix` then deletes one that belongs there. Compare `level`, `base_offset` and `height` of the two first, and delete one only if they match.
+- The MCP tool `supercad_checks` also suggests a `fix`. Read it before you apply it. `wall_overlap` also reports two walls that share only part of their height. From version 1.8.2 that warning has no `fix`. Up to 1.8.1 its `fix` deleted one of the two walls, and `identical` also reported columns that stand on top of each other. In those versions compare `level`, `base_offset` and `height` of the two first, and delete one only if they match.
 - Pieces from `library.place` sit with their front left corner at `at`, back to the north. `rotation_deg` 90 turns the back to the west. Treating `at` as the centre puts beds through walls.
 - To count things that run into each other, use [clash.py](https://github.com/dongyoun/hyperseven-cad-mcp/blob/main/houses/clash.py) on the IFC file.
 
@@ -157,13 +157,13 @@ To practise, use [this plan](https://hypersevenlabs.com/examples/cad/plan/plan.p
 
 ### Feet and inches
 
-Lengths in the JSON are always metres. Convert first: feet × 0.3048, so 32 feet is `9.7536`. To print dimensions as `32'-0"` and areas in ft², add this op to the file:
+A plain number in the JSON is always metres. From version 1.8.2 you can write a length with its unit instead, such as `"32'"` or `"12'-6\""`. In older versions convert first: feet × 0.3048, so 32 feet is `9.7536`. To print dimensions as `32'-0"` and areas in ft², add this op to the file:
 
 ```json
 {"op":"project.set","units":{"length":"ft_in","area":"ft2"}}
 ```
 
-`sheets --scale 96` is 1/8" = 1'-0" and `--scale 48` is 1/4" = 1'-0". The title block prints the ratio, such as 1:96, and the paper is A4 to A0, with no US Letter or Arch sizes. Tell the person if they need US paper.
+With this op, version 1.8.2 or later draws the sheets at 1/8" = 1'-0" on the smallest of Letter, Tabloid, ARCH C, ARCH D and ARCH E that fits. To choose yourself, add `--paper "ARCH D"` or `--scale 48`, which is 1/4" = 1'-0". Up to 1.8.1 the paper is A4 to A0 and the title block prints the ratio, such as 1:96. Tell the person if they need US paper with an older version.
 
 ## 3. Find other commands
 
