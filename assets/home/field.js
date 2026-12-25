@@ -1,8 +1,28 @@
 // 새 홈 (2026-12-22): 12-08 홈의 여백에 살아 있는 붉은 빛을 켠다. 빛은 오른쪽 여백에서 피어 프로그램 판 뒤로 흐르고,
 // 판은 투명해서 그 색이 비친다. 붉은 빛은 산호·장미·살구 사이를 천천히 오가고, 왼쪽으로는 옅은 라일락에서 하늘빛으로 식는다.
-// 식은 빛은 판(.v-apps·.v-glass)이 놓인 높이를 따라 둘레에 깔린다 — 흰 바탕에 흰 판이 묻히지 않게. 진하게가 아니라 옅게.
+// 식은 빛은 판(.v-glass)이 놓인 높이를 따라 둘레에 깔린다 — 흰 바탕에 흰 판이 묻히지 않게. 진하게가 아니라 옅게.
 (() => {
   const calm = matchMedia('(prefers-reduced-motion: reduce)');
+
+  // ── 앱 판: 아이콘을 누르면 그 앱의 한 장으로 바뀐다. 넓은 화면에는 늘 한 장이 열려 있고, 좁은 화면에서는 다시 누르면 접힌다
+  const panel = document.querySelector('.v-panel');
+  if (panel) {
+    const tabs = [...panel.querySelectorAll('.v-tab')], narrow = matchMedia('(max-width: 1000px)');
+    const show = (id) => { panel.classList.remove('fresh'); for (const b of tabs) { const on = b.dataset.app === id; b.setAttribute('aria-expanded', on); document.getElementById(b.getAttribute('aria-controls')).classList.toggle('on', on); } };
+    const now = () => tabs.find((b) => b.getAttribute('aria-expanded') === 'true')?.dataset.app;
+    // 좁은 화면은 처음에 모두 접혀 있다(field.css 의 .fresh). 읽어 주는 상태도 그에 맞춘다
+    const settle = () => { if (narrow.matches && panel.classList.contains('fresh')) show(''); else if (!narrow.matches && !now()) show(tabs[0].dataset.app); };
+    panel.addEventListener('click', (e) => {
+      const b = e.target.closest('.v-tab'); if (!b) return;
+      const y = b.getBoundingClientRect().top;
+      show(narrow.matches && b.getAttribute('aria-expanded') === 'true' ? '' : b.dataset.app);
+      if (narrow.matches) scrollBy({ top: b.getBoundingClientRect().top - y, behavior: 'instant' });   // 위 칸이 접혀도 누른 줄은 제자리
+    });
+    settle(); narrow.addEventListener('change', settle);
+    // 주소로 앱을 고른다: /#cad. 예전 주소 /#mobile 은 오피스의 모바일 한 줄로
+    const from = () => { const k = location.hash.slice(1), id = k === 'mobile' ? 'office' : k; if (tabs.some((b) => b.dataset.app === id)) { show(id); panel.scrollIntoView({ block: 'start' }); } };
+    from(); addEventListener('hashchange', from);
+  }
 
   // ── 강의: 띠에서 누르면 그 자리에서 펼쳐져 재생된다. 누르기 전에는 유튜브를 부르지 않고, 접으면 소리도 멈춘다
   const lecs = document.querySelector('#lectures');
@@ -79,7 +99,7 @@
       const v = new Float32Array(20); rows.forEach(([x, y, rad, k], i) => v.set([(x * w) / 1000, (y > 1 ? y : y * h) / 1000, (rad * Math.min(w, 1700)) / 1000, k], i * 4));
       gl.uniform4fv(u.L, v); gl.uniform1f(u.E, canvas.closest('.hero') ? 0 : 1);   // 첫 화면 말고는 위쪽도 흰 바탕에서 스며 나온다
       gl.uniform2f(u.S, w / 1000, h / 1000);
-      const top = canvas.getBoundingClientRect().top, box = [...canvas.parentElement.querySelectorAll('.v-apps, .v-glass')].map((x) => x.getBoundingClientRect());
+      const top = canvas.getBoundingClientRect().top, box = [...canvas.parentElement.querySelectorAll('.v-glass')].map((x) => x.getBoundingClientRect());
       gl.uniform3f(u.B, ...(box.length ? [(Math.min(...box.map((r) => r.top)) - top) / 1000, (Math.max(...box.map((r) => r.bottom)) - top) / 1000, w > 1000 ? 0.5 : 0.74] : [0, 0, 0]));
     };
     A.draw = () => { gl.uniform1f(u.T, time); gl.uniform3f(u.P, A.p[0] / 1000, A.p[1] / 1000, A.p[2]); gl.drawArrays(gl.TRIANGLES, 0, 3); };

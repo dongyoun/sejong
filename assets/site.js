@@ -103,6 +103,23 @@ document.querySelectorAll('.lang-list a[data-l]').forEach((a) =>
   }),
 );
 
+// 머리글의 제품 메뉴: 바깥을 누르거나 Esc 를 누르거나 초점이 나가면 닫힌다. 스크립트가 없어도 단추를 다시 누르면 닫힌다(details)
+(() => {
+  const menu = document.querySelector('.apps');
+  if (!menu) return;
+  const lang = document.querySelector('.lang');
+  const shut = (e) => { if (menu.open && !menu.contains(e.target)) menu.open = false; };
+  document.addEventListener('pointerdown', shut);
+  document.addEventListener('focusin', shut);
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape' || !menu.open) return;
+    menu.open = false;
+    menu.querySelector('summary').focus();
+  });
+  menu.addEventListener('toggle', () => { if (menu.open && lang) lang.open = false; });
+  addEventListener('pageshow', (e) => { if (e.persisted) menu.open = false; }); // 뒤로 가기로 돌아왔을 때 열린 채 남지 않게
+})();
+
 // 위로 되돌릴 때는 맨 위에 닿을 때까지 유리를 유지해 경계에서 깜빡이지 않게 한다.
 (() => {
   const top = document.querySelector('.top');
