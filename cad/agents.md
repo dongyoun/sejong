@@ -62,6 +62,7 @@ The command line is then at:
 - macOS: `/Applications/HyperSeven CAD.app/Contents/MacOS/supercad`
 - Linux: `$HOME/.local/opt/hyperseven-cad/supercad`, if you installed it as above
 - Windows: `%LOCALAPPDATA%\Programs\HyperSeven CAD\supercad.com` (use `.com`, not `.exe`: the shell does not wait for `supercad.exe`)
+- Windows, installed from the Microsoft Store: `supercad`, which is `%LOCALAPPDATA%\Microsoft\WindowsApps\supercad.exe`. It works for commands from version 1.8.2. Run `supercad --version` first. If it prints nothing or an older version, the shell does not wait for commands to finish: ask the person to update the app in the Store.
 
 ## 2. Build a two-storey house
 
@@ -120,6 +121,8 @@ $cad = "$env:LOCALAPPDATA\Programs\HyperSeven CAD\supercad.com"
 & $cad sheets house.sdz -o house-drawings.pdf
 ```
 
+With the Microsoft Store version, the first line is `$cad = 'supercad'`.
+
 `house.sdz` is the editable source. The person can open it in the app. Change the numbers in `house.json` and run it again to change the house. To add to an existing file, use `--base house.sdz`.
 
 Look at the result before you say the work is done:
@@ -130,7 +133,8 @@ Look at the result before you say the work is done:
 - After `run`, read `notices` in the first line of the output. It lists the fields that an op did not read, such as a misspelled name. From version 1.8.2 it also lists values that an op does not know, with the ones you can use. The op is still built with the default value. Version 1.8.0 has no `notices` and ignores such fields without a word.
 - `checks` in the output of `run` lists problems such as an opening outside its wall. An empty list is not proof that the design is right. `stair_blocked` means the slab above has no hole for the stair, or a hole that is too small. It does not cover round stairs or stairs under a sloped roof. Compare the door swings with the stairs yourself. A straight stair is about `rise / 0.18 × 0.28` metres long. A `"kind":"u"` stair turns left on the way up.
 - The MCP tool `supercad_checks` also suggests a `fix`. Read it before you apply it. `wall_overlap` also reports two walls that share only part of their height. From version 1.8.2 that warning has no `fix`. Up to 1.8.1 its `fix` deleted one of the two walls, and `identical` also reported columns that stand on top of each other. In those versions compare `level`, `base_offset` and `height` of the two first, and delete one only if they match.
-- Pieces from `library.place` sit with their front left corner at `at`, back to the north. `rotation_deg` 90 turns the back to the west. Treating `at` as the centre puts beds through walls.
+- `"$CAD" ops library.place` lists the furniture and fixtures, such as `bed`, `dining_set` and `kitchen_sink`. Pieces sit with their front left corner at `at`, back to the north. `rotation_deg` 90 turns the back to the west. Pieces turn around `at`, so a turned piece ends up on another side of that point, often through a wall. From version 1.8.2, give `corner` instead of `at`: it is the lower left corner of the space that the piece takes up after it is turned.
+- The ridge of a gable roof runs along the longer side of the outline. From version 1.8.2, `"ridge":"short"` turns it to run along the shorter side.
 - To count things that run into each other, use [clash.py](https://github.com/dongyoun/hyperseven-cad-mcp/blob/main/houses/clash.py) on the IFC file.
 
 ### Start from a picture of a floor plan
@@ -163,7 +167,7 @@ A plain number in the JSON is always metres. From version 1.8.2 you can write a 
 {"op":"project.set","units":{"length":"ft_in","area":"ft2"}}
 ```
 
-With this op, version 1.8.2 or later draws the sheets at 1/8" = 1'-0" on the smallest of Letter, Tabloid, ARCH C, ARCH D and ARCH E that fits. To choose yourself, add `--paper "ARCH D"` or `--scale 48`, which is 1/4" = 1'-0". Up to 1.8.1 the paper is A4 to A0 and the title block prints the ratio, such as 1:96. Tell the person if they need US paper with an older version.
+With this op, version 1.8.2 or later draws the sheets at 1/8" = 1'-0" on the smallest of Letter, Tabloid, ARCH C, ARCH D and ARCH E that fits. To choose yourself, add `--paper "ARCH D"` or `--scale 48`, which is 1/4" = 1'-0". Up to 1.8.1 the paper is A4 to A0 and the title block prints the ratio, such as 1:96. Tell the person if they need US paper with an older version. [This cottage](https://github.com/dongyoun/hyperseven-cad-mcp/tree/main/examples/us-house) is written in feet and inches from start to finish.
 
 ## 3. Find other commands
 
