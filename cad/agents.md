@@ -167,6 +167,29 @@ Read the walls, doors and windows from the picture yourself and place them with 
 
 To practise, use [this plan](https://hypersevenlabs.com/examples/cad/plan/plan.png), or [the same file on the copy](https://dongyoun.github.io/sejong/examples/cad/plan/plan.png). The house is 11.6 m wide overall, its walls are 2.7 m high, and the plan shows 4 doors and 7 windows. [One finished result](https://github.com/dongyoun/hyperseven-cad-mcp/tree/main/examples/plan) lists what the agent got right and what it could not know. Its files are in the same folder as the plan: `house.sdz`, `house.ifc`, `house.json` and `drawings.pdf`.
 
+### Change an IFC file you received
+
+This needs version 1.8.3 or later. Up to 1.8.2, a window that was converted and resized in one run kept the shape of its old size.
+
+```bash
+"$CAD" convert received.ifc received.sd
+```
+
+`received.sd/model/elements.jsonl` has one element per line, with its `id`, its `type` and the IFC GlobalId in `ext.ifc.GlobalId`. Find the element there. Elements from an IFC file have no width or height to change until `bim.promote` turns them into editable ones. Put both ops in `fix.json`:
+
+```json
+[
+ {"op":"bim.promote"},
+ {"op":"element.set","id":"ID_OF_THE_WINDOW","fields":{"width":2.0}}
+]
+```
+
+```bash
+"$CAD" run fix.json --base received.sd -o changed.ifc
+```
+
+The window, its opening in the wall and its width in the properties change together, and every element keeps its GlobalId. Leave out `ids` in `bim.promote`: when only some walls are converted, the doors and windows in the other walls lose their link to the wall in the IFC, and the output says so under `lost`. If the shape of an element does not match after converting, the app keeps the received shape and counts it under `kept` in the first line of the output. `changed_quantities` lists the quantities that differ from the received file, which can include walls that you did not touch. Tell the person about all three, and keep the received file.
+
 ### Feet and inches
 
 A plain number in the JSON is always metres. From version 1.8.2 you can write a length with its unit instead, such as `"32'"` or `"12'-6\""`. In older versions convert first: feet × 0.3048, so 32 feet is `9.7536`. To print dimensions as `32'-0"` and areas in ft², add this op to the file:
@@ -211,5 +234,6 @@ Most clients load a new MCP server only in the next session. Use the command lin
 - A wall attached to a pitched roof is written to IFC as a mesh. Its doors and windows stay linked to it (since version 1.8.0).
 - Results for structure, U-values, sunlight and building services are reference values for design. They do not replace a check by a licensed engineer.
 - Checks report facts about the model. They are not a building code approval.
+- **What the app sends.** Building and drawing work without a network. From version 1.8.3, on a day when an AI tool or the command line uses the app, it sends one message per tool: version, operating system, where the app came from, how it was used, the name of the AI tool from a fixed list, and whether it is the first use of that day, week or month. It does not send documents, file names or prompts. To turn this off, create an empty file `.hyperseven/no-count` in the home folder, or set `HYPERSEVEN_NO_COUNT=1`. Details: https://hypersevenlabs.com/en/privacy
 
 Contact: hypersevenlabs@gmail.com · https://hypersevenlabs.com/en/cad
