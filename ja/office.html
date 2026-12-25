@@ -30,7 +30,7 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <link rel="stylesheet" href="../assets/style.css?v=d32af5f73d" />
   <link rel="stylesheet" href="../assets/home/field.css?v=f3ddd414be" />
-  <link rel="stylesheet" href="../assets/home/pages.css?v=dbd86bb4c1" />
+  <link rel="stylesheet" href="../assets/home/pages.css?v=9b5c921a7b" />
   <style>.hs7-pre [data-hs7] .hs7-stem{opacity:0}</style>
   <script>document.documentElement.classList.add('hs7-pre');setTimeout(function(){document.documentElement.classList.remove('hs7-pre')},2500)</script>
 </head>
@@ -366,6 +366,27 @@
         </div>
       </div>
       <div class="wrap"><p class="note">PDFへの保存、PDFの読み取り、ページの画像化には、MacまたはWindowsにアプリが必要です。アプリをお使いの場合は、<b>Tools › Connect AI…</b> からつないでください。<a href="https://www.npmjs.com/package/hyperseven-office" target="_blank" rel="noopener">npmで見る</a></p></div>
+      <div class="wrap" id="ai-amounts">
+        <div class="sec-head sub">
+          <h3>Excel（XLSX）と韓国語HWPXの金額を一緒に直す</h3>
+          <p>単価が変わると、表計算も文書も直すことになります。下の2つのファイルをAIに渡して、単価を変えるよう頼んでみてください。どちらも4,128,960ウォンになれば成功です。</p>
+        </div>
+      </div>
+      <div class="wrap split">
+        <div class="paste">
+          <h3>AIに渡す文章</h3>
+          <code>https://hypersevenlabs.com/office/agents.md を読んでください。開けないときは https://dongyoun.github.io/sejong/office/agents.md を読んでください。<br>添付したExcelの単価を1㎡あたり69,000ウォンに変えてください。計算式はそのまま残してください。<br>韓国語のメモの単価と金額も同じ値に合わせてください。<br>元のファイルは残して別名で保存し、2つとも開き直して金額が同じか見せてください。インストールする前には必ず私に確認してください。</code>
+          <button type="button" class="btn ghost" data-copy="https://hypersevenlabs.com/office/agents.md を読んでください。開けないときは https://dongyoun.github.io/sejong/office/agents.md を読んでください。&#10;添付したExcelの単価を1㎡あたり69,000ウォンに変えてください。計算式はそのまま残してください。&#10;韓国語のメモの単価と金額も同じ値に合わせてください。&#10;元のファイルは残して別名で保存し、2つとも開き直して金額が同じか見せてください。インストールする前には必ず私に確認してください。" data-done="コピーしました">文章をコピー</button>
+        </div>
+        <div class="cbox office">
+          <dl class="crows" aria-label="使うファイル">
+            <div><dt>計算表</dt><dd><a href="../examples/office/studio/finish-85000.xlsx" download><span class="fmt">Excel</span></a><span class="via">1㎡ 85,000ウォン、5,086,400ウォン</span></dd></div>
+            <div><dt>メモ</dt><dd><a href="../examples/office/studio/memo-85000.hwpx" download><span class="fmt">Hangul</span></a><span class="via">1㎡ 85,000ウォン、5,086,400ウォン</span></dd></div>
+            <div><dt>直したあと</dt><dd><span class="via">どちらも4,128,960ウォン</span></dd></div>
+          </dl>
+        </div>
+      </div>
+      <div class="wrap"><p class="note">単価は例です。材料の割増と人件費は入っていないので、実際の見積もりには使えません。2つのファイルはつながっていないので、AIがひとつずつ直します。</p></div>
       <div class="wrap"><aside class="firm"><p><b>会社の書式と図面の基準に合わせます。</b> <span>必要な機能と使う場面をお知らせください。</span></p><a href="business.html#custom">法人のお問い合わせ</a></aside>
 </div>
     </section>

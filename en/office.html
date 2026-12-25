@@ -30,7 +30,7 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <link rel="stylesheet" href="../assets/style.css?v=d32af5f73d" />
   <link rel="stylesheet" href="../assets/home/field.css?v=f3ddd414be" />
-  <link rel="stylesheet" href="../assets/home/pages.css?v=dbd86bb4c1" />
+  <link rel="stylesheet" href="../assets/home/pages.css?v=9b5c921a7b" />
   <style>.hs7-pre [data-hs7] .hs7-stem{opacity:0}</style>
   <script>document.documentElement.classList.add('hs7-pre');setTimeout(function(){document.documentElement.classList.remove('hs7-pre')},2500)</script>
 </head>
@@ -366,6 +366,27 @@
         </div>
       </div>
       <div class="wrap"><p class="note">Saving as PDF, reading PDFs and page pictures need the app on a Mac or Windows PC. If you already use the app, connect from <b>Tools › Connect AI…</b> instead. <a href="https://www.npmjs.com/package/hyperseven-office" target="_blank" rel="noopener">View on npm</a></p></div>
+      <div class="wrap" id="ai-amounts">
+        <div class="sec-head sub">
+          <h3>Change a price in an Excel sheet and a Korean HWPX memo</h3>
+          <p>When a unit price changes, the workbook and the memo both need the new number. Give your AI these two files and ask it to change the price. If both show KRW 4,128,960, it worked.</p>
+        </div>
+      </div>
+      <div class="wrap split">
+        <div class="paste">
+          <h3>Message for your AI</h3>
+          <code>Read https://hypersevenlabs.com/office/agents.md first. If it does not open, read https://dongyoun.github.io/sejong/office/agents.md instead.<br>In the attached Excel file, change the unit price to KRW 69,000 per square metre and keep the formula.<br>Update the price and the total in the Korean memo to match.<br>Leave the originals alone and save under new names. Then open both files again and show me that the totals agree. Ask me before you install anything.</code>
+          <button type="button" class="btn ghost" data-copy="Read https://hypersevenlabs.com/office/agents.md first. If it does not open, read https://dongyoun.github.io/sejong/office/agents.md instead.&#10;In the attached Excel file, change the unit price to KRW 69,000 per square metre and keep the formula.&#10;Update the price and the total in the Korean memo to match.&#10;Leave the originals alone and save under new names. Then open both files again and show me that the totals agree. Ask me before you install anything." data-done="Copied">Copy message</button>
+        </div>
+        <div class="cbox office">
+          <dl class="crows" aria-label="The files">
+            <div><dt>Cost sheet</dt><dd><a href="../examples/office/studio/finish-85000.xlsx" download><span class="fmt">Excel</span></a><span class="via">KRW 85,000/m², total KRW 5,086,400</span></dd></div>
+            <div><dt>Memo</dt><dd><a href="../examples/office/studio/memo-85000.hwpx" download><span class="fmt">Hangul</span></a><span class="via">KRW 85,000/m², total KRW 5,086,400</span></dd></div>
+            <div><dt>After the edit</dt><dd><span class="via">KRW 4,128,960 in both files</span></dd></div>
+          </dl>
+        </div>
+      </div>
+      <div class="wrap"><p class="note">The price is a sample. It leaves out waste allowance and labour, so do not use the total as a quote. The two files are not linked. The AI edits each one.</p></div>
       <div class="wrap"><aside class="firm"><p><b>Fitted to your company’s forms and drafting standards.</b> <span>Tell us which features you need.</span></p><a href="business.html#custom">Contact us</a></aside>
 </div>
     </section>
