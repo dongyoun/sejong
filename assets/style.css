@@ -241,6 +241,11 @@ code {
   .top nav a, .apps summary { padding-inline: 8px; font-size: 14px }
   .apps-row { grid-template-columns: repeat(3, minmax(0, 1fr)); padding: 10px 0 18px }
   .apps-row .cut::before { content: none }
+  /* 앱이 셋씩 놓이고 하나가 남으면 마지막 줄을 혼자 쓴다 */
+  .top nav .apps-row .wide { order: 1; grid-column: 1 / -1; grid-template-columns: 52px auto; justify-content: center; align-items: center; column-gap: 14px; justify-items: start; padding-block: 6px; text-align: left }
+  .apps-row .wide img { grid-row: 1 / 3; margin: 0 }
+  .apps-row .wide b { align-self: end }
+  .apps-row .wide small { align-self: start }
   .top .brand :is(img, svg) { height: 20px }
 }
 @media (max-width: 600px) {
