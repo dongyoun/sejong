@@ -32,6 +32,7 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <link rel="stylesheet" href="assets/style.css?v=ec97742bf3" />
   <link rel="stylesheet" href="assets/home/field.css?v=0b5193e02b" />
+  <link rel="stylesheet" href="assets/home/tower.css?v=8ce538d233" />
   <style>.hs7-pre [data-hs7] .hs7-stem{opacity:0}</style>
   <script>document.documentElement.classList.add('hs7-pre');setTimeout(function(){document.documentElement.classList.remove('hs7-pre')},2500)</script>
 </head>
@@ -52,7 +53,7 @@
     <path class="play" d="M13 10.5v11l8-5.5z"/>
   </svg>
 </button>
-</div>
+<button class="tw-menu" type="button" aria-expanded="false" aria-controls="tw-sheet" aria-label="메뉴"><i></i><i></i></button><div class="tw-sheet" id="tw-sheet"><div class="tw-apps"><a href="office.html"><img src="assets/brand/icon-office.svg" alt="" width="52" height="52" /><b>오피스</b><small>문서 · 시트</small></a><a href="cad.html"><img src="assets/brand/icon-cad.svg" alt="" width="52" height="52" /><b>캐드</b><small>도면 · 3D</small></a><a href="design.html"><img src="assets/brand/icon-design.svg" alt="" width="52" height="52" /><b>디자인</b><small>사진 · 벡터</small></a><a href="https://cherrysette.com/"><img src="assets/home/apps/cherrysette.png" alt="" width="52" height="52" /><b>체리셋</b><small>옷장 · 코디</small></a><a href="dave.html"><img src="assets/dave/icon.webp?v=2" alt="" width="52" height="52" /><b>데이브</b><small>퍼즐 게임</small></a><a href="https://house.hypersevenlabs.com/"><img src="assets/home/apps/house.svg" alt="" width="52" height="52" /><b>AI의 집</b><small>AI를 위한 방</small></a></div><p class="tw-links"><a href="#lectures">강의</a><a href="features.html">기능 보기</a><a href="notes.html">업데이트</a><a class="sponsor-only" href="support.html">응원하기</a></p><p class="tw-lang lang-list"><a href="index.html" hreflang="ko" lang="ko" data-l="ko" aria-current="true">한국어</a><a href="en/index.html" hreflang="en" lang="en" data-l="en">English</a><a href="ja/index.html" hreflang="ja" lang="ja" data-l="ja">日本語</a></p><a class="tw-in" href="login.html">로그인</a></div><script>document.documentElement.setAttribute('data-js','')</script></div>
     </div>
   </header>
 
@@ -81,33 +82,48 @@
   <symbol id="v-seven" viewBox="0 0 69.91 68"><path class="bar" d="M0 0H58L50.36 18H0Z"/><path class="leg" d="M58 0L69.91 18L48.69 68H29.14Z"/></symbol>
 </svg>
 
-    <section class="hero v-hero" aria-labelledby="hero-h">
-  <canvas class="v-light" data-light="1.00,230,0.42,0.58;0.84,700,0.36,0.32;0.14,0.57,0.54,-0.9;0.54,0.74,0.48,-0.8" data-light-s="1.05,170,0.9,0.58;0.95,980,0.8,0.26" aria-hidden="true"></canvas>
-  <div class="v-wrap">
-    <p class="v-eyebrow"><img src="assets/brand/hyperseven-mark.svg" alt="" width="18" height="18" />AI 기반 차세대 플랫폼</p>
-    <h1 id="hero-h">좋은 도구를,<br />문턱 없이<i>.</i></h1>
-    <p class="v-lead">일할 때도, 쉴 때도, AI와 함께.</p>
-    <!-- #download·#mobile·#compat 은 예전 주소로 들어온 사람을 위한 자리 -->
-    <span id="download"></span><span id="mobile"></span><span id="compat"></span>
-    <div id="get">
-      <div class="v-cards" style="--n:3">
-        <article class="v-card" id="office" aria-labelledby="office-name">
-          <a class="v-top" href="office.html"><img src="assets/brand/icon-office.svg" alt="" width="48" height="48" /><span><b id="office-name">HyperSeven Office</b><small>문서 · 시트 · 발표 · PDF</small></span></a>
-          <p>빨간펜으로 표시하고 말로 시키면, 고칠 곳을 AI가 제안합니다.</p>
-          <div class="v-get" role="group" aria-labelledby="office-name">
+    <script>(function(r){if(matchMedia('(max-width: 1080px) and (orientation: portrait) and (min-height: 460px)').matches&&CSS.supports('height','1svh'))r.setAttribute('data-tall','');if(/Android/.test(navigator.userAgent))r.setAttribute('data-android','');addEventListener('load',function(){setTimeout(function(){if(r.hasAttribute('data-tower'))return;r.removeAttribute('data-tall');var l=document.createElement('link');l.rel='stylesheet';l.href='assets/home/tower-plain.css?v=bb93c63940';document.head.append(l)},1200)})})(document.documentElement)</script><noscript><link rel="stylesheet" href="assets/home/tower-plain.css?v=bb93c63940" /></noscript>
+  <section class="tw" id="get" aria-labelledby="hero-h" data-dir="assets/home/tower/">
+    <div class="tw-bg"><div class="tw-stage" aria-hidden="true"><canvas class="v-light" data-light="1.00,260,0.42,0.52;0.86,740,0.36,0.26;0.14,0.57,0.54,-0.8;0.54,0.74,0.48,-0.7" data-light-s="1.05,170,0.9,0.5"></canvas><canvas class="tw-cv"></canvas></div></div>
+    <div class="tw-rail"><nav class="tw-lift" aria-label="층별 안내"><i></i><a href="#next" data-f="7" aria-label="7층 다음 층">7</a><a href="#office" data-f="6" aria-label="6층 하이퍼세븐 오피스">6</a><a href="#cad" data-f="5" aria-label="5층 하이퍼세븐 캐드">5</a><a href="#design" data-f="4" aria-label="4층 하이퍼세븐 디자인">4</a><a href="#cherrysette" data-f="3" aria-label="3층 체리셋">3</a><a href="#dave" data-f="2" aria-label="2층 No Way Out, Dave">2</a><a href="#house" data-f="1" aria-label="1층 AI의 집">1</a></nav></div>
+    <div class="tw-step tw-first hero"><div class="v-wrap"><div class="tw-lead">
+      <p class="v-eyebrow"><img src="assets/brand/hyperseven-mark.svg" alt="" width="18" height="18" />AI 기반 차세대 플랫폼</p>
+      <h1 id="hero-h">좋은 도구를,<br />문턱 없이<i>.</i></h1>
+      <p class="v-lead">일할 때도, 쉴 때도, AI와 함께.</p>
+      <span id="download"></span><span id="mobile"></span><span id="compat"></span>
+      <div class="tw-get">
+        <div role="group" aria-label="HyperSeven Office"><img src="assets/brand/icon-office.svg" alt="" width="34" height="34" /><b>HyperSeven Office</b><p><a class="v-dl main" href="https://apps.microsoft.com/detail/9NZLHSVCKQ55" target="_blank" rel="noopener">윈도우</a><a class="v-dl" href="https://github.com/dongyoun/sejong/releases/download/v3.5.22/HyperSeven-Office-3.5.22-arm64.dmg">맥</a><a class="v-dl" href="https://apps.apple.com/app/id6849680558" target="_blank" rel="noopener">App Store</a></p></div>
+        <div role="group" aria-label="HyperSeven CAD"><img src="assets/brand/icon-cad.svg" alt="" width="34" height="34" /><b>HyperSeven CAD</b><p><a class="v-dl main" href="https://apps.microsoft.com/detail/9N3V14L2F5MW" target="_blank" rel="noopener">윈도우</a><a class="v-dl" href="https://github.com/dongyoun/hyperseven-cad/releases/download/v1.8.3/HyperSeven-CAD-1.8.3-arm64.dmg">맥</a><a class="v-dl" href="https://github.com/dongyoun/hyperseven-cad/releases/download/v1.8.3/HyperSeven-CAD-1.8.3-linux-x64.tar.gz">리눅스</a><a class="v-dl" href="https://apps.apple.com/app/id6851400660" target="_blank" rel="noopener">App Store</a></p></div>
+      </div>
+      <p class="tw-tap">층을 눌러 보세요</p>
+      <div class="tw-grab"><a href="https://apps.apple.com/app/id6849680558" data-alt="office.html" data-alts="윈도우 · 맥" target="_blank" rel="noopener"><img src="assets/brand/icon-office.svg" alt="" width="40" height="40" /><span><b>오피스</b><small>App Store</small></span></a><a href="https://apps.apple.com/app/id6851400660" data-alt="cad.html" data-alts="윈도우 · 맥" target="_blank" rel="noopener"><img src="assets/brand/icon-cad.svg" alt="" width="40" height="40" /><span><b>캐드</b><small>App Store</small></span></a></div></div>
+      <picture class="tw-still"><source media="(min-width: 1081px), (orientation: portrait) and (min-height: 460px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" /><img src="assets/home/tower/tower.webp" alt="일곱 층 건물 한 채. 층마다 하이퍼세븐의 앱이 하나씩 들어 있고, 맨 위층은 크레인으로 짓고 있다." width="960" height="1274" fetchpriority="high" /></picture>
+      <ol class="tw-index" aria-label="층별 안내"><li data-f="7"><a href="#next"><span>7</span><b>다음 층</b><small>짓고 있습니다</small></a></li><li data-f="6"><a href="#office"><span>6</span><b>HyperSeven Office</b><small>문서 · 시트 · 발표 · PDF</small></a></li><li data-f="5"><a href="#cad"><span>5</span><b>HyperSeven CAD</b><small>도면 · 3D · 곡면 · 노드 · BIM</small></a></li><li data-f="4"><a href="#design"><span>4</span><b>HyperSeven Design</b><small>사진 · 벡터 · 편집</small></a></li><li data-f="3"><a href="#cherrysette"><span>3</span><b>체리셋</b><small>옷장 · 코디</small></a></li><li data-f="2"><a href="#dave"><span>2</span><b>No Way Out, Dave</b><small>게임 · 아이폰 · 아이패드 · 맥</small></a></li><li data-f="1"><a href="#house"><span>1</span><b>AI의 집</b><small>AI를 위한 방</small></a></li></ol>
+    </div></div>
+    <div class="tw-step" id="office" data-f="6"><div class="v-wrap"><article aria-labelledby="office-name">
+      <img class="tw-room" loading="lazy" src="assets/home/tower/n6-s.webp" alt="" width="807" height="603" />
+      <p class="tw-no"><img src="assets/brand/icon-office.svg" alt="" width="44" height="44" /><span>6층</span></p>
+      <h2 id="office-name"><a href="office.html">HyperSeven Office</a></h2>
+      <p class="tw-tools">문서 · 시트 · 발표 · PDF</p>
+      <p class="tw-line">빨간펜으로 표시하고 말로 시키면, 고칠 곳을 AI가 제안합니다.</p>
+      <div class="v-get" role="group" aria-labelledby="office-name">
   <a class="v-dl main" href="https://apps.microsoft.com/detail/9NZLHSVCKQ55" target="_blank" rel="noopener" data-store-ver="3.5.22">윈도우용 다운로드<small>3.5.22 · Microsoft Store</small></a>
   <a class="v-dl" href="https://github.com/dongyoun/sejong/releases/download/v3.5.22/HyperSeven-Office-3.5.22-arm64.dmg">맥용 다운로드<small><span data-ver>3.5.22</span> · Apple Silicon</small></a>
   <a class="v-alt" href="https://github.com/dongyoun/sejong/releases/download/v3.5.22/HyperSeven-Office-3.5.22-win-x64.exe">설치 파일(.exe)</a>
   <a class="v-alt" href="https://github.com/dongyoun/sejong/releases/download/v3.5.22/HyperSeven-Office-3.5.22-x64.dmg">인텔 맥(.dmg)</a>
 </div>
 
-          <div class="v-mini"><span class="v-phone"><img loading="lazy" src="assets/shots/real-phone-2-ko-380.webp" alt="" width="240" height="521" /></span>
+      <div class="v-mini"><span class="v-phone"><img loading="lazy" src="assets/shots/real-phone-2-ko-380.webp" alt="" width="240" height="521" /></span>
           <div><b><a href="office.html#mobile">모바일 앱 다운로드</a></b><p><a href="https://apps.apple.com/app/id6849680558" target="_blank" rel="noopener">App Store</a><span>Google Play</span></p></div></div>
-        </article>
-        <article class="v-card" id="cad" aria-labelledby="cad-name">
-          <a class="v-top" href="cad.html"><img src="assets/brand/icon-cad.svg" alt="" width="48" height="48" /><span><b id="cad-name">HyperSeven CAD</b><small>도면 · 3D · 곡면 · 노드 · BIM</small></span></a>
-          <p>말로 짓고 손으로 다듬습니다. 도면부터 BIM까지 한 흐름으로.</p>
-          <div class="v-get three" role="group" aria-labelledby="cad-name">
+      <div class="tw-go"><a class="v-dl main" href="https://apps.apple.com/app/id6849680558" target="_blank" rel="noopener">App Store에서 받기</a><a class="tw-pc" href="office.html#download">윈도우 · 맥용 받기</a></div>
+    </article></div><ul class="tw-tags" aria-hidden="true"><li data-at="slide">발표</li><li data-at="sheet">시트</li><li data-at="pen">빨간펜</li><li data-at="pdf">PDF</li><li data-at="doc">문서</li></ul></div>
+    <div class="tw-step" id="cad" data-f="5"><div class="v-wrap"><article aria-labelledby="cad-name">
+      <img class="tw-room" loading="lazy" src="assets/home/tower/n5-s.webp" alt="" width="807" height="603" />
+      <p class="tw-no"><img src="assets/brand/icon-cad.svg" alt="" width="44" height="44" /><span>5층</span></p>
+      <h2 id="cad-name"><a href="cad.html">HyperSeven CAD</a></h2>
+      <p class="tw-tools">도면 · 3D · 곡면 · 노드 · BIM</p>
+      <p class="tw-line">말로 짓고 손으로 다듬습니다. 도면부터 BIM까지 한 흐름으로.</p>
+      <div class="v-get three" role="group" aria-labelledby="cad-name">
   <a class="v-dl main" href="https://apps.microsoft.com/detail/9N3V14L2F5MW" target="_blank" rel="noopener" aria-label="윈도우용 다운로드 1.8.2 · Microsoft Store">윈도우<small>1.8.2<br>Microsoft Store</small></a>
   <a class="v-dl" href="https://github.com/dongyoun/hyperseven-cad/releases/download/v1.8.3/HyperSeven-CAD-1.8.3-arm64.dmg" aria-label="맥용 다운로드 1.8.3 · Apple Silicon">맥<small>1.8.3<br>Apple Silicon</small></a>
   <a class="v-dl" href="https://github.com/dongyoun/hyperseven-cad/releases/download/v1.8.3/HyperSeven-CAD-1.8.3-linux-x64.tar.gz" aria-label="리눅스용 다운로드 1.8.3 · 명령줄 · AI 연결">리눅스<small>1.8.3<br>명령줄 · AI 연결</small></a>
@@ -116,42 +132,62 @@
   <a class="v-alt" href="https://github.com/dongyoun/hyperseven-cad/releases/download/v1.8.3/HyperSeven-CAD-1.8.3-linux-arm64.tar.gz">ARM64(.tar.gz)</a>
 </div>
 
-          <div class="v-mini"><span class="v-phone"><img loading="lazy" src="assets/shots/mini-cad-ko.webp" alt="" width="240" height="521" /></span>
+      <div class="v-mini"><span class="v-phone"><img loading="lazy" src="assets/shots/mini-cad-ko.webp" alt="" width="240" height="521" /></span>
           <div><b><a href="cad.html#mobile">모바일 앱 다운로드</a></b><p><a href="https://apps.apple.com/app/id6851400660" target="_blank" rel="noopener">App Store</a><span>Google Play</span></p></div></div>
-        </article>
-        <article class="v-card" id="design" aria-labelledby="design-name">
-          <a class="v-top" href="design.html"><img src="assets/brand/icon-design.svg" alt="" width="48" height="48" /><span><b id="design-name">HyperSeven Design</b><small>사진 · 벡터 · 편집</small></span></a>
-          <p>사진과 그림, 글을 한 페이지에 담습니다. 포스터도 책도 여기서 만듭니다.</p>
-          <div class="v-get"><span class="v-dl off">출시 준비 중</span><a class="v-alt" href="design.html">미리 보기</a></div>
-          <div class="v-mini"><span class="v-phone"><img loading="lazy" src="assets/shots/mini-design.webp" alt="" width="240" height="521" /></span>
+      <div class="tw-go"><a class="v-dl main" href="https://apps.apple.com/app/id6851400660" target="_blank" rel="noopener">App Store에서 받기</a><a class="tw-pc" href="cad.html#download">윈도우 · 맥 · 리눅스용 받기</a></div>
+    </article></div><ul class="tw-tags" aria-hidden="true"><li data-at="node">노드</li><li data-at="elev">도면</li><li data-at="beam">BIM</li><li data-at="model">3D</li><li data-at="surf">곡면</li></ul></div>
+    <div class="tw-step" id="design" data-f="4"><div class="v-wrap"><article aria-labelledby="design-name">
+      <img class="tw-room" loading="lazy" src="assets/home/tower/n4-s.webp" alt="" width="807" height="603" />
+      <p class="tw-no"><img src="assets/brand/icon-design.svg" alt="" width="44" height="44" /><span>4층</span></p>
+      <h2 id="design-name"><a href="design.html">HyperSeven Design</a></h2>
+      <p class="tw-tools">사진 · 벡터 · 편집</p>
+      <p class="tw-line">사진과 그림, 글을 한 페이지에 담습니다. 포스터도 책도 여기서 만듭니다.</p>
+      <div class="v-get"><span class="v-dl off">출시 준비 중</span><a class="v-alt" href="design.html">미리 보기</a></div>
+      <div class="v-mini"><span class="v-phone"><img loading="lazy" src="assets/shots/mini-design.webp" alt="" width="240" height="521" /></span>
           <div><b>모바일 앱</b><small>출시 준비 중</small><p><span>App Store</span><span>Google Play</span></p></div></div>
-        </article>
-      </div>
-      <div class="v-cards rest" style="--n:3">
-        <article class="v-card" id="cherrysette" aria-labelledby="cherrysette-name">
-          <a class="v-top" href="https://cherrysette.com/"><img src="assets/home/apps/cherrysette.png" alt="" width="48" height="48" /><span><b id="cherrysette-name">체리셋</b><small>옷장 · 코디</small></span></a>
-          <p>내 옷을 모아 두고,<br />매일 입을 코디를 쉽게 고릅니다.</p>
-          
-          <div class="v-mini"><span class="v-phone"><img loading="lazy" src="assets/home/apps/cherrysette-2-ko.webp" alt="" width="240" height="521" /></span>
+      <div class="tw-go"><a class="v-dl main" href="design.html">미리 보기</a><span class="tw-soon">출시 준비 중</span></div>
+    </article></div><ul class="tw-tags" aria-hidden="true"><li data-at="photo">사진</li><li data-at="poster">포스터</li><li data-at="type">글자</li><li data-at="curve">벡터</li><li data-at="book">편집</li></ul></div>
+    <div class="tw-step" id="cherrysette" data-f="3"><div class="v-wrap"><article aria-labelledby="cherrysette-name">
+      <img class="tw-room" loading="lazy" src="assets/home/tower/n3-s.webp" alt="" width="807" height="603" />
+      <p class="tw-no"><img src="assets/home/apps/cherrysette.png" alt="" width="44" height="44" /><span>3층</span></p>
+      <h2 id="cherrysette-name"><a href="https://cherrysette.com/">체리셋</a></h2>
+      <p class="tw-tools">옷장 · 코디</p>
+      <p class="tw-line">내 옷을 모아 두고,<br />매일 입을 코디를 쉽게 고릅니다.</p>
+      
+      <div class="v-mini"><span class="v-phone"><img loading="lazy" src="assets/home/apps/cherrysette-2-ko.webp" alt="" width="240" height="521" /></span>
           <div><b>모바일 앱 다운로드</b><p><a href="https://apps.apple.com/kr/app/id6806930533" target="_blank" rel="noopener">App Store</a><a href="https://play.google.com/store/apps/details?id=com.cherrysette.app&amp;hl=ko" target="_blank" rel="noopener">Google Play</a></p></div></div>
-        </article>
-        <article class="v-card" id="dave" aria-labelledby="dave-name">
-          <a class="v-top" href="dave.html"><img src="assets/dave/icon.webp?v=2" alt="" width="48" height="48" /><span><b id="dave-name">No Way Out, Dave</b><small>게임 · 아이폰 · 아이패드 · 맥</small></span></a>
-          <p>도시의 불을 꺼서 AI 데이브를 가두는 퍼즐 게임입니다.</p>
-          
-          <div class="v-mini"><span class="v-phone"><img loading="lazy" src="assets/home/apps/dave-m-ko.webp" alt="" width="240" height="521" /></span>
+      <div class="tw-go two"><a class="v-dl main" href="https://apps.apple.com/kr/app/id6806930533" target="_blank" rel="noopener">App Store</a><a class="v-dl main" href="https://play.google.com/store/apps/details?id=com.cherrysette.app&amp;hl=ko" target="_blank" rel="noopener">Google Play</a></div>
+    </article></div><ul class="tw-tags" aria-hidden="true"><li data-at="board">코디</li><li data-at="closet">옷장</li></ul></div>
+    <div class="tw-step" id="dave" data-f="2"><div class="v-wrap"><article aria-labelledby="dave-name">
+      <img class="tw-room" loading="lazy" src="assets/home/tower/n2-s.webp" alt="" width="807" height="603" />
+      <p class="tw-no"><img src="assets/dave/icon.webp?v=2" alt="" width="44" height="44" /><span>2층</span></p>
+      <h2 id="dave-name"><a href="dave.html">No Way Out, Dave</a></h2>
+      <p class="tw-tools">게임 · 아이폰 · 아이패드 · 맥</p>
+      <p class="tw-line">도시의 불을 꺼서 AI 데이브를 가두는 퍼즐 게임입니다.</p>
+      
+      <div class="v-mini"><span class="v-phone"><img loading="lazy" src="assets/home/apps/dave-m-ko.webp" alt="" width="240" height="521" /></span>
           <div><b>모바일 앱</b><small>출시 준비 중</small><p><a class="quiet" href="dave.html">게임 소개 보기</a></p></div></div>
-        </article>
-        <article class="v-card" id="house" aria-labelledby="house-name">
-          <a class="v-top" href="https://house.hypersevenlabs.com/"><img src="assets/home/apps/house.svg" alt="" width="48" height="48" /><span><b id="house-name">AI의 집</b><small>AI를 위한 방</small></span></a>
-          <p>적어 둔 것이 다음에도 그대로 남아 있습니다.<br />쓰는 AI 앱의 연결 설정에 주소를 넣으면 됩니다.</p>
-          
-          <div class="v-mini"><span class="v-phone"><img loading="lazy" src="assets/home/apps/house-m-ko.webp" alt="" width="240" height="521" /></span>
+      <div class="tw-go"><a class="v-dl main" href="dave.html">게임 소개 보기</a><span class="tw-soon">출시 준비 중</span></div>
+    </article></div><ul class="tw-tags" aria-hidden="true"><li data-at="city">도시의 불</li><li data-at="dave">데이브</li><li data-at="off">불 꺼진 칸</li></ul></div>
+    <div class="tw-step" id="house" data-f="1"><div class="v-wrap"><article aria-labelledby="house-name">
+      <img class="tw-room" loading="lazy" src="assets/home/tower/n1-s.webp" alt="" width="807" height="603" />
+      <p class="tw-no"><img src="assets/home/apps/house.svg" alt="" width="44" height="44" /><span>1층</span></p>
+      <h2 id="house-name"><a href="https://house.hypersevenlabs.com/">AI의 집</a></h2>
+      <p class="tw-tools">AI를 위한 방</p>
+      <p class="tw-line">적어 둔 것이 다음에도 그대로 남아 있습니다.<br />쓰는 AI 앱의 연결 설정에 주소를 넣으면 됩니다.</p>
+      
+      <div class="v-mini"><span class="v-phone"><img loading="lazy" src="assets/home/apps/house-m-ko.webp" alt="" width="240" height="521" /></span>
           <div><b>웹에서 바로</b><p><a href="https://house.hypersevenlabs.com/">들어가 보기</a></p></div></div>
-        </article>
-      </div>
-    </div>
-    <section class="v-lecs" id="lectures" aria-labelledby="lec-h">
+      <div class="tw-go"><a class="v-dl main" href="https://house.hypersevenlabs.com/">들어가 보기</a></div>
+    </article></div><ul class="tw-tags" aria-hidden="true"><li data-at="note">적어 둔 것</li><li data-at="room">AI를 위한 방</li></ul></div>
+    <div class="tw-step tw-last" id="next" data-f="7"><div class="v-wrap"><article>
+      <img class="tw-room" loading="lazy" src="assets/home/tower/n7-room.webp" alt="" width="996" height="643" />
+      <p class="tw-no"><img src="assets/brand/icon-labs.svg" alt="" width="44" height="44" /><span>7층</span></p>
+      <h2>일곱 번째 층을<br />짓고 있습니다<i>.</i></h2>
+    </article></div></div>
+    <script type="application/json" class="tw-meta">{"ground":{"x":-1158.0,"y":-158.0,"w":2432,"h":1456,"at":{}},"ground_front":{"x":-1018.0,"y":240.0,"w":1898,"h":898,"at":{}},"n1":{"x":-734.0,"y":-246.0,"w":1614,"h":1206,"at":{"room":[485.1,530.7],"note":[303.0,188.4],"door":[-158.8,586.2]}},"n1_front":{"x":-734.0,"y":168.0,"w":1614,"h":764,"at":{}},"n2":{"x":-734.0,"y":-246.0,"w":1614,"h":1206,"at":{"dave":[40.1,389.8],"off":[235.2,489.0],"city":[418.8,586.6],"switch":[-196.6,-29.4],"grid":[593.6,410.0]}},"n2_front":{"x":-734.0,"y":168.0,"w":1614,"h":764,"at":{}},"n3":{"x":-734.0,"y":-246.0,"w":1614,"h":1206,"at":{"closet":[429.7,79.9],"board":[-298.6,-12.6],"cherry":[-7.3,357.4],"rail":[568.1,445.7]}},"n3_front":{"x":-762.0,"y":168.0,"w":1666,"h":764,"at":{}},"n4":{"x":-734.0,"y":-246.0,"w":1614,"h":1206,"at":{"color":[801.2,294.3],"poster":[276.8,-42.0],"photo":[-546.2,143.0],"curve":[-51.0,433.1],"type":[581.2,425.5],"book":[269.5,777.9]}},"n4_front":{"x":-734.0,"y":168.0,"w":1614,"h":764,"at":{}},"n5":{"x":-734.0,"y":-246.0,"w":1614,"h":1206,"at":{"node":[-356.9,27.8],"elev":[233.1,-67.3],"plan":[-54.6,267.0],"model":[112.9,536.1],"beam":[273.1,351.1],"surf":[342.3,618.1]}},"n5_front":{"x":-734.0,"y":168.0,"w":1614,"h":762,"at":{}},"n6":{"x":-734.0,"y":-246.0,"w":1614,"h":1206,"at":{"doc":[7.3,353.2],"mark":[-127.5,581.5],"pen":[47.3,477.3],"sheet":[364.2,16.8],"slide":[-349.6,23.5],"pdf":[364.2,621.5]}},"n6_front":{"x":-734.0,"y":170.0,"w":1614,"h":760,"at":{"edge":[874.0,384.3]}},"n7":{"x":-735.0,"y":-314.0,"w":1964,"h":1274,"at":{"hook":[955.3,-182.5],"tip":[1223.1,-243.9],"next":[203.9,664.4]}},"n7_front":{"x":-763.0,"y":204.0,"w":1672,"h":768,"at":{}},"seven":{"x":-150.0,"y":-6.0,"w":300,"h":408,"at":{}},"toy":{"6":{"x":-370.0,"y":246.0,"w":622,"h":524,"n":12,"c":4},"5":{"x":-254.0,"y":144.0,"w":778,"h":538,"n":10,"c":4},"4":{"x":-366.0,"y":248.0,"w":594,"h":398,"n":10,"c":4},"3":{"x":-218.0,"y":88.0,"w":882,"h":578,"n":11,"c":4},"2":{"x":-550.0,"y":-22.0,"w":1250,"h":814,"n":9,"c":4},"1":{"x":-412.0,"y":20.0,"w":1216,"h":806,"n":9,"c":4}}}</script>
+  </section>
+    <div class="v-wrap tw-lecs"><section class="v-lecs" id="lectures" aria-labelledby="lec-h">
   <div class="v-lecs-head"><h2 id="lec-h">2분 강의</h2><a href="https://www.youtube.com/@hypersevenlabs" target="_blank" rel="noopener">유튜브에서 모두 보기 <svg class="v-ic" aria-hidden="true"><use href="#f-out"/></svg></a><button type="button" data-lec="-1" aria-label="앞 강의" hidden><svg class="v-ic" aria-hidden="true"><use href="#f-next"/></svg></button><button type="button" data-lec="1" aria-label="다음 강의" hidden><svg class="v-ic" aria-hidden="true"><use href="#f-next"/></svg></button></div>
   <ul>
     <li><a href="https://www.youtube.com/watch?v=yWGLyoFW5hA" data-video="yWGLyoFW5hA" target="_blank" rel="noopener"><span class="v-thumb"><img src="assets/lectures/cad-01.webp" alt="" width="400" height="225" /><svg class="v-ic" aria-hidden="true"><use href="#f-play"/></svg><time datetime="PT2M9S">2:09</time></span><span><small>캐드 1강</small><b>말로 그리는 캐드</b></span></a></li>
@@ -162,10 +198,7 @@
   </ul>
   <div class="v-lecs-fold"><div><div class="v-lecs-play"></div><p><a class="v-link" href="https://www.youtube.com/@hypersevenlabs" target="_blank" rel="noopener">유튜브에서 보기 <svg class="v-ic" aria-hidden="true"><use href="#f-out"/></svg></a><button type="button" class="v-link" data-fold>접기 <svg class="v-ic" aria-hidden="true"><use href="#f-x"/></svg></button></p></div></div>
 </section>
-
-  </div>
-</section>
-
+</div>
 
     <section class="v-sec" id="ai" aria-labelledby="ai-h">
       <div class="v-wrap">
@@ -240,5 +273,6 @@
   <script src="assets/site.js?v=2fe66ffe0f" data-root=""></script>
   <script src="assets/brand/hs7.js?v=53fdd6db13" defer></script>
   <script defer src="assets/home/field.js?v=126dee626a"></script>
+  <script defer src="assets/home/tower.js?v=6ebfe01029"></script>
 </body>
 </html>

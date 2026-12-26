@@ -1,0 +1,11 @@
+/* 일곱 층, 스크립트 없이: 자바스크립트가 꺼졌거나 tower.js 를 못 읽었을 때만 넓은 화면에서 층 그림과 글을 차례로 놓는다 */
+@media (min-width: 1081px) {
+  .tw :is(.tw-bg, .tw-rail, .tw-tags, .tw-index) { display: none !important }
+  .tw .tw-step, .tw .tw-step.tw-first, .tw .tw-last { height: auto } .tw .tw-step > .v-wrap { position: relative; height: auto; pointer-events: auto }
+  .tw article, .tw .tw-lead, .tw .tw-last article { position: static; width: auto; transform: none; opacity: 1; visibility: visible }
+  .tw .tw-first .v-wrap { display: grid; grid-template-columns: minmax(0, 1fr) 440px; align-items: center; gap: 48px; padding-block: calc(var(--top-height) + 32px) 72px }
+  .tw .tw-still { display: block !important } .tw-still img { content: url(tower/tower.webp); display: block; width: 100%; height: auto }
+  .tw .tw-step:not(.tw-first) { padding-block: 72px } .tw article { display: grid; grid-template-columns: 392px minmax(0, 1fr); column-gap: 88px; align-content: center } .tw article > * { grid-column: 1 }
+  .tw article > .tw-room { display: block !important; grid-column: 2; grid-row: 1 / 9; align-self: center; width: 100%; max-width: 640px; height: auto; justify-self: end }
+  #office { background: #f6f7ff } #cad { background: #eef2ff } #design { background: #fff8ee } #cherrysette { background: #fff1f4 } #house { background: #faf0e8 } #dave { background: #0e1120 }
+}
