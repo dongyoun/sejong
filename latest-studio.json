@@ -1,0 +1,14 @@
+{
+ "product": "hyperseven-studio",
+ "version": "0.17",
+ "full": {
+  "url": "https://github.com/dongyoun/hyperseven-studio/releases/download/v0.17/HyperSeven-Studio-0.17.dmg",
+  "size": 911934908,
+  "sha256": "7d9180929fe56e02ae853abafa4c9215f6a75aacb6c69c62ff1f74269201d970"
+ },
+ "linux": {
+  "url": "https://github.com/dongyoun/hyperseven-studio/releases/download/v0.17/HyperSeven-Studio-Tool-0.17-linux.tar.xz",
+  "size": 575336928,
+  "sha256": "0df691ae89796cd79fd99961485f25a16f2592af3ef14564a777fe1a7a7c3c53"
+ }
+}
