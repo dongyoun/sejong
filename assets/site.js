@@ -62,8 +62,8 @@ if (PV_ON)
     try {
       const a = e.target.closest && e.target.closest('a[href]');
       const h = a ? a.href : '';
-      const app = /9NZLHSVCKQ55|id6849680558|\/HyperSeven-Office-\d/.test(h) ? 'office' : /9N3V14L2F5MW|id6851400660|\/HyperSeven-CAD-\d/.test(h) ? 'cad' : '';
-      const via = /apps\.microsoft\.com/.test(h) ? 'win-store' : /apps\.apple\.com/.test(h) ? 'ios-store' : /\.exe$/.test(h) ? 'win-file' : /\.dmg$/.test(h) ? 'mac-file' : /\.tar\.gz$/.test(h) ? 'linux-file' : '';
+      const app = /9NZLHSVCKQ55|id6849680558|\/HyperSeven-Office-\d/.test(h) ? 'office' : /9N3V14L2F5MW|id6851400660|\/HyperSeven-CAD-\d/.test(h) ? 'cad' : /\/HyperSeven-Studio-(Tool-)?\d/.test(h) ? 'studio' : '';
+      const via = /apps\.microsoft\.com/.test(h) ? 'win-store' : /apps\.apple\.com/.test(h) ? 'ios-store' : /\.exe$/.test(h) ? 'win-file' : /\.dmg$/.test(h) ? 'mac-file' : /\.tar\.[gx]z$/.test(h) ? 'linux-file' : '';
       if (app && via) navigator.sendBeacon('/api/pv?dl=' + app + '-' + via + '&p=' + encodeURIComponent(location.pathname) + (PV_S ? '&' + PV_S : ''));
     } catch (e) {}
   });

@@ -7,5 +7,5 @@
   .tw .tw-still { display: block !important } .tw-still img { content: url(tower/tower.webp); display: block; width: 100%; height: auto }
   .tw .tw-step:not(.tw-first) { padding-block: 72px } .tw article { display: grid; grid-template-columns: 392px minmax(0, 1fr); column-gap: 88px; align-content: center } .tw article > * { grid-column: 1 }
   .tw article > .tw-room { display: block !important; grid-column: 2; grid-row: 1 / 9; align-self: center; width: 100%; max-width: 640px; height: auto; justify-self: end }
-  #office { background: #f6f7ff } #cad { background: #eef2ff } #design { background: #fff8ee } #cherrysette { background: #fff1f4 } #house { background: #faf0e8 } #dave { background: #0e1120 }
+  #office { background: #f6f7ff } #cad { background: #eef2ff } #design { background: #fff8ee } #cherrysette { background: #fff1f4 } #studio { background: #faf0e8 } #dave { background: #0e1120 }
 }
