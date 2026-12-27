@@ -91,6 +91,8 @@ html[data-field], [data-field] body { background: #fff }
 
 /* 모바일 */
 .v-mobile { padding-bottom: clamp(30px, 4vw, 60px) } .v-mobile > .v-light { height: calc(100% + 190px) }
+/* 빛이 다음 구역까지 내려오므로 다음 구역의 글은 그 위에 놓는다 */
+.v-mobile + .sec { position: relative }
 /* 세 기기: 크기는 모두 무대 폭의 비율(cqw)이라, 좁은 화면에서도 셋이 빠짐없이 같은 모양으로 작아진다. 화면은 실제 앱을 찍은 것(scripts/site/devices/real) */
 .v-devs { container-type: inline-size; margin: 0 0 clamp(36px, 4vw, 58px) !important } .v-stage { position: relative; height: 38.6cqw }
 .dev { position: absolute; display: block; transition: transform .6s var(--ease) } a.dev:hover { transform: translateY(-.5cqw) } .dev .scr { box-sizing: content-box; position: relative; display: block; overflow: hidden; background: #0d0d0f; border: .62cqw solid #131316 } .dev .scr > img { width: 100%; height: 100%; object-fit: cover; object-position: left top }
