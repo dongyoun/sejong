@@ -3235,6 +3235,12 @@ main > .wrap:last-child > :last-child {
   :lang(ja) main h1 br {
     display: none;
   }
+  /* 사파리는 auto-phrase 를 몰라 낱말 가운데서 끊는다 — 적어 둔 자리에서 줄을 바꾼다. 첫 줄이 긴 제목(long)은 뺀다 (2026-12-27) */
+  @supports not (word-break: auto-phrase) {
+    :lang(ja) main h1:not(.long) br {
+      display: inline;
+    }
+  }
   .sec {
     padding: 80px 0;
   }
