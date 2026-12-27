@@ -90,7 +90,9 @@
   - 윈도우 · Windows (PowerShell): `& "$env:LOCALAPPDATA\Programs\HyperSeven Design\hyperseven-design.exe" help`
   - 리눅스 · Linux (Node.js 18+): `npx -y hyperseven-design help`
   - 순서: new · import(문서 만들기·열기) → outline(구조) → preview → apply(고치기) → preflight(점검) → export(PDF 등)
-- MCP 서버(stdio) · MCP server: `claude mcp add --scope user hyperseven-design "--" "/Applications/HyperSeven Design.app/Contents/MacOS/hyperseven-design" mcp`
+- MCP 서버(stdio) · MCP server, 맥 · macOS: `claude mcp add --scope user hyperseven-design "--" "/Applications/HyperSeven Design.app/Contents/MacOS/hyperseven-design" mcp`
+  - 윈도우 · Windows (PowerShell): `claude mcp add --scope user hyperseven-design "--" "$env:LOCALAPPDATA\Programs\HyperSeven Design\hyperseven-design.exe" mcp`
+  - 리눅스 · Linux (Node.js 18+): `claude mcp add --scope user hyperseven-design "--" npx -y hyperseven-design mcp`
   - 앱에 열어 둔 문서에서 함께 일하려면 끝을 `mcp --app` 으로 쓴다. 바꾸는 것은 제안으로 보이고 사람이 받거나 물리친다. · End with `mcp --app` to work in the document the person has open; each change is a proposal they accept or decline.
   - 도구 · Tools: design_help · design_new · design_import · design_outline · design_read · design_text · design_fonts · design_render · design_preflight · design_preview · design_apply · design_export · design_package
 - 열기: IDML·AI(PDF 내용이 함께 든 파일)·PSD·PDF·SVG·EPS·HWP·HWPX·DOCX·XLSX, 맥에서는 HEIC·카메라 RAW 도(HEIC and camera RAW on macOS). 내기: PDF(X-4·X-1a·A·UA)·PSD·IDML·SVG·EPUB·PNG·JPG·TIFF·GIF. INDD 는 IDML 로 저장해 연다.
