@@ -1,13 +1,13 @@
 # HyperSeven Design for AI agents
 
-HyperSeven Design is a page layout, drawing and photo editing app for macOS, made by HyperSeven Labs. It contains a command line and an MCP server, and both also run on Linux without the app window. An agent can build a poster, a brochure or a book from a JSON list and get a print PDF, with no window, no sign-in and no API key.
+HyperSeven Design is a page layout, drawing and photo editing app for macOS and Windows, made by HyperSeven Labs. It contains a command line and an MCP server, and both also run on Linux without the app window. An agent can build a poster, a brochure or a book from a JSON list and get a print PDF, with no window, no sign-in and no API key.
 
 ## When it fits
 
 - posters, cards, leaflets, brochures, magazines and books, exported as PDF/X-4, PDF/X-1a, PDF/A or PDF/UA
 - vector drawings, charts and tables that stay editable
 - photo work with layers, masks and adjustment layers
-- opening IDML, AI, PSD, PDF, SVG, EPS, HWP, HWPX, DOCX, XLSX or camera RAW files, and exporting PDF, PSD, IDML, SVG, EPUB, PNG, JPG, TIFF or GIF
+- opening IDML, AI, PSD, PDF, SVG, EPS, HWP, HWPX, DOCX or XLSX files (on macOS also HEIC and camera RAW), and exporting PDF, PSD, IDML, SVG, EPUB, PNG, JPG, TIFF or GIF
 
 It does not make video, 3D models, generated images or PDF forms. It cannot open INDD files: ask for an IDML copy.
 
@@ -37,12 +37,22 @@ echo "$(get sha256)  design.tar.gz" | sha256sum -c - && mkdir -p "$HOME/.local/o
   "$HOME/.local/opt/hyperseven-design/hyperseven-design" --version
 ```
 
+Windows 10 or 11, x64, in PowerShell. It installs for the current user, without administrator rights:
+
+```powershell
+cd (New-Item -ItemType Directory (Join-Path $env:TEMP ([guid]::NewGuid())))
+$v = (Invoke-RestMethod https://hypersevenlabs.com/latest-design.json).win.x64.exe
+curl.exe -fL $v.url -o design-setup.exe
+if ((Get-FileHash design-setup.exe).Hash -ne $v.sha256) { throw "SHA-256 does not match" }
+Start-Process .\design-setup.exe /S -Wait
+& "$env:LOCALAPPDATA\Programs\HyperSeven Design\hyperseven-design.exe" --version
+```
+
 The command line is then at:
 
 - macOS: `/Applications/HyperSeven Design.app/Contents/MacOS/hyperseven-design`
 - Linux: `$HOME/.local/opt/hyperseven-design/hyperseven-design`
-
-There is no Windows version yet.
+- Windows: `%LOCALAPPDATA%\Programs\HyperSeven Design\hyperseven-design.exe`
 
 ## 2. Make a poster
 
@@ -68,6 +78,8 @@ D="/Applications/HyperSeven Design.app/Contents/MacOS/hyperseven-design"
 "$D" preflight poster.ond
 "$D" export poster.ond -o poster.pdf --standard x4
 ```
+
+In PowerShell, set `$D = "$env:LOCALAPPDATA\Programs\HyperSeven Design\hyperseven-design.exe"`, start each line with `& $D`, and give op lists as a file (`& $D apply poster.ond poster.json -o look.png`): Windows PowerShell drops the quotes inside inline JSON.
 
 Look at `look.png` before you go on. Answers are JSON. Read `warnings`: text that does not fit, missing fonts and weak contrast are told there, not as errors.
 
@@ -100,6 +112,8 @@ Do not guess field names. An error names every op that could not be read and cha
 claude mcp add --scope user hyperseven-design "--" "/Applications/HyperSeven Design.app/Contents/MacOS/hyperseven-design" mcp
 codex mcp add hyperseven-design "--" "/Applications/HyperSeven Design.app/Contents/MacOS/hyperseven-design" mcp
 ```
+
+On Windows give the path of `hyperseven-design.exe` from step 1 instead.
 
 For the document the person has open, end the line with `mcp --app`. The person allows the connection in the app, and each change appears as a proposal card that they accept or decline.
 

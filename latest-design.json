@@ -53,5 +53,19 @@
         "sha256": "7bb9cf5203108c281596a5831cdc6121db93745c6e60814bebc2a966f56532af"
       }
     }
+  },
+  "win": {
+    "x64": {
+      "exe": {
+        "url": "https://github.com/dongyoun/hyperseven-design/releases/download/v0.9.0/HyperSeven-Design-0.9.0-win-x64.exe",
+        "size": 73292018,
+        "sha256": "c5aed05d8dbbb09157a3dd418572dd3eb40cf3640d46f19f6a5eb2561a429764"
+      },
+      "zip": {
+        "url": "https://github.com/dongyoun/hyperseven-design/releases/download/v0.9.0/HyperSeven-Design-0.9.0-win-x64.zip",
+        "size": 109086776,
+        "sha256": "f222afa0cf13e7d32ba6b12f2b6c7487066b3de9fbfe543f2a60c5bd4f3d06ef"
+      }
+    }
   }
 }
