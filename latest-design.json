@@ -1,0 +1,57 @@
+{
+  "product": "hyperseven-design",
+  "version": "0.9.0",
+  "date": "2026-12-27",
+  "page": "https://hypersevenlabs.com/design.html",
+  "notes": "첫 판입니다. 편집 디자인, 드로잉, 사진 보정을 한 앱, 한 문서에서 합니다.\n\n- 책: 상위 페이지, 이어지는 글 틀, 각주와 미주, 차례와 찾아보기, 상호 참조, 표, 일괄 만들기\n- 드로잉: 펜과 붓, 패스파인더, 블렌드, 엔벨로프, 원근 격자, 심볼, 이미지 추적\n- 사진: 레이어와 마스크, 조정, 복원, 선택과 마스크, RAW\n- 여는 형식: IDML, AI, PSD, PDF, SVG, EPS, HWP, DOCX\n- 내는 형식: PDF/X·A·UA, EPUB, PSD, IDML, SVG, 그림\n- AI: 사람과 같은 기능을 MCP 와 명령줄로 쓰고, 바꾼 것은 미리 본 뒤 받습니다.\n- 화면의 말은 한국어와 English 입니다.",
+  "notes_en": "The first release. Page layout, drawing and photo editing in one app and one document.\n\n- Books: master pages, threaded text, footnotes and endnotes, contents and index, cross-references, tables, data merge\n- Drawing: pen and brushes, pathfinder, blends, envelopes, perspective grid, symbols, image trace\n- Photos: layers and masks, adjustments, healing, select and mask, RAW\n- Opens IDML, AI, PSD, PDF, SVG, EPS, HWP and DOCX\n- Writes PDF/X, A and UA, EPUB, PSD, IDML, SVG and images\n- AI works through MCP and the command line; you preview changes before accepting\n- Korean and English interface",
+  "mac": {
+    "arm64": {
+      "dmg": {
+        "url": "https://github.com/dongyoun/hyperseven-design/releases/download/v0.9.0/HyperSeven-Design-0.9.0.dmg",
+        "size": 153559408,
+        "sha256": "1e0bbbf4c312520d57808b1972e2c9699504024a1720ad43807a32b298110af5"
+      },
+      "zip": {
+        "url": "https://github.com/dongyoun/hyperseven-design/releases/download/v0.9.0/HyperSeven-Design-0.9.0.zip",
+        "size": 138624373,
+        "sha256": "0bf8a3ba6cede74be32ffad6b1cf7b9fa7800442a8198fb28dc6816246140481"
+      }
+    },
+    "x64": {
+      "dmg": {
+        "url": "https://github.com/dongyoun/hyperseven-design/releases/download/v0.9.0/HyperSeven-Design-0.9.0.dmg",
+        "size": 153559408,
+        "sha256": "1e0bbbf4c312520d57808b1972e2c9699504024a1720ad43807a32b298110af5"
+      },
+      "zip": {
+        "url": "https://github.com/dongyoun/hyperseven-design/releases/download/v0.9.0/HyperSeven-Design-0.9.0.zip",
+        "size": 138624373,
+        "sha256": "0bf8a3ba6cede74be32ffad6b1cf7b9fa7800442a8198fb28dc6816246140481"
+      }
+    },
+    "universal": {
+      "zip": {
+        "url": "https://github.com/dongyoun/hyperseven-design/releases/download/v0.9.0/HyperSeven-Design-0.9.0.zip",
+        "size": 138624373,
+        "sha256": "0bf8a3ba6cede74be32ffad6b1cf7b9fa7800442a8198fb28dc6816246140481"
+      }
+    }
+  },
+  "linux": {
+    "x64": {
+      "tgz": {
+        "url": "https://github.com/dongyoun/hyperseven-design/releases/download/v0.9.0/hyperseven-design-0.9.0-linux-x64.tar.gz",
+        "size": 28944650,
+        "sha256": "d94e4975ef4c14e68bf52fc0d90be028feaf43c7affc54b4d1a75e6782eac864"
+      }
+    },
+    "arm64": {
+      "tgz": {
+        "url": "https://github.com/dongyoun/hyperseven-design/releases/download/v0.9.0/hyperseven-design-0.9.0-linux-arm64.tar.gz",
+        "size": 26564528,
+        "sha256": "7bb9cf5203108c281596a5831cdc6121db93745c6e60814bebc2a966f56532af"
+      }
+    }
+  }
+}
