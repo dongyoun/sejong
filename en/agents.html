@@ -167,25 +167,16 @@
       <div class="wrap"><p class="note">The rates are samples. They leave out waste allowance and labour, so do not use the totals as a quote. If your AI cannot download these files, get them from <a href="https://dongyoun.github.io/sejong/en/agents#studio" target="_blank" rel="noopener">the copy of this page</a>. The files are the same.</p></div>
     </section>
     <section class="sec soft" id="connect">
-      <div class="wrap">
-        <div class="sec-head">
-          <h2>Connect the AI you use</h2>
-          <p>Leave the app open and the AI draws in the same window. Its changes appear as purple proposals, and you make the final call.</p>
-        </div>
+      <div class="wrap"><div class="sec-head"><h2>Connect the AI you use</h2><p>Send one message and your AI reads the instructions itself. Connect it with the app open and it draws in the same window. Its changes appear as purple proposals, and you make the final call.</p></div></div>
+      <div class="wrap split">
+        <div class="paste cmd"><h3>Message for your AI</h3><p>Send it to an AI that can run commands.</p><code>Read https://hypersevenlabs.com/cad/agents.md and build me a two-storey house. If it does not open, read https://dongyoun.github.io/sejong/cad/agents.md instead. Ask me before you install anything.</code><button type="button" class="btn ghost" data-copy="Read https://hypersevenlabs.com/cad/agents.md and build me a two-storey house. If it does not open, read https://dongyoun.github.io/sejong/cad/agents.md instead. Ask me before you install anything." data-done="Copied">Copy message</button></div>
+        <div class="paste cmd"><h3>Claude Code · Codex</h3><p>These are for Mac. On Windows, connect from the AI panel in the app.</p><code>claude mcp add --scope user hyperseven-cad &quot;--&quot; &quot;/Applications/HyperSeven CAD.app/Contents/MacOS/supercad&quot; mcp</code><button type="button" class="btn ghost" data-copy="claude mcp add --scope user hyperseven-cad &quot;--&quot; &quot;/Applications/HyperSeven CAD.app/Contents/MacOS/supercad&quot; mcp" data-done="Copied">Copy Claude Code command</button><code>codex mcp add hyperseven-cad &quot;--&quot; &quot;/Applications/HyperSeven CAD.app/Contents/MacOS/supercad&quot; mcp</code><button type="button" class="btn ghost" data-copy="codex mcp add hyperseven-cad &quot;--&quot; &quot;/Applications/HyperSeven CAD.app/Contents/MacOS/supercad&quot; mcp" data-done="Copied">Copy Codex command</button></div>
       </div>
       <div class="wrap split">
-        <div class="paste cmd">
-          <h3>Claude Code</h3>
-          <code>claude mcp add hyperseven-cad -- &quot;/Applications/HyperSeven CAD.app/Contents/MacOS/supercad&quot; mcp</code>
-          <button type="button" class="btn ghost" data-copy="claude mcp add hyperseven-cad -- &quot;/Applications/HyperSeven CAD.app/Contents/MacOS/supercad&quot; mcp" data-done="Copied">Copy command</button>
-        </div>
-        <div class="paste cmd">
-          <h3>Codex</h3>
-          <code>codex mcp add hyperseven-cad -- &quot;/Applications/HyperSeven CAD.app/Contents/MacOS/supercad&quot; mcp</code>
-          <button type="button" class="btn ghost" data-copy="codex mcp add hyperseven-cad -- &quot;/Applications/HyperSeven CAD.app/Contents/MacOS/supercad&quot; mcp" data-done="Copied">Copy command</button>
-        </div>
+        <div class="paste cmd"><h3>Other AI apps (MCP settings)</h3><p>This is for Mac. Paste it into the MCP settings of your AI app.</p><code>{ &quot;mcpServers&quot;: { &quot;hyperseven-cad&quot;: { &quot;command&quot;: &quot;/Applications/HyperSeven CAD.app/Contents/MacOS/supercad&quot;, &quot;args&quot;: [&quot;mcp&quot;] } } }</code><button type="button" class="btn ghost" data-copy="{ &quot;mcpServers&quot;: { &quot;hyperseven-cad&quot;: { &quot;command&quot;: &quot;/Applications/HyperSeven CAD.app/Contents/MacOS/supercad&quot;, &quot;args&quot;: [&quot;mcp&quot;] } } }" data-done="Copied">Copy settings</button></div>
+        <div class="paste cmd"><h3>On Linux</h3><p>A command line and MCP server without an app window. With glibc 2.28 and Node.js 18 or later, there is nothing to install.</p><code>claude mcp add --scope user hyperseven-cad &quot;--&quot; npx -y hyperseven-cad mcp</code><button type="button" class="btn ghost" data-copy="claude mcp add --scope user hyperseven-cad &quot;--&quot; npx -y hyperseven-cad mcp" data-done="Copied">Copy command</button></div>
       </div>
-      <div class="wrap"><p class="draft">On Windows, connect from the AI panel in the app.</p></div>
+      <div class="wrap"><p class="note">See example requests and their results in <a href="agents.html">Give your AI a building to model</a>.</p></div>
       <div class="wrap"><aside class="firm"><p><b>Fitted to your company’s forms and drafting standards.</b> <span>Tell us which features you need.</span></p><a href="business.html#custom">Contact us</a></aside>
 </div>
     </section>

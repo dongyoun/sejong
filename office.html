@@ -375,27 +375,22 @@
 </div>
 
         </div>
-        <p class="note">연결 방법과 명령 목록은 <a href="manual.html#agents">따라 하기</a>와 <a href="llms.txt">llms.txt</a>에 있습니다. AI에게는 <a href="office/agents.md">AI가 읽는 오피스 안내</a>를 주세요. 안 열리면 <a href="https://dongyoun.github.io/sejong/office/agents.md" target="_blank" rel="noopener">안내 사본</a>을 쓰면 됩니다.</p>
       </div>
-      <div class="wrap" id="ai-npx">
-        <div class="sec-head sub">
-          <h3>앱 없이 AI에 연결하기</h3>
-          <p>터미널에 한 줄을 붙여 넣고 새 대화를 여세요. 맥·윈도우·리눅스에서 되며, <a href="https://nodejs.org" target="_blank" rel="noopener">Node.js</a> 20 이상이 필요합니다.</p>
-        </div>
+    </section>
+    <section class="sec" id="connect">
+      <span id="ai-npx"></span>
+      <div class="wrap"><div class="sec-head"><h2>쓰던 AI에 연결하기</h2><p>글 하나를 AI에게 주면 사용법을 스스로 읽습니다. 연결하면 AI가 문서의 구조를 읽고, 바꿀 문단과 칸을 찾아 고칩니다.</p></div></div>
+      <div class="wrap split">
+        <div class="paste cmd"><h3>AI에게 줄 글</h3><p>양식 파일을 함께 붙여 주세요.</p><code>https://hypersevenlabs.com/office/agents.md 를 읽고 첨부한 양식의 빈칸을 채워 줘. 안 열리면 https://dongyoun.github.io/sejong/office/agents.md 를 읽어 줘. 모르는 칸은 비워 두고 나에게 물어봐 줘.</code><button type="button" class="btn ghost" data-copy="https://hypersevenlabs.com/office/agents.md 를 읽고 첨부한 양식의 빈칸을 채워 줘. 안 열리면 https://dongyoun.github.io/sejong/office/agents.md 를 읽어 줘. 모르는 칸은 비워 두고 나에게 물어봐 줘." data-done="복사했습니다">글 복사</button></div>
+        <div class="paste cmd"><h3>Claude Code · Codex</h3><p>맥·윈도우·리눅스에서 같은 명령입니다. Node.js 20 이상이 필요합니다.</p><code>claude mcp add --scope user hyperseven &quot;--&quot; npx -y hyperseven-office mcp</code><button type="button" class="btn ghost" data-copy="claude mcp add --scope user hyperseven &quot;--&quot; npx -y hyperseven-office mcp" data-done="복사했습니다">Claude Code 명령 복사</button><code>codex mcp add hyperseven &quot;--&quot; npx -y hyperseven-office mcp</code><button type="button" class="btn ghost" data-copy="codex mcp add hyperseven &quot;--&quot; npx -y hyperseven-office mcp" data-done="복사했습니다">Codex 명령 복사</button></div>
       </div>
       <div class="wrap split">
-        <div class="paste cmd">
-          <h3>Claude Code</h3>
-          <code>claude mcp add <span class="nb">--scope</span> user hyperseven &quot;--&quot; <span class="nb">npx -y</span> <span class="nb">hyperseven-office</span> mcp</code>
-          <button type="button" class="btn ghost" data-copy="claude mcp add --scope user hyperseven &quot;--&quot; npx -y hyperseven-office mcp" data-done="복사했습니다">명령 복사</button>
-        </div>
-        <div class="paste cmd">
-          <h3>Codex</h3>
-          <code>codex mcp add hyperseven &quot;--&quot; <span class="nb">npx -y</span> <span class="nb">hyperseven-office</span> mcp</code>
-          <button type="button" class="btn ghost" data-copy="codex mcp add hyperseven &quot;--&quot; npx -y hyperseven-office mcp" data-done="복사했습니다">명령 복사</button>
-        </div>
+        <div class="paste cmd"><h3>다른 AI 앱 (MCP 설정)</h3><p>AI 앱의 MCP 설정에 붙여 넣으세요.</p><code>{ &quot;mcpServers&quot;: { &quot;hyperseven&quot;: { &quot;command&quot;: &quot;npx&quot;, &quot;args&quot;: [&quot;-y&quot;, &quot;hyperseven-office&quot;, &quot;mcp&quot;] } } }</code><button type="button" class="btn ghost" data-copy="{ &quot;mcpServers&quot;: { &quot;hyperseven&quot;: { &quot;command&quot;: &quot;npx&quot;, &quot;args&quot;: [&quot;-y&quot;, &quot;hyperseven-office&quot;, &quot;mcp&quot;] } } }" data-done="복사했습니다">설정 복사</button></div>
+        <div class="paste cmd"><h3>리눅스에서</h3><p>앱 없이 명령줄로 문서를 읽고 고칩니다.</p><code>npx -y hyperseven-office help</code><button type="button" class="btn ghost" data-copy="npx -y hyperseven-office help" data-done="복사했습니다">명령 복사</button></div>
       </div>
-      <div class="wrap"><p class="note">PDF로 저장하기, PDF 읽기, 쪽을 그림으로 보기는 맥이나 윈도우에 앱이 있어야 합니다. 앱을 쓰고 있다면 <b>도구 › AI 연결</b>에서 연결하세요. <a href="https://www.npmjs.com/package/hyperseven-office" target="_blank" rel="noopener">npm에서 보기</a></p></div>
+      <div class="wrap"><p class="note">앱을 쓰고 있다면 <b>도구 › AI 연결</b>에서 이으세요. PDF로 저장하기, PDF 읽기, 쪽을 그림으로 보기는 맥이나 윈도우에 앱이 있어야 합니다. <a href="manual.html#agents">명령 목록</a> · <a href="https://www.npmjs.com/package/hyperseven-office" target="_blank" rel="noopener">npm에서 보기</a></p></div>
+    </section>
+    <section class="sec soft">
       <div class="wrap" id="ai-amounts">
         <div class="sec-head sub">
           <h3>엑셀(XLSX)과 한글(HWPX) 금액 같이 고치기</h3>

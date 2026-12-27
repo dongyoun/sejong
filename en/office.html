@@ -375,27 +375,22 @@
 </div>
 
         </div>
-        <p class="note">You'll find setup steps and the full command list in the <a href="manual.html#agents">guide</a> and <a href="../llms.txt">llms.txt</a>. Give your AI <a href="../office/agents.md">the Office guide for agents</a>. If it does not open, use <a href="https://dongyoun.github.io/sejong/office/agents.md" target="_blank" rel="noopener">the copy</a>.</p>
       </div>
-      <div class="wrap" id="ai-npx">
-        <div class="sec-head sub">
-          <h3>Connect your AI without the app</h3>
-          <p>Paste one line into a terminal, then start a new chat. It works on macOS, Windows and Linux with <a href="https://nodejs.org" target="_blank" rel="noopener">Node.js</a> 20 or later.</p>
-        </div>
+    </section>
+    <section class="sec soft" id="connect">
+      <span id="ai-npx"></span>
+      <div class="wrap"><div class="sec-head"><h2>Connect the AI you use</h2><p>Send one message and your AI reads the instructions itself. Once connected, it reads the structure of a document, then finds and edits the paragraphs and cells that need changing.</p></div></div>
+      <div class="wrap split">
+        <div class="paste cmd"><h3>Message for your AI</h3><p>Attach the form to the same message.</p><code>Read https://hypersevenlabs.com/office/agents.md and fill in the blanks in the attached form. If it does not open, read https://dongyoun.github.io/sejong/office/agents.md instead. Leave anything you do not know blank and ask me.</code><button type="button" class="btn ghost" data-copy="Read https://hypersevenlabs.com/office/agents.md and fill in the blanks in the attached form. If it does not open, read https://dongyoun.github.io/sejong/office/agents.md instead. Leave anything you do not know blank and ask me." data-done="Copied">Copy message</button></div>
+        <div class="paste cmd"><h3>Claude Code · Codex</h3><p>The commands are the same on macOS, Windows and Linux. They need Node.js 20 or later.</p><code>claude mcp add --scope user hyperseven &quot;--&quot; npx -y hyperseven-office mcp</code><button type="button" class="btn ghost" data-copy="claude mcp add --scope user hyperseven &quot;--&quot; npx -y hyperseven-office mcp" data-done="Copied">Copy Claude Code command</button><code>codex mcp add hyperseven &quot;--&quot; npx -y hyperseven-office mcp</code><button type="button" class="btn ghost" data-copy="codex mcp add hyperseven &quot;--&quot; npx -y hyperseven-office mcp" data-done="Copied">Copy Codex command</button></div>
       </div>
       <div class="wrap split">
-        <div class="paste cmd">
-          <h3>Claude Code</h3>
-          <code>claude mcp add <span class="nb">--scope</span> user hyperseven &quot;--&quot; <span class="nb">npx -y</span> <span class="nb">hyperseven-office</span> mcp</code>
-          <button type="button" class="btn ghost" data-copy="claude mcp add --scope user hyperseven &quot;--&quot; npx -y hyperseven-office mcp" data-done="Copied">Copy command</button>
-        </div>
-        <div class="paste cmd">
-          <h3>Codex</h3>
-          <code>codex mcp add hyperseven &quot;--&quot; <span class="nb">npx -y</span> <span class="nb">hyperseven-office</span> mcp</code>
-          <button type="button" class="btn ghost" data-copy="codex mcp add hyperseven &quot;--&quot; npx -y hyperseven-office mcp" data-done="Copied">Copy command</button>
-        </div>
+        <div class="paste cmd"><h3>Other AI apps (MCP settings)</h3><p>Paste this into the MCP settings of your AI app.</p><code>{ &quot;mcpServers&quot;: { &quot;hyperseven&quot;: { &quot;command&quot;: &quot;npx&quot;, &quot;args&quot;: [&quot;-y&quot;, &quot;hyperseven-office&quot;, &quot;mcp&quot;] } } }</code><button type="button" class="btn ghost" data-copy="{ &quot;mcpServers&quot;: { &quot;hyperseven&quot;: { &quot;command&quot;: &quot;npx&quot;, &quot;args&quot;: [&quot;-y&quot;, &quot;hyperseven-office&quot;, &quot;mcp&quot;] } } }" data-done="Copied">Copy settings</button></div>
+        <div class="paste cmd"><h3>On Linux</h3><p>Read and edit documents from the command line, without the app.</p><code>npx -y hyperseven-office help</code><button type="button" class="btn ghost" data-copy="npx -y hyperseven-office help" data-done="Copied">Copy command</button></div>
       </div>
-      <div class="wrap"><p class="note">Saving as PDF, reading PDFs and page pictures need the app on a Mac or Windows PC. If you already use the app, connect from <b>Tools › Connect AI…</b> instead. <a href="https://www.npmjs.com/package/hyperseven-office" target="_blank" rel="noopener">View on npm</a></p></div>
+      <div class="wrap"><p class="note">If you already use the app, connect from <b>Tools › Connect AI…</b> instead. Saving as PDF, reading PDFs and page pictures need the app on a Mac or Windows PC. <a href="manual.html#agents">Command list</a> · <a href="https://www.npmjs.com/package/hyperseven-office" target="_blank" rel="noopener">View on npm</a></p></div>
+    </section>
+    <section class="sec">
       <div class="wrap" id="ai-amounts">
         <div class="sec-head sub">
           <h3>Change a price in an Excel sheet and a Korean HWPX memo</h3>

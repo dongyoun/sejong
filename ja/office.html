@@ -375,27 +375,22 @@
 </div>
 
         </div>
-        <p class="note">接続方法とコマンドの一覧は、<a href="../en/manual.html#agents">機能ガイド（英語）</a>と <a href="../llms.txt">llms.txt</a> でご覧いただけます。AIには<a href="../office/agents.md">AIが読むOfficeガイド</a>を渡してください。開けないときは<a href="https://dongyoun.github.io/sejong/office/agents.md" target="_blank" rel="noopener">ガイドの写し</a>をお使いください。</p>
       </div>
-      <div class="wrap" id="ai-npx">
-        <div class="sec-head sub">
-          <h3>アプリなしでAIにつなぐ</h3>
-          <p>ターミナルに1行を貼り付けて、新しいチャットを開いてください。macOS・Windows・Linuxで動作し、<a href="https://nodejs.org" target="_blank" rel="noopener">Node.js</a> 20以降が必要です。</p>
-        </div>
+    </section>
+    <section class="sec soft" id="connect">
+      <span id="ai-npx"></span>
+      <div class="wrap"><div class="sec-head"><h2>お使いのAIにつなぐ</h2><p>文章をひとつ渡すと、AIが使い方を自分で読みます。つなぐと、AIが文書の構造を読み、変える段落とセルを見つけて直します。</p></div></div>
+      <div class="wrap split">
+        <div class="paste cmd"><h3>AIに渡す文章</h3><p>書式のファイルも一緒に添付してください。</p><code>https://hypersevenlabs.com/office/agents.md を読んで、添付した書式の空欄を埋めてください。開けないときは https://dongyoun.github.io/sejong/office/agents.md を読んでください。わからない欄は空けておき、私に聞いてください。</code><button type="button" class="btn ghost" data-copy="https://hypersevenlabs.com/office/agents.md を読んで、添付した書式の空欄を埋めてください。開けないときは https://dongyoun.github.io/sejong/office/agents.md を読んでください。わからない欄は空けておき、私に聞いてください。" data-done="コピーしました">文章をコピー</button></div>
+        <div class="paste cmd"><h3>Claude Code · Codex</h3><p>macOS・Windows・Linuxで同じコマンドです。Node.js 20以降が必要です。</p><code>claude mcp add --scope user hyperseven &quot;--&quot; npx -y hyperseven-office mcp</code><button type="button" class="btn ghost" data-copy="claude mcp add --scope user hyperseven &quot;--&quot; npx -y hyperseven-office mcp" data-done="コピーしました">Claude Codeのコマンドをコピー</button><code>codex mcp add hyperseven &quot;--&quot; npx -y hyperseven-office mcp</code><button type="button" class="btn ghost" data-copy="codex mcp add hyperseven &quot;--&quot; npx -y hyperseven-office mcp" data-done="コピーしました">Codexのコマンドをコピー</button></div>
       </div>
       <div class="wrap split">
-        <div class="paste cmd">
-          <h3>Claude Code</h3>
-          <code>claude mcp add <span class="nb">--scope</span> user hyperseven &quot;--&quot; <span class="nb">npx -y</span> <span class="nb">hyperseven-office</span> mcp</code>
-          <button type="button" class="btn ghost" data-copy="claude mcp add --scope user hyperseven &quot;--&quot; npx -y hyperseven-office mcp" data-done="コピーしました">コマンドをコピー</button>
-        </div>
-        <div class="paste cmd">
-          <h3>Codex</h3>
-          <code>codex mcp add hyperseven &quot;--&quot; <span class="nb">npx -y</span> <span class="nb">hyperseven-office</span> mcp</code>
-          <button type="button" class="btn ghost" data-copy="codex mcp add hyperseven &quot;--&quot; npx -y hyperseven-office mcp" data-done="コピーしました">コマンドをコピー</button>
-        </div>
+        <div class="paste cmd"><h3>ほかのAIアプリ（MCP設定）</h3><p>AIアプリのMCP設定に貼り付けてください。</p><code>{ &quot;mcpServers&quot;: { &quot;hyperseven&quot;: { &quot;command&quot;: &quot;npx&quot;, &quot;args&quot;: [&quot;-y&quot;, &quot;hyperseven-office&quot;, &quot;mcp&quot;] } } }</code><button type="button" class="btn ghost" data-copy="{ &quot;mcpServers&quot;: { &quot;hyperseven&quot;: { &quot;command&quot;: &quot;npx&quot;, &quot;args&quot;: [&quot;-y&quot;, &quot;hyperseven-office&quot;, &quot;mcp&quot;] } } }" data-done="コピーしました">設定をコピー</button></div>
+        <div class="paste cmd"><h3>Linuxで使う</h3><p>アプリなしで、コマンドラインから文書を読んで直します。</p><code>npx -y hyperseven-office help</code><button type="button" class="btn ghost" data-copy="npx -y hyperseven-office help" data-done="コピーしました">コマンドをコピー</button></div>
       </div>
-      <div class="wrap"><p class="note">PDFへの保存、PDFの読み取り、ページの画像化には、MacまたはWindowsにアプリが必要です。アプリをお使いの場合は、<b>Tools › Connect AI…</b> からつないでください。<a href="https://www.npmjs.com/package/hyperseven-office" target="_blank" rel="noopener">npmで見る</a></p></div>
+      <div class="wrap"><p class="note">アプリをお使いの場合は、<b>Tools › Connect AI…</b> からつないでください。PDFへの保存、PDFの読み取り、ページの画像化には、MacまたはWindowsにアプリが必要です。 <a href="../en/manual.html#agents">コマンドの一覧（英語）</a> · <a href="https://www.npmjs.com/package/hyperseven-office" target="_blank" rel="noopener">npmで見る</a></p></div>
+    </section>
+    <section class="sec">
       <div class="wrap" id="ai-amounts">
         <div class="sec-head sub">
           <h3>Excel（XLSX）と韓国語HWPXの金額を一緒に直す</h3>

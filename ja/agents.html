@@ -167,25 +167,16 @@
       <div class="wrap"><p class="note">単価は例です。材料の割増と人件費は入っていないので、実際の見積もりには使えません。AIがここのファイルを取得できないときは、<a href="https://dongyoun.github.io/sejong/ja/agents#studio" target="_blank" rel="noopener">このページの写し</a>から取得してください。ファイルは同じです。</p></div>
     </section>
     <section class="sec soft" id="connect">
-      <div class="wrap">
-        <div class="sec-head">
-          <h2>使っているAIにつなぐ</h2>
-          <p>アプリを開いておくと、AIが同じ画面で一緒に描きます。変更は紫色の提案として表示され、確定するのは人です。</p>
-        </div>
+      <div class="wrap"><div class="sec-head"><h2>お使いのAIにつなぐ</h2><p>文章をひとつ渡すと、AIが使い方を自分で読みます。アプリを開いたままつなぐと、AIが同じ画面で一緒に描き、変更は紫色の提案として表示されます。確定するのは人です。</p></div></div>
+      <div class="wrap split">
+        <div class="paste cmd"><h3>AIに渡す文章</h3><p>コマンドを実行できるAIに送ってください。</p><code>https://hypersevenlabs.com/cad/agents.md を読んで、2階建ての住宅をひとつ作ってください。開けないときは https://dongyoun.github.io/sejong/cad/agents.md を読んでください。インストールする前には必ず私に確認してください。</code><button type="button" class="btn ghost" data-copy="https://hypersevenlabs.com/cad/agents.md を読んで、2階建ての住宅をひとつ作ってください。開けないときは https://dongyoun.github.io/sejong/cad/agents.md を読んでください。インストールする前には必ず私に確認してください。" data-done="コピーしました">文章をコピー</button></div>
+        <div class="paste cmd"><h3>Claude Code · Codex</h3><p>Mac用のコマンドです。Windowsでは、アプリのAIパネルから接続してください。</p><code>claude mcp add --scope user hyperseven-cad &quot;--&quot; &quot;/Applications/HyperSeven CAD.app/Contents/MacOS/supercad&quot; mcp</code><button type="button" class="btn ghost" data-copy="claude mcp add --scope user hyperseven-cad &quot;--&quot; &quot;/Applications/HyperSeven CAD.app/Contents/MacOS/supercad&quot; mcp" data-done="コピーしました">Claude Codeのコマンドをコピー</button><code>codex mcp add hyperseven-cad &quot;--&quot; &quot;/Applications/HyperSeven CAD.app/Contents/MacOS/supercad&quot; mcp</code><button type="button" class="btn ghost" data-copy="codex mcp add hyperseven-cad &quot;--&quot; &quot;/Applications/HyperSeven CAD.app/Contents/MacOS/supercad&quot; mcp" data-done="コピーしました">Codexのコマンドをコピー</button></div>
       </div>
       <div class="wrap split">
-        <div class="paste cmd">
-          <h3>Claude Code</h3>
-          <code>claude mcp add hyperseven-cad -- &quot;/Applications/HyperSeven CAD.app/Contents/MacOS/supercad&quot; mcp</code>
-          <button type="button" class="btn ghost" data-copy="claude mcp add hyperseven-cad -- &quot;/Applications/HyperSeven CAD.app/Contents/MacOS/supercad&quot; mcp" data-done="コピーしました">コマンドをコピー</button>
-        </div>
-        <div class="paste cmd">
-          <h3>Codex</h3>
-          <code>codex mcp add hyperseven-cad -- &quot;/Applications/HyperSeven CAD.app/Contents/MacOS/supercad&quot; mcp</code>
-          <button type="button" class="btn ghost" data-copy="codex mcp add hyperseven-cad -- &quot;/Applications/HyperSeven CAD.app/Contents/MacOS/supercad&quot; mcp" data-done="コピーしました">コマンドをコピー</button>
-        </div>
+        <div class="paste cmd"><h3>ほかのAIアプリ（MCP設定）</h3><p>Mac用です。AIアプリのMCP設定に貼り付けてください。</p><code>{ &quot;mcpServers&quot;: { &quot;hyperseven-cad&quot;: { &quot;command&quot;: &quot;/Applications/HyperSeven CAD.app/Contents/MacOS/supercad&quot;, &quot;args&quot;: [&quot;mcp&quot;] } } }</code><button type="button" class="btn ghost" data-copy="{ &quot;mcpServers&quot;: { &quot;hyperseven-cad&quot;: { &quot;command&quot;: &quot;/Applications/HyperSeven CAD.app/Contents/MacOS/supercad&quot;, &quot;args&quot;: [&quot;mcp&quot;] } } }" data-done="コピーしました">設定をコピー</button></div>
+        <div class="paste cmd"><h3>Linuxで使う</h3><p>アプリの画面なしで、コマンドラインとMCPサーバーとして使います。glibc 2.28以上とNode.js 18以上があれば、インストールは要りません。</p><code>claude mcp add --scope user hyperseven-cad &quot;--&quot; npx -y hyperseven-cad mcp</code><button type="button" class="btn ghost" data-copy="claude mcp add --scope user hyperseven-cad &quot;--&quot; npx -y hyperseven-cad mcp" data-done="コピーしました">コマンドをコピー</button></div>
       </div>
-      <div class="wrap"><p class="draft">Windowsでは、アプリのAIパネルからそのまま接続できます。</p></div>
+      <div class="wrap"><p class="note">頼み方の例と結果は<a href="agents.html">AIに建物をまかせる</a>でご覧ください。</p></div>
       <div class="wrap"><aside class="firm"><p><b>会社の書式と図面の基準に合わせます。</b> <span>必要な機能と使う場面をお知らせください。</span></p><a href="business.html#custom">法人のお問い合わせ</a></aside>
 </div>
     </section>

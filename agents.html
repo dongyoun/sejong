@@ -167,25 +167,16 @@
       <div class="wrap"><p class="note">예시 단가입니다. 자재 할증과 인건비가 빠져 있어 실제 견적으로 쓸 수 없습니다. AI가 여기 있는 파일을 받지 못하면 <a href="https://dongyoun.github.io/sejong/agents#studio" target="_blank" rel="noopener">이 페이지의 사본</a>에서 받으세요. 파일은 같습니다.</p></div>
     </section>
     <section class="sec soft" id="connect">
-      <div class="wrap">
-        <div class="sec-head">
-          <h2>쓰던 AI에 연결하기</h2>
-          <p>앱을 열어 두면 AI가 그 창에서 함께 그립니다. 바뀐 곳은 보라색 제안으로 보이고, 확정은 사람이 합니다.</p>
-        </div>
+      <div class="wrap"><div class="sec-head"><h2>쓰던 AI에 연결하기</h2><p>글 하나를 AI에게 주면 사용법을 스스로 읽습니다. 캐드를 열어 두고 연결하면 AI가 그 창에서 함께 그리고, 바뀐 곳은 보라색 제안으로 보입니다. 확정은 사람이 합니다.</p></div></div>
+      <div class="wrap split">
+        <div class="paste cmd"><h3>AI에게 줄 글</h3><p>명령을 실행할 수 있는 AI에게 보내세요.</p><code>https://hypersevenlabs.com/cad/agents.md 를 읽고 2층 주택을 하나 만들어 줘. 안 열리면 https://dongyoun.github.io/sejong/cad/agents.md 를 읽어 줘. 설치하기 전에는 먼저 물어봐 줘.</code><button type="button" class="btn ghost" data-copy="https://hypersevenlabs.com/cad/agents.md 를 읽고 2층 주택을 하나 만들어 줘. 안 열리면 https://dongyoun.github.io/sejong/cad/agents.md 를 읽어 줘. 설치하기 전에는 먼저 물어봐 줘." data-done="복사했습니다">글 복사</button></div>
+        <div class="paste cmd"><h3>Claude Code · Codex</h3><p>맥에서 쓰는 명령입니다. 윈도우에서는 앱의 AI 패널에서 연결하세요.</p><code>claude mcp add --scope user hyperseven-cad &quot;--&quot; &quot;/Applications/HyperSeven CAD.app/Contents/MacOS/supercad&quot; mcp</code><button type="button" class="btn ghost" data-copy="claude mcp add --scope user hyperseven-cad &quot;--&quot; &quot;/Applications/HyperSeven CAD.app/Contents/MacOS/supercad&quot; mcp" data-done="복사했습니다">Claude Code 명령 복사</button><code>codex mcp add hyperseven-cad &quot;--&quot; &quot;/Applications/HyperSeven CAD.app/Contents/MacOS/supercad&quot; mcp</code><button type="button" class="btn ghost" data-copy="codex mcp add hyperseven-cad &quot;--&quot; &quot;/Applications/HyperSeven CAD.app/Contents/MacOS/supercad&quot; mcp" data-done="복사했습니다">Codex 명령 복사</button></div>
       </div>
       <div class="wrap split">
-        <div class="paste cmd">
-          <h3>Claude Code</h3>
-          <code>claude mcp add hyperseven-cad -- &quot;/Applications/HyperSeven CAD.app/Contents/MacOS/supercad&quot; mcp</code>
-          <button type="button" class="btn ghost" data-copy="claude mcp add hyperseven-cad -- &quot;/Applications/HyperSeven CAD.app/Contents/MacOS/supercad&quot; mcp" data-done="복사했습니다">명령 복사</button>
-        </div>
-        <div class="paste cmd">
-          <h3>Codex</h3>
-          <code>codex mcp add hyperseven-cad -- &quot;/Applications/HyperSeven CAD.app/Contents/MacOS/supercad&quot; mcp</code>
-          <button type="button" class="btn ghost" data-copy="codex mcp add hyperseven-cad -- &quot;/Applications/HyperSeven CAD.app/Contents/MacOS/supercad&quot; mcp" data-done="복사했습니다">명령 복사</button>
-        </div>
+        <div class="paste cmd"><h3>다른 AI 앱 (MCP 설정)</h3><p>맥 기준입니다. AI 앱의 MCP 설정에 붙여 넣으세요.</p><code>{ &quot;mcpServers&quot;: { &quot;hyperseven-cad&quot;: { &quot;command&quot;: &quot;/Applications/HyperSeven CAD.app/Contents/MacOS/supercad&quot;, &quot;args&quot;: [&quot;mcp&quot;] } } }</code><button type="button" class="btn ghost" data-copy="{ &quot;mcpServers&quot;: { &quot;hyperseven-cad&quot;: { &quot;command&quot;: &quot;/Applications/HyperSeven CAD.app/Contents/MacOS/supercad&quot;, &quot;args&quot;: [&quot;mcp&quot;] } } }" data-done="복사했습니다">설정 복사</button></div>
+        <div class="paste cmd"><h3>리눅스에서</h3><p>앱 화면 없이 명령줄과 MCP 서버로 씁니다. glibc 2.28, Node.js 18 이상이면 따로 설치하지 않아도 됩니다.</p><code>claude mcp add --scope user hyperseven-cad &quot;--&quot; npx -y hyperseven-cad mcp</code><button type="button" class="btn ghost" data-copy="claude mcp add --scope user hyperseven-cad &quot;--&quot; npx -y hyperseven-cad mcp" data-done="복사했습니다">명령 복사</button></div>
       </div>
-      <div class="wrap"><p class="draft">윈도우에서는 앱의 AI 패널에서 바로 연결할 수 있습니다.</p></div>
+      <div class="wrap"><p class="note">부탁하는 글과 결과는 <a href="agents.html">AI에게 건물 맡기기</a>에서 보세요.</p></div>
       <div class="wrap"><aside class="firm"><p><b>회사 양식과 도면 기준에 맞춰 드립니다.</b> <span>필요한 기능과 쓰는 곳을 알려 주세요.</span></p><a href="business.html#custom">회사 문의</a></aside>
 </div>
     </section>
