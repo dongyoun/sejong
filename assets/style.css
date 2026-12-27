@@ -248,6 +248,11 @@ code {
   .apps-row .wide small { align-self: start }
   .top .brand :is(img, svg) { height: 20px }
 }
+/* 메뉴에 '홈'이 들어와 한 줄이 길어졌다: 두 줄로 바뀌기 바로 앞 폭에서는 응원하기를 하트만 둔다 */
+@media (min-width: 941px) and (max-width: 1010px) {
+  .top .nav-support { font-size: 0; gap: 0 }
+  .top .nav-support span { font-size: 16px }
+}
 @media (max-width: 600px) {
   .top .wrap { gap: 0 2px }
   .top .brand :is(img, svg) { height: clamp(14px, 4.3vw, 19px) }
