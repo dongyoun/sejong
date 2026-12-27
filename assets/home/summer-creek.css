@@ -1,0 +1,17 @@
+/* 게임 〈여름 계곡〉 소개 쪽 (2026-12-27). 짜임은 dave.css 그대로, 색과 첫 화면만 다르다: 짙은 계곡 초록과 볕에 바랜 흰 글자. 색은 게임 팀이 정한 것(#0c1a14 · #fff8e6 · #ffe9a8) */
+:root[data-field][data-plate="summer-creek"] { --night: #0c1a14; --deep: 12 26 20; --ink: #fff8e6; --text: #d3d8c8; --muted: #9dab9d; --line: rgb(255 248 230 / .14); --ice: #ffe9a8 }
+:root[data-plate="summer-creek"] .lang-list { background: rgb(22 42 33 / .97) }
+/* 동생이 있는 웅덩이는 위쪽 가운데라, 이름과 글을 모두 아래 돌 위에 둔다 */
+.creek .d-hero > .wrap { justify-content: flex-end; gap: clamp(16px, 2.400svh, 24px) }
+.creek .d-city :is(img, video) { object-position: 50% 32% }
+.creek .d-city::after { background: linear-gradient(0deg, var(--night), rgb(var(--deep) / .72) 26%, rgb(var(--deep) / .34) 48%, rgb(var(--deep) / 0) 68%), linear-gradient(180deg, rgb(var(--deep) / .55), rgb(var(--deep) / 0) 150px), linear-gradient(90deg, rgb(var(--deep) / .5), rgb(var(--deep) / 0) 52%) }
+.creek h1 { margin-left: -.035em; font-size: clamp(56px, min(7vw, 14svh), 104px); line-height: 1; font-weight: 850; letter-spacing: -.06em; color: var(--ink) } :lang(en) .creek h1 { letter-spacing: -.05em }
+.creek .d-line { color: var(--ink) } .creek .d-say p:not(.d-line) { color: #e6e8da } .creek .d-get { color: #cfd6c6 }
+.creek .d-get .soon { background: rgb(255 244 214 / .17); color: var(--ink) }
+.creek .d-film video { background: #16271f }
+.creek .d-end h2 { text-wrap: balance }
+@media (max-aspect-ratio: 4/5) {
+  .creek .d-city :is(img, video) { top: 0; object-position: 50% 0; -webkit-mask-image: none; mask-image: none }
+  .creek .d-city::after { background: linear-gradient(0deg, var(--night), rgb(var(--deep) / .8) 30%, rgb(var(--deep) / .42) 46%, rgb(var(--deep) / 0) 62%), linear-gradient(180deg, rgb(var(--deep) / .55), rgb(var(--deep) / 0) 130px) }
+}
+@media (max-width: 640px) { .creek .d-say br { display: none } .creek h1 { font-size: clamp(50px, 16.500vw, 76px) } :lang(en) .creek h1 { font-size: clamp(44px, 14.500vw, 68px) } }
