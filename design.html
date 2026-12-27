@@ -7,17 +7,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="light" />
   <meta name="theme-color" content="#ffffff" />
-  <title>하이퍼세븐 디자인 — 출시 준비 중</title>
-  <meta name="description" content="사진 보정과 벡터 드로잉, 편집 디자인을 하나의 앱으로. 하이퍼세븐 디자인이 출시를 준비하고 있습니다." />
+  <title>하이퍼세븐 디자인 — 편집 디자인, 드로잉, 사진 보정</title>
+  <meta name="description" content="편집 디자인과 드로잉, 사진 보정을 한 앱, 한 문서에서 합니다. IDML, AI, PSD, PDF, SVG와 한글, 워드 문서를 열고 인쇄용 PDF로 냅니다. macOS 12 이상, 리눅스에서는 명령줄과 AI 연결(MCP)로 씁니다." />
   <meta property="og:site_name" content="HyperSeven" />
-  <meta property="og:title" content="하이퍼세븐 디자인 — 출시 준비 중" />
-  <meta property="og:description" content="사진 보정과 벡터 드로잉, 편집 디자인을 하나의 앱으로. 하이퍼세븐 디자인이 출시를 준비하고 있습니다." />
+  <meta property="og:title" content="하이퍼세븐 디자인 — 편집 디자인, 드로잉, 사진 보정" />
+  <meta property="og:description" content="편집 디자인과 드로잉, 사진 보정을 한 앱, 한 문서에서 합니다. IDML, AI, PSD, PDF, SVG와 한글, 워드 문서를 열고 인쇄용 PDF로 냅니다. macOS 12 이상, 리눅스에서는 명령줄과 AI 연결(MCP)로 씁니다." />
   <meta property="og:image" content="https://hypersevenlabs.com/assets/og.png" />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="ko_KR" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="canonical" href="https://hypersevenlabs.com/design" />
   <meta property="og:url" content="https://hypersevenlabs.com/design" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"HyperSeven Design","alternateName":"하이퍼세븐 디자인","url":"https://hypersevenlabs.com/design","description":"편집 디자인과 드로잉, 사진 보정을 한 앱, 한 문서에서 합니다. IDML, AI, PSD, PDF, SVG와 한글, 워드 문서를 열고 인쇄용 PDF로 냅니다. macOS 12 이상, 리눅스에서는 명령줄과 AI 연결(MCP)로 씁니다.","inLanguage":"ko","applicationCategory":"DesignApplication","operatingSystem":"macOS 12, Linux","softwareVersion":"0.9.0","image":"https://hypersevenlabs.com/assets/og.png","publisher":{"@type":"Organization","@id":"https://hypersevenlabs.com/#org","name":"HyperSeven Labs","alternateName":["하이퍼세븐랩스","하이퍼세븐","HyperSeven"],"url":"https://hypersevenlabs.com/","logo":"https://hypersevenlabs.com/assets/apple-touch-icon.png"}}]}</script>
   <link rel="alternate" hreflang="ko" href="https://hypersevenlabs.com/design" />
   <link rel="alternate" hreflang="en" href="https://hypersevenlabs.com/en/design" />
   <link rel="alternate" hreflang="ja" href="https://hypersevenlabs.com/ja/design" />
@@ -54,33 +55,116 @@
     </div>
   </header>
 
-<main>
+<style>
+/* 하이퍼세븐 디자인 쪽에만 쓰는 모양 (2026-12-27) */
+[data-plate="design"] [data-os="mac"] .btn.os { background: #141418; color: #fff } [data-plate="design"] [data-os="mac"] .btn.os[href]:hover { background: #000 }
+[data-page] .ds-note { display: flex; align-items: center; min-height: 40px; margin: 0; font-size: 13.5px; color: var(--muted) }
+.ds-ex { margin-bottom: 14px; border-radius: 10px; overflow: hidden; background: #f3f1f5 } .ds-ex img { display: block; width: 100%; height: auto }
+#examples .get-alt { text-decoration: underline; text-underline-offset: 3px }
+#ai .window img { width: 100%; height: auto }
+</style>
+
+  <main>
     <section class="liquid hero" id="download">
       <canvas class="v-light" data-light="1.02,190,0.36,0.56;0.90,560,0.28,0.26" data-light-s="1.06,150,0.85,0.52" aria-hidden="true"></canvas>
 
       <div class="wrap spread">
         <div class="pitch">
-          <p class="apex"><span class="source" aria-hidden="true"></span>하이퍼세븐 디자인</p>
-          <h1>사진부터<br>한 장의 페이지까지</h1>
-          <p>사진의 색을 다듬고 벡터로 형태를 그립니다. 글과 이미지를 배치해 한 페이지를 완성하세요.</p>
+          <p class="apex"><span class="source" aria-hidden="true"></span>하이퍼세븐 디자인 · 사진 · 벡터 · 편집</p>
+          <h1>사진부터<br>책 한 권까지</h1>
+          <p>편집 디자인과 드로잉, 사진 보정을 한 앱, 한 문서에서 합니다.</p>
         </div>
         <div class="actions">
-          <div class="shortcuts"><span class="soon" aria-disabled="true">출시 준비 중</span><a href="office.html">오피스 보기</a><a href="cad.html">캐드 보기</a></div>
+          <div class="get-btns">
+            <div class="get-os" data-os="mac">
+              <a class="btn os" href="https://github.com/dongyoun/hyperseven-design/releases/download/v0.9.0/HyperSeven-Design-0.9.0.dmg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12" /><path d="m7 10 5 5 5-5" /><path d="M4 19h16" /></svg><span>맥용 다운로드<small>0.9.0 · macOS 12 이상</small></span></a>
+              <p class="ds-note">애플 실리콘 · 인텔 겸용</p>
+            </div>
+            <div class="get-os" data-os="linux">
+              <a class="btn os" href="https://github.com/dongyoun/hyperseven-design/releases/download/v0.9.0/hyperseven-design-0.9.0-linux-x64.tar.gz"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12" /><path d="m7 10 5 5 5-5" /><path d="M4 19h16" /></svg><span>리눅스용 도구<small>0.9.0 · 명령줄 · AI 연결</small></span></a>
+              <a class="get-alt" href="https://github.com/dongyoun/hyperseven-design/releases/download/v0.9.0/hyperseven-design-0.9.0-linux-arm64.tar.gz">ARM64용 다운로드 (.tar.gz)</a>
+            </div>
+          </div>
+          <p class="get-note"><a href="#examples">예제 문서</a> · <a href="#files">여는 파일 형식</a></p>
         </div>
       </div>
     </section>
-    <section class="sec feat-design">
+    <div class="hero-plate">
+      <figure class="wrap">
+        <div class="window dark"><img src="assets/design/pages-ko.webp" alt="하이퍼세븐 디자인에서 연 전시 책자 흙의 시간 — 왼쪽은 여덟 쪽의 배치와 상위 페이지, 가운데는 표와 꺾은선 차트가 있는 4쪽과 도자기 사진이 있는 5쪽, 오른쪽은 글 조절" width="2200" height="1375" fetchpriority="high" /></div>
+        <figcaption>흙의 시간. 사진과 표, 차트, 본문이 문서 하나에 들어 있습니다.</figcaption>
+      </figure>
+    </div>
+    <section class="sec soft" id="work">
       <div class="wrap">
-        <div class="sec-head">
-          <h2>사진, 벡터, 레이아웃을 하나의 앱으로</h2>
-          <p>오피스와 캐드처럼 하이퍼 AI가 함께합니다. 출시되면 이 페이지에서 바로 받을 수 있습니다.</p>
-        </div>
-        <div class="split three">
-          <div class="card"><h3>사진 보정</h3><p>색과 빛을 다듬고 필요한 부분만 고칩니다.</p></div>
-          <div class="card"><h3>벡터 드로잉</h3><p>선과 면으로 로고와 도형, 그림을 그립니다.</p></div>
-          <div class="card"><h3>편집 디자인</h3><p>글과 이미지를 배치해 포스터와 책자를 만듭니다.</p></div>
+        <div class="sec-head"><h2>세 가지 일을 한 문서에서</h2><p>사진을 고치고, 그 위에 그리고, 글을 앉히세요. 파일을 옮겨 다니지 않아도 됩니다.</p></div>
+        <div class="ftiles">
+          <figure class="ftile"><div class="window dark"><img src="assets/design/text-ko.webp" alt="전시 책자의 2쪽과 3쪽 — 여백과 여섯 단 안내선 위에 놓인 전시장 사진과 두 단 본문" loading="lazy" width="1600" height="1000" /></div><b>책 한 권을 한 문서로</b><p>상위 페이지와 이어지는 글 틀로 쪽을 채우고, 각주와 차례, 찾아보기, 상호 참조를 넣습니다.</p></figure>
+          <figure class="ftile"><div class="window dark"><img src="assets/design/vector-ko.webp" alt="벡터 포스터 달밤 산책 — 달과 겹겹의 산, 고른 능선의 고정점과 오른쪽의 칠과 선 조절" loading="lazy" width="1600" height="1000" /></div><b>펜으로 그리는 벡터</b><p>펜과 붓으로 그리고 패스파인더로 합칩니다. 블렌드, 엔벨로프, 원근 격자, 심볼도 씁니다.</p></figure>
+          <figure class="ftile"><div class="window dark"><img src="assets/design/photo-ko.webp" alt="사진 긴 복도 — 조정 레이어와 마스크 목록, 오른쪽은 밝기 곡선" loading="lazy" width="1600" height="1000" /></div><b>사진도 같은 문서에서</b><p>레이어와 마스크, 조정 레이어, 복원 붓으로 사진을 고칩니다. 카메라 RAW도 엽니다.</p></figure>
         </div>
       </div>
+      <div class="wrap split">
+        <div class="card"><h3>인쇄소에 보내는 PDF</h3><p>PDF/X로 내고 도련과 재단 표시를 넣습니다. 보내기 전에 해상도와 글꼴, 넘친 글을 점검합니다.</p></div>
+        <div class="card"><h3>표와 차트, 자료로 만들기</h3><p>표와 차트를 넣고, 자료 파일 한 줄마다 이름표나 카드를 한 장씩 만듭니다.</p></div>
+      </div>
+    </section>
+    <section class="sec" id="ai">
+      <div class="wrap">
+        <div class="sec-head"><h2>AI가 제안하고, 내가 고르기</h2><p>AI를 연결하면 열어 둔 문서에 바꿀 것을 제안합니다. 바뀐 모습을 미리 보고 받거나 물리치세요.</p></div>
+        <div class="window dark"><img src="assets/design/ai-ko.webp" alt="AI의 제안 카드 — 붉은 흙색을 깊은 청자색으로 바꾼 모습을 문서 위에서 미리 보고, 아래에서 버리기나 받기를 고른다" width="1600" height="1000" loading="lazy" /></div>
+        <div class="asks"><span class="asks-h">이렇게 부탁해 보세요</span><span class="ask">“A4 행사 포스터를 하나 만들어 줘”</span><span class="ask">“붉은 흙색을 깊은 청자색으로 바꿔 줘”</span><span class="ask">“이 명단으로 이름표를 만들어 줘”</span><span class="ask">“인쇄소에 보내기 전에 점검해 줘”</span></div>
+      </div>
+    </section>
+    <section class="sec soft" id="files">
+      <div class="wrap duo">
+        <div class="sec-head">
+          <h2>쓰던 파일을 열어서</h2>
+          <p>받은 파일을 열어 이어서 작업하세요. 옮기지 못한 것이 있으면 열 때 알려 줍니다.</p>
+          <p class="cnote">열기만, 내보내기만 되는 형식은 따로 표시했습니다. 나머지는 열고 낼 수 있습니다.</p>
+        </div>
+        <div class="cbox">
+          <dl class="crows">
+            <div><dt>편집 디자인</dt><dd><span class="fmt">IDML</span><span class="via">INDD는 IDML로 저장해 여세요</span></dd></div>
+            <div><dt>드로잉</dt><dd><span class="fmt">SVG</span><span class="fmt">AI<small>열기</small></span><span class="fmt">EPS<small>열기</small></span><span class="via">AI는 PDF 내용이 함께 든 파일</span></dd></div>
+            <div><dt>사진</dt><dd><span class="fmt">PSD</span><span class="fmt">PSB</span><span class="fmt">PNG</span><span class="fmt">JPG</span><span class="fmt">TIFF</span><span class="fmt">GIF</span><span class="via">레이어도 함께. 스마트 오브젝트는 그림으로 열립니다</span></dd></div>
+            <div><dt>사진 원본</dt><dd><span class="fmt">RAW<small>열기</small></span><span class="fmt">HEIC<small>열기</small></span><span class="fmt">AVIF<small>열기</small></span><span class="fmt">WebP<small>열기</small></span><span class="fmt">BMP<small>열기</small></span><span class="fmt">EXR<small>열기</small></span><span class="via">RAW는 카메라에 따라 다르고, HEIC는 맥에서 엽니다</span></dd></div>
+            <div><dt>인쇄와 책</dt><dd><span class="fmt">PDF</span><span class="fmt">EPUB<small>내보내기</small></span><span class="via">PDF/X-4, X-1a, PDF/A, PDF/UA</span></dd></div>
+            <div><dt>원고</dt><dd><span class="fmt">HWP<small>열기</small></span><span class="fmt">HWPX<small>열기</small></span><span class="fmt">DOCX<small>열기</small></span><span class="fmt">TXT<small>열기</small></span><span class="fmt">MD<small>열기</small></span><span class="via">글과 표, 그림을 새 문서로 옮깁니다. 쪽 모양은 달라질 수 있습니다</span></dd></div>
+            <div><dt>자료</dt><dd><span class="fmt">XLSX<small>열기</small></span><span class="fmt">CSV<small>열기</small></span><span class="fmt">TSV<small>열기</small></span><span class="via">표로 옮깁니다</span></dd></div>
+            <div><dt>이 앱의 형식</dt><dd><span class="fmt">OND</span><span class="fmt">ONDB</span><span class="via">문서와 책</span></dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+    <section class="sec" id="examples">
+      <div class="wrap">
+        <div class="sec-head"><h2>예제 문서로 시작하기</h2><p>소개 화면에 나온 문서입니다. 내려받아 고치고 다시 써도 됩니다. 전시와 행사는 지어낸 것입니다.</p></div>
+        <div class="ftiles">
+          <figure class="ftile"><div class="ds-ex"><img src="assets/design/ex-clay-ko.webp" alt="책자 흙의 시간의 표지와 여섯째 쪽" loading="lazy" width="1200" height="900" /></div><b>흙의 시간</b><p>전시 책자 여덟 쪽. 상위 페이지와 쪽 번호, 문단 스타일, 표와 차트가 들어 있습니다.</p><a class="get-alt" href="examples/design/clay-ko.ond" download="흙의 시간.ond">예제 받기 (.ond)</a></figure>
+          <figure class="ftile"><div class="ds-ex"><img src="assets/design/ex-moonlit-ko.webp" alt="벡터 포스터 달밤 산책" loading="lazy" width="1200" height="900" /></div><b>달밤 산책</b><p>A2 벡터 포스터. 패스와 그레이디언트, 블렌드, 심볼로 그렸습니다.</p><a class="get-alt" href="examples/design/moonlit-ko.ond" download="달밤 산책.ond">예제 받기 (.ond)</a></figure>
+          <figure class="ftile"><div class="ds-ex"><img src="assets/design/ex-hall.webp" alt="저녁 빛이 드는 긴 복도" loading="lazy" width="1200" height="900" /></div><b>긴 복도</b><p>사진 보정. 원본을 그대로 두고 곡선과 색조, 마스크로 빛을 만들었습니다.</p><a class="get-alt" href="examples/design/hall-ko.ond" download="긴 복도.ond">예제 받기 (.ond)</a></figure>
+        </div>
+      </div>
+    </section>
+    <section class="sec soft" id="connect">
+      <div class="wrap"><div class="sec-head"><h2>쓰던 AI에 연결하기</h2><p>글 하나를 AI에게 주면 사용법을 스스로 읽습니다. 명령을 실행하거나 MCP를 쓸 수 있는 AI 앱이 필요합니다.</p></div></div>
+      <div class="wrap split">
+        <div class="paste cmd"><h3>AI에게 줄 글</h3><p>명령을 실행할 수 있는 AI에게 보내세요.</p><code>https://hypersevenlabs.com/design/agents.md 를 읽고 A4 행사 포스터를 하나 만들어 줘. 안 열리면 https://dongyoun.github.io/sejong/design/agents.md 를 읽어 줘. 설치하기 전에는 먼저 물어봐 줘.</code><button type="button" class="btn ghost" data-copy="https://hypersevenlabs.com/design/agents.md 를 읽고 A4 행사 포스터를 하나 만들어 줘. 안 열리면 https://dongyoun.github.io/sejong/design/agents.md 를 읽어 줘. 설치하기 전에는 먼저 물어봐 줘." data-done="복사했습니다">글 복사</button></div>
+        <div class="paste cmd"><h3>Claude Code · Codex</h3><p>앱에 열어 둔 문서에서 함께 일하려면 끝의 mcp를 mcp --app 으로 바꾸세요. 앱에서 허락하면 연결됩니다.</p><code>claude mcp add --scope user hyperseven-design &quot;--&quot; &quot;/Applications/HyperSeven Design.app/Contents/MacOS/hyperseven-design&quot; mcp</code><button type="button" class="btn ghost" data-copy="claude mcp add --scope user hyperseven-design &quot;--&quot; &quot;/Applications/HyperSeven Design.app/Contents/MacOS/hyperseven-design&quot; mcp" data-done="복사했습니다">Claude Code 명령 복사</button><code>codex mcp add hyperseven-design &quot;--&quot; &quot;/Applications/HyperSeven Design.app/Contents/MacOS/hyperseven-design&quot; mcp</code><button type="button" class="btn ghost" data-copy="codex mcp add hyperseven-design &quot;--&quot; &quot;/Applications/HyperSeven Design.app/Contents/MacOS/hyperseven-design&quot; mcp" data-done="복사했습니다">Codex 명령 복사</button></div>
+      </div>
+      <div class="wrap split">
+        <div class="paste cmd"><h3>다른 AI 앱 (MCP 설정)</h3><p>맥 기준입니다. AI 앱의 MCP 설정에 붙여 넣으세요.</p><code>{ &quot;mcpServers&quot;: { &quot;hyperseven-design&quot;: { &quot;command&quot;: &quot;/Applications/HyperSeven Design.app/Contents/MacOS/hyperseven-design&quot;, &quot;args&quot;: [&quot;mcp&quot;] } } }</code><button type="button" class="btn ghost" data-copy="{ &quot;mcpServers&quot;: { &quot;hyperseven-design&quot;: { &quot;command&quot;: &quot;/Applications/HyperSeven Design.app/Contents/MacOS/hyperseven-design&quot;, &quot;args&quot;: [&quot;mcp&quot;] } } }" data-done="복사했습니다">설정 복사</button></div>
+        <div class="paste cmd" id="linux"><h3>리눅스에서</h3><p>받은 묶음을 풀고 연결하면 끝입니다. 글꼴이나 그래픽 드라이버를 따로 설치하지 않아도 됩니다.</p><code>mkdir -p ~/.local/opt/hyperseven-design &amp;&amp; tar -xzf hyperseven-design-0.9.0-linux-x64.tar.gz -C ~/.local/opt/hyperseven-design --strip-components 1</code><button type="button" class="btn ghost" data-copy="mkdir -p ~/.local/opt/hyperseven-design &amp;&amp; tar -xzf hyperseven-design-0.9.0-linux-x64.tar.gz -C ~/.local/opt/hyperseven-design --strip-components 1" data-done="복사했습니다">명령 복사</button><code>claude mcp add --scope user hyperseven-design &quot;--&quot; &quot;$HOME/.local/opt/hyperseven-design/hyperseven-design&quot; mcp</code><button type="button" class="btn ghost" data-copy="claude mcp add --scope user hyperseven-design &quot;--&quot; &quot;$HOME/.local/opt/hyperseven-design/hyperseven-design&quot; mcp" data-done="복사했습니다">Claude Code 명령 복사</button></div>
+      </div>
+    </section>
+    <section class="sec" id="more">
+      <div class="wrap"><div class="sec-head"><h2>맥에서는 앱으로, 리눅스에서는 명령줄로</h2><p>문서 형식은 하나입니다. 어디서 만들어도 그대로 이어서 고칩니다.</p></div></div>
+      <div class="wrap split">
+        <div class="card"><h3>쓸 수 있는 컴퓨터</h3><p>맥은 macOS 12 이상이면 애플 실리콘과 인텔 모두 됩니다. 리눅스는 x86-64와 arm64에서 명령줄과 MCP 서버로 씁니다. 윈도우판은 준비 중입니다.</p></div>
+        <div class="card"><h3>새 판은 단추 하나로</h3><p>새 판이 나오면 앱이 미리 받아 두고 알려 줍니다. 단추를 누르면 바꾼 뒤 다시 엽니다.</p></div>
+      </div>
+      <div class="wrap"><p class="tm">InDesign·Illustrator·Photoshop과 IDML·INDD·PSD는 Adobe, Word·Excel은 Microsoft의 상표 또는 파일 형식입니다. 하이퍼세븐 디자인은 이 회사들과 제휴 관계가 없습니다.</p></div>
     </section>
   </main>
 
@@ -133,7 +217,7 @@
       </div>
     </div>
   </footer>
-  <script src="assets/site.js?v=27c31074e4" data-root=""></script>
+  <script src="assets/site.js?v=dd5a189f55" data-root=""></script>
   <script src="assets/brand/hs7.js?v=53fdd6db13" defer></script>
   <script defer src="assets/home/field.js?v=126dee626a"></script>
 </body>

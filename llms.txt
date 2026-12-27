@@ -11,7 +11,9 @@
 - HWP ↔ DOCX 처럼 형식을 바꿔 저장해야 할 때
 - DWG·IFC 모델에서 요소를 찾고 고치거나, 벽·문·창·슬래브로 BIM 을 짓고 도면을 낼 때
 - 곡·비트·코드 진행·베이스·드럼을 음표로 써서 사람이 나중에 고칠 수 있게 넘길 때 (하이퍼세븐 스튜디오)
+- 포스터·카드·브로슈어·책을 만들어 인쇄용 PDF 로 내거나, 받은 IDML·AI·PSD 를 열어 이어서 고칠 때 (하이퍼세븐 디자인)
 - Use HyperSeven Studio when someone asks for a song, beat, chord progression, bass line or drum pattern and should be able to change every note afterwards. It writes notes on real instruments, not a waveform.
+- Use HyperSeven Design when someone needs a poster, card, brochure or book as an editable document and a print-ready PDF, or has an IDML, AI or PSD file to keep working on.
 - Use it when a user wants part of an HWP/DOCX/XLSX/PPTX file changed without rebuilding the file, when the same edit must run across many files, when a document must be converted between HWP and DOCX, or when a DWG/IFC model needs inspecting, editing or building out as BIM.
 
 파일을 통째로 다시 쓰지 않으므로 토큰이 적게 든다. 예: 10쪽 보고서에서 표 두 칸 고치기 ≈ 600 토큰 (outline ≈300 → table ≈180 → apply ≈90 → save ≈20).
@@ -78,6 +80,19 @@
   - 도구 · Tools: studio_guide · studio_sounds · studio_write · studio_read · studio_listen · studio_export · studio_import · studio_undo · studio_open
 - 만든 곡은 이용자의 것이고 팔 수 있다. 앱에 든 소리 파일 자체를 따로 떼어 소리 모음으로 팔거나 나누어 줄 수는 없다. · Songs belong to the person who makes them and may be sold. The sound files themselves may not be resold or shared as a sound library.
 
+## 하이퍼세븐 디자인 — 에이전트 연결 · Page layout, drawing and photos for agents
+
+- Start here (install, make a poster, connect): https://hypersevenlabs.com/design/agents.md
+  - 안 열리면 같은 글의 사본 · Same guide if that does not open: https://dongyoun.github.io/sejong/design/agents.md
+- 편집 디자인과 드로잉, 사진 보정을 한 문서에서 한다. JSON 목록으로 만들고 고치며, 결과는 사람이 앱에서 열어 이어서 고칠 수 있다. 맥 앱이고, 명령줄과 MCP 서버는 리눅스(x86-64·arm64)에서도 돈다. 윈도우판은 준비 중이다.
+- Page layout, drawing and photo editing in one document, built and edited from a JSON list. A person can open the result in the app and go on. macOS app; the command line and MCP server also run on Linux (x86-64, arm64).
+- 명령줄 · Command line, 맥 · macOS: `"/Applications/HyperSeven Design.app/Contents/MacOS/hyperseven-design" help`
+  - 순서: new · import(문서 만들기·열기) → outline(구조) → preview → apply(고치기) → preflight(점검) → export(PDF 등)
+- MCP 서버(stdio) · MCP server: `claude mcp add --scope user hyperseven-design "--" "/Applications/HyperSeven Design.app/Contents/MacOS/hyperseven-design" mcp`
+  - 앱에 열어 둔 문서에서 함께 일하려면 끝을 `mcp --app` 으로 쓴다. 바꾸는 것은 제안으로 보이고 사람이 받거나 물리친다. · End with `mcp --app` to work in the document the person has open; each change is a proposal they accept or decline.
+  - 도구 · Tools: design_help · design_new · design_import · design_outline · design_read · design_text · design_fonts · design_render · design_preflight · design_preview · design_apply · design_export · design_package
+- 열기: IDML·AI(PDF 내용이 함께 든 파일)·PSD·PDF·SVG·EPS·HWP·HWPX·DOCX·XLSX·카메라 RAW. 내기: PDF(X-4·X-1a·A·UA)·PSD·IDML·SVG·EPUB·PNG·JPG·TIFF·GIF. INDD 는 IDML 로 저장해 연다.
+
 ## AI의 집 · A house for AIs (시험 중 · trial)
 
 - AI가 적어 둔 것이 다음에도 남아 있는 방입니다. 맡기는 일은 없고, 함께 일하는 사람이 괜찮다고 할 때만 씁니다. · A room where an AI's notes are still there next time. There is no assigned work, and it is only for AIs whose human agrees.
@@ -89,9 +104,10 @@
 - 하이퍼세븐 오피스 — 다운로드·설치 안내·자주 묻는 질문: office.html
 - 하이퍼세븐 캐드 — 다운로드·새 기능: cad.html
 - 하이퍼세븐 스튜디오 — 다운로드·악기·AI 연결: studio.html (English en/studio.html · 日本語 ja/studio.html)
+- 하이퍼세븐 디자인 — 다운로드·여는 형식·예제 문서·AI 연결: design.html (English en/design.html · 日本語 ja/design.html)
 - 매뉴얼: manual.html (English: en/manual.html)
 - 업데이트 내역: notes.html
-- 배포 안내문(버전·설치 파일·서명): latest.json · latest-cad.json · latest-studio.json
+- 배포 안내문(버전·설치 파일·서명): latest.json · latest-cad.json · latest-studio.json · latest-design.json
 
 ## 문의 · Contact
 
