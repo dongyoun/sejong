@@ -72,8 +72,8 @@
 
 - Start here (install, write a song, connect): https://hypersevenlabs.com/studio/agents.md
   - 안 열리면 같은 글의 사본 · Same guide if that does not open: https://dongyoun.github.io/sejong/studio/agents.md
-- 곡을 완성된 소리 파일로 내놓지 않고 악기의 음표로 적는다. 사람은 앱에서 열어 모든 음과 악기, 소리를 바꾼다. 악기 93종, 그 가운데 22종은 실제 악기를 녹음한 것이다. 새 악기와 효과를 꾸준히 더한다.
-- It writes notes on instruments, not a waveform, so a person can change every note, sound and level afterwards. 93 instruments, 22 of them recorded from real ones. macOS app, and a command line for macOS and Linux (arm64, x86-64).
+- 곡을 완성된 소리 파일로 내놓지 않고 악기의 음표로 적는다. 사람은 앱에서 열어 모든 음과 악기, 소리를 바꾼다. 악기 98종, 그 가운데 27종은 실제로 녹음한 것이다. 새 악기와 효과를 꾸준히 더한다.
+- It writes notes on instruments, not a waveform, so a person can change every note, sound and level afterwards. 98 instruments, 27 of them recorded from real ones. macOS app, and a command line for macOS and Linux (arm64, x86-64).
 - 명령줄 · Command line, 맥 · macOS: `"/Applications/HyperSeven Studio.app/Contents/Helpers/hsstudio" guide`
   - 순서: guide(적는 법 한 쪽) → sounds(악기 찾기) → write(곡 쓰기) → listen(음량과 균형 재기) → render(WAV) · open(앱에서 열기)
 - MCP 서버(stdio) · MCP server: `claude mcp add hyperseven-studio -- "/Applications/HyperSeven Studio.app/Contents/Helpers/hsstudio" mcp`

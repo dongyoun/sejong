@@ -13,7 +13,7 @@ Use it when the music should stay editable after you hand it over:
 
 It writes notes, not a waveform. If the request is for a finished recording with a singer from one sentence, this tool does not do that. It does not open project files of other music programs.
 
-What is inside: 93 instruments, 22 of them recorded from real ones (pianos, a 1977 electric piano, basses, guitars, strings, a cello, horns, a muted trumpet, a flute, vibraphone, thumb piano, drum kits and hand percussion), a sustain pedal, pitch bend, controls that move over time, a six-band EQ, group effects, tape on every track, tempo changes, and meters such as 3/4, 6/8 and 7/8. New instruments and effects are added in updates.
+What is inside: 98 instruments, 27 of them recorded from real ones (pianos, a 1977 electric piano, a pipe organ, basses, a double bass, guitars, strings, a cello, horns, a muted trumpet, a tenor saxophone, a flute, a low voice on "ah", vibraphone, thumb piano, drum kits and hand percussion), a sustain pedal, pitch bend, controls that move over time, a six-band EQ, group effects, tape on every track, tempo changes, and meters such as 3/4, 6/8 and 7/8. New instruments and effects are added in updates.
 
 ## 1. Install
 
@@ -21,7 +21,7 @@ Ask the person before you install anything. Skip this step if the app is already
 
 If our site answers 403 to your HTTP library, use `curl`, or replace `https://hypersevenlabs.com/` with `https://dongyoun.github.io/sejong/` in any address in this guide.
 
-macOS 15 or later, Apple silicon or Intel. The instruments are inside the app, so the download is large: check `size` in the file below, and allow about 3 GB of free space for the download and the app. This reads the current version, checks the SHA-256 and copies the app:
+macOS 15 or later, Apple silicon or Intel. The instruments are inside the app, so the download is large: check `size` in the file below, and allow about 4 GB of free space for the download and the app. This reads the current version, checks the SHA-256 and copies the app:
 
 ```bash
 cd "$(mktemp -d)"
