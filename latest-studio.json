@@ -1,14 +1,19 @@
 {
  "product": "hyperseven-studio",
- "version": "0.17",
+ "version": "0.18",
  "full": {
-  "url": "https://github.com/dongyoun/hyperseven-studio/releases/download/v0.17/HyperSeven-Studio-0.17.dmg",
-  "size": 911934908,
-  "sha256": "7d9180929fe56e02ae853abafa4c9215f6a75aacb6c69c62ff1f74269201d970"
+  "url": "https://github.com/dongyoun/hyperseven-studio/releases/download/v0.18/HyperSeven-Studio-0.18.dmg",
+  "size": 1310544464,
+  "sha256": "b4e9c111cd0a372f2574aac11a4158362267245bb53d7c2d3f77aecadaf01a45"
+ },
+ "light": {
+  "url": "https://github.com/dongyoun/hyperseven-studio/releases/download/v0.18/HyperSeven-Studio-0.18-update.zip",
+  "size": 160437647,
+  "sha256": "45c368af286f44b735f327836b794e2ecfb7568753605dc2d3452faa1328a69b"
  },
  "linux": {
-  "url": "https://github.com/dongyoun/hyperseven-studio/releases/download/v0.17/HyperSeven-Studio-Tool-0.17-linux.tar.xz",
-  "size": 575336928,
-  "sha256": "0df691ae89796cd79fd99961485f25a16f2592af3ef14564a777fe1a7a7c3c53"
+  "url": "https://github.com/dongyoun/hyperseven-studio/releases/download/v0.18/HyperSeven-Studio-Tool-0.18-linux.tar.xz",
+  "size": 684391004,
+  "sha256": "f1f233a5aa3afdbeb08315b3c60d7d68748d7988bb2d789b9fd75cc6d01227a2"
  }
 }
