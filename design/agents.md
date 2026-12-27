@@ -24,7 +24,9 @@ curl -fL "$(plutil -extract mac.universal.zip.url raw latest.json)" -o design.zi
 echo "$(plutil -extract mac.universal.zip.sha256 raw latest.json)  design.zip" | shasum -a 256 -c - && ditto -x -k design.zip /Applications
 ```
 
-Linux, x86_64 or arm64. One static program: no glibc version, fonts or graphics driver to look after. These lines use `curl`, `tar` and `python3`:
+On Linux with Node.js 18 or later there is nothing to install: `npx -y hyperseven-design --version` brings the program from npm (about 30 MB), and every command below works with `npx -y hyperseven-design` in place of `"$D"`.
+
+Linux without Node.js, x86_64 or arm64. One static program: no glibc version, fonts or graphics driver to look after. These lines use `curl`, `tar` and `python3`:
 
 ```bash
 cd "$(mktemp -d)"
@@ -66,7 +68,7 @@ The command line is then at:
  {"op":"add_para_style","name":"Label","size":"15pt","leading":"24pt","weight":700,"text_fill":"$1"},
  {"op":"add_rect","x":"-3mm","y":"-3mm","w":"216mm","h":"203mm","fill":"$0","stroke":"none","name":"Band"},
  {"op":"add_text","x":"20mm","y":"104mm","w":"170mm","h":"84mm","paras":["Open","library day"],"size":"88pt","leading":"94pt","weight":800,"fill":"cmyk(0,0,0,0)","name":"Title"},
- {"op":"add_text","x":"20mm","y":"216mm","w":"60mm","h":"40mm","para_style":"$3","paras":["Saturday 14 March","10:00 to 17:00"],"name":"When"},
+ {"op":"add_text","x":"20mm","y":"216mm","w":"60mm","h":"40mm","para_style":"$3","paras":["Saturday 13 March","10:00 to 17:00"],"name":"When"},
  {"op":"add_text","x":"90mm","y":"216mm","w":"100mm","h":"60mm","para_style":"$2","paras":["Tours leave from the front desk at ten and two.","Bring a book and take another one home."],"name":"About"}
 ]
 ```
@@ -113,7 +115,12 @@ claude mcp add --scope user hyperseven-design "--" "/Applications/HyperSeven Des
 codex mcp add hyperseven-design "--" "/Applications/HyperSeven Design.app/Contents/MacOS/hyperseven-design" mcp
 ```
 
-On Windows give the path of `hyperseven-design.exe` from step 1 instead.
+On Windows give the path of `hyperseven-design.exe` from step 1 instead. On Linux with Node.js:
+
+```bash
+claude mcp add --scope user hyperseven-design "--" npx -y hyperseven-design mcp
+codex mcp add hyperseven-design "--" npx -y hyperseven-design mcp
+```
 
 For the document the person has open, end the line with `mcp --app`. The person allows the connection in the app, and each change appears as a proposal card that they accept or decline.
 
