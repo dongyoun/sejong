@@ -67,6 +67,13 @@ if (PV_ON)
       if (app && via) navigator.sendBeacon('/api/pv?dl=' + app + '-' + via + '&p=' + encodeURIComponent(location.pathname) + (PV_S ? '&' + PV_S : ''));
     } catch (e) {}
   });
+// 컴퓨터로 주소 보내기 (2026-12-28): 휴대폰에서 기기의 공유 창을 연다. 공유 창이 없는 기기와 컴퓨터에서는 '설치 안내' 그대로.
+if (!OS && navigator.maxTouchPoints > 0 && navigator.share)
+  document.querySelectorAll('[data-share]').forEach((b) => {
+    b.hidden = false;
+    if (b.previousElementSibling) b.previousElementSibling.hidden = true;
+    b.addEventListener('click', () => navigator.share({ title: b.dataset.shareTitle, url: b.dataset.share }).catch(() => {}));
+  });
 // 복사 단추: 누르면 data-copy 를 클립보드로, 잠깐 data-done 글로 바꿨다가 되돌린다
 document.querySelectorAll('[data-copy]').forEach((b) =>
   b.addEventListener('click', async () => {

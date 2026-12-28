@@ -2145,6 +2145,19 @@ figcaption {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+/* 휴대폰에서만: '설치 안내' 자리에 '컴퓨터로 주소 보내기' (오피스 한국어, 2026-12-28 홍보팀) */
+.get-note button {
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-weight: 600;
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
 .hero-plate {
   margin-top: 72px;
   padding-bottom: 104px;
