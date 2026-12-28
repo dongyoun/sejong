@@ -82,7 +82,7 @@
 .prod-switch { position: sticky; top: var(--top-height); z-index: 40; background: rgb(255 253 252 / .93) } .prod-switch .wrap { display: flex; gap: 6px; padding-block: 8px }
 .prod-switch :is(a, button) { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 6px 14px; border: 0; border-radius: var(--rs); background: none; color: var(--ink); font: 580 15.5px var(--font); text-decoration: none; cursor: pointer } .prod-switch img { width: 22px; height: 22px; border-radius: 5px }
 .prod-switch :is(a, button):hover, .prod-switch :is(a[aria-current], button[aria-pressed="true"]) { background: var(--tint) } .prod-switch :is(a[aria-current], button[aria-pressed="true"]) { font-weight: 700 } .prod-switch :focus-visible { outline: 3px solid #f2481d; outline-offset: 2px }
-[data-page] :is(#office, #cad, #design) { scroll-margin-top: calc(var(--top-height) + 68px) }
+[data-page] :is(#office, #cad, #design, #game) { scroll-margin-top: calc(var(--top-height) + 68px) }
 
 /* 자주 묻는 질문 · 업데이트 내역 */
 [data-page] .faq-list { border: 0 } [data-page] .faq-list details { padding: 0; border: 0; border-top: 1px solid var(--line); border-radius: 0; background: none; box-shadow: none } [data-page] .faq-list details:last-of-type { border-bottom: 1px solid var(--line) } [data-page] .faq-list summary { min-height: 66px }
@@ -126,6 +126,7 @@
 @media (max-width: 400px) { [data-page] .btn.os svg { display: none } [data-page] .btn.os { text-align: center } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto } [data-page] main * { transition: none !important; animation: none !important } }
 /* 게임 아이콘은 네모난 그림이라 다른 제품 아이콘과 같은 모서리로 */
+@media (max-width: 359px) { .prod-switch .wrap { gap: 2px } .prod-switch :is(a, button) { gap: 6px; padding-inline: 7px; font-size: 14.5px } }
 :is(.ptitle, .prod-switch) img:is([src*="dave"], [src*="summer-creek"]) { border-radius: 22.5% }
 /* 회사 문의 한 줄 (2026-12-25) — 같은 모양이 field.css 에도 있다 */
 [data-page] .firm { display: flex; align-items: center; justify-content: space-between; gap: 18px 32px; margin-top: clamp(32px, 3.600vw, 52px); padding: 24px var(--inset); border-radius: var(--r); background: var(--panel) }

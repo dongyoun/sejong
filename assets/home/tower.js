@@ -6,7 +6,7 @@
   if (!tw) return;
   const meta = JSON.parse(tw.querySelector('.tw-meta').textContent), cv = tw.querySelector('.tw-cv'), c = cv.getContext('2d'), stage = tw.querySelector('.tw-stage');
   const steps = [...tw.querySelectorAll('.tw-step')], index = tw.querySelector('.tw-index'), rows = [...index.children], lift = tw.querySelector('.tw-lift'), cab = lift.querySelector('i'), keys = [...lift.querySelectorAll('a')], root = document.documentElement;
-  const H = 269.1, FLOOR = [-1, 7, 6, 5, 4, 3, 2, 1, 0], N = FLOOR.length - 1, DARK = [2, 0] /* 불 꺼진 층 */, BG = ['#ffffff', '#ffffff', '#f6f7ff', '#eef2ff', '#fff8ee', '#fff1f4', '#0e1120', '#fbf0e8', '#0f1c1b'].map((h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16)));
+  const H = 269.1, FLOOR = [-1, 7, 6, 5, 4, 3, 2, 1, 0], N = FLOOR.length - 1, DARK = [0] /* 불 꺼진 층 */, BG = ['#ffffff', '#ffffff', '#f6f7ff', '#eef2ff', '#fff8ee', '#fbf0e8', '#fff1f4', '#eef4ec', '#0f1c1b'].map((h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16)));
   const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), ease = (x) => { x = clamp(x); return x * x * x * (x * (x * 6 - 15) + 10) }, mix = (a, b, k) => a + (b - a) * k, span = (x, a, b) => ease((x - a) / (b - a));
   // 그림: 절반짜리를 먼저 받아 바로 그리고, 큰 것은 뒤에 받는다
   const img = {}, load = (k, s) => { const i = new Image(); i.decoding = 'async'; i.onload = () => { (img[k] ??= {})[s] = i; wake() }; i.src = `${tw.dataset.dir}${k}${s ? '-s' : ''}.webp?v=${meta[k].v}` };
@@ -16,7 +16,7 @@
 
   // 휴대폰에서 만지는 장면: 층에 닿으면 한 번 저절로 움직이고, 방을 누르면 다시 움직인다. 바뀌는 곳만 잘라 둔 그림(t6.webp …)을 방 위에 겹친다
   // from → to 는 도착했을 때, again 은 누를 때마다 처음부터, 아니면 켰다 껐다. ring 은 눌러 보라는 고리의 자리
-  const TOY = { 6: { ms: 78, again: 1, ring: ['pen', -30, 60] }, 5: { ms: 74, again: 1, ring: ['model', 0, 0] }, 4: { ms: 62, again: 1, ring: ['curve', 0, 0] }, 3: { ms: 64, ring: ['cherry', -60, 40] }, 2: { ms: 95, back: 1, ring: ['switch', -36, 46] }, 1: { ms: 110, ring: ['note', 0, 0] }, 7: { ms: 92, again: 1, ring: ['result', 0, -30] }, 0: { ms: 190, again: 1, ring: ['rooms', -60, 30] } }; const stop = (f) => 8 - f;
+  const TOY = { 6: { ms: 78, again: 1, ring: ['pen', -30, 60] }, 5: { ms: 74, again: 1, ring: ['model', 0, 0] }, 4: { ms: 62, again: 1, ring: ['curve', 0, 0] }, 3: { ms: 110, ring: ['note', 0, 0] }, 2: { ms: 95, back: 1, ring: ['cherry', -30, 30] }, 1: { ms: 85, again: 1, ring: ['model', 0, 0] }, 7: { ms: 92, again: 1, ring: ['result', 0, -30] }, 0: { ms: 190, again: 1, ring: ['rooms', -60, 30] } }; const stop = (f) => 8 - f;
   for (const f in TOY) { const q = TOY[f], n = meta.toy[f].n - 1; q.n = n; q.rest = q.back || !q.again ? 0 : n; q.start = q.back ? n : 0; q.p = q.start; q.to = q.start }
   let kick = 0, kt = 9, idle = 0; const still = () => calm.matches || root.hasAttribute('data-still');
   const level = () => Math.round(a), fit = (k) => Math.abs(a - k) < .45;
@@ -87,7 +87,7 @@
   const blink = (y, C) => { const al = clamp((a - N + .2) * 6); if (al <= 0 || !img.n0 || (mode === 'tall' && ride)) return; const pt = (x, h) => { const [px, py] = at(C, (x - 1.16) * 72.832, y + (x + 1.16) * 42.05 - h * 84.1); return [px * dpr, py * dpr] }; c.fillStyle = '#2c3149'; c.globalAlpha = al; c.beginPath(); for (let i = 0; i < 9; i++) for (let j = 0; j < 10; j++) if ((i * 5 + j * 3) % 7 > 3 && Math.sin(time * (1.6 + (i * 7 + j * 13) % 5 * .5) + i * 1.7 + j * 2.3) > .3) { const x = 1.5 + i * .67 + .37, h = .21 + j * .188; [[x, h], [x + .07, h], [x + .07, h + .07], [x, h + .07]].forEach((q, n) => (n ? c.lineTo(...pt(...q)) : c.moveTo(...pt(...q)))); c.closePath() } c.fill() };
   const paint = () => {
     const C = camera(a), k0 = Math.floor(clamp(a, 0, N - .0001)), t = a - k0, near = Math.round(a);
-    const i = k0, e = ease(t), bg = BG[i].map((v, j) => Math.round(mix(v, BG[i + 1][j], i > 4 ? span(t, .36, .64) : span(t, .15, .85)))), css = `rgb(${bg})`; /* 휴대폰은 쪽의 바탕만 칠한다. 붙박이 판(stage)에 색을 주면 사파리가 그 색을 아래 막대 뒤에 남긴다 → 마지막 층의 색은 캔버스 안에 그린다(아래) */ stage.style.backgroundColor = mode === 'tall' ? '' : css; root.style.setProperty('--tw-bg', bg.join(' ')); root.style.setProperty('--tw-page', bg.map((v) => Math.round(mix(v, 255, clamp(tail * 3)))).join(' ')); root.style.setProperty('--tw-bar', ((mode === 'tall' ? 1 : .94) * Math.max(clamp((a - 1) * 6), out)).toFixed(2)); stage.style.setProperty('--glow', clamp(1 - (a - 1) * 1.7).toFixed(3));
+    const i = k0, e = ease(t), bg = BG[i].map((v, j) => Math.round(mix(v, BG[i + 1][j], i > 6 ? span(t, .36, .64) : span(t, .15, .85)))), css = `rgb(${bg})`; /* 휴대폰은 쪽의 바탕만 칠한다. 붙박이 판(stage)에 색을 주면 사파리가 그 색을 아래 막대 뒤에 남긴다 → 마지막 층의 색은 캔버스 안에 그린다(아래) */ stage.style.backgroundColor = mode === 'tall' ? '' : css; root.style.setProperty('--tw-bg', bg.join(' ')); root.style.setProperty('--tw-page', bg.map((v) => Math.round(mix(v, 255, clamp(tail * 3)))).join(' ')); root.style.setProperty('--tw-bar', ((mode === 'tall' ? 1 : .94) * Math.max(clamp((a - 1) * 6), out)).toFixed(2)); stage.style.setProperty('--glow', clamp(1 - (a - 1) * 1.7).toFixed(3));
     c.setTransform(1, 0, 0, 1, 0, 0); c.clearRect(0, 0, cv.width, cv.height); c.imageSmoothingQuality = 'high';
     // 층마다: 들림(up), 앞면 열림(open)
     const act = stop;                                                                          // 층 f 가 주인공인 걸음 (7층=1 … 1층=7, 지하=8)
@@ -107,7 +107,7 @@
       const u = up(f), al = 1 - span(u, .45, 1), y = (7 - f) * H + gap(f) - u * 1250, o = open(f), p = hf(f), dx = p * 150, dy = p * 86.6;
       if (f > 1) { const g = fogOf(f - 1); if (g > fogOf(f) + .02) veil(g - fogOf(f)) }
       put(`n${f}`, y + dy, al, C, dx); if (mode === 'tall' && al > .01 && TOY[f].ok && Math.abs(a - stop(f)) < .9) film(f, y + dy, al, C);
-      const fo = Math.max(o, p * .82); put(`n${f}_front`, y + dy + fo * 60, al * (1 - fo), C, dx); if (f === 1) put('ground_front', y0, (1 - span(a, 6.3, 6.9)) * see, C);
+      const fo = Math.max(o, p * .82); put(`n${f}_front`, y + dy + fo * 60, al * (1 - fo), C, dx); if (f === 1) { put('ground_front', y0, (1 - span(a, 6.3, 6.9)) * see, C); const m = mode === 'wide' ? span(a, 5.2, 5.85) * (1 - span(a, 6.9, 7.1)) : 0; if (m > .01) { const w = 440 * dpr, x0 = wrap[0] * dpr, g = c.createLinearGradient(x0, 0, x0 + w, 0); g.addColorStop(0, '#000'); g.addColorStop(.88, '#000'); g.addColorStop(1, 'rgba(0,0,0,0)'); c.globalCompositeOperation = 'destination-out'; c.globalAlpha = m; c.fillStyle = g; c.fillRect(0, 0, x0 + w, cv.height); c.globalCompositeOperation = 'source-over' } } // 2층은 글이 아래까지 내려오므로 글 기둥 뒤의 나무를 지운다
       if (f === 7 && al > .01) { const h = meta.n7.at.hook, [px, py] = at(C, h[0] + dx, h[1] + y + dy), m = meta.seven, z = C.z * dpr, s = img.seven?.[z <= .5 ? 1 : 0] || img.seven?.[1]; if (s) { c.save(); c.globalAlpha = al; c.translate(px * dpr, py * dpr); c.rotate(Math.sin(time * 1.05) * .035 + sway + kick * Math.sin(kt * 3.4) * Math.exp(-kt * .75)); c.drawImage(s, m.x * z, m.y * z, m.w * z, m.h * z); c.restore() } }
     }
     // 휴대폰: 글이 놓이는 아래쪽은 그림을 풀어 바탕만 남긴다
@@ -116,7 +116,7 @@
     if (mode && a < .5) { const y1 = mode === 'tall' ? (spare[1] + 14) * dpr : cv.height, h = (mode === 'tall' ? 46 : 84) * dpr, g = c.createLinearGradient(0, y1 - h, 0, y1); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, '#000'); c.globalCompositeOperation = 'destination-out'; c.globalAlpha = 1 - span(a, .2, .5); c.fillStyle = g; c.fillRect(0, y1 - h, cv.width, cv.height); c.globalCompositeOperation = 'source-over' } // 첫 화면의 땅은 화면 아래로 이어진다
     const foothold = Math.max(span(a, .3, .9) * (1 - span(a, 1.1, 1.7)), tail); if (mode === 'wide' && foothold > .01) { const h = 190 * dpr, g = c.createLinearGradient(0, cv.height - h, 0, cv.height); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, '#000'); c.globalCompositeOperation = 'destination-out'; c.globalAlpha = foothold; c.fillStyle = g; c.fillRect(0, cv.height - h, cv.width, h); c.globalCompositeOperation = 'source-over' }
     // 데이브의 빛
-    const dv = clamp(1 - Math.abs(a - 6) * 2.5); if (dv > .01) { const p = meta.n2.at.dave, [px, py] = at(C, p[0], 5 * H + p[1] + gap(2)), r = (190 + 20 * Math.sin(time * 2.1)) * (mode === 'tall' ? 1.12 - .42 * TOY[2].p / TOY[2].n : 1) * C.z * dpr, g = c.createRadialGradient(px * dpr, py * dpr, 0, px * dpr, py * dpr, r); g.addColorStop(0, 'rgba(140,220,255,.50)'); g.addColorStop(1, 'rgba(80,150,255,0)'); c.globalCompositeOperation = 'lighter'; c.globalAlpha = dv; c.fillStyle = g; c.fillRect(px * dpr - r, py * dpr - r, r * 2, r * 2); c.globalCompositeOperation = 'source-over' }
+    const dv = clamp(1 - Math.abs(a - 6) * 2.5); if (dv > .01) { const p = meta.n2.at.dave, [px, py] = at(C, p[0], 5 * H + p[1] + gap(2)), r = (126 + 13 * Math.sin(time * 2.1)) * (mode === 'tall' ? 1.12 - .42 * TOY[2].p / TOY[2].n : 1) * C.z * dpr, g = c.createRadialGradient(px * dpr, py * dpr, 0, px * dpr, py * dpr, r); g.addColorStop(0, 'rgba(140,220,255,.50)'); g.addColorStop(1, 'rgba(80,150,255,0)'); c.globalCompositeOperation = 'lighter'; c.globalAlpha = dv; c.fillStyle = g; c.fillRect(px * dpr - r, py * dpr - r, r * 2, r * 2); c.globalCompositeOperation = 'source-over' }
     // 휴대폰의 마지막 층: 쪽이 희어지는 동안에도 이 층의 바탕은 그림 안에 남는다 (붙박이 판에 색을 주면 사파리 아래 막대 뒤에 띠가 남는다)
     if (mode === 'tall' && a > N - .02) { c.globalCompositeOperation = 'destination-over'; c.globalAlpha = 1; c.fillStyle = css; c.fillRect(0, 0, cv.width, cv.height); c.globalCompositeOperation = 'source-over' }
     // 안내선
@@ -170,7 +170,7 @@
 })();
 
 // 안드로이드에서는 App Store 가 열리지 않는다: 구글 플레이가 있으면 그리로, 없으면 컴퓨터용 받기를 앞에 둔다
-if (document.documentElement.hasAttribute('data-android')) document.querySelectorAll('.tw-grab a[data-alt]').forEach((el) => { el.href = el.dataset.alt; el.querySelector('small').textContent = el.dataset.alts; if (!/^https?:/.test(el.dataset.alt)) el.removeAttribute('target') });
+if (document.documentElement.hasAttribute('data-android')) document.querySelectorAll(':is(.tw-grab, .tw-play) a[data-alt]').forEach((el) => { el.href = el.dataset.alt; el.querySelector('small').textContent = el.dataset.alts; if (!/^https?:/.test(el.dataset.alt)) el.removeAttribute('target') });
 
 // 휴대폰 머리글의 메뉴
 (() => {
