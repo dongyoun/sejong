@@ -565,7 +565,7 @@ codex mcp add hyperseven "--" npx -y hyperseven-office mcp</pre>
           <p>The command line works the same way: use <code>npx -y hyperseven-office</code> in place of <code>hyperseven</code>. If PowerShell says that running scripts is disabled, use <code>npx.cmd</code> instead of <code>npx</code>. Saving as PDF, reading PDFs and page pictures need the app on a Mac or Windows PC.</p>
           <h3>Tools, in order</h3>
           <p><code>office_outline</code> (structure only) → <code>office_read</code> (a paragraph range, addresses like <code>p0.12</code>) → <code>office_find</code> · <code>office_table</code> → <code>office_preview</code> / <code>office_apply</code> (edit operations) → <code>office_save</code>. Also <code>office_new</code> (a new file), <code>office_pdf</code> (merge PDFs or take out pages), <code>office_page_image</code> (pages as pictures), <code>office_diff</code> (compare two documents), <code>office_guide</code> (available edits), <code>office_export</code>, <code>office_convert</code> and <code>office_close</code>.</p>
-          <p>Document edits are <code>replace_text</code>, <code>set_paragraph</code>, <code>insert_paragraphs</code>, <code>fill_field</code> and <code>set_cell</code>. Formatting is never sent; new text takes the character formatting of the text it replaces. Editing a cell in a Word table can drop the table's style link and fix its column widths, so compare it with the original. Excel and PowerPoint use the same tools (<code>set_cells</code>, <code>add_sheet</code>, <code>add_slide</code>, <code>set_shape_text</code> and more), and protected files take a <code>password</code>.</p>
+          <p>Document edits are <code>replace_text</code>, <code>set_paragraph</code>, <code>insert_paragraphs</code>, <code>fill_field</code> and <code>set_cell</code>. Formatting is never sent; new text takes the character formatting of the text it replaces. Editing a cell in a Word table keeps the table style and column widths (3.5.23 and later). In 3.5.22 and earlier the table can lose its style link and get fixed column widths, so compare it with the original. Excel and PowerPoint use the same tools (<code>set_cells</code>, <code>add_sheet</code>, <code>add_slide</code>, <code>set_shape_text</code> and more), and protected files take a <code>password</code>.</p>
           <h3>Command line</h3>
           <pre class="code">hyperseven outline report.hwp
 hyperseven read report.hwp --from p0.3 --to p0.40
@@ -573,7 +573,8 @@ hyperseven convert report.hwp report.docx
 hyperseven read contract.pdf --from 1 --to 5
 hyperseven convert contract.pdf contract.docx
 hyperseven pdf front.pdf:1-3 back.pdf -o merged.pdf
-hyperseven apply report.hwp edits.json -o result.hwp     # --dry to preview</pre>
+hyperseven apply report.hwp edits.json -o result.hwp     # --dry to preview
+hyperseven diff report.hwp result.hwp                    # see what changed (3.5.23 and later)</pre>
           <ul>
             <li>Saving over the original leaves a <code>.bak</code>.</li>
             <li>Distribution documents aren't opened.</li>

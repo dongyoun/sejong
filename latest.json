@@ -1,57 +1,57 @@
 {
   "product": "sejong",
-  "version": "3.5.22",
-  "date": "2026-12-25",
+  "version": "3.5.23",
+  "date": "2026-12-28",
   "minVersion": "3.5.20",
   "page": "https://hyperseven.pages.dev",
-  "notes": "영어로 일하실 때 더 잘 맞고, 워드 표와 셈 화면이 더 정확해졌습니다.\n- 영어 화면에서 새로 만드는 셈과 발표는 Arial로 시작합니다. 영어 컴퓨터에서 AI 앱이 만드는 새 워드 문서는 그 나라의 용지(레터 또는 A4)에 맞춥니다.\n- 워드 문서에 넣은 긴 표가 저장하기 전에도 쪽 끝에서 나뉘어 다음 쪽으로 이어집니다.\n- 셈에서 g·y·p처럼 아래로 내려오는 글자가 Arial·Calibri에서도 끝까지 보입니다.\n- '문서 복구'에서 [나중에]를 고르면 앱을 다시 켤 때까지 묻지 않습니다.\n- AI 앱에 주는 사용 안내를 다듬었습니다. 문서를 읽고 고쳐 저장할 때까지 하이퍼세븐의 문서 도구를 쓰도록 안내합니다.",
+  "notes": "받은 한글 서식이 더 정확하게 열리고, 고쳐 쓰는 일이 한글·엑셀·파워포인트를 쓰던 손에 맞게 바뀌었습니다. 문서를 처음부터 끝까지 만들고 고쳐 보며 찾은 문제를 바로잡은 버전입니다. 새 버전으로 바꾸시기를 권합니다.\n- 받은 한글 서식: 일부 공공 서식의 글자에 취소선이 그어져 보이던 것, 마지막 칸·직인·화살표가 빠지던 것, ⑯ 이상의 번호, 표 너비를 바로잡았습니다. 취소선이 보이던 서식을 이전 버전에서 HWPX·DOCX·PDF로 저장했다면 원본에서 다시 저장해 주세요.\n- 받은 문서 고치기: 표의 칸이 커지면 아래 글이 함께 내려갑니다. 각주를 넣으면 쪽 끝의 글이 다음 쪽으로 넘어갑니다. 그림이나 표 옆의 글과 쪽 중간의 두 단은 저장했다 다시 열어도 그 자리에 있습니다.\n- 표: 칸을 덮어쓰거나 넓히고 합쳐도 합계와 글자 크기가 그대로입니다. 셀을 붙일 때 덮어쓰기·내용만·끼워 넣기·표로 넣기를 고르고, 표 테두리를 눌러 표를 고르거나 옮깁니다.\n- 되돌리기: '모두 바꾸기'를 되돌리면 각주까지 돌아옵니다. 탭이나 창을 닫은 뒤에 이어 친 글은 커서 자리에 들어갑니다.\n- 워드로 저장: 한글 문서를 DOCX로 저장해도 줄 바꿈과 표 자리, 쪽수가 원본에 더 가깝습니다. 메모를 단 글을 지운 워드 문서도 저장이 막히지 않습니다.\n- 셈: 필터를 걸면 합계와 찾아 바꾸기가 보이는 행만 셉니다. 합계 위나 장부 끝에 더한 행은 다른 시트의 집계까지 함께 들어갑니다.\n- 셈: 표(Ctrl+T)는 아래나 옆에 이어 적으면 늘어나고, 마지막 셀에서 Tab을 누르면 새 행이 생깁니다. 데이터 유효성의 설명 메시지가 보이고, 엑셀의 Alt 글쇠 차례를 씁니다.\n- 셈에서 복사한 표를 글에 붙이면 계산식과 색이 따라옵니다.\n- 발표: 되돌린 뒤에도 보고 있는 슬라이드만 지워지고 복사됩니다. 글상자를 끌어서 그리고, 묶은 도형의 글을 바로 고칩니다. 한쪽만 붙은 연결선 때문에 도형이 지워지지 않던 것도 바로잡았습니다.\n- 인쇄 창의 미리 보기를 눌러 크게 봅니다. 보던 배율을 기억하고, 문서 탭은 글·셈·발표에서 같은 자리에 있습니다.\n- 맞춤법: 공문에서 쓰는 끝말과 업무 낱말에 밑줄이 덜 그어집니다.\n- AI 앱이 표의 칸 하나를 고쳐도 워드 표의 나머지 모양이 그대로이고, 고친 뒤 표가 얼마나 커졌는지 알려 줍니다. 두 문서를 견주는 `diff` 명령이 생겼습니다.\n- AI에 문서 내용을 처음 보내기 전에, 어디로 보내는지 알리고 동의를 받습니다.",
   "mac": {
     "arm64": {
       "dmg": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.22/HyperSeven-Office-3.5.22-arm64.dmg",
-        "size": 106120494,
-        "sha256": "c2cbe5141b342e70b39f103f87b399f5cb76216e73d7e53082909cb4f76a167c"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.23/HyperSeven-Office-3.5.23-arm64.dmg",
+        "size": 106248269,
+        "sha256": "3b3ec31b09f8461d3886e22948b88638bd0900cfd06e9e5c587e0935142646e4"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.22/HyperSeven-Office-3.5.22-arm64.zip",
-        "size": 102395494,
-        "sha256": "0278d119fc87cc2ebc22b7f8526a789678b63720045542444a6cf33485ee6db9"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.23/HyperSeven-Office-3.5.23-arm64.zip",
+        "size": 102487084,
+        "sha256": "d83a7763eb14e9ab2224126aec91d0633d38e6dc5ba3d3df3da1295ff0e70650"
       }
     },
     "x64": {
       "dmg": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.22/HyperSeven-Office-3.5.22-x64.dmg",
-        "size": 113685177,
-        "sha256": "5c8c89758192dadfa9d217f23ca249857c065d4649dc38bc360225b90bd145b9"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.23/HyperSeven-Office-3.5.23-x64.dmg",
+        "size": 113783313,
+        "sha256": "4e3d4ec5dfca7843999551502ab2b0b251394d58d2e03ba5f9ac2f39dfb2a3b2"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.22/HyperSeven-Office-3.5.22-x64.zip",
-        "size": 109967051,
-        "sha256": "4eee50336fe4fbac0eda99861fd9a3be973537290c73faeace197ad664016062"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.23/HyperSeven-Office-3.5.23-x64.zip",
+        "size": 110058649,
+        "sha256": "b574ef1a326c8c0a3d7f12e2555027fe54f6c87ae62e01d2177d4325b8453820"
       }
     }
   },
   "win": {
     "x64": {
       "exe": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.22/HyperSeven-Office-3.5.22-win-x64.exe",
-        "size": 93518302,
-        "sha256": "a68202c7c7b6fd22cb8e6ecb7a0b09d1574c5df004e1dfdb670b3023f8b380e9"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.23/HyperSeven-Office-3.5.23-win-x64.exe",
+        "size": 93600153,
+        "sha256": "cab2853ce4ac578241b88cc9bbc5e2be54a4707e88ea3acea0c76482f81550ee"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.22/HyperSeven-Office-3.5.22-win-x64.zip",
-        "size": 119570442,
-        "sha256": "f03fe8f8fab86cc7b331116083867298a3073e32c15d29e60dbab2bc9e63f58a"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.23/HyperSeven-Office-3.5.23-win-x64.zip",
+        "size": 119662034,
+        "sha256": "1c88c2240d9c7d66e294c55fffae0d04834f716358aaab95bf27ed4c92b290c3"
       }
     }
   },
   "bundle": {
-    "version": "3.5.22",
-    "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.22/HyperSeven-Office-bundle-3.5.22.zip",
-    "size": 6353892,
-    "sha256": "3f604968e0a9e48cb572e1f29b4335c0bd900fa593dd331f6032a57fe1e6dfc2",
+    "version": "3.5.23",
+    "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.23/HyperSeven-Office-bundle-3.5.23.zip",
+    "size": 6403473,
+    "sha256": "713803da95481abf773b6bd81b8dedd22beb96fa1923b680d5a1636e063cdfd6",
     "shellMin": "3.2.0",
-    "notes": "영어로 일하실 때 더 잘 맞고, 워드 표와 셈 화면이 더 정확해졌습니다.\n- 영어 화면에서 새로 만드는 셈과 발표는 Arial로 시작합니다. 영어 컴퓨터에서 AI 앱이 만드는 새 워드 문서는 그 나라의 용지(레터 또는 A4)에 맞춥니다.\n- 워드 문서에 넣은 긴 표가 저장하기 전에도 쪽 끝에서 나뉘어 다음 쪽으로 이어집니다.\n- 셈에서 g·y·p처럼 아래로 내려오는 글자가 Arial·Calibri에서도 끝까지 보입니다.\n- '문서 복구'에서 [나중에]를 고르면 앱을 다시 켤 때까지 묻지 않습니다.\n- AI 앱에 주는 사용 안내를 다듬었습니다. 문서를 읽고 고쳐 저장할 때까지 하이퍼세븐의 문서 도구를 쓰도록 안내합니다."
+    "notes": "받은 한글 서식이 더 정확하게 열리고, 고쳐 쓰는 일이 한글·엑셀·파워포인트를 쓰던 손에 맞게 바뀌었습니다. 문서를 처음부터 끝까지 만들고 고쳐 보며 찾은 문제를 바로잡은 버전입니다. 새 버전으로 바꾸시기를 권합니다.\n- 받은 한글 서식: 일부 공공 서식의 글자에 취소선이 그어져 보이던 것, 마지막 칸·직인·화살표가 빠지던 것, ⑯ 이상의 번호, 표 너비를 바로잡았습니다. 취소선이 보이던 서식을 이전 버전에서 HWPX·DOCX·PDF로 저장했다면 원본에서 다시 저장해 주세요.\n- 받은 문서 고치기: 표의 칸이 커지면 아래 글이 함께 내려갑니다. 각주를 넣으면 쪽 끝의 글이 다음 쪽으로 넘어갑니다. 그림이나 표 옆의 글과 쪽 중간의 두 단은 저장했다 다시 열어도 그 자리에 있습니다.\n- 표: 칸을 덮어쓰거나 넓히고 합쳐도 합계와 글자 크기가 그대로입니다. 셀을 붙일 때 덮어쓰기·내용만·끼워 넣기·표로 넣기를 고르고, 표 테두리를 눌러 표를 고르거나 옮깁니다.\n- 되돌리기: '모두 바꾸기'를 되돌리면 각주까지 돌아옵니다. 탭이나 창을 닫은 뒤에 이어 친 글은 커서 자리에 들어갑니다.\n- 워드로 저장: 한글 문서를 DOCX로 저장해도 줄 바꿈과 표 자리, 쪽수가 원본에 더 가깝습니다. 메모를 단 글을 지운 워드 문서도 저장이 막히지 않습니다.\n- 셈: 필터를 걸면 합계와 찾아 바꾸기가 보이는 행만 셉니다. 합계 위나 장부 끝에 더한 행은 다른 시트의 집계까지 함께 들어갑니다.\n- 셈: 표(Ctrl+T)는 아래나 옆에 이어 적으면 늘어나고, 마지막 셀에서 Tab을 누르면 새 행이 생깁니다. 데이터 유효성의 설명 메시지가 보이고, 엑셀의 Alt 글쇠 차례를 씁니다.\n- 셈에서 복사한 표를 글에 붙이면 계산식과 색이 따라옵니다.\n- 발표: 되돌린 뒤에도 보고 있는 슬라이드만 지워지고 복사됩니다. 글상자를 끌어서 그리고, 묶은 도형의 글을 바로 고칩니다. 한쪽만 붙은 연결선 때문에 도형이 지워지지 않던 것도 바로잡았습니다.\n- 인쇄 창의 미리 보기를 눌러 크게 봅니다. 보던 배율을 기억하고, 문서 탭은 글·셈·발표에서 같은 자리에 있습니다.\n- 맞춤법: 공문에서 쓰는 끝말과 업무 낱말에 밑줄이 덜 그어집니다.\n- AI 앱이 표의 칸 하나를 고쳐도 워드 표의 나머지 모양이 그대로이고, 고친 뒤 표가 얼마나 커졌는지 알려 줍니다. 두 문서를 견주는 `diff` 명령이 생겼습니다.\n- AI에 문서 내용을 처음 보내기 전에, 어디로 보내는지 알리고 동의를 받습니다."
   },
   "config": {
     "flags": {},
@@ -60,5 +60,5 @@
       "report": "https://hyperseven.pages.dev/api/report"
     }
   },
-  "sig": "3E7x8UMZqI6hRlOV1lM5rdzLrEsawJZnVk7vso5tqGR36aXaW3dbxiIDXyf6uO9BUY1u2mkMFC2JGHLLddJGDg=="
+  "sig": "btyYXM9TTsCtcepPLNO/2zB2Ml1F+9zoN2sLNlvL+OmKso59b76OrTPwxXjIA6FtufWFdSDKXmAFXEYmyC9YAQ=="
 }
