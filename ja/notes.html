@@ -65,7 +65,7 @@
           <p>新しいバージョンが出ると、アプリがお知らせします。アップデートのボタンを一度押せば、数秒で新しいバージョンが開きます。使いやすさのために、バージョンごとに磨き続けています。</p>
         </div>
         <div class="actions">
-          <div class="shortcuts vers"><a href="#office">Office<b data-ver>3.5.22</b></a><a href="#cad">CAD<b>1.8.5</b></a></div>
+          <div class="shortcuts vers"><a href="#office">Office<b data-ver>3.5.22</b></a><a href="#cad">CAD<b>1.9.0</b></a></div>
         </div>
       </div>
     </section>
@@ -564,41 +564,50 @@
       </div>
       <div class="wrap">
         <div class="sec-head">
-          <h2>1.8の更新内容</h2>
-          <p>受け取った図面とモデルを直してそのまま返し、同じモデルから構造・断熱・日照・設備まで計算します。</p>
+          <h2>1.9の更新内容</h2>
+          <p>メニューと基本のツールをいつも同じ場所に置き、使う人に合わせて画面を並べられるようにしました。</p>
         </div>
       </div>
       <div class="wrap split">
-        <div class="card"><div class="kicker blue">1.8.5</div><h3>最初のサンプルは21階建ての木造オフィス</h3><p>「サンプル建物を開く」で、平面・立面・3Dと図面セットの入った21階建ての木造オフィスが開きます。</p></div>
-        <div class="card"><div class="kicker blue">1.8.5</div><h3>くっきりしたコマンドラインとAIの画像</h3><p>高さで切った画像では、切られた壁が塗りつぶされて見え、オフにしたレイヤーは入りません。1.8.4以前にコマンドラインやAIで出した画像にはオフにしたレイヤーが入っていることがあるため、使った画像を一度確認してください。</p></div>
-        <div class="card"><div class="kicker blue">1.8.5</div><h3>床より低いものも平面図に</h3><p>玄関の踏み石や池、花壇のように床より少し低いものが、その階の平面図に表示されます。</p></div>
-        <div class="card"><div class="kicker blue">1.8.5</div><h3>オフにしても残る赤ペン</h3><p>ボタンでペンをオフにしたりタブを替えたりしても、描いた線は残ります。もう一度オンにすれば続きから描けます。</p></div>
-        <div class="card"><div class="kicker blue">1.8.4</div><h3>強調表示されたコマンドがそのまま実行</h3><p>文字を打つと出る一覧で、強調表示されたコマンドが<kbd>Enter</kbd>でそのまま実行されます。</p></div>
-        <div class="card"><div class="kicker blue">1.8.4</div><h3>3Dでも平面でも太い断面線</h3><p>建物を横切って引いた断面線が、モデルの上に太く表示されます。その場でドラッグして直せ、回転や反転をすると切る位置も一緒に変わります。</p></div>
-        <div class="card"><div class="kicker blue">1.8.4</div><h3>平面では、その階に見えるものだけ</h3><p>平面で窓選択やすべて選択をすると、その階に見えるものだけが選ばれます。1.8.3以前では重なった他の階の壁まで選ばれたため、平面で複数を選んで削除したファイルは、他の階を一度確認してください。</p></div>
-        <div class="card"><div class="kicker blue">1.8.4</div><h3>読みやすい平面と屋根</h3><p>寸法の文字がほかの線に重ならず、受け取ったIFCの部屋名と番号が一緒に表示されます。勾配の緩い屋根にも棟と隅棟の線が描かれます。</p></div>
-        <div class="card"><div class="kicker blue">1.8.3</div><h3>サイズを変えても値がそろうIFC</h3><p>受け取ったIFCの窓やドアのサイズを変えると、壁の開口、枠、面積、書き出したIFCがすべて同じサイズに変わります。1.8.2以前で設計要素への変換とサイズ変更を一度に行った場合は、窓のサイズを確認してください。</p></div>
-        <div class="card"><div class="kicker blue">1.8.3</div><h3>面積が変わらない部屋</h3><p>床に段差や穴がある部屋を設計要素に変換しても、面積はそのままです。以前に変換して保存したファイルの部屋面積を使った場合は、元のIFCを開いて変換し直してください。</p></div>
-        <div class="card"><div class="kicker blue">1.8.3</div><h3>欠けのない立面と断面</h3><p>曲面壁の端、スロープの側面、丸柱、屋根の頂部まで、外形線をすべて描きます。切断高さより高い窓は、平面図に隠れ線で表示されます。</p></div>
-        <div class="card"><div class="kicker blue">1.8.3</div><h3>角まで届く壁</h3><p>屋根や傾斜した床に合わせた壁が、角まですき間なく届きます。曲面壁や傾いた壁のドアと窓も、壁に沿って正しい位置に収まります。</p></div>
-        <div class="card"><div class="kicker blue">1.8.2</div><h3>くっきり見える線</h3><p>細い線を画面で本来の太さで描きます。寸法線や通り芯、ドア・窓の記号、断面線がひと目で分かります。</p></div>
-        <div class="card"><div class="kicker blue">1.8.2</div><h3>フィート・インチのシートは米国の用紙で</h3><p>長さの単位がフィート・インチなら、シートはLetterからARCH Eまでの米国の用紙と、1/8" = 1'-0" のような縮尺を使います。AIにも単位を付けて長さを伝えられます。</p></div>
-        <div class="card"><div class="kicker blue">1.8.2</div><h3>どこで切ってもつながる曲面</h3><p>円筒のような閉じた曲面は、平面でどこを切っても途切れずにつながります。ドアや窓の多い大きな建物も、より速く編集できます。</p></div>
-        <div class="card"><div class="kicker blue">1.8.2</div><h3>ターミナルで使えるストア版</h3><p>WindowsのMicrosoft Store版でも、ターミナルで<code>supercad</code>と打つと、処理が終わるまで待ち、結果を順番に表示します。</p></div>
-        <div class="card"><div class="kicker blue">1.8.1</div><h3>Linuxで、画面なしで</h3><p>コマンドラインとAI接続（MCP）サーバーを、初めてLinux向けに出します。モデルを作り、ファイルを変換し、図面とPDFを出力します。</p></div>
-        <div class="card"><div class="kicker blue">1.8.1</div><h3>重ならない部屋名、1本で出る破線</h3><p>部屋名が家具や柱を避けて、部屋の中央に置かれます。ビューをDWGに書き出すと、撤去線や隠れ線などの破線が1本の線で出ます。</p></div>
-        <div class="card"><div class="kicker blue">1.8.1</div><h3>形鋼の断面と図面画像の縮尺</h3><p>梁と柱の断面を形鋼の一覧から選べます。図面の画像は、長さの分かる2点で縮尺を合わせます。</p></div>
-        <div class="card"><div class="kicker blue">1.8.1</div><h3>Claude Code・Codexとの接続</h3><p>コンピューターにClaude CodeやCodexがあると、接続するかを一度だけ聞きます。接続すると、使い方の説明も一緒に入ります。</p></div>
-        <div class="card"><div class="kicker blue">ファイル</div><h3>直したところだけを保存</h3><p>DWG・3DM・SKP・IFCを編集して保存しても、触れていない部分は元のファイルのまま残ります。DWGはファイルのバージョンとレイヤー、外部参照、ダイナミックブロックまで保ちます。</p></div>
-        <div class="card"><div class="kicker blue">出力</div><h3>複数の図面枠をまとめてPDFに</h3><p>図面枠がいくつもある図面を、一度で複数ページのPDFに出力します。図面に保存されたページ設定があれば、それに従います。</p></div>
-        <div class="card"><div class="kicker blue">作図</div><h3>CAD製図は1階平面図から</h3><p>CAD製図に切り替えると1階平面図がすぐに開き、階のボタンでほかの階へ移れます。壁も線のように切り（TRIM）、延ばせます（EXTEND）。</p></div>
-        <div class="card"><div class="kicker blue">作図</div><h3>ずれないドア・窓の記号</h3><p>新しい大きさを置いても、D1・W1の記号はそのままです。好きな記号を決め、タグの形も自分で描けます。</p></div>
-        <div class="card"><div class="kicker blue">構造</div><h3>描いた架構をすぐに解析</h3><p>曲げモーメント・せん断・たわみ・反力と計算書を出します。韓国基準の風荷重（KDS 41 12 00）と等価静的地震荷重（KDS 41 17 00）も作ります。設計を助ける参考値です。</p></div>
-        <div class="card"><div class="kicker blue">環境・設備</div><h3>断熱と日照、設備まで</h3><p>外皮の熱貫流率、窓ごとの冬至の日照時間、日射量を出します。給水・排水・電気のサイズを決め、工種別の平面図と系統図を描きます。</p></div>
-        <div class="card"><div class="kicker blue">動画</div><h3>シーンとウォークスルーをMP4に</h3><p>つくったシーンとウォークスルーを動画で書き出します。SCATTERで木や人を地形の上にまとめて置けます。</p></div>
-        <div class="card"><div class="kicker blue">AI</div><h3>話して頼めるAI、英語の図面</h3><p>入力欄の横のマイクを押して、話して頼みます。Macではこのコンピューターの中だけで聞き取ります。英語の画面では、図面枠と一覧表まで英語で出ます。</p></div>
+        <div class="card"><div class="kicker blue">1.9.0</div><h3>メニューとツールがいつも同じ場所に</h3><p>WindowsとLinuxでも、ウィンドウの上端にメニューが付きました。移動・コピー・回転・削除・寸法は、CAD・3D・BIMのどれでもツールバーのいちばん上にあります。</p></div>
+        <div class="card"><div class="kicker blue">1.9.0</div><h3>画面に合わせて並べられるパネル</h3><p>モデルブラウザーとプロパティパネルを片側にまとめたり入れ替えたりでき、ツールバーは2列にも右側にもできます。並びは次に開いたときもそのままです。</p></div>
+        <div class="card"><div class="kicker blue">1.9.0</div><h3>ドラッグで作図</h3><p>四角形・線・円・壁・寸法を、2回のクリックでもドラッグでも描けます。3Dの面は、押してドラッグするとそのまま立ち上がります。</p></div>
+        <div class="card"><div class="kicker blue">1.9.0</div><h3>受け取った図面のPDFとIGES</h3><p>受け取ったDWGのPDFが白紙になることがあった問題を直しました。1.8.5以前では、IGESでやり取りした立体の面積と体積が誤っていることがありました。その値をお使いの場合は、一度ご確認ください。</p></div>
       </div>
       <div class="wrap faq-list" style="margin-top: 28px; max-width: none">
+        <details>
+          <summary>1.8で新しくなったところ</summary>
+          <div class="split">
+            <div class="card"><div class="kicker blue">1.8.5</div><h3>最初のサンプルは21階建ての木造オフィス</h3><p>「サンプル建物を開く」で、平面・立面・3Dと図面セットの入った21階建ての木造オフィスが開きます。</p></div>
+            <div class="card"><div class="kicker blue">1.8.5</div><h3>くっきりしたコマンドラインとAIの画像</h3><p>高さで切った画像では、切られた壁が塗りつぶされて見え、オフにしたレイヤーは入りません。1.8.4以前にコマンドラインやAIで出した画像にはオフにしたレイヤーが入っていることがあるため、使った画像を一度確認してください。</p></div>
+            <div class="card"><div class="kicker blue">1.8.5</div><h3>床より低いものも平面図に</h3><p>玄関の踏み石や池、花壇のように床より少し低いものが、その階の平面図に表示されます。</p></div>
+            <div class="card"><div class="kicker blue">1.8.5</div><h3>オフにしても残る赤ペン</h3><p>ボタンでペンをオフにしたりタブを替えたりしても、描いた線は残ります。もう一度オンにすれば続きから描けます。</p></div>
+            <div class="card"><div class="kicker blue">1.8.4</div><h3>強調表示されたコマンドがそのまま実行</h3><p>文字を打つと出る一覧で、強調表示されたコマンドが<kbd>Enter</kbd>でそのまま実行されます。</p></div>
+            <div class="card"><div class="kicker blue">1.8.4</div><h3>3Dでも平面でも太い断面線</h3><p>建物を横切って引いた断面線が、モデルの上に太く表示されます。その場でドラッグして直せ、回転や反転をすると切る位置も一緒に変わります。</p></div>
+            <div class="card"><div class="kicker blue">1.8.4</div><h3>平面では、その階に見えるものだけ</h3><p>平面で窓選択やすべて選択をすると、その階に見えるものだけが選ばれます。1.8.3以前では重なった他の階の壁まで選ばれたため、平面で複数を選んで削除したファイルは、他の階を一度確認してください。</p></div>
+            <div class="card"><div class="kicker blue">1.8.4</div><h3>読みやすい平面と屋根</h3><p>寸法の文字がほかの線に重ならず、受け取ったIFCの部屋名と番号が一緒に表示されます。勾配の緩い屋根にも棟と隅棟の線が描かれます。</p></div>
+            <div class="card"><div class="kicker blue">1.8.3</div><h3>サイズを変えても値がそろうIFC</h3><p>受け取ったIFCの窓やドアのサイズを変えると、壁の開口、枠、面積、書き出したIFCがすべて同じサイズに変わります。1.8.2以前で設計要素への変換とサイズ変更を一度に行った場合は、窓のサイズを確認してください。</p></div>
+            <div class="card"><div class="kicker blue">1.8.3</div><h3>面積が変わらない部屋</h3><p>床に段差や穴がある部屋を設計要素に変換しても、面積はそのままです。以前に変換して保存したファイルの部屋面積を使った場合は、元のIFCを開いて変換し直してください。</p></div>
+            <div class="card"><div class="kicker blue">1.8.3</div><h3>欠けのない立面と断面</h3><p>曲面壁の端、スロープの側面、丸柱、屋根の頂部まで、外形線をすべて描きます。切断高さより高い窓は、平面図に隠れ線で表示されます。</p></div>
+            <div class="card"><div class="kicker blue">1.8.3</div><h3>角まで届く壁</h3><p>屋根や傾斜した床に合わせた壁が、角まですき間なく届きます。曲面壁や傾いた壁のドアと窓も、壁に沿って正しい位置に収まります。</p></div>
+            <div class="card"><div class="kicker blue">1.8.2</div><h3>くっきり見える線</h3><p>細い線を画面で本来の太さで描きます。寸法線や通り芯、ドア・窓の記号、断面線がひと目で分かります。</p></div>
+            <div class="card"><div class="kicker blue">1.8.2</div><h3>フィート・インチのシートは米国の用紙で</h3><p>長さの単位がフィート・インチなら、シートはLetterからARCH Eまでの米国の用紙と、1/8" = 1'-0" のような縮尺を使います。AIにも単位を付けて長さを伝えられます。</p></div>
+            <div class="card"><div class="kicker blue">1.8.2</div><h3>どこで切ってもつながる曲面</h3><p>円筒のような閉じた曲面は、平面でどこを切っても途切れずにつながります。ドアや窓の多い大きな建物も、より速く編集できます。</p></div>
+            <div class="card"><div class="kicker blue">1.8.2</div><h3>ターミナルで使えるストア版</h3><p>WindowsのMicrosoft Store版でも、ターミナルで<code>supercad</code>と打つと、処理が終わるまで待ち、結果を順番に表示します。</p></div>
+            <div class="card"><div class="kicker blue">1.8.1</div><h3>Linuxで、画面なしで</h3><p>コマンドラインとAI接続（MCP）サーバーを、初めてLinux向けに出します。モデルを作り、ファイルを変換し、図面とPDFを出力します。</p></div>
+            <div class="card"><div class="kicker blue">1.8.1</div><h3>重ならない部屋名、1本で出る破線</h3><p>部屋名が家具や柱を避けて、部屋の中央に置かれます。ビューをDWGに書き出すと、撤去線や隠れ線などの破線が1本の線で出ます。</p></div>
+            <div class="card"><div class="kicker blue">1.8.1</div><h3>形鋼の断面と図面画像の縮尺</h3><p>梁と柱の断面を形鋼の一覧から選べます。図面の画像は、長さの分かる2点で縮尺を合わせます。</p></div>
+            <div class="card"><div class="kicker blue">1.8.1</div><h3>Claude Code・Codexとの接続</h3><p>コンピューターにClaude CodeやCodexがあると、接続するかを一度だけ聞きます。接続すると、使い方の説明も一緒に入ります。</p></div>
+            <div class="card"><div class="kicker blue">ファイル</div><h3>直したところだけを保存</h3><p>DWG・3DM・SKP・IFCを編集して保存しても、触れていない部分は元のファイルのまま残ります。DWGはファイルのバージョンとレイヤー、外部参照、ダイナミックブロックまで保ちます。</p></div>
+            <div class="card"><div class="kicker blue">出力</div><h3>複数の図面枠をまとめてPDFに</h3><p>図面枠がいくつもある図面を、一度で複数ページのPDFに出力します。図面に保存されたページ設定があれば、それに従います。</p></div>
+            <div class="card"><div class="kicker blue">作図</div><h3>CAD製図は1階平面図から</h3><p>CAD製図に切り替えると1階平面図がすぐに開き、階のボタンでほかの階へ移れます。壁も線のように切り（TRIM）、延ばせます（EXTEND）。</p></div>
+            <div class="card"><div class="kicker blue">作図</div><h3>ずれないドア・窓の記号</h3><p>新しい大きさを置いても、D1・W1の記号はそのままです。好きな記号を決め、タグの形も自分で描けます。</p></div>
+            <div class="card"><div class="kicker blue">構造</div><h3>描いた架構をすぐに解析</h3><p>曲げモーメント・せん断・たわみ・反力と計算書を出します。韓国基準の風荷重（KDS 41 12 00）と等価静的地震荷重（KDS 41 17 00）も作ります。設計を助ける参考値です。</p></div>
+            <div class="card"><div class="kicker blue">環境・設備</div><h3>断熱と日照、設備まで</h3><p>外皮の熱貫流率、窓ごとの冬至の日照時間、日射量を出します。給水・排水・電気のサイズを決め、工種別の平面図と系統図を描きます。</p></div>
+            <div class="card"><div class="kicker blue">動画</div><h3>シーンとウォークスルーをMP4に</h3><p>つくったシーンとウォークスルーを動画で書き出します。SCATTERで木や人を地形の上にまとめて置けます。</p></div>
+            <div class="card"><div class="kicker blue">AI</div><h3>話して頼めるAI、英語の図面</h3><p>入力欄の横のマイクを押して、話して頼みます。Macではこのコンピューターの中だけで聞き取ります。英語の画面では、図面枠と一覧表まで英語で出ます。</p></div>
+          </div>
+        </details>
         <details>
           <summary>1.7で新しくなったところ</summary>
           <div class="split">

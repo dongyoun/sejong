@@ -8,10 +8,10 @@
   <meta name="color-scheme" content="light" />
   <meta name="theme-color" content="#ffffff" />
   <title>All features — HyperSeven CAD</title>
-  <meta name="description" content="HyperSeven CAD's features on one page: briefing and regulations, the tools of each workspace (the Feature Map), structure, MEP, electrical and fire, the work after design (modules), collaboration and file formats, and AI." />
+  <meta name="description" content="HyperSeven CAD's features on one page: briefing and regulations, the tools of each workspace, structure, MEP, electrical and fire, the work after design (modules), collaboration and file formats, and AI." />
   <meta property="og:site_name" content="HyperSeven" />
   <meta property="og:title" content="All features — HyperSeven CAD" />
-  <meta property="og:description" content="HyperSeven CAD's features on one page: briefing and regulations, the tools of each workspace (the Feature Map), structure, MEP, electrical and fire, the work after design (modules), collaboration and file formats, and AI." />
+  <meta property="og:description" content="HyperSeven CAD's features on one page: briefing and regulations, the tools of each workspace, structure, MEP, electrical and fire, the work after design (modules), collaboration and file formats, and AI." />
   <meta property="og:image" content="https://hypersevenlabs.com/assets/og-en.png?v=2" />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="en_US" />
@@ -51,7 +51,7 @@
     <div class="wrap doc-head">
       <div class="kicker blue">All features · HyperSeven CAD</div>
       <h1>The app&#x27;s tools on one page</h1>
-      <p>The tools of each workspace are listed in the same order as the app's Feature Map. Tool names and descriptions are the text on the app's screen, generated from the app's code. If you are new, start with the <a href="cad-quick.html">quick guide</a>.</p>
+      <p>The tools of each workspace are listed in the same order as All tools in the app. Tool names and descriptions are the text on the app's screen, generated from the app's code. If you are new, start with the <a href="cad-quick.html">quick guide</a>.</p>
     </div>
 
     <div class="wrap doc">
@@ -61,7 +61,7 @@
           <div class="grp">At a glance</div>
           <a href="#overview">One model, many kinds of work</a>
           <a href="#plan">Briefing · regulations</a>
-          <div class="grp">Authoring — Feature Map</div>
+          <div class="grp">Authoring — All tools</div>
           <a href="#authoring">Workspaces</a>
           <a href="#ws-draft">CAD Drafting</a>
           <a href="#ws-model">3D Modeling</a>
@@ -94,8 +94,8 @@
               </tbody>
             </table>
           </div>
-          <figure><div class="window dark"><img src="../assets/manual/cad/en/q-atlas.webp" loading="lazy" width="1600" height="1004" alt="The Feature Map view of Find, with the tool groups of every workspace laid out in one window"></div><figcaption>The app's Feature Map (⌘K), in the same order as Workspaces on this page.</figcaption></figure>
-          <p>Commands you know from other programs run by that name on the command line and in Find (<kbd>⌘K</kbd>). Of the 2,919 commands of AutoCAD, Rhino, SketchUp, Revit and Archicad taken on, 2,916 are marked “works” (the main path and main options work; not compared one by one with the original), and 3 work in part. These commands run by name even when they are not on the Feature Map.</p>
+          <figure><div class="window dark"><img src="../assets/manual/cad/en/q-atlas.webp" loading="lazy" width="1600" height="1004" alt="The All tools tab of Find, with the tool groups of every workspace laid out in one window"></div><figcaption>All tools in the app (⌘K), in the same order as Workspaces on this page.</figcaption></figure>
+          <p>Commands you know from other programs run by that name on the command line and in Find (<kbd>⌘K</kbd>). Of the 2,919 commands of AutoCAD, Rhino, SketchUp, Revit and Archicad taken on, 2,916 are marked “works” (the main path and main options work; not compared one by one with the original), and 3 work in part. These commands run by name even when they are not in the tool list.</p>
         </section>
 
         <section>
@@ -128,7 +128,7 @@
 
         <section>
           <h2 id="authoring">Workspaces</h2>
-          <p>The same order and groups as the <b>Feature Map</b> in Find (<kbd>⌘K</kbd>). Within a workspace each tool is listed once, and tools whose name or job matches a tool on that workspace's rail are gathered under <b>Other ways</b> at the end. A tool found in several workspaces is listed in each of them.</p>
+          <p>The same order and groups as <b>All tools</b> in Find (<kbd>⌘K</kbd>). Within a workspace each tool is listed once, and tools whose name or job matches a tool on that workspace's rail are gathered under <b>Other ways</b> at the end. A tool found in several workspaces is listed in each of them.</p>
           <h3 id="ws-draft">CAD Drafting</h3>
           <p>Draw plan drawings with lines, circles and dimensions, like using a ruler on paper (DWG, DXF)</p>
           <div class="tbl">
@@ -291,6 +291,7 @@
                 <tr><td>Offset</td><td>Draw a loop inside a face</td></tr>
                 <tr><td>Follow me</td><td>Sweep a face along a chosen path</td></tr>
                 <tr><td>Move</td><td>Move the selection. Attached geometry stretches along</td></tr>
+                <tr><td>Copy</td><td>Like Move, but the original stays. Then type 3x to make three</td></tr>
                 <tr><td>Rotation</td><td>Rotate the selection. On a face, it turns about that face's axis</td></tr>
                 <tr><td>Scale</td><td>Drag the box handles. Corners scale uniformly, edges on two axes, faces on one</td></tr>
                 <tr><td>Eraser</td><td>Erasing an edge removes its faces too, and coplanar faces merge</td></tr>
@@ -399,7 +400,6 @@
             <table>
               <thead><tr><th>Modify</th><th>What it does</th></tr></thead>
               <tbody>
-                <tr><td>Copy</td><td>Continuous copy, array</td></tr>
                 <tr><td>Mirror</td><td>About a line through two points</td></tr>
                 <tr><td>Trim</td><td>Click the side to trim</td></tr>
                 <tr><td>Extend</td><td>Click the side to extend</td></tr>
@@ -444,6 +444,7 @@
                 <tr><td>Arc</td><td>11 ways to draw</td></tr>
                 <tr><td>Polygon</td><td>Inscribed, circumscribed, edge</td></tr>
                 <tr><td>Move</td><td>Base point and destination</td></tr>
+                <tr><td>Copy</td><td>Continuous copy, array</td></tr>
                 <tr><td>Rotation</td><td>Angle, reference angle, copy</td></tr>
                 <tr><td>Scale</td><td>Scale factor, reference length, copy</td></tr>
                 <tr><td>Offset</td><td>Distance or through point</td></tr>
