@@ -13,7 +13,7 @@ There are two ways to get it:
 - change a few paragraphs, table cells or fields without rebuilding the document
 - handle HWP, HWPX, DOCX, XLSX and PPTX with one set of commands
 - convert HWP to HWPX, DOCX, text or Markdown, and with the app to PDF
-- check an edited form against the original (`office_diff` in the MCP server)
+- check an edited form against the original (`office_diff` in the MCP server, or `diff` on the command line from version 3.5.23)
 
 It does not fit macros, documents locked for distribution (배포용 문서, which the command line and the MCP server do not open), or saving old `.doc`, `.xls` or `.ppt` files in their old format.
 
@@ -46,9 +46,9 @@ The npm command finds the app by itself, except when it came from the Microsoft 
 - Windows: `"%LOCALAPPDATA%\Programs\hyperseven-office\resources\cli\hyperseven.cmd"`
 - Windows, installed from the Microsoft Store: `"%USERPROFILE%\.hyperseven\hyperseven.cmd"`. The app writes this file the first time it is opened.
 
-Versions: PDF and page pictures need the app in version 3.5.20 or later, and Connect AI needs 3.5.21 or later. If the person has an app older than 3.5.21, use the npm command or ask them to update. With the older command line, page counts can be wrong, and a long table made with `insert_table` can run off the bottom of the page in HWP and HWPX files.
+Versions: PDF and page pictures need the app in version 3.5.20 or later, and Connect AI needs 3.5.21 or later. If the person has an app older than 3.5.21, use the npm command or ask them to update. With the older command line, page counts can be wrong, and a long table made with `insert_table` can run off the bottom of the page in HWP and HWPX files. From version 3.5.23 there is also a `diff` command, `apply` prints how much an edited table grew, and a Word table keeps its style. The npm package and the app can be at different versions, so check with `npx -y hyperseven-office --version` or the same option of the app's command line.
 
-We ran the commands in sections 2 and 3 as written with version 3.5.22: on macOS with the app, and on Windows (PowerShell) and Linux (Ubuntu) without it. The output is in Korean when `LANG` is Korean and in English otherwise. Commands and addresses are the same in every language.
+We ran the commands in sections 2 and 3 on macOS with the app (3.5.23), and as written on Windows (PowerShell) and Linux (Ubuntu) with the npm package (3.5.22). The output is in Korean when `LANG` is Korean and in English otherwise. Commands and addresses are the same in every language.
 
 ## 2. Edit part of a document
 
@@ -93,6 +93,10 @@ npx -y hyperseven-office convert filled.hwp filled.docx
 Do not send formatting. New text takes the look that is already in that spot. If the person's file has a field (누름틀), use `{"op":"fill_field","field":"성명","text":"홍길동"}`.
 
 `apply` prints the page count, for example `Pages: 1 → 3`. Text that is too long for its cell pushes the table down and can add a page. The count also works without the app. If it grew and the person did not ask for that, tell the person.
+
+If `apply` ends with exit code 1, at least one edit failed and the result is incomplete. Correct the edit that it names and run `apply` on the original again.
+
+From version 3.5.23, `diff form.hwp filled.hwp` lists what changed between two Hangul or Word files: text, table structure and styles.
 
 ### See the page (needs the app)
 
@@ -150,8 +154,9 @@ Most clients load a new MCP server only in the next session, so use the command 
 ## Limits to tell the person
 
 - `apply` writes to the file you name with `-o`. Keep the original.
-- In a Word (`.docx`) table, editing one cell can drop the link between the table and its style and change automatic column widths to fixed ones. The borders are kept on each cell. We saw this in version 3.5.22, and `office_diff` still answers `Table structure: same`. Compare how the table looks with the original, and tell the person about the change.
+- In version 3.5.22 and earlier, editing one cell of a Word (`.docx`) table can drop the link between the table and its style and change automatic column widths to fixed ones. The borders are kept on each cell, and `office_diff` still answers `Table structure: same`. Compare how the table looks with the original, and tell the person about the change. Version 3.5.23 keeps the style and the widths.
 - Page breaks can differ from Hancom Office or Microsoft Office when a font is missing on this computer.
 - Documents may hold personal data. The command line works on this computer, but what `read` prints goes to the AI service you run on.
+- **What HyperSeven Office sends.** From version 3.5.23, on a day when an AI tool or the command line uses it, it sends one message per tool: version, operating system, where it came from, how it was used, the name of the AI tool from a fixed list, and whether it is the first use of that day, week or month. It does not send documents, file names or prompts. To turn this off, create an empty file `.hyperseven/no-count` in the home folder, or set `HYPERSEVEN_NO_COUNT=1`. Details: https://hypersevenlabs.com/en/privacy
 
 Contact: hypersevenlabs@gmail.com · https://hypersevenlabs.com/en/office

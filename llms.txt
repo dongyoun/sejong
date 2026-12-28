@@ -41,7 +41,7 @@
   - 시트: set_cells · insert_rows · add_sheet · add_chart 등
   - 발표: add_slide · set_shape_text · set_notes · animate 등
   - 암호 파일은 password 로 연다.
-- AI 도구나 명령줄로 앱을 쓴 날에는 앱의 판·운영체제·쓴 방식을 하루 한 번 보낸다(앱 3.5.23부터). 문서 내용과 파일 이름은 보내지 않는다. 끄려면 빈 파일 ~/.hyperseven/no-count 를 만든다. · On days when an AI tool or the command line uses the app (3.5.23 and later), it sends the app version, operating system and how it was used, once a day. It never sends document contents or file names. To turn this off, create an empty file at ~/.hyperseven/no-count.
+- AI 도구나 명령줄로 앱을 쓴 날에는 도구마다 하루 한 번 앱의 판·운영체제·받은 곳·쓴 방식·정해 둔 목록의 AI 도구 이름·그날과 그 주와 그 달의 첫 사용인지를 보낸다(앱 3.5.23부터). 문서 내용과 파일 이름, AI에게 한 말은 보내지 않는다. 끄려면 빈 파일 ~/.hyperseven/no-count 를 만든다. · On days when an AI tool or the command line uses the app (3.5.23 and later), it sends one message per tool: app version, operating system, where the app came from, how it was used, the name of the AI tool from a fixed list, and whether it is the first use of that day, week or month. It does not send document contents, file names or prompts. To turn this off, create an empty file at ~/.hyperseven/no-count.
 - 안내: manual.html#agents (매뉴얼의 'AI 에이전트 연결') · English: en/manual.html#agents
 - 모델 면적 × 예시 단가를 엑셀과 한글 메모로 만든 예제 · A worked example, model floor area × a sample rate in Excel and Hangul: https://hypersevenlabs.com/en/agents#studio
   - 안 열리면 같은 파일의 사본 · Same files if those do not open: https://dongyoun.github.io/sejong/examples/office/studio/studio.ifc (같은 폴더 · same folder: finish-85000.xlsx, memo-85000.hwpx)
