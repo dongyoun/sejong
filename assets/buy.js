@@ -51,7 +51,8 @@
         const bad = student && !/^\S+@\S+\.\S+$/.test(mail);
         school.classList.toggle('bad', bad);
         if (bad) return input.focus();
-        const id = P.ids?.[f.dataset.buy]?.[who()];
+        // 보이는 값과 청구하는 값이 늘 같게: 날짜로 고른 때(sale·regular)의 가격 번호를 쓴다
+        const id = P.ids?.[f.dataset.buy]?.[who()]?.[today >= reg && !event ? 'regular' : 'sale'];
         if (!id || !paddle()) return;
         window.Paddle.Checkout.open({ items: [{ priceId: id, quantity: 1 }], ...(student ? { customer: { email: mail } } : {}) });
       });
