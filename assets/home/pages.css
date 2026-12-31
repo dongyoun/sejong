@@ -46,6 +46,8 @@
 
 /* 구역 */
 [data-page] main :is(.sec, .ref, .overview) { padding: clamp(76px, 8.200vw, 122px) 0 0; border: 0; background: none }
+/* 바닥 여백이 없는 구역끼리 이어지면 옛 가는 선이 글에 붙는다. 여백만으로 나눈다 (2026-12-31) */
+[data-page] main > :is(.sec:not(.soft) + .sec:not(.soft), .sec.soft + .sec.soft) { border-top: 0 }
 [data-page] .sec-head, [data-page] #plan .sec-head { grid-template-rows: 1fr auto auto; align-items: end; gap: 0 48px; margin-bottom: clamp(28px, 3vw, 44px) } [data-page] :is(.sec-head, .ref-head, .ref-end) h2 { font-size: clamp(29px, 3vw, 43px); line-height: 1.18; font-weight: var(--w2); letter-spacing: -.05em }
 [data-page] .sec-head p { font-size: 16.5px; line-height: 1.6; color: var(--text); text-wrap: pretty } [data-page] .sec-head .cnote { font-size: 14px; color: var(--muted) }
 [data-page] .duo { gap: clamp(28px, 5vw, 72px) }
@@ -103,6 +105,15 @@
 [data-page] .paste.cmd { gap: 12px } [data-page] .paste.cmd h3 { font-size: 18.5px; font-weight: var(--w3); letter-spacing: -.034em } [data-page] .paste.cmd code { font: 400 14px/1.65 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 0; color: var(--text) }
 .lib-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap); align-items: stretch; margin-top: var(--gap) } [data-page] #library .window { box-shadow: none } .lib-pair .plan { display: flex; align-items: center; padding: var(--inset); background: var(--panel) } .lib-pair .plan img { mix-blend-mode: multiply } .lib-pair .cbox { align-content: center } [data-page] .lib-pair dd a { color: var(--ink); text-decoration: none } [data-page] .lib-pair dd .fmt { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px } [data-page] .lib-pair dd a:hover .fmt { text-decoration-thickness: 2px }
 @media (max-width: 860px) { .lib-pair { grid-template-columns: minmax(0, 1fr) } }
+
+/* 맡기기 세 걸음 · 기능 목록(2026-12-31): 캐드·스튜디오·디자인 쪽이 함께 쓴다 */
+[data-page] { --flow: #2747f0 } [data-plate="cad"] { --step: #7c55e6 } [data-plate="studio"] { --flow: #7a2be4 } [data-plate="design"] { --flow: #009573 }
+.cd-steps { counter-reset: s; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 26px var(--gap); margin: clamp(26px, 3vw, 40px) 0 0; padding: 0; list-style: none }
+.cd-steps li { counter-increment: s; padding-top: 18px; border-top: 2px solid var(--step, var(--flow)) } .cd-steps b { display: block; font-size: 18.5px; font-weight: var(--w3); letter-spacing: -.034em; color: var(--ink) } .cd-steps b::before { content: counter(s); margin-right: 9px; color: var(--step, var(--flow)) } .cd-steps p { margin: 8px 0 0; font-size: 15.5px; line-height: 1.62; color: var(--text); text-wrap: pretty }
+.cd-all { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px var(--gap) } .cd-all h3 { margin: 0 0 8px; padding-top: 18px; border-top: 2px solid var(--flow); font-size: 17.5px; font-weight: var(--w3); letter-spacing: -.034em; color: var(--ink) } .cd-all ul { margin: 0; padding: 0; list-style: none } .cd-all li { padding: 8px 0; border-bottom: 1px solid var(--line-soft); font-size: 15px; line-height: 1.5; color: var(--text); text-wrap: pretty }
+@media (max-width: 980px) { .cd-all { grid-template-columns: repeat(2, minmax(0, 1fr)) } }
+@media (max-width: 760px) { .cd-steps { grid-template-columns: minmax(0, 1fr) } }
+@media (max-width: 520px) { .cd-all { grid-template-columns: minmax(0, 1fr) } }
 
 /* 문서 쪽(매뉴얼·약관·로그인·내 계정): 첫 화면이 없어 오른쪽 위에 같은 빛을 옅게 둔다 */
 [data-page] body:not(:has(.hero)) { background: radial-gradient(ellipse 34% 460px at 104% 60px, rgb(255 176 158 / .62), rgb(255 214 202 / .4) 45%, rgb(246 242 255 / .5) 72%, transparent) no-repeat, #fff }
