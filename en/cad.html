@@ -142,6 +142,7 @@
           <figcaption>Timber office. One model seen in 3D, in the level 6 plan, in the south elevation and from above. Purple marks proposals that are not final yet.</figcaption>
       </figure>
     </div>
+    
     <section class="sec" id="compare">
       <div class="wrap">
         <div class="sec-head"><h2>The work of several programs, in one app</h2><p>We picked 15 everyday building design tasks and compared them with AutoCAD, SketchUp, Rhino, Revit and Archicad.</p></div>
@@ -262,6 +263,29 @@
       </div>
     </section>
 
+    <style>
+/* 소개 칸: 잘 맞는 일, 매뉴얼 미리 보기, 필요한 컴퓨터 (scripts/site/tour.mjs, 2026-12-31) */
+.tr-fit { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px var(--gap) } .tr-fit h3 { margin: 0; padding: 18px 0 10px; border-top: 2px solid var(--ink); font-size: 18.5px; font-weight: var(--w3); letter-spacing: -.034em } .tr-fit .good h3 { border-color: var(--flow) }
+.tr-fit ul { margin: 0; padding: 0; list-style: none } .tr-fit li { padding: 12px 0; border-top: 1px solid var(--line); font-size: 15.5px; line-height: 1.6; color: var(--text); text-wrap: pretty } .tr-fit li:first-child { border-top: 0 }
+.tr-peek { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px var(--gap); margin: 0; padding: 0; list-style: none } .tr-peek > li { min-width: 0 } .tr-peek .window { margin-bottom: 20px }
+.tr-peek h3 { margin: 0 0 8px; font-size: 18.5px; font-weight: var(--w3); letter-spacing: -.034em } .tr-peek h3 a { color: var(--ink); text-decoration: none } .tr-peek h3 a:hover { text-decoration: underline; text-underline-offset: 4px }
+.tr-peek ol { margin: 0; padding: 0; list-style: none; counter-reset: n } .tr-peek ol li { position: relative; padding: 9px 0 9px 28px; border-top: 1px solid var(--line); font-size: 15.5px; line-height: 1.55; color: var(--text); counter-increment: n } .tr-peek ol li::before { content: counter(n); position: absolute; left: 2px; font-weight: 660; color: var(--muted) }
+.tr-all { margin: 32px 0 0 } .tr-all a { display: inline-block; padding: 6px 0; font-weight: 660; color: var(--ink); text-decoration: underline; text-underline-offset: 5px }
+/* 세 칸의 글줄을 맞춘다: 그림마다 높이가 조금 달라도 자리는 같게(자르지 않는다) */
+@media (min-width: 901px) { .tr-peek .window { display: grid; align-items: center; aspect-ratio: 14 / 9; background: #06070b } .tr-peek .window img { height: auto } }
+@media (max-width: 900px) { .tr-peek { grid-template-columns: minmax(0, 1fr) } }
+@media (max-width: 760px) { .tr-fit { grid-template-columns: minmax(0, 1fr) } }
+</style>
+
+    <section class="sec" id="fit">
+      <div class="wrap"><div class="sec-head"><h2>Is it right for you?</h2><p>What it does well, and what to check first.</p></div><div class="tr-fit"><div class="good"><h3>A good fit</h3><ul><li>Taking one building from 2D drawing through 3D and BIM to sheets and renders</li><li>Working with people who send DWG, SKP, 3DM and IFC files</li><li>Shaping free-form surfaces and rules with nodes, then building from the same model</li><li>Keeping plans, sections, schedules and quantities in step with one model</li><li>Class and practice alike: the same tools, the same files</li></ul></div><div class="check"><h3>Check first</h3><ul><li>The app runs on Windows 10 and 11 (64-bit) and on Mac. On Linux it is a command line and MCP server.</li><li>RVT, RFA and Grasshopper GH files open but do not save. To hand work to Revit, use IFC.</li><li>Text is left out when you save as 3DM</li><li>Zoning and U-value checks follow Korean regulations. Calculations are reference values to design with.</li></ul></div></div></div>
+    </section>
+    <section class="sec soft" id="guide">
+      <div class="wrap"><div class="sec-head"><h2>Look through the manual first</h2><p>Three walkthroughs, with a screen for each step.</p></div><ul class="tr-peek"><li><div class="window dark"><img src="../assets/manual/cad/en/g-2d-done.webp" alt="" width="1600" height="1004" loading="lazy" /></div><h3><a href="cad-manual.html#g-2d">Draw a 2D drawing</a></h3><ol><li>Draw lines by typing lengths</li><li>Trim, copy and hatch</li><li>Add dimensions and export a PDF</li></ol></li><li><div class="window dark"><img src="../assets/manual/cad/en/g-3d-hole.webp" alt="" width="1600" height="1004" loading="lazy" /></div><h3><a href="cad-manual.html#g-3d">Build a 3D model</a></h3><ol><li>Draw a shape on the ground</li><li>Push and pull it into a solid</li><li>Turn the view and check it from every side</li></ol></li><li><div class="window dark"><img src="../assets/manual/cad/en/g-bim-plan.webp" alt="" width="1600" height="1004" loading="lazy" /></div><h3><a href="cad-manual.html#g-bim">Build a house with BIM</a></h3><ol><li>Set the levels and draw the walls</li><li>Place doors and windows</li><li>Make rooms, and the schedule fills in</li></ol></li></ul><p class="tr-all"><a href="cad-manual.html">Read the full manual</a></p></div>
+    </section>
+    <section class="sec" id="computer">
+      <div class="wrap"><div class="sec-head"><h2>What you need</h2><p>The app is one file to install. Nothing else to add.</p></div><dl class="crows tr-need"><div><dt>Windows</dt><dd>Windows 10 and 11 (64-bit)</dd></div><div><dt>Mac</dt><dd>Apple silicon or Intel</dd></div><div><dt>Linux</dt><dd>Command line and MCP server, x86-64 and arm64</dd></div></dl></div>
+    </section>
     <section class="sec soft" id="more">
       <div class="wrap split">
         <div class="card">
@@ -300,7 +324,7 @@
         <p class="seven-mail mail-only"><img src="../assets/seven/letter.webp" alt="" width="44" height="44" loading="lazy" /><span>Hit a snag? Send one line, and Seven will fly it to the lab. <a data-email href="#"></a></span></p>
         <p class="legal">본 제품은 한글과컴퓨터의 한글 문서 파일(.hwp) 공개 문서를 참고하여 개발하였습니다. (This product was developed with reference to Hancom’s published HWP document file format.) Hangul and HWP are trademarks of Hancom Inc.</p>
         <p class="legal">Operated by HyperSeven Labs (Republic of Korea) · hypersevenlabs@gmail.com</p>
-        <p class="legal">© 2026 HyperSeven Labs · HyperSeven is a product of HyperSeven Labs.</p>
+        <p class="legal">© 2027 HyperSeven Labs · HyperSeven is a product of HyperSeven Labs.</p>
       </div>
       <div class="cols">
         <div>

@@ -142,6 +142,7 @@
           <figcaption>木造オフィス。ひとつのモデルを3D、6階平面、南立面、上からの図で同時に見ています。紫は、まだ確定していない提案です。</figcaption>
       </figure>
     </div>
+    
     <section class="sec" id="compare">
       <div class="wrap">
         <div class="sec-head"><h2>いくつものソフトでしていた仕事を、ひとつのアプリで</h2><p>建築設計でよく使う作業15項目を選び、AutoCAD、SketchUp、Rhino、Revit、Archicadと比べました。</p></div>
@@ -262,6 +263,29 @@
       </div>
     </section>
 
+    <style>
+/* 소개 칸: 잘 맞는 일, 매뉴얼 미리 보기, 필요한 컴퓨터 (scripts/site/tour.mjs, 2026-12-31) */
+.tr-fit { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px var(--gap) } .tr-fit h3 { margin: 0; padding: 18px 0 10px; border-top: 2px solid var(--ink); font-size: 18.5px; font-weight: var(--w3); letter-spacing: -.034em } .tr-fit .good h3 { border-color: var(--flow) }
+.tr-fit ul { margin: 0; padding: 0; list-style: none } .tr-fit li { padding: 12px 0; border-top: 1px solid var(--line); font-size: 15.5px; line-height: 1.6; color: var(--text); text-wrap: pretty } .tr-fit li:first-child { border-top: 0 }
+.tr-peek { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px var(--gap); margin: 0; padding: 0; list-style: none } .tr-peek > li { min-width: 0 } .tr-peek .window { margin-bottom: 20px }
+.tr-peek h3 { margin: 0 0 8px; font-size: 18.5px; font-weight: var(--w3); letter-spacing: -.034em } .tr-peek h3 a { color: var(--ink); text-decoration: none } .tr-peek h3 a:hover { text-decoration: underline; text-underline-offset: 4px }
+.tr-peek ol { margin: 0; padding: 0; list-style: none; counter-reset: n } .tr-peek ol li { position: relative; padding: 9px 0 9px 28px; border-top: 1px solid var(--line); font-size: 15.5px; line-height: 1.55; color: var(--text); counter-increment: n } .tr-peek ol li::before { content: counter(n); position: absolute; left: 2px; font-weight: 660; color: var(--muted) }
+.tr-all { margin: 32px 0 0 } .tr-all a { display: inline-block; padding: 6px 0; font-weight: 660; color: var(--ink); text-decoration: underline; text-underline-offset: 5px }
+/* 세 칸의 글줄을 맞춘다: 그림마다 높이가 조금 달라도 자리는 같게(자르지 않는다) */
+@media (min-width: 901px) { .tr-peek .window { display: grid; align-items: center; aspect-ratio: 14 / 9; background: #06070b } .tr-peek .window img { height: auto } }
+@media (max-width: 900px) { .tr-peek { grid-template-columns: minmax(0, 1fr) } }
+@media (max-width: 760px) { .tr-fit { grid-template-columns: minmax(0, 1fr) } }
+</style>
+
+    <section class="sec" id="fit">
+      <div class="wrap"><div class="sec-head"><h2>自分の使い方に合う?</h2><p>得意なことと、先に確かめてほしいことをまとめました。</p></div><div class="tr-fit"><div class="good"><h3>こんな使い方に向いています</h3><ul><li>1つの建物を、2D図面から3DとBIM、図面一式とレンダリングまで続けて作る</li><li>DWG、SKP、3DM、IFCのファイルをやり取りする</li><li>自由曲面とノードで形を探し、同じモデルから図面まで作る</li><li>平面、断面、一覧表、数量を1つのモデルにそろえておく</li><li>授業でも実務でも、同じツールと同じファイルを使う</li></ul></div><div class="check"><h3>先に確かめてください</h3><ul><li>アプリはWindows 10と11(64ビット)、Macで動きます。LinuxではコマンドラインとMCPサーバーです</li><li>RVT、RFA、GrasshopperのGHは開くだけです。Revitに渡すときはIFCを使います</li><li>3DMで保存すると文字は入りません</li><li>法規と熱貫流率の確認は韓国の基準です。計算は設計を助ける参考値です</li></ul></div></div></div>
+    </section>
+    <section class="sec soft" id="guide">
+      <div class="wrap"><div class="sec-head"><h2>先にマニュアルをのぞいてみる</h2><p>手順ごとに画面が付いた3つのガイドです(英語)。</p></div><ul class="tr-peek"><li><div class="window dark"><img src="../assets/manual/cad/en/g-2d-done.webp" alt="" width="1600" height="1004" loading="lazy" /></div><h3><a href="../en/cad-manual.html#g-2d">2D図面を描く</a></h3><ol><li>長さを入力しながら線を引きます</li><li>切って、複製して、ハッチングを入れます</li><li>寸法を付けてPDFで書き出します</li></ol></li><li><div class="window dark"><img src="../assets/manual/cad/en/g-3d-hole.webp" alt="" width="1600" height="1004" loading="lazy" /></div><h3><a href="../en/cad-manual.html#g-3d">3Dモデルを作る</a></h3><ol><li>地面に形を描きます</li><li>押し引きして立体にします</li><li>回しながらすべての面を確かめます</li></ol></li><li><div class="window dark"><img src="../assets/manual/cad/en/g-bim-plan.webp" alt="" width="1600" height="1004" loading="lazy" /></div><h3><a href="../en/cad-manual.html#g-bim">BIMで家を建てる</a></h3><ol><li>階を決めて壁を描きます</li><li>ドアと窓を付けます</li><li>部屋を作ると一覧表が埋まります</li></ol></li></ul><p class="tr-all"><a href="../en/cad-manual.html">マニュアルをすべて見る(英語)</a></p></div>
+    </section>
+    <section class="sec" id="computer">
+      <div class="wrap"><div class="sec-head"><h2>必要なもの</h2><p>インストールするのはファイル1つ。追加するものはありません。</p></div><dl class="crows tr-need"><div><dt>Windows</dt><dd>Windows 10と11(64ビット)</dd></div><div><dt>Mac</dt><dd>AppleシリコンとIntel</dd></div><div><dt>Linux</dt><dd>コマンドラインとMCPサーバー、x86-64とarm64</dd></div></dl></div>
+    </section>
     <section class="sec soft" id="more">
       <div class="wrap split">
         <div class="card">
@@ -300,7 +324,7 @@
         <p class="seven-mail mail-only"><img src="../assets/seven/letter.webp" alt="" width="44" height="44" loading="lazy" /><span>使っていて引っかかった一行、セブンが研究所へ届けます。 <a data-email href="#"></a></span></p>
         <p class="legal">본 제품은 한글과컴퓨터의 한글 문서 파일(.hwp) 공개 문서를 참고하여 개발하였습니다.（本製品は、Hancom社が公開しているHWP文書ファイル形式の資料を参考に開発しました。）HangulおよびHWPはHancom社の商標です。</p>
         <p class="legal">運営：HyperSeven Labs（韓国）· hypersevenlabs@gmail.com</p>
-        <p class="legal">© 2026 HyperSeven Labs · HyperSeven は HyperSeven Labs の製品です。</p>
+        <p class="legal">© 2027 HyperSeven Labs · HyperSeven は HyperSeven Labs の製品です。</p>
       </div>
       <div class="cols">
         <div>

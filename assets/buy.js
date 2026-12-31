@@ -38,6 +38,9 @@
       if (!apps.some((s) => s.id === app)) app = apps[0].id;
       apps.forEach((s) => (s.hidden = s.id !== app));
       box.querySelectorAll('[data-tab]').forEach((x) => (x.dataset.tab === app ? x.setAttribute('aria-current', 'true') : x.removeAttribute('aria-current')));
+      // 좁은 화면에서는 고른 앱 이름이 가운데로 오게 줄만 옆으로 민다(쪽은 움직이지 않는다)
+      const tab = box.querySelector('[aria-current]'), row = tab?.parentElement;
+      if (row) row.scrollLeft += tab.getBoundingClientRect().left - row.getBoundingClientRect().left - (row.clientWidth - tab.offsetWidth) / 2;
     };
     show(location.hash.slice(1) || q.get('app'));
     addEventListener('hashchange', () => show(location.hash.slice(1)));

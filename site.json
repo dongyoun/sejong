@@ -27,6 +27,7 @@
       "playStore": ""
     }
   },
+  "tour": ["cad", "office"],
   "webAccount": true,
   "verify": {
     "google-site-verification": "wkoWrRZsDibrETesO2gaxx5NlfQxjyRj25LeMOwFz4M",
