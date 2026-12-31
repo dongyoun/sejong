@@ -56,7 +56,7 @@
   </header>
 
 <style>
-/* 하이퍼세븐 스튜디오 쪽에만 쓰는 모양. .st-term 은 명령줄 도구를 실제로 돌린 결과를 옮긴 것이다(2026-12-27, 스튜디오 팀) */
+/* 하이퍼세븐 스튜디오 쪽에만 쓰는 모양. .st-term 은 명령줄 도구를 실제로 돌린 결과를 줄여 옮긴 예다(2026-12-27, 스튜디오 팀. listen 은 균형과 트랙별 줄이 더 나온다) */
 [data-plate="studio"] .source { background: url(../assets/brand/icon-studio.svg) center / contain no-repeat }
 [data-plate="studio"] [data-os="mac"] .btn.os { background: #141418; color: #fff } [data-plate="studio"] [data-os="mac"] .btn.os[href]:hover { background: #000 }
 [data-page] .st-note { margin: 0; text-align: left; padding: 8px 2px 0; font-size: 14px; color: var(--muted) }
@@ -107,7 +107,7 @@
     <section class="sec" id="ai">
       <div class="wrap">
         <div class="sec-head"><h2>AIに任せて、別の仕事を</h2><p>いつものAIアプリに曲を頼みましょう。Studioを開いていなくても、AIが楽器を選んで音符を書きます。</p></div>
-        <div class="gallery"><figure><div class="st-term" role="img" aria-label="AIがコマンドラインで曲を書いた結果"><pre><b>$ hsstudio write first.madi ops.json</b>
+        <div class="gallery"><figure><div class="st-term" role="img" aria-label="AIがコマンドラインで曲を書く様子を短くまとめた例"><pre><b>$ hsstudio write first.madi ops.json</b>
 added Keys → Velour Tines
 Keys: 48 notes in bars 1-4
 added Bass → Darkblack Bass
@@ -117,10 +117,9 @@ Drums: 64 notes in bars 1-4
 
 <b>$ hsstudio listen first.madi</b>
 loudness -14 LUFS, true peak -1.1 dB
-nothing stands out
 
 <b>$ hsstudio open first.madi</b></pre></div></figure><figure><div class="window dark"><img src="../assets/studio/notes.webp" alt="ピアノロール — 音の高さと長さ、下は音ごとの強さ" width="1600" height="913" loading="lazy" /></div></figure></div>
-        <ol class="cd-steps"><li><b>任せる</b><p>「84 BPMで、深夜に合うゆっくりした曲を書いて」。いつものAIアプリに文章で頼みます。</p></li><li><b>別の仕事をする</b><p>その間にAIがトラックを重ね、音量とバランスを測って目立ちすぎるところを直します。パソコンとAIアプリは起動したままにしてください。</p></li><li><b>戻って仕上げる</b><p>アプリで曲を開くと、すべての音が音符で並んでいます。音も、楽器も、音色も変えられます。</p></li></ol>
+        <ol class="cd-steps"><li><b>任せる</b><p>「84 BPMで、深夜に合うゆっくりした曲を書いて」。いつものAIアプリに文章で頼みます。</p></li><li><b>別の仕事をする</b><p>その間にAIがトラックを重ね、音量とバランスを測って目立ちすぎるところを直します。パソコンとAIアプリは起動したままにしてください。</p></li><li><b>戻って仕上げる</b><p>アプリで曲を開くと、すべての音が音符で並んでいます。音も、楽器も、音色も変えられます。自分で直した小節をAIが上書きしようとすると、そこで止まります。</p></li></ol>
         <div class="asks"><span class="asks-h">こんなふうに頼めます</span><span class="ask">「サビにベースを足して」</span><span class="ask">「ドラムを少し後ろにずらして」</span><span class="ask">「ピアノをカセットの音にして」</span></div>
       </div>
       <div class="wrap split">

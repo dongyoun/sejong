@@ -56,7 +56,7 @@
   </header>
 
 <style>
-/* 하이퍼세븐 스튜디오 쪽에만 쓰는 모양. .st-term 은 명령줄 도구를 실제로 돌린 결과를 옮긴 것이다(2026-12-27, 스튜디오 팀) */
+/* 하이퍼세븐 스튜디오 쪽에만 쓰는 모양. .st-term 은 명령줄 도구를 실제로 돌린 결과를 줄여 옮긴 예다(2026-12-27, 스튜디오 팀. listen 은 균형과 트랙별 줄이 더 나온다) */
 [data-plate="studio"] .source { background: url(assets/brand/icon-studio.svg) center / contain no-repeat }
 [data-plate="studio"] [data-os="mac"] .btn.os { background: #141418; color: #fff } [data-plate="studio"] [data-os="mac"] .btn.os[href]:hover { background: #000 }
 [data-page] .st-note { margin: 0; text-align: left; padding: 8px 2px 0; font-size: 14px; color: var(--muted) }
@@ -107,7 +107,7 @@
     <section class="sec" id="ai">
       <div class="wrap">
         <div class="sec-head"><h2>AI에게 맡기고, <br>다른 일을 하세요</h2><p>쓰던 AI 앱에 곡을 부탁하세요. 스튜디오를 열어 두지 않아도 AI가 악기를 골라 음표를 적습니다.</p></div>
-        <div class="gallery"><figure><div class="st-term" role="img" aria-label="AI가 명령줄로 곡을 쓴 결과"><pre><b>$ hsstudio write first.madi ops.json</b>
+        <div class="gallery"><figure><div class="st-term" role="img" aria-label="AI가 명령줄로 곡을 쓰는 모습을 줄여서 보인 예"><pre><b>$ hsstudio write first.madi ops.json</b>
 added Keys → Velour Tines
 Keys: 48 notes in bars 1-4
 added Bass → Darkblack Bass
@@ -117,10 +117,9 @@ Drums: 64 notes in bars 1-4
 
 <b>$ hsstudio listen first.madi</b>
 loudness -14 LUFS, true peak -1.1 dB
-nothing stands out
 
 <b>$ hsstudio open first.madi</b></pre></div></figure><figure><div class="window dark"><img src="assets/studio/notes.webp" alt="피아노 롤 — 음의 높이와 길이, 아래는 음마다의 세기" width="1600" height="913" loading="lazy" /></div></figure></div>
-        <ol class="cd-steps"><li><b>맡기기</b><p>“84 BPM, 늦은 밤에 어울리는 느린 곡을 써 줘.” 쓰던 AI 앱에 글로 맡깁니다.</p></li><li><b>다른 일 하기</b><p>그사이 AI가 트랙을 쌓고, 곡의 음량과 균형을 재어 튀는 곳을 고칩니다. 컴퓨터와 AI 앱은 켜 두세요.</p></li><li><b>돌아와서 다듬기</b><p>곡을 앱에서 열면 모든 소리가 음표로 놓여 있습니다. 음도, 악기도, 소리도 바꾸세요.</p></li></ol>
+        <ol class="cd-steps"><li><b>맡기기</b><p>“84 BPM, 늦은 밤에 어울리는 느린 곡을 써 줘.” 쓰던 AI 앱에 글로 맡깁니다.</p></li><li><b>다른 일 하기</b><p>그사이 AI가 트랙을 쌓고, 곡의 음량과 균형을 재어 튀는 곳을 고칩니다. 컴퓨터와 AI 앱은 켜 두세요.</p></li><li><b>돌아와서 다듬기</b><p>곡을 앱에서 열면 모든 소리가 음표로 놓여 있습니다. 음도, 악기도, 소리도 바꾸세요. 직접 고친 마디를 AI가 덮어쓰려 하면 멈춥니다.</p></li></ol>
         <div class="asks"><span class="asks-h">이렇게 부탁해 보세요</span><span class="ask">“후렴에 베이스를 더해 줘”</span><span class="ask">“드럼을 조금 뒤로 밀어 줘”</span><span class="ask">“피아노를 카세트 소리로 바꿔 줘”</span></div>
       </div>
       <div class="wrap split">

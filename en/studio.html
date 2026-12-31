@@ -56,7 +56,7 @@
   </header>
 
 <style>
-/* 하이퍼세븐 스튜디오 쪽에만 쓰는 모양. .st-term 은 명령줄 도구를 실제로 돌린 결과를 옮긴 것이다(2026-12-27, 스튜디오 팀) */
+/* 하이퍼세븐 스튜디오 쪽에만 쓰는 모양. .st-term 은 명령줄 도구를 실제로 돌린 결과를 줄여 옮긴 예다(2026-12-27, 스튜디오 팀. listen 은 균형과 트랙별 줄이 더 나온다) */
 [data-plate="studio"] .source { background: url(../assets/brand/icon-studio.svg) center / contain no-repeat }
 [data-plate="studio"] [data-os="mac"] .btn.os { background: #141418; color: #fff } [data-plate="studio"] [data-os="mac"] .btn.os[href]:hover { background: #000 }
 [data-page] .st-note { margin: 0; text-align: left; padding: 8px 2px 0; font-size: 14px; color: var(--muted) }
@@ -107,7 +107,7 @@
     <section class="sec" id="ai">
       <div class="wrap">
         <div class="sec-head"><h2>Hand it to AI. Get on with something else.</h2><p>Ask for a song in the AI app you already use. It picks the instruments and writes the notes, even when Studio is not open.</p></div>
-        <div class="gallery"><figure><div class="st-term" role="img" aria-label="The result of an AI writing a song from the command line"><pre><b>$ hsstudio write first.madi ops.json</b>
+        <div class="gallery"><figure><div class="st-term" role="img" aria-label="A shortened example of an AI writing a song from the command line"><pre><b>$ hsstudio write first.madi ops.json</b>
 added Keys → Velour Tines
 Keys: 48 notes in bars 1-4
 added Bass → Darkblack Bass
@@ -117,10 +117,9 @@ Drums: 64 notes in bars 1-4
 
 <b>$ hsstudio listen first.madi</b>
 loudness -14 LUFS, true peak -1.1 dB
-nothing stands out
 
 <b>$ hsstudio open first.madi</b></pre></div></figure><figure><div class="window dark"><img src="../assets/studio/notes.webp" alt="Piano roll: pitch and length of every note, with its velocity below" width="1600" height="913" loading="lazy" /></div></figure></div>
-        <ol class="cd-steps"><li><b>Hand it over</b><p>“Write a slow late-night song at 84 BPM.” Ask in the AI app you already use.</p></li><li><b>Do something else</b><p>AI builds up the tracks, measures loudness and balance, and fixes what stands out. Leave the computer and the AI app on.</p></li><li><b>Come back and shape it</b><p>Open the song in the app and every sound is a note. Change the notes, the instruments and the sound.</p></li></ol>
+        <ol class="cd-steps"><li><b>Hand it over</b><p>“Write a slow late-night song at 84 BPM.” Ask in the AI app you already use.</p></li><li><b>Do something else</b><p>AI builds up the tracks, measures loudness and balance, and fixes what stands out. Leave the computer and the AI app on.</p></li><li><b>Come back and shape it</b><p>Open the song in the app and every sound is a note. Change the notes, the instruments and the sound. AI stops before it writes over bars you edited.</p></li></ol>
         <div class="asks"><span class="asks-h">Try asking</span><span class="ask">“Add a bass line to the chorus”</span><span class="ask">“Push the drums back a little”</span><span class="ask">“Put the piano on a cassette”</span></div>
       </div>
       <div class="wrap split">
