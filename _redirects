@@ -2,19 +2,27 @@
 # 중국어 쪽은 없앴다 (2026-11-06) — 이미 알려진 /zh/ 주소는 같은 쪽의 영어판으로
 /zh /en/ 301
 /zh/* /en/:splat 301
-# 무료 공개(2026-11-17): 요금·환불·결제 쪽은 가려 둠 — 결제를 열면 아래 줄들을 지운다 (site-src/paid/README.md)
-/pricing /support 302
-/pricing.html /support 302
-/en/pricing /en/support 302
-/en/pricing.html /en/support 302
-/refund /terms 302
-/refund.html /terms 302
-/en/refund /en/terms 302
-/en/refund.html /en/terms 302
-/pay /support 302
-/pay.html /support 302
-/en/pay /en/support 302
-/en/pay.html /en/support 302
+# 응원 쪽은 2026-12-31 에 내렸다(유료 출시 준비). 앱의 응원 단추와 옛 주소는 첫 화면으로. 값 쪽(/pricing)과 결제 쪽(/pay)은 판매를 시작하는 날 연다
+/support / 302
+/support.html / 302
+/en/support /en/ 302
+/en/support.html /en/ 302
+/ja/support /ja/ 302
+/ja/support.html /ja/ 302
+/pricing / 302
+/pricing.html / 302
+/en/pricing /en/ 302
+/en/pricing.html /en/ 302
+/ja/pricing /ja/ 302
+/ja/pricing.html /ja/ 302
+/pay / 302
+/pay.html / 302
+/en/pay /en/ 302
+/en/pay.html /en/ 302
+/ja/pay /ja/ 302
+/ja/pay.html /ja/ 302
+/ja/refund /en/refund 302
+/ja/refund.html /en/refund 302
 # 11-16 약관은 11-25 무료판 시행으로 내렸다 (보관: site-src/paid/*/terms-2026-11-16.html) — 옛 주소는 지금 약관으로
 /terms-2026-11-16 /terms 302
 /terms-2026-11-16.html /terms 302

@@ -9,7 +9,7 @@
     ko: {
       apple: 'Apple로 로그인', google: 'Google 계정으로 로그인', kakao: '카카오 로그인', dev: '시험 계정으로 계속하기',
       pApple: 'Apple', pGoogle: 'Google', pKakao: '카카오', pDev: '시험 계정',
-      office: '하이퍼세븐 오피스', cad: '하이퍼세븐 캐드', web: '홈페이지',
+      office: '하이퍼세븐 오피스', cad: '하이퍼세븐 캐드', studio: '하이퍼세븐 스튜디오', design: '하이퍼세븐 디자인', web: '홈페이지',
       off: '지금은 로그인을 받지 않습니다. 잠시 뒤에 다시 와 주세요.',
       fromApp: (w) => `이 브라우저는 ${w} 계정으로 로그인돼 있습니다. 앱과 같은 계정인지 확인해 주세요. 다르면 로그아웃한 뒤 앱에서 쓰는 방법으로 로그인하세요.`, toAcct: '이 계정의 내 계정 보기',
       err: { cancelled: '로그인을 취소했습니다.', provider: '로그인 서비스에서 문제가 생겼습니다. 잠시 뒤 다시 해 주세요.', verify: '로그인을 확인하지 못했습니다. 다시 해 주세요.', expired: '로그인 시간이 지났거나 다른 창에서 시작한 로그인입니다. 다시 해 주세요.', auth: '먼저 로그인해 주세요.', 'merge-conflict': '두 계정을 바로 합칠 수 없습니다. 이메일로 알려 주시면 함께 정리하겠습니다.', 'merge-failed': '두 계정을 합치지 못했습니다. 잠시 뒤 다시 해 주세요.', net: '서버에 닿지 못했습니다. 인터넷 연결을 확인하고 다시 해 주세요.', changed: '다른 탭에서 계정이 바뀌었습니다. 쪽을 새로 읽었으니 다시 확인해 주세요.', reauth: '로그인 방법을 이으려면 먼저 이 계정으로 다시 로그인해 주세요.', 'reauth-other': '다른 계정의 로그인이라 아무것도 바꾸지 않았습니다. 이 계정에 이어진 방법으로 다시 로그인해 주세요.', 'last-one': '마지막 남은 로그인 방법은 끊을 수 없습니다.' },
@@ -22,7 +22,7 @@
       open: '제품 보기', download: '내려받기',
       here: '이 브라우저', signout: '로그아웃', linkBtn: '잇기', unlink: '끊기', linkedAt: (d) => `${d}에 이음`,
       unknownDevice: '이름 없는 기기', confirmUnlink: (p) => `${p} 로그인을 끊을까요? 다음부터 ${p}(으)로는 이 계정에 들어올 수 없습니다.`, unlinkSame: (m) => `이 계정의 다른 로그인 방법에도 같은 메일(${m})이 있어서, 다음에 이 방법으로 로그인하면 그 메일로 다시 이 계정에 이어질 수 있습니다.`,
-      confirmAll: '모든 기기에서 로그아웃할까요? 오피스·캐드에서도 다시 로그인해야 합니다.',
+      confirmAll: '모든 기기에서 로그아웃할까요? 앱에서도 다시 로그인해야 합니다.',
       st: { active: '사용 중', trialing: '체험 중', past_due: '결제 확인 중', paused: '멈춤', canceled: '해지됨', paid: '완료', refunded: '환불됨', revoked: '해지됨' }, until: (d) => `${d}까지`,
       seats: (n) => `${n}대`, serialNo: '시리얼',
       sw: { title: '앱에서 연 하이퍼세븐 계정', lead: '이 계정으로 홈페이지에 로그인합니다.', current: (w) => `지금 이 브라우저는 ${w}(으)로 로그인돼 있습니다. 계속하면 위 계정으로 바꿉니다.`, go: '이 계정으로 계속', cancel: '취소', expired: '앱에서 넘어온 시간이 지났습니다. 앱에서 다시 눌러 주세요.' },
@@ -31,7 +31,7 @@
     en: {
       apple: 'Sign in with Apple', google: 'Sign in with Google', kakao: 'Login with Kakao', dev: 'Continue with a test account',
       pApple: 'Apple', pGoogle: 'Google', pKakao: 'Kakao', pDev: 'Test account',
-      office: 'HyperSeven Office', cad: 'HyperSeven CAD', web: 'Website',
+      office: 'HyperSeven Office', cad: 'HyperSeven CAD', studio: 'HyperSeven Studio', design: 'HyperSeven Design', web: 'Website',
       off: 'Sign-in is not open right now. Please come back a little later.',
       fromApp: (w) => `This browser is signed in as ${w}. Check that this is the same account as in the app. If not, sign out and sign in with the method you use in the app.`, toAcct: 'Open this account',
       err: { cancelled: 'Sign-in was cancelled.', provider: 'The sign-in service had a problem. Please try again shortly.', verify: 'We could not verify the sign-in. Please try again.', expired: 'The sign-in timed out or was started in another window. Please try again.', auth: 'Please sign in first.', 'merge-conflict': 'These two accounts cannot be combined automatically. Email us and we will sort it out together.', 'merge-failed': 'The accounts could not be combined. Please try again shortly.', net: 'Could not reach the server. Check your connection and try again.', changed: 'The account changed in another tab. This page has been reloaded, so please check again.', reauth: 'To add a sign-in method, sign in to this account again first.', 'reauth-other': 'That sign-in belongs to a different account, so nothing changed. Sign in again with a method linked to this account.', 'last-one': 'You cannot remove your last sign-in method.' },
@@ -44,7 +44,7 @@
       open: 'Product page', download: 'Download',
       here: 'This browser', signout: 'Sign out', linkBtn: 'Connect', unlink: 'Remove', linkedAt: (d) => `Connected ${d}`,
       unknownDevice: 'Unnamed device', confirmUnlink: (p) => `Remove ${p} sign-in? You will no longer be able to open this account with ${p}.`, unlinkSame: (m) => `Another sign-in method on this account uses the same email (${m}), so signing in with this method later may connect it to this account again through that email.`,
-      confirmAll: 'Sign out on every device? You will need to sign in again in Office and CAD.',
+      confirmAll: 'Sign out on every device? You will need to sign in again in each app.',
       st: { active: 'Active', trialing: 'Trial', past_due: 'Payment pending', paused: 'Paused', canceled: 'Cancelled', paid: 'Paid', refunded: 'Refunded', revoked: 'Revoked' }, until: (d) => `until ${d}`,
       seats: (n) => `${n} device${n > 1 ? 's' : ''}`, serialNo: 'Serial',
       sw: { title: 'HyperSeven account opened from the app', lead: 'You will be signed in to the website with this account.', current: (w) => `This browser is signed in as ${w}. Continue to switch to the account above.`, go: 'Continue with this account', cancel: 'Cancel', expired: 'The link from the app has expired. Please press it again in the app.' },
@@ -53,7 +53,7 @@
     ja: {
       apple: 'Appleでサインイン', google: 'Googleでログイン', kakao: 'カカオログイン', dev: 'テストアカウントで続ける',
       pApple: 'Apple', pGoogle: 'Google', pKakao: 'カカオ', pDev: 'テストアカウント',
-      office: 'HyperSeven Office', cad: 'HyperSeven CAD', web: 'ウェブサイト',
+      office: 'HyperSeven Office', cad: 'HyperSeven CAD', studio: 'HyperSeven Studio', design: 'HyperSeven Design', web: 'ウェブサイト',
       off: 'ただいまログインを受け付けていません。しばらくしてからお試しください。',
       fromApp: (w) => `このブラウザは ${w} でログインしています。アプリと同じアカウントか確かめてください。違う場合はログアウトして、アプリで使う方法でログインしてください。`, toAcct: 'このアカウントを開く',
       err: { cancelled: 'ログインをキャンセルしました。', provider: 'ログインサービスで問題が起きました。しばらくしてからお試しください。', verify: 'ログインを確認できませんでした。もう一度お試しください。', expired: 'ログインの有効時間が過ぎたか、別のウィンドウで始めたログインです。もう一度お試しください。', auth: '先にログインしてください。', 'merge-conflict': 'この二つのアカウントは自動ではまとめられません。メールでご連絡ください。', 'merge-failed': 'アカウントをまとめられませんでした。しばらくしてからお試しください。', net: 'サーバーに接続できませんでした。接続を確認してもう一度お試しください。', changed: '別のタブでアカウントが変わりました。ページを読み込み直したので、もう一度確認してください。', reauth: 'ログイン方法をつなぐには、まずこのアカウントにもう一度ログインしてください。', 'reauth-other': '別のアカウントのログインだったため、何も変えていません。このアカウントにつながった方法でもう一度ログインしてください。', 'last-one': '最後のログイン方法は外せません。' },
@@ -66,7 +66,7 @@
       open: '製品ページ', download: 'ダウンロード',
       here: 'このブラウザ', signout: 'ログアウト', linkBtn: 'つなぐ', unlink: '外す', linkedAt: (d) => `${d} につないだ`,
       unknownDevice: '名前のない端末', confirmUnlink: (p) => `${p} のログインを外しますか？ 今後 ${p} ではこのアカウントに入れません。`, unlinkSame: (m) => `このアカウントの別のログイン方法にも同じメール(${m})があるため、次にこの方法でログインすると、そのメールで再びこのアカウントにつながることがあります。`,
-      confirmAll: 'すべての端末でログアウトしますか？ Office と CAD でももう一度ログインが必要です。',
+      confirmAll: 'すべての端末でログアウトしますか？ アプリでももう一度ログインが必要です。',
       st: { active: '利用中', trialing: '体験中', past_due: '支払い確認中', paused: '停止中', canceled: '解約済み', paid: '完了', refunded: '返金済み', revoked: '無効' }, until: (d) => `${d} まで`,
       seats: (n) => `${n} 台`, serialNo: 'シリアル',
       sw: { title: 'アプリから開いた HyperSeven アカウント', lead: 'このアカウントでウェブサイトにログインします。', current: (w) => `このブラウザは今 ${w} でログインしています。続けると上のアカウントに切り替わります。`, go: 'このアカウントで続ける', cancel: 'キャンセル', expired: 'アプリからのリンクの有効時間が過ぎました。アプリでもう一度押してください。' },
@@ -110,15 +110,15 @@
   const root = document.querySelector('[data-acct-page]');
   if (!root) return;
 
-  // ───────── 앱 로그인을 마친 쪽 (/signed-in?app=office|cad&r=ok|no|retry) ─────────
+  // ───────── 앱 로그인을 마친 쪽 (/signed-in?app=office|cad|studio|design&r=ok|no|retry) ─────────
   // 앱의 127.0.0.1 받는 곳이 code 를 받은 뒤 브라우저를 여기로 보낸다 — 주소에 code·토큰은 없다 (12-13 로그인 통일)
   if (root.dataset.acctPage === 'signed-in') {
-    const APP = { office: { ko: '하이퍼세븐 오피스', en: 'HyperSeven Office', ja: 'HyperSeven Office' }, cad: { ko: '하이퍼세븐 캐드', en: 'HyperSeven CAD', ja: 'HyperSeven CAD' } };
+    const APP = { office: { ko: '하이퍼세븐 오피스', en: 'HyperSeven Office', ja: 'HyperSeven Office' }, cad: { ko: '하이퍼세븐 캐드', en: 'HyperSeven CAD', ja: 'HyperSeven CAD' }, studio: { ko: '하이퍼세븐 스튜디오', en: 'HyperSeven Studio', ja: 'HyperSeven Studio' }, design: { ko: '하이퍼세븐 디자인', en: 'HyperSeven Design', ja: 'HyperSeven Design' } };
     // '성공'은 앱이 토큰을 받아 저장한 뒤에 앱이 알린다 — 이 쪽은 '브라우저 쪽을 마쳤다'만 말한다 (주소만으로 열 수 있으니, 아스트라 6차 리뷰)
     const r = ['ok', 'no', 'retry'].includes(q.get('r')) ? q.get('r') : 'neutral';
     const name = (APP[q.get('app')] || {})[LANG];
     if (r === 'ok' && !name) return; // 앱 이름을 모르면 그냥 '앱으로 돌아가세요'
-    if (name && LANG === 'ko') root.querySelectorAll('[data-app]').forEach((x) => x.nextSibling && (x.nextSibling.textContent = x.nextSibling.textContent.replace(/^으로/, '로'))); // 오피스·캐드는 받침 없음
+    if (name && LANG === 'ko' && q.get('app') !== 'design') root.querySelectorAll('[data-app]').forEach((x) => x.nextSibling && (x.nextSibling.textContent = x.nextSibling.textContent.replace(/^으로/, '로'))); // 디자인만 받침이 있다
     root.querySelectorAll('[data-done]').forEach((d) => (d.hidden = d.dataset.done !== r));
     if (name) root.querySelectorAll('[data-app]').forEach((x) => (x.textContent = name));
     cleanUrl();
