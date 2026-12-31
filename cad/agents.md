@@ -74,6 +74,8 @@ The command line is then at:
 
 With Node.js 18 or later, `npx -y hyperseven-cad` works on macOS and Windows too. It finds the installed app in any of these places and passes the rest of the line on to it, for example `npx -y hyperseven-cad run house.json -o house.ifc`. `npx -y hyperseven-cad where` prints the path it found. If PowerShell answers that running scripts is disabled, write `npx.cmd`.
 
+To change a building file you received, such as a window in an IFC file, do not rebuild it. Go to [Change an IFC file you received](#change-an-ifc-file-you-received).
+
 ## 2. Build a two-storey house
 
 Units are metres and degrees. From version 1.8.2 a length can also carry its unit as text, such as `"300mm"` or `"12'-6\""`. Plan north is +y. `$3` is the id made by op number 3, counting from 0. `$3.ids.0` is the first id when an op makes several. Walls from `arch.walls.rect` come in the order south, east, north, west, and each wall starts at its counterclockwise corner, so an `offset` counts from there to the near edge of the door or window. `arch.wall.attach` carries walls up to the underside of a pitched roof; without it there is a gap under the roof. The whole file is applied together: if one op fails, nothing is saved, the exit code is 1, and the message names the op. A wall axis is the middle of the wall, so a 10 × 8 m house with 0.2 m walls has its axes at 0.1 and 9.9. The plan drawings measure from axis to axis too, so this house is marked 9800 × 7800 there. The top of a slab is at its level, so walls below a 0.2 m slab are 0.2 m shorter than the storey.
@@ -193,7 +195,9 @@ This needs version 1.8.3 or later. Up to 1.8.2, a window that was converted and 
 "$CAD" run fix.json --base received.sd -o changed.ifc
 ```
 
-The window, its opening in the wall and its width in the properties change together, and every element keeps its GlobalId. Leave out `ids` in `bim.promote`: when only some walls are converted, the doors and windows in the other walls lose their link to the wall in the IFC, and the output says so under `lost`. If the shape of an element does not match after converting, the app keeps the received shape and counts it under `kept` in the first line of the output. `changed_quantities` lists the quantities that differ from the received file, which can include walls that you did not touch. Tell the person about all three, and keep the received file.
+The window, its opening in the wall and its width in the properties change together. Elements with a shape keep their GlobalId. Parent elements, such as a wall made of parts, and elements without a shape can be missing from the result, so compare the ids with the received file. Leave out `ids` in `bim.promote`: every door and window then stays linked to its wall. It converts all elements, so a few quantities of walls you did not touch can differ from the received file. If those numbers have to stay as received, give `ids` with only the wall and all of its doors and windows, and look at `lost` in the output. When `lost` is empty, use that result. When it names openings, doors and windows in the other walls have lost their link to the wall in the IFC, so run it again without `ids`. If the shape of an element does not match after converting, the app keeps the received shape and counts it under `kept` in the first line of the output. `changed_quantities` lists the quantities that differ from the received file, which can include walls that you did not touch. Tell the person about all three, and keep the received file.
+
+Then open the result and compare the window, its opening and its wall with the received file: their ids, their sizes, and where the window sits in the thickness of the wall. In one received file, the window we widened came back 45 mm thinner and 35 mm off its place in the wall, although its width was right. Report such a difference before you hand over the file.
 
 ### Feet and inches
 

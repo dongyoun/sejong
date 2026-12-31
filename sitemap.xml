@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://hypersevenlabs.com/agents</loc></url>
+  <url><loc>https://hypersevenlabs.com/agents/ifc-window</loc></url>
+  <url><loc>https://hypersevenlabs.com/agents/stair-section</loc></url>
+  <url><loc>https://hypersevenlabs.com/agents/two-rooms</loc></url>
   <url><loc>https://hypersevenlabs.com/business</loc></url>
   <url><loc>https://hypersevenlabs.com/cad-features</loc></url>
   <url><loc>https://hypersevenlabs.com/cad-manual</loc></url>
@@ -21,6 +24,9 @@
   <url><loc>https://hypersevenlabs.com/summer-creek</loc></url>
   <url><loc>https://hypersevenlabs.com/terms</loc></url>
   <url><loc>https://hypersevenlabs.com/en/agents</loc></url>
+  <url><loc>https://hypersevenlabs.com/en/agents/ifc-window</loc></url>
+  <url><loc>https://hypersevenlabs.com/en/agents/stair-section</loc></url>
+  <url><loc>https://hypersevenlabs.com/en/agents/two-rooms</loc></url>
   <url><loc>https://hypersevenlabs.com/en/business</loc></url>
   <url><loc>https://hypersevenlabs.com/en/cad-features</loc></url>
   <url><loc>https://hypersevenlabs.com/en/cad-manual</loc></url>
@@ -41,6 +47,9 @@
   <url><loc>https://hypersevenlabs.com/en/summer-creek</loc></url>
   <url><loc>https://hypersevenlabs.com/en/terms</loc></url>
   <url><loc>https://hypersevenlabs.com/ja/agents</loc></url>
+  <url><loc>https://hypersevenlabs.com/ja/agents/ifc-window</loc></url>
+  <url><loc>https://hypersevenlabs.com/ja/agents/stair-section</loc></url>
+  <url><loc>https://hypersevenlabs.com/ja/agents/two-rooms</loc></url>
   <url><loc>https://hypersevenlabs.com/ja/business</loc></url>
   <url><loc>https://hypersevenlabs.com/ja/cad</loc></url>
   <url><loc>https://hypersevenlabs.com/ja/dave</loc></url>
