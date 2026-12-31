@@ -7,17 +7,8 @@
   const q = new URLSearchParams(location.search);
   const PRE = D.lang === 'ko' ? '' : `/${D.lang}`;
 
-  if (box.dataset.pro === 'buy') {
-    const apps = [...box.querySelectorAll('.pr')];
-    const show = (app) => {
-      if (!apps.some((s) => s.id === app)) app = apps[0].id;
-      apps.forEach((s) => (s.hidden = s.id !== app));
-      box.querySelectorAll('[data-tab]').forEach((x) => (x.dataset.tab === app ? x.setAttribute('aria-current', 'true') : x.removeAttribute('aria-current')));
-    };
-    show(location.hash.slice(1) || q.get('app'));
-    addEventListener('hashchange', () => show(location.hash.slice(1)));
-    box.querySelectorAll('[data-tab]').forEach((x) => x.addEventListener('click', (e) => { e.preventDefault(); history.replaceState(null, '', `?app=${x.dataset.tab}`); show(x.dataset.tab); }));
-
+  // 구입 화면과 제품 쪽의 값 칸이 함께 쓴다
+  const prices = () => {
     // 값은 날짜를 따라 스스로 바뀐다 (price.js priceAt 과 같은 규칙, 한국 날짜). 여는 날은 앱마다 다르다
     const T = D.table, add = (d, n) => new Date(Date.parse(d + 'T00:00:00Z') + n * 864e5).toISOString().slice(0, 10);
     const today = new Date(Date.now() + 9 * 36e5).toISOString().slice(0, 10);
@@ -30,13 +21,29 @@
     };
     const money = (v) => (D.lang === 'ko' ? `${v.krw.toLocaleString('ko-KR')}원` : `$${v.usd}`);
     for (const el of box.querySelectorAll('.pr-price')) {
-      const w = el.dataset.who, app = el.closest('.pr').id, now = phase(app);
+      const w = el.dataset.who, app = el.closest('[data-app]').dataset.app, now = phase(app);
       if (now === 'launch') continue;
       const L = T.lists[T.products[app].list], event = now === 'event';
       $('[data-now]', el).textContent = money(event ? L.sale[w] : L.regular[w]);
       $('[data-note]', el).textContent = '';
       if (event) { const s = $('[data-was]', el); s.textContent = money(L.regular[w]); s.hidden = false; }
     }
+    return phase;
+  };
+  if (box.dataset.pro === 'tour') return void prices();
+
+  if (box.dataset.pro === 'buy') {
+    const apps = [...box.querySelectorAll('.pr')];
+    const show = (app) => {
+      if (!apps.some((s) => s.id === app)) app = apps[0].id;
+      apps.forEach((s) => (s.hidden = s.id !== app));
+      box.querySelectorAll('[data-tab]').forEach((x) => (x.dataset.tab === app ? x.setAttribute('aria-current', 'true') : x.removeAttribute('aria-current')));
+    };
+    show(location.hash.slice(1) || q.get('app'));
+    addEventListener('hashchange', () => show(location.hash.slice(1)));
+    box.querySelectorAll('[data-tab]').forEach((x) => x.addEventListener('click', (e) => { e.preventDefault(); history.replaceState(null, '', `?app=${x.dataset.tab}`); show(x.dataset.tab); }));
+
+    const phase = prices();
 
     const P = D.prices || {};
     let ready = false;

@@ -8,10 +8,10 @@
   <meta name="color-scheme" content="light" />
   <meta name="theme-color" content="#ffffff" />
   <title>All features — HyperSeven CAD</title>
-  <meta name="description" content="HyperSeven CAD's features on one page: briefing and regulations, the tools of each workspace, structure, MEP, electrical and fire, the work after design (modules), collaboration and file formats, and AI." />
+  <meta name="description" content="HyperSeven CAD's features on one page: briefing and regulations, the tools of each workspace, structure, MEP, electrical and fire, the work after design (modules), collaboration and file formats, and automation." />
   <meta property="og:site_name" content="HyperSeven" />
   <meta property="og:title" content="All features — HyperSeven CAD" />
-  <meta property="og:description" content="HyperSeven CAD's features on one page: briefing and regulations, the tools of each workspace, structure, MEP, electrical and fire, the work after design (modules), collaboration and file formats, and AI." />
+  <meta property="og:description" content="HyperSeven CAD's features on one page: briefing and regulations, the tools of each workspace, structure, MEP, electrical and fire, the work after design (modules), collaboration and file formats, and automation." />
   <meta property="og:image" content="https://hypersevenlabs.com/assets/og-en.png?v=2" />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="en_US" />
@@ -25,7 +25,7 @@
   <link rel="icon" href="../assets/brand/icon-labs.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-  <link rel="stylesheet" href="../assets/style.css?v=07d3a35e4a" />
+  <link rel="stylesheet" href="../assets/style.css?v=4b46790828" />
   <link rel="stylesheet" href="../assets/home/field.css?v=2dd279f9a1" />
   <link rel="stylesheet" href="../assets/home/pages.css?v=cfdf7f568f" />
   <style>.hs7-pre [data-hs7] .hs7-stem{opacity:0}</style>
@@ -73,7 +73,7 @@
           <a href="#disciplines">Structure · MEP · electrical · fire</a>
           <a href="#modules">The work after design</a>
           <a href="#files">Collaboration · files</a>
-          <a href="#ai">AI</a>
+          <a href="#ai">Outside AI</a>
         </details>
       </nav>
 
@@ -90,7 +90,7 @@
                 <tr><td><a href="#ws-surface">Surface Modeling</a></td><td>Draw curves and join them into surfaces to make smooth, precise forms (3DM, STEP)</td></tr>
                 <tr><td><a href="#ws-bim">BIM Design</a></td><td>BIM is a building information model. You build with parts such as walls, doors, windows and floors, not lines. Plans, sections and quantity tables follow automatically (IFC, RVT)</td></tr>
                 <tr><td><a href="#ws-render">Render</a></td><td>Apply materials and light to the model and produce photo-like images</td></tr>
-                <tr><td><a href="#ws-node">Node Tree</a></td><td>Place numbers and rules as boxes (nodes) and connect them with wires to make forms. You can also ask the AI in plain words to build the node tree. Change a number and the form follows (GH import)</td></tr>
+                <tr><td><a href="#ws-node">Node Tree</a></td><td>Place numbers and rules as boxes (nodes) and connect them with wires to make forms. Change a number and the form follows (GH import)</td></tr>
               </tbody>
             </table>
           </div>
@@ -426,7 +426,7 @@
                 <tr><td>Paint</td><td>Apply a material</td></tr>
                 <tr><td>Light</td><td>Emits light in renders</td></tr>
                 <tr><td>Measure</td><td>Distance between two points</td></tr>
-                <tr><td>AI Render</td><td>Turns the current view into a photo-like image in the mood you describe</td></tr>
+                <tr><td>AI Render</td><td>Sends the current view to an image service you connect (ComfyUI, Stability AI or OpenAI) and brings back a photo-like picture</td></tr>
               </tbody>
             </table>
           </div>
@@ -602,7 +602,7 @@
                 <tr><td>Paint</td><td>Apply a material</td></tr>
                 <tr><td>Light</td><td>Emits light in renders</td></tr>
                 <tr><td>Measure</td><td>Distance between two points</td></tr>
-                <tr><td>AI Render</td><td>Turns the current view into a photo-like image in the mood you describe</td></tr>
+                <tr><td>AI Render</td><td>Sends the current view to an image service you connect (ComfyUI, Stability AI or OpenAI) and brings back a photo-like picture</td></tr>
               </tbody>
             </table>
           </div>
@@ -1070,12 +1070,12 @@
                 <tr><td>Paint</td><td>Apply a material</td></tr>
                 <tr><td>Light</td><td>Emits light in renders</td></tr>
                 <tr><td>Measure</td><td>Distance between two points</td></tr>
-                <tr><td>AI Render</td><td>Turns the current view into a photo-like image in the mood you describe</td></tr>
+                <tr><td>AI Render</td><td>Sends the current view to an image service you connect (ComfyUI, Stability AI or OpenAI) and brings back a photo-like picture</td></tr>
               </tbody>
             </table>
           </div>
           <h3 id="ws-node">Node Tree</h3>
-          <p>Place numbers and rules as boxes (nodes) and connect them with wires to make forms. You can also ask the AI in plain words to build the node tree. Change a number and the form follows (GH import)</p>
+          <p>Place numbers and rules as boxes (nodes) and connect them with wires to make forms. Change a number and the form follows (GH import)</p>
           <div class="tbl">
             <table>
               <thead><tr><th>Solid</th><th>What it does</th></tr></thead>
@@ -1151,7 +1151,7 @@
             <li><b>Show with model</b> — Press it in a module tab's header to see the model above and the table below. Selecting an element in the model moves the table to its row, and clicking a row selects the element.</li>
             <li><b>Show in color</b> — Pick a module under <b>Show in color</b> above the view to color the model by what that module found (changed, mismatched, done).</li>
             <li><b>Element history</b> — Records from modules such as Verification, Site, Operation and Schedule appear in <b>History</b> in the right panel; click one to open that module's tab.</li>
-            <li>When a module suggests a change to the model, it comes to the proposal card at the bottom center of the view, like an AI proposal.</li>
+            <li>When a module suggests a change to the model, it comes to the proposal card at the bottom center of the view.</li>
           </ul>
         </section>
 
@@ -1179,16 +1179,16 @@
         </section>
 
         <section>
-          <h2 id="ai">AI</h2>
-          <p>AI works with the same commands as people, and what it makes stays as purple proposals until a person accepts or discards them.</p>
+          <h2 id="ai">Connect an outside AI</h2>
+          <p>An AI you connect works with the same commands as people. What it makes stays as purple proposals until a person accepts or discards them.</p>
           <div class="tbl">
             <table>
               <thead><tr><th>Tool</th><th>What it does</th></tr></thead>
               <tbody>
-                <tr><td>Hyper AI</td><td>Design by talking</td></tr>
-                <tr><td>Red Pen</td><td>Mark what to fix and say what you want. The AI answers with a proposal</td></tr>
+                <tr><td>Hyper AI</td><td>Give instructions in words to the AI you connect with your own API key</td></tr>
+                <tr><td>Red Pen</td><td>Mark what to fix and say what you want. The connected AI answers with a proposal</td></tr>
                 <tr><td>Design automation</td><td>Opens the wide board that chains cards from site to massing options, checks and drawings</td></tr>
-                <tr><td>AI Render</td><td>Turns the current view into a photo-like image in the mood you describe</td></tr>
+                <tr><td>AI Render</td><td>Sends the current view to an image service you connect (ComfyUI, Stability AI or OpenAI) and brings back a photo-like picture</td></tr>
               </tbody>
             </table>
           </div>
@@ -1243,7 +1243,7 @@
         <div>
           <h4>Contact</h4>
           <ul>
-            <li><a href="business.html">Work with us</a></li>
+            <li><a href="business.html">Partnerships</a></li>
             <li><a data-contact href="https://github.com/dongyoun/sejong/issues">Report on GitHub</a></li>
             <li class="mail-only"><a data-email href="#">Email us</a></li>
             <li><a href="terms.html">Terms of service</a></li>

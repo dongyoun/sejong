@@ -1243,7 +1243,7 @@ footer [data-email] {
 /* '함께 일하기' (2026-11-18): 세 갈래(맞춤 개발·후원·협력·투자) + 문의 양식 */
 .tracks {
   display: grid;
-  grid-template-columns: 1.4fr 1fr 1fr;
+  grid-template-columns: 1fr 1fr;
   gap: 18px;
   margin: 8px 0 48px;
 }

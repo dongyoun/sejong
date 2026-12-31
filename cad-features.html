@@ -8,10 +8,10 @@
   <meta name="color-scheme" content="light" />
   <meta name="theme-color" content="#ffffff" />
   <title>기능 모두 보기 — 하이퍼세븐 캐드</title>
-  <meta name="description" content="하이퍼세븐 캐드의 기능을 한 쪽에: 기획·법규, 작업 공간마다의 도구, 구조·설비·전기·소방, 설계 다음의 일(모듈), 협업과 파일 형식, AI." />
+  <meta name="description" content="하이퍼세븐 캐드의 기능을 한 쪽에: 기획·법규, 작업 공간마다의 도구, 구조·설비·전기·소방, 설계 다음의 일(모듈), 협업과 파일 형식, 자동화." />
   <meta property="og:site_name" content="HyperSeven" />
   <meta property="og:title" content="기능 모두 보기 — 하이퍼세븐 캐드" />
-  <meta property="og:description" content="하이퍼세븐 캐드의 기능을 한 쪽에: 기획·법규, 작업 공간마다의 도구, 구조·설비·전기·소방, 설계 다음의 일(모듈), 협업과 파일 형식, AI." />
+  <meta property="og:description" content="하이퍼세븐 캐드의 기능을 한 쪽에: 기획·법규, 작업 공간마다의 도구, 구조·설비·전기·소방, 설계 다음의 일(모듈), 협업과 파일 형식, 자동화." />
   <meta property="og:image" content="https://hypersevenlabs.com/assets/og.png?v=2" />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="ko_KR" />
@@ -25,7 +25,7 @@
   <link rel="icon" href="assets/brand/icon-labs.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-  <link rel="stylesheet" href="assets/style.css?v=07d3a35e4a" />
+  <link rel="stylesheet" href="assets/style.css?v=4b46790828" />
   <link rel="stylesheet" href="assets/home/field.css?v=2dd279f9a1" />
   <link rel="stylesheet" href="assets/home/pages.css?v=cfdf7f568f" />
   <style>.hs7-pre [data-hs7] .hs7-stem{opacity:0}</style>
@@ -73,7 +73,7 @@
           <a href="#disciplines">구조 · 설비 · 전기 · 소방</a>
           <a href="#modules">설계 다음의 일</a>
           <a href="#files">협업 · 파일</a>
-          <a href="#ai">AI</a>
+          <a href="#ai">외부 AI 연결</a>
         </details>
       </nav>
 
@@ -90,7 +90,7 @@
                 <tr><td><a href="#ws-surface">곡면 모델링</a></td><td>곡선을 긋고 곡면으로 이어 매끄럽고 정밀한 형태를 만듭니다 (3DM·STEP)</td></tr>
                 <tr><td><a href="#ws-bim">BIM 설계</a></td><td>BIM은 건물 정보 모델입니다. 선이 아니라 벽·문·창·바닥 같은 부품으로 건물을 짓습니다. 평면·단면·수량표가 자동으로 따라옵니다 (IFC·RVT)</td></tr>
                 <tr><td><a href="#ws-render">렌더</a></td><td>만든 모델에 재질과 빛을 입혀 사진 같은 이미지를 만듭니다</td></tr>
-                <tr><td><a href="#ws-node">노드 트리</a></td><td>숫자와 규칙을 상자(노드)로 배치하고 선으로 이어 형태를 만듭니다. AI에게 말로 시켜 노드 트리를 짜게 할 수도 있습니다. 숫자를 바꾸면 형태가 따라 바뀐다 (GH 가져오기)</td></tr>
+                <tr><td><a href="#ws-node">노드 트리</a></td><td>숫자와 규칙을 상자(노드)로 배치하고 선으로 이어 형태를 만듭니다. 숫자를 바꾸면 형태가 따라 바뀐다 (GH 가져오기)</td></tr>
               </tbody>
             </table>
           </div>
@@ -426,7 +426,7 @@
                 <tr><td>칠하기</td><td>재질을 입힙니다</td></tr>
                 <tr><td>조명</td><td>렌더에서 빛을 냅니다</td></tr>
                 <tr><td>측정</td><td>두 점 사이의 거리를 잽니다</td></tr>
-                <tr><td>AI 렌더</td><td>지금 뷰의 형태를 바탕으로, 글로 적은 분위기대로 사진 같은 그림을 만듭니다</td></tr>
+                <tr><td>AI 렌더</td><td>지금 뷰를 내가 연결한 그림 서비스(ComfyUI, Stability AI, OpenAI)로 보내 사진 같은 그림을 받습니다</td></tr>
               </tbody>
             </table>
           </div>
@@ -602,7 +602,7 @@
                 <tr><td>칠하기</td><td>재질을 입힙니다</td></tr>
                 <tr><td>조명</td><td>렌더에서 빛을 냅니다</td></tr>
                 <tr><td>측정</td><td>두 점 사이의 거리를 잽니다</td></tr>
-                <tr><td>AI 렌더</td><td>지금 뷰의 형태를 바탕으로, 글로 적은 분위기대로 사진 같은 그림을 만듭니다</td></tr>
+                <tr><td>AI 렌더</td><td>지금 뷰를 내가 연결한 그림 서비스(ComfyUI, Stability AI, OpenAI)로 보내 사진 같은 그림을 받습니다</td></tr>
               </tbody>
             </table>
           </div>
@@ -1070,12 +1070,12 @@
                 <tr><td>칠하기</td><td>재질을 입힙니다</td></tr>
                 <tr><td>조명</td><td>렌더에서 빛을 냅니다</td></tr>
                 <tr><td>측정</td><td>두 점 사이의 거리를 잽니다</td></tr>
-                <tr><td>AI 렌더</td><td>지금 뷰의 형태를 바탕으로, 글로 적은 분위기대로 사진 같은 그림을 만듭니다</td></tr>
+                <tr><td>AI 렌더</td><td>지금 뷰를 내가 연결한 그림 서비스(ComfyUI, Stability AI, OpenAI)로 보내 사진 같은 그림을 받습니다</td></tr>
               </tbody>
             </table>
           </div>
           <h3 id="ws-node">노드 트리</h3>
-          <p>숫자와 규칙을 상자(노드)로 배치하고 선으로 이어 형태를 만듭니다. AI에게 말로 시켜 노드 트리를 짜게 할 수도 있습니다. 숫자를 바꾸면 형태가 따라 바뀐다 (GH 가져오기)</p>
+          <p>숫자와 규칙을 상자(노드)로 배치하고 선으로 이어 형태를 만듭니다. 숫자를 바꾸면 형태가 따라 바뀐다 (GH 가져오기)</p>
           <div class="tbl">
             <table>
               <thead><tr><th>입체</th><th>하는 일</th></tr></thead>
@@ -1151,7 +1151,7 @@
             <li><b>모델 함께 보기</b> — 모듈 탭의 머리에서 누르면 모델은 위, 표는 아래로 나눠 봅니다. 모델에서 요소를 고르면 표가 그 줄로 가고, 표의 줄을 누르면 그 요소를 고릅니다.</li>
             <li><b>색으로 보기</b> — 뷰 위의 <b>색으로 보기</b>에서 모듈을 고르면 그 모듈이 본 것(바뀜 · 어긋남 · 끝남)이 모델에 색으로 입혀집니다.</li>
             <li><b>요소 이력</b> — 확인 · 현장 · 운영 · 공정표 같은 모듈의 기록이 속성 패널의 <b>이력</b>에 함께 나오고, 줄을 누르면 그 모듈 탭이 열립니다.</li>
-            <li>모듈이 모델을 고치자고 할 때는 AI의 제안처럼 뷰 아래 가운데의 제안 카드로 옵니다.</li>
+            <li>모듈이 모델을 고치자고 할 때는 뷰 아래 가운데의 제안 카드로 옵니다.</li>
           </ul>
         </section>
 
@@ -1179,16 +1179,16 @@
         </section>
 
         <section>
-          <h2 id="ai">AI</h2>
-          <p>AI는 사람과 같은 명령으로 일하고, 만든 것은 보라색 제안으로 남아 사람이 수락하거나 거부합니다.</p>
+          <h2 id="ai">외부 AI 연결</h2>
+          <p>쓰던 AI를 연결하면 사람과 같은 명령으로 일합니다. 만든 것은 보라색 제안으로 남아 사람이 수락하거나 거부합니다.</p>
           <div class="tbl">
             <table>
               <thead><tr><th>도구</th><th>하는 일</th></tr></thead>
               <tbody>
-                <tr><td>하이퍼 AI</td><td>말로 설계합니다</td></tr>
-                <tr><td>빨간 펜</td><td>수정할 곳에 표시하고 말로 지시합니다. AI가 제안으로 답합니다</td></tr>
+                <tr><td>하이퍼 AI</td><td>내 API 키로 연결한 AI에게 말로 시킵니다</td></tr>
+                <tr><td>빨간 펜</td><td>수정할 곳에 표시하고 말로 지시합니다. 연결한 AI가 제안으로 답합니다</td></tr>
                 <tr><td>설계 자동화</td><td>대지에서 매스 대안·점검·도면까지 카드로 연결하는 넓은 판을 엽니다</td></tr>
-                <tr><td>AI 렌더</td><td>지금 뷰의 형태를 바탕으로, 글로 적은 분위기대로 사진 같은 그림을 만듭니다</td></tr>
+                <tr><td>AI 렌더</td><td>지금 뷰를 내가 연결한 그림 서비스(ComfyUI, Stability AI, OpenAI)로 보내 사진 같은 그림을 받습니다</td></tr>
               </tbody>
             </table>
           </div>
@@ -1243,7 +1243,7 @@
         <div>
           <h4>문의</h4>
           <ul>
-            <li><a href="business.html">함께 일하기</a></li>
+            <li><a href="business.html">협력과 투자</a></li>
             <li><a data-contact href="https://github.com/dongyoun/sejong/issues">GitHub에 남기기</a></li>
             <li class="mail-only"><a data-email href="#">이메일로 연락하기</a></li>
             <li><a href="terms.html">이용약관</a></li>
