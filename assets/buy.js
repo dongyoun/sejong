@@ -26,6 +26,7 @@
       const L = T.lists[T.products[app].list], event = now === 'event';
       $('[data-now]', el).textContent = money(event ? L.sale[w] : L.regular[w]);
       $('[data-note]', el).textContent = '';
+      $('[data-off]', el).hidden = !event;
       if (event) { const s = $('[data-was]', el); s.textContent = money(L.regular[w]); s.hidden = false; }
     }
     return phase;
