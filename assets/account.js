@@ -7,8 +7,8 @@
   const LOCALE = { ko: 'ko-KR', en: 'en-US', ja: 'ja-JP' }[LANG] || 'ko-KR';
   const T = {
     ko: {
-      apple: 'Apple로 로그인', google: 'Google 계정으로 로그인', kakao: '카카오 로그인', dev: '시험 계정으로 계속하기',
-      pApple: 'Apple', pGoogle: 'Google', pKakao: '카카오', pDev: '시험 계정',
+      apple: 'Apple로 로그인', google: 'Google 계정으로 로그인', kakao: '카카오 로그인', email: '메일로 로그인', dev: '시험 계정으로 계속하기',
+      pApple: 'Apple', pGoogle: 'Google', pKakao: '카카오', pEmail: '메일', pDev: '시험 계정',
       office: '하이퍼세븐 오피스', cad: '하이퍼세븐 캐드', studio: '하이퍼세븐 스튜디오', design: '하이퍼세븐 디자인', web: '홈페이지',
       off: '지금은 로그인을 받지 않습니다. 잠시 뒤에 다시 와 주세요.',
       fromApp: (w) => `이 브라우저는 ${w} 계정으로 로그인돼 있습니다. 앱과 같은 계정인지 확인해 주세요. 다르면 로그아웃한 뒤 앱에서 쓰는 방법으로 로그인하세요.`, toAcct: '이 계정의 내 계정 보기',
@@ -29,8 +29,8 @@
       mg: { title: '두 계정을 합칠까요?', lead: (p) => `방금 이은 ${p} 로그인은 따로 만든 다른 하이퍼세븐 계정에 이어져 있습니다.`, what: '합치면 그 계정의 로그인 방법·사용 기록이 이 계정으로 옮겨 오고, 그 계정은 닫힙니다. 그 계정으로 로그인해 있던 기기는 로그아웃되며, 앱에서 다시 로그인하면 이 계정으로 들어옵니다. 되돌릴 수 없습니다.', other: '합칠 계정', dev: (n) => `기기 ${n}대`, go: '이 계정으로 합치기', cancel: '합치지 않기', kept: (p) => `합치지 않았습니다. ${p} 로그인도 잇지 않았습니다.` },
     },
     en: {
-      apple: 'Sign in with Apple', google: 'Sign in with Google', kakao: 'Login with Kakao', dev: 'Continue with a test account',
-      pApple: 'Apple', pGoogle: 'Google', pKakao: 'Kakao', pDev: 'Test account',
+      apple: 'Sign in with Apple', google: 'Sign in with Google', kakao: 'Login with Kakao', email: 'Sign in with email', dev: 'Continue with a test account',
+      pApple: 'Apple', pGoogle: 'Google', pKakao: 'Kakao', pEmail: 'Email', pDev: 'Test account',
       office: 'HyperSeven Office', cad: 'HyperSeven CAD', studio: 'HyperSeven Studio', design: 'HyperSeven Design', web: 'Website',
       off: 'Sign-in is not open right now. Please come back a little later.',
       fromApp: (w) => `This browser is signed in as ${w}. Check that this is the same account as in the app. If not, sign out and sign in with the method you use in the app.`, toAcct: 'Open this account',
@@ -51,8 +51,8 @@
       mg: { title: 'Combine the two accounts?', lead: (p) => `The ${p} sign-in you just connected belongs to another HyperSeven account you created separately.`, what: 'Combining moves that account’s sign-in methods and usage history into this one and closes it. Devices signed in to that account are signed out; signing in again in the apps brings them to this account. This cannot be undone.', other: 'Account to combine', dev: (n) => `${n} device${n > 1 ? 's' : ''}`, go: 'Combine into this account', cancel: 'Don’t combine', kept: (p) => `Nothing was combined, and ${p} was not connected.` },
     },
     ja: {
-      apple: 'Appleでサインイン', google: 'Googleでログイン', kakao: 'カカオログイン', dev: 'テストアカウントで続ける',
-      pApple: 'Apple', pGoogle: 'Google', pKakao: 'カカオ', pDev: 'テストアカウント',
+      apple: 'Appleでサインイン', google: 'Googleでログイン', kakao: 'カカオログイン', email: 'メールでログイン', dev: 'テストアカウントで続ける',
+      pApple: 'Apple', pGoogle: 'Google', pKakao: 'カカオ', pEmail: 'メール', pDev: 'テストアカウント',
       office: 'HyperSeven Office', cad: 'HyperSeven CAD', studio: 'HyperSeven Studio', design: 'HyperSeven Design', web: 'ウェブサイト',
       off: 'ただいまログインを受け付けていません。しばらくしてからお試しください。',
       fromApp: (w) => `このブラウザは ${w} でログインしています。アプリと同じアカウントか確かめてください。違う場合はログアウトして、アプリで使う方法でログインしてください。`, toAcct: 'このアカウントを開く',
@@ -73,9 +73,9 @@
       mg: { title: '二つのアカウントをまとめますか？', lead: (p) => `いまつないだ ${p} のログインは、別に作った HyperSeven アカウントにつながっています。`, what: 'まとめると、そのアカウントのログイン方法・利用履歴がこのアカウントに移り、そのアカウントは閉じます。そのアカウントでログインしていた端末はログアウトされ、アプリでもう一度ログインするとこのアカウントに入ります。元に戻せません。', other: 'まとめるアカウント', dev: (n) => `端末 ${n} 台`, go: 'このアカウントにまとめる', cancel: 'まとめない', kept: (p) => `まとめませんでした。${p} のログインもつないでいません。` },
     },
   }[LANG];
-  const PNAME = { apple: T.pApple, google: T.pGoogle, kakao: T.pKakao, dev: T.pDev, naver: 'NAVER' };
-  // 로그인 수단 순서: 앱과 같게 — 한국어는 카카오 먼저, 그 밖은 Apple·Google·카카오 (12-13 로그인 통일)
-  const ORDER = LANG === 'ko' ? ['kakao', 'apple', 'google', 'dev'] : ['apple', 'google', 'kakao', 'dev'];
+  const PNAME = { apple: T.pApple, google: T.pGoogle, kakao: T.pKakao, email: T.pEmail, dev: T.pDev, naver: 'NAVER' };
+  // 로그인 수단 순서: 앱과 같게 — 한국어는 카카오 먼저, 메일은 끝. 그 밖은 Apple·Google·메일·카카오 (docs/ACCOUNTS.md U3)
+  const ORDER = LANG === 'ko' ? ['kakao', 'apple', 'google', 'email', 'dev'] : ['apple', 'google', 'email', 'kakao', 'dev'];
   const date = (s) => (s ? new Intl.DateTimeFormat(LOCALE, { year: 'numeric', month: 'short', day: 'numeric' }).format(new Date(s * 1000)) : '');
   const $ = (sel) => document.querySelector(sel);
   /** 작은 DOM 만들기: 글은 모두 textContent */
@@ -192,7 +192,10 @@
         return root.classList.add('ready');
       }
       if (status === 200 && autoNext) return location.replace(next);
-      if (status === 200) return root.classList.add('ready');
+      if (status === 200) {
+        for (const a of btns.querySelectorAll('a[data-provider]')) a.hidden = !(j.providers || []).includes(a.dataset.provider);
+        return root.classList.add('ready');
+      }
       const list = (j.detail && j.detail.providers) || [];
       if (status === 0) return say(msg, T.err.net);
       // 서버가 켠 방법만 보인다 (시험 서버의 'dev' 는 단추를 새로 만든다)

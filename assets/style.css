@@ -3801,6 +3801,11 @@ footer .seven-mail a {
   background: #fee500;
   color: rgba(0, 0, 0, 0.85);
 }
+.signin-btn.email {
+  background: #fff;
+  color: var(--ink);
+  border: 1px solid var(--line-strong);
+}
 .signin-btn.dev {
   background: var(--soft);
   color: var(--ink);
