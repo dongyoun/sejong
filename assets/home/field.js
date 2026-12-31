@@ -70,9 +70,9 @@
     gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
     gl.enableVertexAttribArray(0); gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0);
     const u = Object.fromEntries(['S', 'T', 'E', 'L', 'P', 'B'].map((n) => [n, gl.getUniformLocation(pr, n)]));
-    const A = { canvas, seen: false, p: [0, 0, 0] };
+    const A = { canvas, seen: false, p: [0, 0, 0], get live() { return this.seen && !canvas.hasAttribute('data-off') } };   // data-off: 첫 화면의 건물이 빛을 다 거뒀을 때(tower.js)
     A.size = () => {
-      const w = canvas.clientWidth, h = canvas.clientHeight, r = Math.min(1, 820 / Math.max(w, h));
+      const w = canvas.clientWidth, h = canvas.clientHeight, r = Math.min(1, 620 / Math.max(w, h));   // 번진 빛이라 성기게 그려 늘려도 같아 보인다
       canvas.width = Math.max(2, Math.round(w * r)); canvas.height = Math.max(2, Math.round(h * r)); gl.viewport(0, 0, canvas.width, canvas.height);
       // 자리는 "가로(폭의 비율), 세로(px. 1보다 작으면 높이의 비율), 반지름(폭의 비율), 세기" — 좁은 화면은 data-light-s
       const rows = (w < 700 && canvas.dataset.lightS ? canvas.dataset.lightS : canvas.dataset.light).split(';').map((x) => x.split(',').map(Number));
@@ -89,12 +89,12 @@
   const layers = [...document.querySelectorAll('.v-light')].map(layer).filter(Boolean);
   if (!layers.length) return;
   const button = document.querySelector('.motion');
-  const step = (dt) => { const k = 1 - Math.exp(-dt * 2.6); for (const A of layers) if (A.seen) { const r = A.canvas.getBoundingClientRect(); A.p[0] += (mx - r.left - A.p[0]) * k; A.p[1] += (my - r.top - A.p[1]) * k; A.p[2] += (on - A.p[2]) * k * 0.7; } };
-  const paint = () => { for (const A of layers) if (A.seen) A.draw(); };
-  const running = () => !paused && !calm.matches && !document.hidden && layers.some((A) => A.seen);
+  const step = (dt) => { const k = 1 - Math.exp(-dt * 2.6); for (const A of layers) if (A.live) { const r = A.canvas.getBoundingClientRect(); A.p[0] += (mx - r.left - A.p[0]) * k; A.p[1] += (my - r.top - A.p[1]) * k; A.p[2] += (on - A.p[2]) * k * 0.7; } };
+  const paint = () => { for (const A of layers) if (A.live) A.draw(); };
+  const running = () => !paused && !calm.matches && !document.hidden && layers.some((A) => A.live);
   const tick = (t) => {
     raf = 0; if (!running()) return;
-    if (t - last > 30) { const dt = Math.min(0.1, (t - (then || t)) / 1000); then = last = t; time += dt; step(dt); paint(); }
+    if (t - last > (on ? 30 : 46)) { const dt = Math.min(0.1, (t - (then || t)) / 1000); then = last = t; time += dt; step(dt); paint(); }
     raf = requestAnimationFrame(tick);
   };
   const wake = () => {
@@ -106,7 +106,7 @@
   document.documentElement.addEventListener('pointerleave', () => { on = 0; });
   const sizes = new ResizeObserver((x) => { for (const { target } of x) { const A = layers.find((q) => q.canvas === target); if (A) { A.size(); A.draw(); } } });
   const sight = new IntersectionObserver((x) => { for (const e of x) { const A = layers.find((q) => q.canvas === e.target); if (A) A.seen = e.isIntersecting; } paint(); wake(); }, { rootMargin: '80px' });
-  for (const A of layers) { A.size(); A.draw(); sizes.observe(A.canvas); sight.observe(A.canvas); }
+  for (const A of layers) { A.size(); A.draw(); sizes.observe(A.canvas); sight.observe(A.canvas); A.canvas.addEventListener('lit', wake); }
   document.addEventListener('visibilitychange', wake); calm.addEventListener('change', wake);
   button?.addEventListener('click', () => { paused = !paused; wake(); });
   wake();
