@@ -50,7 +50,7 @@
 <main>
     <div class="wrap doc-head">
       <p class="help-back" data-signin-back hidden><button type="button"><span aria-hidden="true">←</span> ログインに戻る</button></p>
-      <script>(function(){var p=document.querySelector('[data-signin-back]');if(location.hash==='#from-signin'&&history.length>1)p.hidden=false;p.firstChild.addEventListener('click',function(){history.back()})})()</script>
+      <script>(function(){var p=document.querySelector('[data-signin-back]');if(location.hash==='#from-signin')p.hidden=false;p.firstChild.addEventListener('click',function(){var n=window.navigation;if(n?n.canGoBack:history.length>1)return history.back();window.close();setTimeout(function(){history.back()},400)})})()</script>
       <div class="kicker">HyperSeven アカウント</div>
       <h1>ログインできないときは</h1>
       <p>HyperSeven アカウントにパスワードはありません。Apple、Google、カカオのアカウント、またはメールでお送りする認証コードでログインします。</p>
@@ -141,6 +141,6 @@
   </footer>
   <script src="../assets/site.js?v=242d064257" data-root="../"></script>
   <script src="../assets/brand/hs7.js?v=53fdd6db13" defer></script>
-  <script src="../assets/seven.js?v=462602d61c" defer></script>
+  
 </body>
 </html>
