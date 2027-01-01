@@ -1,57 +1,67 @@
 {
   "product": "sejong",
-  "version": "3.5.23",
-  "date": "2026-12-28",
+  "version": "2027.0.0",
+  "date": "2027-01-01",
+  "built": "2027-01-01",
   "minVersion": "3.5.20",
-  "page": "https://hyperseven.pages.dev",
-  "notes": "받은 한글 서식이 더 정확하게 열리고, 고쳐 쓰는 일이 한글·엑셀·파워포인트를 쓰던 손에 맞게 바뀌었습니다. 문서를 처음부터 끝까지 만들고 고쳐 보며 찾은 문제를 바로잡은 버전입니다. 새 버전으로 바꾸시기를 권합니다.\n- 받은 한글 서식: 일부 공공 서식의 글자에 취소선이 그어져 보이던 것, 마지막 칸·직인·화살표가 빠지던 것, ⑯ 이상의 번호, 표 너비를 바로잡았습니다. 취소선이 보이던 서식을 이전 버전에서 HWPX·DOCX·PDF로 저장했다면 원본에서 다시 저장해 주세요.\n- 받은 문서 고치기: 표의 칸이 커지면 아래 글이 함께 내려갑니다. 각주를 넣으면 쪽 끝의 글이 다음 쪽으로 넘어갑니다. 그림이나 표 옆의 글과 쪽 중간의 두 단은 저장했다 다시 열어도 그 자리에 있습니다.\n- 표: 칸을 덮어쓰거나 넓히고 합쳐도 합계와 글자 크기가 그대로입니다. 셀을 붙일 때 덮어쓰기·내용만·끼워 넣기·표로 넣기를 고르고, 표 테두리를 눌러 표를 고르거나 옮깁니다.\n- 되돌리기: '모두 바꾸기'를 되돌리면 각주까지 돌아옵니다. 탭이나 창을 닫은 뒤에 이어 친 글은 커서 자리에 들어갑니다.\n- 워드로 저장: 한글 문서를 DOCX로 저장해도 줄 바꿈과 표 자리, 쪽수가 원본에 더 가깝습니다. 메모를 단 글을 지운 워드 문서도 저장이 막히지 않습니다.\n- 셈: 필터를 걸면 합계와 찾아 바꾸기가 보이는 행만 셉니다. 합계 위나 장부 끝에 더한 행은 다른 시트의 집계까지 함께 들어갑니다.\n- 셈: 표(Ctrl+T)는 아래나 옆에 이어 적으면 늘어나고, 마지막 셀에서 Tab을 누르면 새 행이 생깁니다. 데이터 유효성의 설명 메시지가 보이고, 엑셀의 Alt 글쇠 차례를 씁니다.\n- 셈에서 복사한 표를 글에 붙이면 계산식과 색이 따라옵니다.\n- 발표: 되돌린 뒤에도 보고 있는 슬라이드만 지워지고 복사됩니다. 글상자를 끌어서 그리고, 묶은 도형의 글을 바로 고칩니다. 한쪽만 붙은 연결선 때문에 도형이 지워지지 않던 것도 바로잡았습니다.\n- 인쇄 창의 미리 보기를 눌러 크게 봅니다. 보던 배율을 기억하고, 문서 탭은 글·셈·발표에서 같은 자리에 있습니다.\n- 맞춤법: 공문에서 쓰는 끝말과 업무 낱말에 밑줄이 덜 그어집니다.\n- AI 앱이 표의 칸 하나를 고쳐도 워드 표의 나머지 모양이 그대로이고, 고친 뒤 표가 얼마나 커졌는지 알려 줍니다. 두 문서를 견주는 `diff` 명령이 생겼습니다.\n- AI에 문서 내용을 처음 보내기 전에, 어디로 보내는지 알리고 동의를 받습니다.",
+  "page": "https://hypersevenlabs.com",
+  "notes": "문서, 표 계산, 발표, PDF를 한 앱에서 처음부터 끝까지 만듭니다. 화면은 더 굵고 또렷해졌고, 그동안 비어 있던 기능을 채웠습니다.\n\n- 화면: 메뉴와 작은 글씨를 키우고 흐린 글자와 선을 또렷하게 했습니다. 스크롤 막대가 늘 보입니다. 한 문서를 위아래나 좌우로 나눠 두 곳을 함께 봅니다.\n- 글: 상호 참조, 인용과 참고 문헌, 양식 칸, 줄 번호, 글자 폭 맞춤, 표 그리기, 맞쪽 보기, 자유형 도형이 생겼습니다.\n- 셈: 슬라이서, 표의 요약 행, LAMBDA와 MAP·REDUCE 함수, 색으로 정렬하기, 다른 파일의 자료 가져오기가 생겼습니다.\n- 발표: 슬라이드 마스터, 모핑 전환, 이동 경로, 도형 병합, 펜, 안내선, 댓글이 생겼습니다. 발표를 동영상(MP4)으로 저장합니다.\n- PDF: 본문을 바로 고치고 메모에 답글을 답니다. 책갈피, 도장, 머리글, 워터마크를 넣습니다. 찾는 낱말이 벌어져 있어도 찾습니다.\n- PDF로 저장: 양식 칸이 있는 문서는 받은 사람이 바로 채울 수 있는 PDF로 저장합니다. 인쇄소에 보낼 재단선과 도련도 넣습니다. 차례와 링크를 누르면 그 자리로 갑니다.\n- PDF를 한글이나 워드 문서로 바꿔 이어서 고칩니다. 쪽마다 되풀이되는 머리글과 쪽 번호는 머리말과 꼬리말로 들어갑니다.\n- 목록을 적으면 조직도나 단계 그림으로 바뀌는 도식이 생겼습니다.\n- 버전 기록: 저장할 때마다 앞의 파일을 이 컴퓨터에 남겨, 열어 보거나 되돌립니다.\n- 워드 파일: 글꼴을 바꾼 줄의 높이, 표 자리, 테두리 굵기, 머리말이 저장한 뒤에도 그대로입니다.\n- 셈의 통화 서식 칸으로 만든 차트를 저장하면 파일 형식에 오류가 남던 문제를 고쳤습니다. 메모와 양식 단추도 함께 고쳤습니다.\n- 글을 고른 채 링크, 각주, 책갈피, 도형, 표를 넣으면 고른 글이 지워지던 문제를 고쳤습니다.\n- 셈: 범위를 고르고 합계를 누를 때 바로 아래 칸에 값이 있으면 덮어쓰던 문제를 고쳤습니다.\n- 책갈피로 건 링크가 워드 파일에서도 이어집니다. 메일 머지는 받는 사람마다 번호를 처음부터 매기고, 각주는 표 안에도 답니다.\n- 일본어 화면이 생겼습니다. 영어와 일본어 화면은 그 나라의 날짜, 통화, 용지, 단위, 단축키를 따릅니다.",
+  "notesIn": {
+    "en": "Create documents, spreadsheets, presentations, and PDFs from start to finish in one app. Everything on screen is larger and clearer, and many missing features have been added.\n\n- Display: menus and small text are larger, thin lines are easier to see, and scroll bars stay visible. Split the window to work in two places in one document.\n- Docs: cross-references, citations and bibliographies, form fields, line numbers, fitted text, drawn tables, facing pages, and freeform shapes.\n- Sheets: slicers, table total rows, LAMBDA with MAP and REDUCE, sorting by color, and importing data from other files.\n- Slides: slide masters, Morph, motion paths, Merge Shapes, a pen tool, guides, and comments. Save a presentation as an MP4 video.\n- PDF: edit body text and reply to comments. Add bookmarks, stamps, headers, and watermarks. Search finds words even when the letters are spaced apart.\n- Save as PDF: documents with form fields become PDFs people can fill in. Add crop marks and bleed for print shops. Contents and links are clickable.\n- Turn a PDF into a Word or Hangul document and keep editing. Repeated headings and page numbers become real headers and footers.\n- Type a list and turn it into an org chart, a process, or another diagram.\n- Version History keeps the previous file each time you save, so you can open it or go back.\n- Word files: line height after a font change, table position, border width, and headers stay the same after saving.\n- Fixed charts made from currency cells in Sheets, which were saved with a file format error. Comments and form controls are fixed too.\n- Fixed selected text being deleted when you insert a link, footnote, bookmark, shape, or table.\n- Fixed AutoSum in Sheets overwriting values right below the selected cells.\n- Links to bookmarks now work in saved Word files, mail merge restarts numbering for each recipient, and footnotes work inside tables.\n- Japanese is now available. English and Japanese follow local dates, currency, paper sizes, units, and shortcuts.",
+    "ja": "文書、表計算、プレゼン、PDFを、1つのアプリで最初から最後まで作れます。画面が大きく見やすくなり、足りなかった機能を追加しました。\n\n- 画面：メニューと小さな文字を大きくし、細い線をはっきりさせました。スクロールバーは常に表示されます。ウィンドウを分割して、1つの文書の2か所を同時に編集できます。\n- 文書：相互参照、引用文献と文献目録、入力欄、行番号、文字の均等割り付け、罫線を引く、見開き表示、フリーフォームの図形を追加しました。\n- 表計算：スライサー、テーブルの集計行、LAMBDAとMAP・REDUCE関数、色での並べ替え、ほかのファイルからのデータの取り込みを追加しました。\n- プレゼン：スライドマスター、変形、アニメーションの軌跡、図形の結合、ペン、ガイド、コメントを追加しました。プレゼンを動画（MP4）で保存できます。\n- PDF：本文を直接編集し、コメントに返信できます。しおり、スタンプ、ヘッダー、透かしを追加できます。字間の広い単語も検索で見つかります。\n- PDFで保存：入力欄のある文書は、受け取った人がそのまま記入できるPDFになります。印刷所向けのトンボと塗り足しも付けられます。目次とリンクはクリックで移動できます。\n- PDFをWord文書やハングル文書に変換して、編集を続けられます。各ページで繰り返される見出しとページ番号は、ヘッダーとフッターになります。\n- 箇条書きを入力すると、組織図や手順の図に変えられます。\n- 変更の履歴：保存するたびに前のファイルをこのパソコンに残し、開いたり元に戻したりできます。\n- Wordファイル：フォントを変えた行の高さ、表の位置、罫線の太さ、ヘッダーが、保存後もそのままです。\n- 表計算の通貨セルから作ったグラフを保存すると、ファイル形式にエラーが残る問題を修正しました。メモとフォームコントロールも修正しました。\n- 文字を選択したままリンク、脚注、ブックマーク、図形、表を挿入すると、選択した文字が消える問題を修正しました。\n- 表計算：範囲を選択してオートSUMを押すと、すぐ下のセルの値が上書きされる問題を修正しました。\n- ブックマークへのリンクが、保存したWordファイルでも機能します。差し込み印刷は宛先ごとに番号を1から振り直し、脚注は表の中にも付けられます。\n- 日本語の画面に対応しました。英語と日本語の画面は、その国の日付、通貨、用紙、単位、ショートカットに従います。"
+  },
   "mac": {
     "arm64": {
       "dmg": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.23/HyperSeven-Office-3.5.23-arm64.dmg",
-        "size": 106248269,
-        "sha256": "3b3ec31b09f8461d3886e22948b88638bd0900cfd06e9e5c587e0935142646e4"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v2027.0.0/HyperSeven-Office-2027.0.0-arm64.dmg",
+        "size": 109697999,
+        "sha256": "b8e66ceefb2a02938fa9dfe8b111c1b211a3389a283c6db1d7df2a3da3da5f2c"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.23/HyperSeven-Office-3.5.23-arm64.zip",
-        "size": 102487084,
-        "sha256": "d83a7763eb14e9ab2224126aec91d0633d38e6dc5ba3d3df3da1295ff0e70650"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v2027.0.0/HyperSeven-Office-2027.0.0-arm64.zip",
+        "size": 105790433,
+        "sha256": "773902b0131b104dcbff54c4f6d16c3ddd375188e390892f81200e072cabe1e0"
       }
     },
     "x64": {
       "dmg": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.23/HyperSeven-Office-3.5.23-x64.dmg",
-        "size": 113783313,
-        "sha256": "4e3d4ec5dfca7843999551502ab2b0b251394d58d2e03ba5f9ac2f39dfb2a3b2"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v2027.0.0/HyperSeven-Office-2027.0.0-x64.dmg",
+        "size": 117251852,
+        "sha256": "6ca110114affb314b7caef73b11d5629f25634c002dd6c7336f996401260a527"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.23/HyperSeven-Office-3.5.23-x64.zip",
-        "size": 110058649,
-        "sha256": "b574ef1a326c8c0a3d7f12e2555027fe54f6c87ae62e01d2177d4325b8453820"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v2027.0.0/HyperSeven-Office-2027.0.0-x64.zip",
+        "size": 113361960,
+        "sha256": "edcba6e5f6d3366f1609c1f6017d492869b0751c29d8320f3e043e2850144739"
       }
     }
   },
   "win": {
     "x64": {
       "exe": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.23/HyperSeven-Office-3.5.23-win-x64.exe",
-        "size": 93600153,
-        "sha256": "cab2853ce4ac578241b88cc9bbc5e2be54a4707e88ea3acea0c76482f81550ee"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v2027.0.0/HyperSeven-Office-2027.0.0-win-x64.exe",
+        "size": 95240903,
+        "sha256": "9c73ce3c4d109b837c7591f31891199142d0365ca2e121023966fb341a5e788e"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.23/HyperSeven-Office-3.5.23-win-x64.zip",
-        "size": 119662034,
-        "sha256": "1c88c2240d9c7d66e294c55fffae0d04834f716358aaab95bf27ed4c92b290c3"
+        "url": "https://github.com/dongyoun/sejong/releases/download/v2027.0.0/HyperSeven-Office-2027.0.0-win-x64.zip",
+        "size": 121860524,
+        "sha256": "1d2fac634c8357015f72687394793d42a88483439e6c52288203da3ccd14bac8"
       }
     }
   },
   "bundle": {
-    "version": "3.5.23",
-    "url": "https://github.com/dongyoun/sejong/releases/download/v3.5.23/HyperSeven-Office-bundle-3.5.23.zip",
-    "size": 6403473,
-    "sha256": "713803da95481abf773b6bd81b8dedd22beb96fa1923b680d5a1636e063cdfd6",
-    "shellMin": "3.2.0",
-    "notes": "받은 한글 서식이 더 정확하게 열리고, 고쳐 쓰는 일이 한글·엑셀·파워포인트를 쓰던 손에 맞게 바뀌었습니다. 문서를 처음부터 끝까지 만들고 고쳐 보며 찾은 문제를 바로잡은 버전입니다. 새 버전으로 바꾸시기를 권합니다.\n- 받은 한글 서식: 일부 공공 서식의 글자에 취소선이 그어져 보이던 것, 마지막 칸·직인·화살표가 빠지던 것, ⑯ 이상의 번호, 표 너비를 바로잡았습니다. 취소선이 보이던 서식을 이전 버전에서 HWPX·DOCX·PDF로 저장했다면 원본에서 다시 저장해 주세요.\n- 받은 문서 고치기: 표의 칸이 커지면 아래 글이 함께 내려갑니다. 각주를 넣으면 쪽 끝의 글이 다음 쪽으로 넘어갑니다. 그림이나 표 옆의 글과 쪽 중간의 두 단은 저장했다 다시 열어도 그 자리에 있습니다.\n- 표: 칸을 덮어쓰거나 넓히고 합쳐도 합계와 글자 크기가 그대로입니다. 셀을 붙일 때 덮어쓰기·내용만·끼워 넣기·표로 넣기를 고르고, 표 테두리를 눌러 표를 고르거나 옮깁니다.\n- 되돌리기: '모두 바꾸기'를 되돌리면 각주까지 돌아옵니다. 탭이나 창을 닫은 뒤에 이어 친 글은 커서 자리에 들어갑니다.\n- 워드로 저장: 한글 문서를 DOCX로 저장해도 줄 바꿈과 표 자리, 쪽수가 원본에 더 가깝습니다. 메모를 단 글을 지운 워드 문서도 저장이 막히지 않습니다.\n- 셈: 필터를 걸면 합계와 찾아 바꾸기가 보이는 행만 셉니다. 합계 위나 장부 끝에 더한 행은 다른 시트의 집계까지 함께 들어갑니다.\n- 셈: 표(Ctrl+T)는 아래나 옆에 이어 적으면 늘어나고, 마지막 셀에서 Tab을 누르면 새 행이 생깁니다. 데이터 유효성의 설명 메시지가 보이고, 엑셀의 Alt 글쇠 차례를 씁니다.\n- 셈에서 복사한 표를 글에 붙이면 계산식과 색이 따라옵니다.\n- 발표: 되돌린 뒤에도 보고 있는 슬라이드만 지워지고 복사됩니다. 글상자를 끌어서 그리고, 묶은 도형의 글을 바로 고칩니다. 한쪽만 붙은 연결선 때문에 도형이 지워지지 않던 것도 바로잡았습니다.\n- 인쇄 창의 미리 보기를 눌러 크게 봅니다. 보던 배율을 기억하고, 문서 탭은 글·셈·발표에서 같은 자리에 있습니다.\n- 맞춤법: 공문에서 쓰는 끝말과 업무 낱말에 밑줄이 덜 그어집니다.\n- AI 앱이 표의 칸 하나를 고쳐도 워드 표의 나머지 모양이 그대로이고, 고친 뒤 표가 얼마나 커졌는지 알려 줍니다. 두 문서를 견주는 `diff` 명령이 생겼습니다.\n- AI에 문서 내용을 처음 보내기 전에, 어디로 보내는지 알리고 동의를 받습니다."
+    "version": "2027.0.0",
+    "url": "https://github.com/dongyoun/sejong/releases/download/v2027.0.0/HyperSeven-Office-bundle-2027.0.0.zip",
+    "size": 8006317,
+    "sha256": "734442cca020771b848c47d83722e40dfe59e5eff510a49fe367f8592104c3e5",
+    "shellMin": "2027.0.0",
+    "built": "2027-01-01",
+    "notes": "문서, 표 계산, 발표, PDF를 한 앱에서 처음부터 끝까지 만듭니다. 화면은 더 굵고 또렷해졌고, 그동안 비어 있던 기능을 채웠습니다.\n\n- 화면: 메뉴와 작은 글씨를 키우고 흐린 글자와 선을 또렷하게 했습니다. 스크롤 막대가 늘 보입니다. 한 문서를 위아래나 좌우로 나눠 두 곳을 함께 봅니다.\n- 글: 상호 참조, 인용과 참고 문헌, 양식 칸, 줄 번호, 글자 폭 맞춤, 표 그리기, 맞쪽 보기, 자유형 도형이 생겼습니다.\n- 셈: 슬라이서, 표의 요약 행, LAMBDA와 MAP·REDUCE 함수, 색으로 정렬하기, 다른 파일의 자료 가져오기가 생겼습니다.\n- 발표: 슬라이드 마스터, 모핑 전환, 이동 경로, 도형 병합, 펜, 안내선, 댓글이 생겼습니다. 발표를 동영상(MP4)으로 저장합니다.\n- PDF: 본문을 바로 고치고 메모에 답글을 답니다. 책갈피, 도장, 머리글, 워터마크를 넣습니다. 찾는 낱말이 벌어져 있어도 찾습니다.\n- PDF로 저장: 양식 칸이 있는 문서는 받은 사람이 바로 채울 수 있는 PDF로 저장합니다. 인쇄소에 보낼 재단선과 도련도 넣습니다. 차례와 링크를 누르면 그 자리로 갑니다.\n- PDF를 한글이나 워드 문서로 바꿔 이어서 고칩니다. 쪽마다 되풀이되는 머리글과 쪽 번호는 머리말과 꼬리말로 들어갑니다.\n- 목록을 적으면 조직도나 단계 그림으로 바뀌는 도식이 생겼습니다.\n- 버전 기록: 저장할 때마다 앞의 파일을 이 컴퓨터에 남겨, 열어 보거나 되돌립니다.\n- 워드 파일: 글꼴을 바꾼 줄의 높이, 표 자리, 테두리 굵기, 머리말이 저장한 뒤에도 그대로입니다.\n- 셈의 통화 서식 칸으로 만든 차트를 저장하면 파일 형식에 오류가 남던 문제를 고쳤습니다. 메모와 양식 단추도 함께 고쳤습니다.\n- 글을 고른 채 링크, 각주, 책갈피, 도형, 표를 넣으면 고른 글이 지워지던 문제를 고쳤습니다.\n- 셈: 범위를 고르고 합계를 누를 때 바로 아래 칸에 값이 있으면 덮어쓰던 문제를 고쳤습니다.\n- 책갈피로 건 링크가 워드 파일에서도 이어집니다. 메일 머지는 받는 사람마다 번호를 처음부터 매기고, 각주는 표 안에도 답니다.\n- 일본어 화면이 생겼습니다. 영어와 일본어 화면은 그 나라의 날짜, 통화, 용지, 단위, 단축키를 따릅니다.",
+    "notesIn": {
+      "en": "Create documents, spreadsheets, presentations, and PDFs from start to finish in one app. Everything on screen is larger and clearer, and many missing features have been added.\n\n- Display: menus and small text are larger, thin lines are easier to see, and scroll bars stay visible. Split the window to work in two places in one document.\n- Docs: cross-references, citations and bibliographies, form fields, line numbers, fitted text, drawn tables, facing pages, and freeform shapes.\n- Sheets: slicers, table total rows, LAMBDA with MAP and REDUCE, sorting by color, and importing data from other files.\n- Slides: slide masters, Morph, motion paths, Merge Shapes, a pen tool, guides, and comments. Save a presentation as an MP4 video.\n- PDF: edit body text and reply to comments. Add bookmarks, stamps, headers, and watermarks. Search finds words even when the letters are spaced apart.\n- Save as PDF: documents with form fields become PDFs people can fill in. Add crop marks and bleed for print shops. Contents and links are clickable.\n- Turn a PDF into a Word or Hangul document and keep editing. Repeated headings and page numbers become real headers and footers.\n- Type a list and turn it into an org chart, a process, or another diagram.\n- Version History keeps the previous file each time you save, so you can open it or go back.\n- Word files: line height after a font change, table position, border width, and headers stay the same after saving.\n- Fixed charts made from currency cells in Sheets, which were saved with a file format error. Comments and form controls are fixed too.\n- Fixed selected text being deleted when you insert a link, footnote, bookmark, shape, or table.\n- Fixed AutoSum in Sheets overwriting values right below the selected cells.\n- Links to bookmarks now work in saved Word files, mail merge restarts numbering for each recipient, and footnotes work inside tables.\n- Japanese is now available. English and Japanese follow local dates, currency, paper sizes, units, and shortcuts.",
+      "ja": "文書、表計算、プレゼン、PDFを、1つのアプリで最初から最後まで作れます。画面が大きく見やすくなり、足りなかった機能を追加しました。\n\n- 画面：メニューと小さな文字を大きくし、細い線をはっきりさせました。スクロールバーは常に表示されます。ウィンドウを分割して、1つの文書の2か所を同時に編集できます。\n- 文書：相互参照、引用文献と文献目録、入力欄、行番号、文字の均等割り付け、罫線を引く、見開き表示、フリーフォームの図形を追加しました。\n- 表計算：スライサー、テーブルの集計行、LAMBDAとMAP・REDUCE関数、色での並べ替え、ほかのファイルからのデータの取り込みを追加しました。\n- プレゼン：スライドマスター、変形、アニメーションの軌跡、図形の結合、ペン、ガイド、コメントを追加しました。プレゼンを動画（MP4）で保存できます。\n- PDF：本文を直接編集し、コメントに返信できます。しおり、スタンプ、ヘッダー、透かしを追加できます。字間の広い単語も検索で見つかります。\n- PDFで保存：入力欄のある文書は、受け取った人がそのまま記入できるPDFになります。印刷所向けのトンボと塗り足しも付けられます。目次とリンクはクリックで移動できます。\n- PDFをWord文書やハングル文書に変換して、編集を続けられます。各ページで繰り返される見出しとページ番号は、ヘッダーとフッターになります。\n- 箇条書きを入力すると、組織図や手順の図に変えられます。\n- 変更の履歴：保存するたびに前のファイルをこのパソコンに残し、開いたり元に戻したりできます。\n- Wordファイル：フォントを変えた行の高さ、表の位置、罫線の太さ、ヘッダーが、保存後もそのままです。\n- 表計算の通貨セルから作ったグラフを保存すると、ファイル形式にエラーが残る問題を修正しました。メモとフォームコントロールも修正しました。\n- 文字を選択したままリンク、脚注、ブックマーク、図形、表を挿入すると、選択した文字が消える問題を修正しました。\n- 表計算：範囲を選択してオートSUMを押すと、すぐ下のセルの値が上書きされる問題を修正しました。\n- ブックマークへのリンクが、保存したWordファイルでも機能します。差し込み印刷は宛先ごとに番号を1から振り直し、脚注は表の中にも付けられます。\n- 日本語の画面に対応しました。英語と日本語の画面は、その国の日付、通貨、用紙、単位、ショートカットに従います。"
+    }
   },
   "config": {
     "flags": {},
@@ -60,5 +70,5 @@
       "report": "https://hyperseven.pages.dev/api/report"
     }
   },
-  "sig": "btyYXM9TTsCtcepPLNO/2zB2Ml1F+9zoN2sLNlvL+OmKso59b76OrTPwxXjIA6FtufWFdSDKXmAFXEYmyC9YAQ=="
+  "sig": "KepFYw/c8By9zL2PLfgasjbe/tzmpqAtBIRXaYQ5zXk26PNeuDZ2vTg9vAGiGsTQVsUjI/lb0JDh4MKZab7KCQ=="
 }
