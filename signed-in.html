@@ -22,9 +22,9 @@
   <link rel="icon" href="assets/brand/icon-labs.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-  <link rel="stylesheet" href="assets/style.css?v=b7800d0289" />
+  <link rel="stylesheet" href="assets/style.css?v=f270b415b9" />
   <link rel="stylesheet" href="assets/home/field.css?v=2dd279f9a1" />
-  <link rel="stylesheet" href="assets/home/pages.css?v=cfdf7f568f" />
+  <link rel="stylesheet" href="assets/home/pages.css?v=0187b13fe3" />
   <style>.hs7-pre [data-hs7] .hs7-stem{opacity:0}</style>
   <script>document.documentElement.classList.add('hs7-pre');setTimeout(function(){document.documentElement.classList.remove('hs7-pre')},2500)</script>
 </head>
@@ -43,16 +43,116 @@
     </div>
   </header>
 
-<main class="signin" data-acct-page="signed-in">
-    <div class="wrap">
-      <div class="signin-card signin-done">
-        <img class="signin-mark" src="assets/brand/icon-labs.svg" width="52" height="52" alt="" />
-        <div data-done="neutral"><h1>하이퍼세븐 계정</h1><p class="signin-sub">앱으로 돌아가세요. 이 창은 닫아도 됩니다.</p></div>
-        <div data-done="ok" hidden><h1>브라우저 로그인을 마쳤습니다</h1><p class="signin-sub"><span data-app>하이퍼세븐 앱</span>으로 돌아가 로그인을 확인해 주세요. 이 창은 닫아도 됩니다.</p></div>
-        <div data-done="no" hidden><h1>로그인하지 않았습니다</h1><p class="signin-sub">앱으로 돌아가 다시 시도할 수 있습니다.</p></div>
-        <div data-done="retry" hidden><h1>다시 시도해 주세요</h1><p class="signin-sub">로그인 요청을 확인하지 못했습니다. 원래 로그인 창에서 계속해 주세요.</p></div>
-        <p class="signin-foot">계정 하나로 하이퍼세븐 앱을 쓰고, <a href="account">홈페이지에서 계정과 기기를 관리</a>합니다.</p>
-      </div>
+<main class="si" data-acct-page="signed-in">
+    <style>
+.si{--ink:#111215;--text:#3b3d45;--muted:#55525a;--line:#a39ba0;--red:#f2481d;--focus:#2747f0;--gut:20px;--top:var(--top-height,68px);box-sizing:border-box;position:relative;isolation:isolate;display:grid;align-content:start;min-height:100svh;margin-top:calc(-1*var(--top));padding:calc(var(--top) + clamp(18px,4.500vw,36px)) var(--gut) min(78vw,480px)!important;overflow:hidden;overflow:clip;background:#fff!important;color:var(--text);font-size:15.5px;line-height:1.6;letter-spacing:-.012em}
+.si *{box-sizing:border-box}
+.si :is(h1,h2,p,ul){margin:0}
+.si [hidden]{display:none!important}
+.si a{color:inherit}
+.si :is(a,button,input,summary):focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+:lang(ko) .si{word-break:keep-all}
+:lang(ja) .si{font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI","Yu Gothic",Meiryo,sans-serif;word-break:auto-phrase;line-break:strict}
+.si-art{position:absolute;inset:0;z-index:-1;pointer-events:none;view-transition-name:si-art}
+.si-glow{position:absolute;inset:-10%;background:radial-gradient(60% 26% at 92% 8%,#ffc9b4,transparent),radial-gradient(70% 30% at 0% 60%,#e6e8ff,transparent)}
+.si-art img{position:absolute;left:50%;bottom:0;width:min(126vw,760px);max-width:none;height:auto;translate:-50% 0;-webkit-mask:linear-gradient(transparent 44%,#000 66%);mask:linear-gradient(transparent 44%,#000 66%)}
+.si-form{width:min(100%,420px);margin-inline:auto}
+.si-form h1{font-size:28px;font-weight:810;line-height:1.28;letter-spacing:-.042em;color:var(--ink);text-wrap:balance}
+.si-form .si-say{font-weight:850;letter-spacing:-.052em;line-height:1.12;font-size:clamp(36px,10.500vw,46px);text-wrap:initial}
+:lang(ja) .si-form .si-say{font-size:clamp(28px,8.700vw,38px);line-height:1.24;letter-spacing:-.02em;word-break:keep-all}
+.si-say i{font-style:normal;color:var(--red)}
+.si-lead{margin-top:16px!important;text-wrap:pretty}
+.si-app{display:block;width:52px;height:52px;margin-bottom:18px}
+.si-sub{margin-top:8px!important;color:var(--muted);text-wrap:pretty;overflow-wrap:anywhere}
+.si-sub b{font-weight:660;color:var(--ink)}
+.signin-btns{display:grid;gap:10px;margin-top:22px}
+.signin-btn{position:relative;display:flex;align-items:center;justify-content:center;width:100%;min-height:52px;padding:8px 46px;border:1px solid transparent;border-radius:10px;font:inherit;font-size:16px;font-weight:600;line-height:1.3;letter-spacing:-.02em;text-align:center;text-decoration:none;cursor:pointer;transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s}
+.signin-btn:hover{transform:translateY(-1px);box-shadow:0 12px 22px -14px rgb(60 20 10/.55)}
+.signin-btn:active{transform:none;box-shadow:none}
+.signin-btn svg{position:absolute;left:18px;top:50%;width:20px;height:20px;margin-top:-10px}
+.si .signin-btn.apple{background:#000;color:#fff}
+.si .signin-btn.google{background:#fff;color:#1f1f1f;border-color:#747775}
+.si .signin-btn.kakao{background:#fee500;color:rgb(0 0 0/.85)}
+.si .signin-btn.naver{background:#03c75a;color:#fff}
+.si .signin-btn.email{background:#fff;color:var(--ink);border-color:var(--line)}
+.si .signin-btn.dev{background:#fbf6f4;color:var(--ink);border:1px dashed var(--line)}
+.si .signin-btn.go{background:var(--ink);color:#fff}
+.signin-btn.go:disabled{opacity:.6;cursor:default;transform:none;box-shadow:none}
+.si details summary{display:flex;justify-content:center;align-items:center;min-height:44px;font-size:14.5px;color:var(--muted);cursor:pointer;list-style:none}
+.si details summary::-webkit-details-marker{display:none}
+.si details summary::after{content:"";width:7px;height:7px;margin:-3px 0 0 9px;border:solid currentColor;border-width:0 1.5px 1.5px 0;rotate:45deg}
+.si details[open] summary::after{margin-top:4px;rotate:225deg}
+.si details:not(:has(a:not([hidden]))){display:none}
+.si-foot{margin-top:18px!important;font-size:14px;line-height:1.6;color:var(--muted);text-wrap:pretty}
+.si-foot+.si-foot{margin-top:8px!important}
+.si-foot a{text-underline-offset:3px}
+.si-help{margin-top:10px!important;font-size:14.5px}
+.si-help a{display:inline-flex;align-items:center;min-height:44px;color:var(--ink);text-underline-offset:4px}
+.signin-msg{margin-top:16px!important;padding:12px 14px;border-radius:10px;background:#fff1ea;color:#a22c06;font-size:14.5px;line-height:1.5;text-align:left}
+.signin-msg.ok{background:#f2f4fd;color:#2340d8}
+.signin-msg+.signin-btn.go{margin-top:14px}
+.signin-out{margin-top:16px;padding:16px;border-radius:10px;background:rgb(255 255 255/.72);box-shadow:inset 0 0 0 1px rgb(60 20 10/.12);font-size:14.5px;color:var(--ink)}
+.signin-out-go{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 8px}
+.signin-out-go :is(a,button){display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:8px;background:#fff;font:inherit;font-weight:660;color:var(--ink);text-decoration:none;cursor:pointer}
+.signin-out-go a{border-color:var(--ink);background:var(--ink);color:#fff}
+.signin-out code{display:block;padding:0;background:none;overflow-wrap:anywhere;font-size:12.5px;color:var(--muted)}
+.signin-switch{display:grid;gap:10px;margin-top:22px}
+.signin-switch>b{font-size:13.5px;font-weight:600;color:var(--muted)}
+.signin-switch p{font-size:14.5px;color:var(--muted)}
+.signin-switch .signin-who{padding:14px 16px;border-radius:10px;background:rgb(255 255 255/.72);box-shadow:inset 0 0 0 1px rgb(60 20 10/.12);font-size:16px;font-weight:600;color:var(--ink);overflow-wrap:anywhere}
+.signin-switch .signin-warn{color:#8a4b00}
+.signin-link{justify-self:center;min-height:44px;padding:6px 12px;border:0;background:none;font:inherit;font-size:14.5px;color:var(--muted);cursor:pointer}
+.si form{margin:0}
+.si label{display:block;margin:22px 0 8px;font-size:14px;font-weight:600;color:var(--ink)}
+.si-field{width:100%;min-height:54px;padding:0 16px;border:1px solid var(--line);border-radius:10px;background:#fff;font:inherit;font-size:17px;color:var(--ink);-webkit-appearance:none;appearance:none}
+.si-field[aria-invalid]{border-color:#c2340a}
+.si-go{margin-top:12px}
+.si-code{position:relative;container-type:inline-size}
+.si-code .si-field{font-size:26px;font-weight:700;text-align:center;letter-spacing:.3em;font-variant-numeric:tabular-nums}
+.si-code>i{display:none}
+.si-more{display:flex;flex-wrap:wrap;gap:0 18px;margin-top:10px;font-size:14.5px}
+.si-more :is(a,button){display:inline-flex;align-items:center;min-height:44px;padding:0;border:0;background:none;color:var(--ink);font:inherit;text-decoration:underline;text-underline-offset:4px;text-decoration-color:rgb(17 18 21/.35);cursor:pointer}
+.si-more :is(a,button):hover{text-decoration-color:currentColor}
+@supports (width:1cqw){
+.si-code{--g:8px;--c:calc((100cqw - 5*var(--g))/6);height:60px;overflow:clip;margin:-4px;padding:4px;box-sizing:content-box}
+.si-code>i{position:absolute;top:4px;left:calc(4px + var(--n)*(var(--c) + var(--g)));display:block;width:var(--c);height:60px;border:1px solid var(--line);border-radius:10px;background:#fff;transition:border-color .15s,box-shadow .15s}
+.si-code .si-field{position:relative;width:calc(100cqw + 60px);height:60px;padding:0 0 0 calc((var(--c) - 1ch)/2);border:0;border-radius:0;background:none;text-align:left;letter-spacing:calc(var(--c) + var(--g) - 1ch)}
+.si-code .si-field:focus-visible{outline:0}
+.si-code:focus-within>i{border-color:var(--ink)}
+.si-code:focus-within>i.on{border-color:var(--focus);box-shadow:0 0 0 2px var(--focus)}
+.si-code:has([aria-invalid])>i{border-color:#c2340a}
+}
+@media (min-width:960px){
+.si{--gut:24px;grid-template-columns:minmax(0,1.42fr) minmax(0,1fr);align-content:stretch;min-height:max(600px,100svh);padding:var(--top) var(--gut) 0!important}
+.si-form{grid-column:2;width:min(100%,400px);margin:0;place-self:center start;padding:28px 0 48px}
+.si-form h1{font-size:32px}
+.si-form .si-say{font-size:clamp(44px,3.900vw,58px);line-height:1.1}
+.si-lead{margin-top:18px!important}
+.si-glow{background:radial-gradient(36% 46% at 50% 16%,#ffc9b4,transparent),radial-gradient(40% 52% at 4% 66%,#e0e3ff,transparent),radial-gradient(26% 40% at 102% 96%,#ffe4d8,transparent)}
+.si-art img{left:-5vw;bottom:-8vw;width:min(60vw,1160px);translate:calc(var(--x,0)*-14px) calc(var(--y,0)*-10px);transition:translate .9s cubic-bezier(.2,.8,.2,1);-webkit-mask:none;mask:none}
+.si-glow{translate:calc(var(--x,0)*46px) calc(var(--y,0)*34px);transition:translate 1.4s cubic-bezier(.2,.8,.2,1)}
+}
+@media (min-width:960px){:lang(ja) .si-form .si-say{font-size:39px}}
+@media (min-width:1241px){.si{--gut:max(56px,calc((100vw - min(max(1320px,78vw),1560px))/2))}}
+@media (min-width:960px) and (max-height:780px){.si-form .si-say{font-size:42px}.si-form{padding:12px 0 24px}.signin-btns{margin-top:18px;gap:8px}.signin-btn{min-height:48px}}
+@media (prefers-reduced-motion:no-preference){
+@view-transition{navigation:auto}
+.si-glow{animation:si-glow 22s ease-in-out infinite alternate}
+.si-form>*{animation:si-in .6s cubic-bezier(.2,.8,.2,1) backwards}
+.si-form>:nth-child(2){animation-delay:.05s}.si-form>:nth-child(3){animation-delay:.1s}.si-form>:nth-child(n+4){animation-delay:.15s}
+}
+@keyframes si-glow{to{transform:translate3d(3%,4%,0) scale(1.08)}}
+@keyframes si-in{from{opacity:.4;transform:translateY(10px)}}
+</style>
+    <div class="si-art" aria-hidden="true"><i class="si-glow"></i><img src="/assets/signin/building.webp" srcset="/assets/signin/building-s.webp 900w, /assets/signin/building.webp 1800w" sizes="(min-width:960px) 60vw, 126vw" width="1800" height="2011" alt=""></div><script>matchMedia("(hover:hover) and (min-width:960px) and (prefers-reduced-motion:no-preference)").matches&&addEventListener("pointermove",function(e){var s=document.querySelector(".si-art").style;s.setProperty("--x",(e.clientX/innerWidth-.5).toFixed(3));s.setProperty("--y",(e.clientY/innerHeight-.5).toFixed(3))},{passive:true})</script>
+    <div class="si-form">
+        <img class="si-app" src="assets/brand/icon-labs.svg" width="52" height="52" alt="" />
+        <script>(function(a){if(/^(office|cad|studio|design)$/.test(a))document.querySelector('.si-app').src='/assets/brand/icon-'+a+'.svg'})(new URLSearchParams(location.search).get('app'))</script>
+        <div data-done="neutral"><h1>하이퍼세븐 계정</h1><p class="si-sub">앱으로 돌아가세요. 이 창은 닫아도 됩니다.</p></div>
+        <div data-done="ok" hidden><h1>브라우저 로그인을 마쳤습니다</h1><p class="si-sub"><span data-app>하이퍼세븐 앱</span>으로 돌아가 로그인을 확인해 주세요. 이 창은 닫아도 됩니다.</p></div>
+        <div data-done="no" hidden><h1>로그인하지 않았습니다</h1><p class="si-sub">앱으로 돌아가 다시 시도할 수 있습니다.</p></div>
+        <div data-done="retry" hidden><h1>다시 시도해 주세요</h1><p class="si-sub">로그인 요청을 확인하지 못했습니다. 원래 로그인 창에서 계속해 주세요.</p></div>
+        <p class="si-foot">계정 하나로 하이퍼세븐 앱을 쓰고, <a href="account">홈페이지에서 계정과 기기를 관리</a>합니다.</p>
     </div>
   </main>
   <script src="assets/account.js?v=670fc4aa35" defer></script>

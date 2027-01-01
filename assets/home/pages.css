@@ -11,6 +11,8 @@
 @media (min-width: 1081px) { [data-page] :is(.top, footer) .wrap, [data-page] .apps-row { width: calc(100% - 48px) } }
 @media (min-width: 1241px) { [data-page] :is(.top, footer) .wrap, [data-page] .apps-row { width: min(max(1320px, 78vw), 1560px, 100% - 112px) } }
 
+/* 로그인 쪽(signin-look.js): 빛이 머리글 뒤까지 이어진다 */
+:root[data-page]:has(.si) .top:not(.stuck, .float) { background: none; --control: transparent }
 /* 첫 화면: 왼쪽에 제목과 받기, 오른쪽은 비우고 빛만 */
 [data-page] .hero { position: relative; isolation: isolate; margin-top: calc(-1 * var(--top-height)); padding: calc(var(--top-height) + clamp(34px, 6.800svh, 74px)) 0 clamp(42px, 4.600vw, 68px); color: var(--ink); background: none }
 [data-page] .hero > .wrap { position: relative; z-index: 1 }
@@ -68,7 +70,7 @@
 [data-page] :is(.ref-card > span:first-of-type, .ftile > :not(.window)) { margin-inline: 0 } [data-page] .exdoc-shot { border: 0; border-radius: 10px; overflow: hidden } [data-page] .exdoc-body { padding: 14px 0 0 }
 [data-page] .verb .art { border: 0; border-radius: 10px; background: var(--panel) } [data-page] .ref-tag { padding: 0; border: 0; background: none; font-size: 13.5px; font-weight: var(--w0); color: var(--muted) }
 /* 묶어야 하는 것: 옅은 판 */
-[data-page] :is(.cbox, .session, .notes-box, .fspec, .fflow, .ref-files, .mail-box, .acct-sec, .acct-head, .signin-card, .ref-log, .warm-band, .biz-band, .onemodel) { min-width: 0; padding: var(--inset); border: 0; border-radius: var(--r); background: var(--panel); box-shadow: none }
+[data-page] :is(.cbox, .session, .notes-box, .fspec, .fflow, .ref-files, .mail-box, .acct-sec, .acct-head, .ref-log, .warm-band, .biz-band, .onemodel) { min-width: 0; padding: var(--inset); border: 0; border-radius: var(--r); background: var(--panel); box-shadow: none }
 [data-page] .cbox { padding-block: 10px } [data-page] .onemodel { padding-block: 16px } [data-page] .crows > div:first-child { border-top: 0 } [data-page] .crows > div { border-color: var(--line) }
 [data-page] :is(.fmt, .fspec dd span) { border-color: var(--line); border-radius: 6px; background: #fff } [data-page] .crows .fmt { background: none }
 [data-page] .ask { border: 0; border-radius: var(--rs); background: var(--tint); font-size: 14.5px; color: var(--ink) }
@@ -121,7 +123,7 @@
 [data-page] .doc-head { margin-bottom: 46px; padding: 0; border: 0; border-radius: 0; background: none } [data-page] .doc-head h1 { font-size: clamp(34px, 3.900vw, 56px); font-weight: var(--w1); letter-spacing: -.052em; line-height: 1.16 } [data-page] .doc-head p { max-width: 46em } [data-page] .doc-head:has(.seven-404) { max-width: 800px }
 [data-page] .doc { padding-block: 0 } [data-page] .toc { padding: 0; border: 0; background: none; box-shadow: none; scroll-padding: 20px } [data-page] .toc a { border-radius: var(--rs) } [data-page] .toc a.on { background: var(--tint); color: var(--ink) }
 [data-page] .manual { padding: 0; border: 0; background: none; box-shadow: none; overflow-wrap: anywhere } [data-page] .manual h2 { font-weight: var(--w2); letter-spacing: -.042em } [data-page] .manual th { background: var(--panel) }
-[data-page] .signin-card { padding: clamp(22px, 3vw, 40px) } [data-page] .signin-card :is(p, p a) { color: var(--muted) } [data-page] .signin-perks li { padding: 16px 0; border: 0; border-top: 1px solid var(--line); border-radius: 0; background: none; box-shadow: none } [data-page] .acct-sec { margin-top: 12px } [data-page] .acct-prod { border: 0; background: #fff } [data-page] .acct-btn { min-height: 44px }
+[data-page] .acct-sec { margin-top: 12px } [data-page] .acct-prod { border: 0; background: #fff } [data-page] .acct-btn { min-height: 44px }
 
 @media (max-width: 760px) {
   .split.three { grid-template-columns: minmax(0, 1fr) } .prod-switch :is(a, button) { padding-inline: 11px; font-size: 15px }

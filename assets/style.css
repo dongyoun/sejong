@@ -3719,39 +3719,7 @@ footer .seven-mail a {
   }
 }
 
-/* 로그인과 내 계정 */
-.signin {
-  padding: 72px 0 104px;
-  background: linear-gradient(180deg, var(--soft) 0%, #fff 70%);
-}
-.signin-card {
-  max-width: 440px;
-  margin: 0 auto;
-  padding: 40px 36px 30px;
-  background: #fff;
-  border: 1px solid var(--line);
-  border-radius: 10px;
-  box-shadow: var(--shadow-lg);
-  text-align: center;
-}
-.signin-mark {
-  display: block;
-  width: 52px;
-  height: 52px;
-  margin: 0 auto 18px;
-}
-.signin-card h1 {
-  margin: 0 0 8px;
-  font-size: 26px;
-  letter-spacing: -0.02em;
-  color: var(--ink);
-}
-.signin-sub {
-  margin: 0 0 26px;
-  font-size: 15px;
-  color: var(--muted);
-}
-.signin-msg,
+/* 내 계정. 로그인 쪽의 모양은 services/report-api/lib/signin-look.js (서버가 그리는 쪽과 한 파일) */
 .acct-msg {
   margin: 0 0 18px;
   padding: 11px 14px;
@@ -3762,112 +3730,10 @@ footer .seven-mail a {
   font-size: 14px;
   text-align: left;
 }
-.signin-msg.ok,
 .acct-msg.ok {
   background: var(--sig-soft);
   border-color: var(--sig-line);
   color: var(--sig-ink);
-}
-/* 다른 앱 안에서 열린 화면일 때만(account.js) */
-.signin-out {
-  margin: 0 0 18px;
-  padding: 14px 16px;
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  background: var(--soft);
-  font-size: 14px;
-  line-height: 1.6;
-  text-align: left;
-  color: var(--ink);
-}
-.signin-out[hidden],
-.signin-out-go a[hidden] {
-  display: none;
-}
-.signin-out p {
-  margin: 0;
-}
-.signin-out-go {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin: 12px 0 8px;
-}
-.signin-out-go a,
-.signin-out-go button {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  padding: 0 16px;
-  border: 1px solid var(--line-strong);
-  border-radius: 8px;
-  background: #fff;
-  font: inherit;
-  font-weight: 660;
-  color: var(--ink);
-  text-decoration: none;
-  cursor: pointer;
-}
-.signin-out-go a {
-  border-color: var(--ink);
-  background: var(--ink);
-  color: #fff;
-}
-.signin-out code {
-  display: block;
-  overflow-wrap: anywhere;
-  font-size: 12.5px;
-  color: var(--muted);
-}
-.signin-btns {
-  display: grid;
-  gap: 10px;
-}
-.signin-btn {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  height: 50px;
-  border-radius: 8px;
-  font-size: 16px;
-  font-weight: 600;
-  text-decoration: none;
-  transition: filter 0.15s, box-shadow 0.15s;
-}
-.signin-btn[hidden] {
-  display: none;
-}
-.signin-btn:hover {
-  filter: brightness(0.95);
-}
-.signin-btn.apple {
-  background: #000;
-  color: #fff;
-}
-.signin-btn.google {
-  background: #fff;
-  color: #1f1f1f;
-  border: 1px solid #747775;
-}
-.signin-btn.kakao {
-  background: #fee500;
-  color: rgba(0, 0, 0, 0.85);
-}
-.signin-btn.email {
-  background: #fff;
-  color: var(--ink);
-  border: 1px solid var(--line-strong);
-}
-.signin-btn.dev {
-  background: var(--soft);
-  color: var(--ink);
-  border: 1px dashed var(--line-strong);
-}
-.signin-foot {
-  margin: 22px 0 0;
-  font-size: 13.5px;
-  line-height: 1.65;
-  color: var(--muted);
 }
 .help-back {
   margin: 0 0 22px;
@@ -3887,53 +3753,9 @@ footer .seven-mail a {
   font-weight: 660;
   cursor: pointer;
 }
-.signin-help {
-  margin: 16px 0 0;
-  font-size: 14px;
-}
-.signin-help a {
-  display: inline-block;
-  padding: 8px 10px;
-  color: var(--text);
-  text-underline-offset: 4px;
-}
 .acct-one {
   font-weight: 560;
   color: var(--ink);
-}
-.signin-legal {
-  margin: 12px 0 0;
-  font-size: 12.5px;
-  color: var(--faint);
-}
-.signin-legal a {
-  color: inherit;
-}
-.signin-perks {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 14px;
-  max-width: 760px;
-  margin: 40px auto 0;
-  padding: 0;
-  list-style: none;
-}
-.signin-perks li {
-  padding: 16px 18px;
-  border-radius: 8px;
-  background: rgba(255, 255, 255, 0.7);
-  border: 1px solid var(--line-soft);
-}
-.signin-perks b {
-  display: block;
-  font-size: 15px;
-  color: var(--ink);
-}
-.signin-perks span {
-  display: block;
-  margin-top: 2px;
-  font-size: 13.5px;
-  color: var(--muted);
 }
 
 .acct {
@@ -4252,72 +4074,7 @@ footer .seven-mail a {
   font-size: 16px;
   color: var(--ink);
 }
-/* 앱에서 넘어온 계정으로 계속할지 묻는 칸 (로그인 쪽) */
-.signin-btns[hidden] {
-  display: none;
-}
-.signin-switch {
-  display: grid;
-  gap: 10px;
-  text-align: left;
-}
-.signin-switch > b {
-  font-size: 13px;
-  color: var(--muted);
-  font-weight: 600;
-}
-.signin-switch p {
-  margin: 0;
-  font-size: 14.5px;
-  color: var(--muted);
-}
-.signin-switch .signin-who {
-  padding: 14px 16px;
-  border-radius: 8px;
-  background: var(--soft);
-  font-size: 16px;
-  font-weight: 600;
-  color: var(--ink);
-}
-.signin-switch .signin-warn {
-  color: #9a5b00;
-}
-.signin-btn.go {
-  border: 0;
-  background: var(--ink);
-  color: #fff;
-  font: inherit;
-  font-size: 16px;
-  font-weight: 600;
-  cursor: pointer;
-}
-.signin-btn.go:disabled {
-  opacity: 0.6;
-  cursor: default;
-}
-.signin-link {
-  justify-self: center;
-  border: 0;
-  background: none;
-  padding: 6px 10px;
-  font: inherit;
-  font-size: 14px;
-  color: var(--muted);
-  cursor: pointer;
-}
 @media (max-width: 640px) {
-  .signin {
-    padding: 36px 0 72px;
-  }
-  .signin-card {
-    padding: 30px 22px 24px;
-    border-radius: 10px;
-  }
-  .signin-perks {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 10px;
-    margin-top: 24px;
-  }
   .acct {
     padding: 28px 0 72px;
   }
