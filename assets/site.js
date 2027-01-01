@@ -390,3 +390,14 @@ document.querySelectorAll('.bridge').forEach((box) => {
   addEventListener('scroll', () => { if (!tick) tick = requestAnimationFrame(mark); }, { passive: true });
   mark();
 })();
+
+// 접어 둔 연결 방법: 주소가 그 칸을 가리키면 펼쳐 둔다 (/design#connect, /design#windows, /office#ai-npx …)
+(() => {
+  const open = () => {
+    const at = location.hash.length > 1 && document.getElementById(location.hash.slice(1));
+    const fold = at && (at.closest('.cn-fold') ?? at.closest('section')?.querySelector('.cn-fold'));
+    if (fold && !fold.open) { fold.open = true; at.scrollIntoView(); }
+  };
+  open();
+  addEventListener('hashchange', open);
+})();

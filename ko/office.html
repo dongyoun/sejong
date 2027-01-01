@@ -30,7 +30,7 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <link rel="stylesheet" href="../assets/style.css?v=fde32539c1" />
   <link rel="stylesheet" href="../assets/home/field.css?v=98c47863ea" />
-  <link rel="stylesheet" href="../assets/home/pages.css?v=0187b13fe3" />
+  <link rel="stylesheet" href="../assets/home/pages.css?v=0155e4af53" />
   <style>.hs7-pre [data-hs7] .hs7-stem{opacity:0}</style>
   <script>document.documentElement.classList.add('hs7-pre');setTimeout(function(){document.documentElement.classList.remove('hs7-pre')},2500)</script>
 </head>
@@ -385,32 +385,21 @@
       </div>
     </section>
 
-    <section class="sec soft" id="ai">
+    <section class="sec" id="together">
       <div class="wrap">
-        <div class="sec-head">
-          <h2>여러 문서를 한꺼번에 편집</h2>
-          <p>MCP 서버와 명령줄이 앱에 들어 있습니다. <b>도구 › AI 연결</b>에서 Claude·Codex 같은 AI 앱을 이으면, 에이전트가 문서를 직접 다룹니다.</p>
-        </div>
-        <div class="ai-wrap">
-          <div class="ai-cards">
-            <div class="ai-card"><b>구조부터 읽기</b><p>문서의 제목과 표, 분량을 파악해 수정할 곳을 찾습니다.</p></div>
-            <div class="ai-card"><b>바꿀 내용만 보내기</b><p>바꿀 문단과 칸만 명령으로 보냅니다. 문서를 통째로 다시 쓰지 않습니다.</p></div>
-            <div class="ai-card key"><b>표 취합</b><p>여러 파일의 표를 모으거나 같은 항목을 한꺼번에 수정합니다.</p></div>
-          </div>
-          <div class="session" role="img" aria-label="보고서의 표에서 두 칸 고치기">
-  <div class="h"><span>보고서의 표에서 두 칸 고치기</span></div>
-  <div class="row"><span class="call"><em>office_outline</em> 보고서.hwp</span><span class="res">제목 12 · 표 3 · 빈칸 5</span></div>
-  <div class="row"><span class="call"><em>office_table</em> t0.3.0</span><span class="res">표 하나만 · 6줄 × 4칸</span></div>
-  <div class="row"><span class="call"><em>office_apply</em> set_cell ×2</span><span class="res">두 칸 고침</span></div>
-  <div class="row"><span class="call"><em>office_save</em></span><span class="res">저장 · .bak 남김</span></div>
-</div>
-
+        <div class="sec-head"><h2>앱에서 앱으로 <br>이어서</h2><p>한 앱에서 만든 파일을 다음 앱에서 엽니다.</p></div>
+        <div class="tgs">
+          <div><p class="tg"><img src="../assets/brand/icon-cad.svg" alt="" width="30" height="30" loading="lazy" /><img src="../assets/brand/icon-office.svg" alt="" width="30" height="30" loading="lazy" /><span>캐드 <i aria-hidden="true">→</i> 오피스</span></p><h3>견적 내역을 시트로</h3><p>캐드에서 낸 엑셀 파일을 오피스에서 열어 계산하고 보고서에 씁니다.</p></div>
+          <div><p class="tg"><img src="../assets/brand/icon-cad.svg" alt="" width="30" height="30" loading="lazy" /><img src="../assets/brand/icon-design.svg" alt="" width="30" height="30" loading="lazy" /><span>캐드 <i aria-hidden="true">→</i> 디자인</span></p><h3>도면을 작품집으로</h3><p>도면 PDF와 렌더 그림을 디자인의 쪽에 앉혀 패널과 작품집을 만듭니다.</p></div>
+          <div><p class="tg"><img src="../assets/brand/icon-office.svg" alt="" width="30" height="30" loading="lazy" /><img src="../assets/brand/icon-design.svg" alt="" width="30" height="30" loading="lazy" /><span>오피스 <i aria-hidden="true">→</i> 디자인</span></p><h3>원고를 책자로</h3><p>한글과 워드의 글, 엑셀의 표를 디자인으로 가져와 쪽을 짭니다.</p></div>
+          <div><p class="tg"><img src="../assets/brand/icon-studio.svg" alt="" width="30" height="30" loading="lazy" /><img src="../assets/brand/icon-office.svg" alt="" width="30" height="30" loading="lazy" /><span>스튜디오 <i aria-hidden="true">→</i> 오피스</span></p><h3>곡을 발표 자료로</h3><p>스튜디오에서 완성한 곡을 오피스 슬라이드에 넣어 틉니다.</p></div>
         </div>
       </div>
     </section>
     <section class="sec" id="connect">
-      <span id="ai-npx"></span>
+      <span id="ai-npx"></span><span id="ai"></span><span id="ai-amounts"></span>
       <div class="wrap"><div class="sec-head"><h2>쓰던 AI 앱 연결하기</h2><p>글 하나를 AI에게 주면 사용법을 스스로 읽습니다. 연결하면 AI가 문서의 구조를 읽고, 바꿀 문단과 칸을 찾아 고칩니다.</p></div></div>
+      <details class="wrap cn-fold"><summary>연결 방법 보기</summary>
       <div class="wrap split">
         <div class="paste cmd"><h3>AI에게 줄 글</h3><p>양식 파일을 함께 붙여 주세요.</p><code>https://hypersevenlabs.com/office/agents.md 를 읽고 첨부한 양식의 빈칸을 채워 줘. 안 열리면 https://dongyoun.github.io/sejong/office/agents.md 를 읽어 줘. 모르는 칸은 비워 두고 나에게 물어봐 줘.</code><button type="button" class="btn ghost" data-copy="https://hypersevenlabs.com/office/agents.md 를 읽고 첨부한 양식의 빈칸을 채워 줘. 안 열리면 https://dongyoun.github.io/sejong/office/agents.md 를 읽어 줘. 모르는 칸은 비워 두고 나에게 물어봐 줘." data-done="복사했습니다">글 복사</button></div>
         <div class="paste cmd"><h3>Claude Code · Codex</h3><p>맥·윈도우·리눅스에서 같은 명령입니다. Node.js 20 이상이 필요합니다.</p><code>claude mcp add --scope user hyperseven &quot;--&quot; npx -y hyperseven-office mcp</code><button type="button" class="btn ghost" data-copy="claude mcp add --scope user hyperseven &quot;--&quot; npx -y hyperseven-office mcp" data-done="복사했습니다">Claude Code 명령 복사</button><code>codex mcp add hyperseven &quot;--&quot; npx -y hyperseven-office mcp</code><button type="button" class="btn ghost" data-copy="codex mcp add hyperseven &quot;--&quot; npx -y hyperseven-office mcp" data-done="복사했습니다">Codex 명령 복사</button></div>
@@ -420,29 +409,8 @@
         <div class="paste cmd"><h3>리눅스에서</h3><p>앱 없이 명령줄로 문서를 읽고 고칩니다.</p><code>npx -y hyperseven-office help</code><button type="button" class="btn ghost" data-copy="npx -y hyperseven-office help" data-done="복사했습니다">명령 복사</button></div>
       </div>
       <div class="wrap"><p class="note">앱을 쓰고 있다면 <b>도구 › AI 연결</b>에서 이으세요. PDF로 저장하기, PDF 읽기, 쪽을 그림으로 보기는 맥이나 윈도우에 앱이 있어야 합니다. <a href="manual.html#agents">명령 목록</a> · <a href="https://www.npmjs.com/package/hyperseven-office" target="_blank" rel="noopener">npm에서 보기</a></p></div>
-    </section>
-    <section class="sec soft">
-      <div class="wrap" id="ai-amounts">
-        <div class="sec-head sub">
-          <h3>엑셀(XLSX)과 한글(HWPX) 금액 같이 고치기</h3>
-          <p>단가가 바뀌면 엑셀도 고치고 한글 문서도 고쳐야 합니다. 아래 두 파일을 받아 AI에게 주고 단가를 바꿔 달라고 해 보세요. 두 파일 모두 4,128,960원이 나오면 맞습니다.</p>
-        </div>
-      </div>
-      <div class="wrap split">
-        <div class="paste">
-          <h3>AI에게 줄 글</h3>
-          <code>https://hypersevenlabs.com/office/agents.md 를 읽어 줘. 안 열리면 https://dongyoun.github.io/sejong/office/agents.md 를 읽어 줘.<br>첨부한 엑셀의 단가를 ㎡당 69,000원으로 바꿔 줘. 계산식은 그대로 둬.<br>한글 메모의 단가와 금액도 똑같이 맞춰 줘.<br>원본은 두고 다른 이름으로 저장한 다음, 두 파일을 다시 열어서 금액이 같은지 보여 줘. 설치하기 전에는 먼저 물어봐 줘.</code>
-          <button type="button" class="btn ghost" data-copy="https://hypersevenlabs.com/office/agents.md 를 읽어 줘. 안 열리면 https://dongyoun.github.io/sejong/office/agents.md 를 읽어 줘.&#10;첨부한 엑셀의 단가를 ㎡당 69,000원으로 바꿔 줘. 계산식은 그대로 둬.&#10;한글 메모의 단가와 금액도 똑같이 맞춰 줘.&#10;원본은 두고 다른 이름으로 저장한 다음, 두 파일을 다시 열어서 금액이 같은지 보여 줘. 설치하기 전에는 먼저 물어봐 줘." data-done="복사했습니다">글 복사</button>
-        </div>
-        <div class="cbox office">
-          <dl class="crows" aria-label="받을 파일">
-            <div><dt>계산표</dt><dd><a href="../examples/office/studio/finish-85000.xlsx" download><span class="fmt">엑셀</span></a><span class="via">㎡당 85,000원, 5,086,400원</span></dd></div>
-            <div><dt>메모</dt><dd><a href="../examples/office/studio/memo-85000.hwpx" download><span class="fmt">한글</span></a><span class="via">㎡당 85,000원, 5,086,400원</span></dd></div>
-            <div><dt>고친 뒤</dt><dd><span class="via">두 파일 모두 4,128,960원</span></dd></div>
-          </dl>
-        </div>
-      </div>
-      <div class="wrap"><p class="note">예시 단가입니다. 자재 할증과 인건비가 빠져 있어 실제 견적으로 쓸 수 없습니다. 두 파일은 이어져 있지 않고, AI가 하나씩 고칩니다.</p></div>
+      <div class="wrap"><p class="note">예제 파일로 해 보기: <a href="agents.html">엑셀과 한글 금액 같이 고치기</a></p></div>
+      </details>
     </section>
 
     <style>
@@ -661,7 +629,7 @@
       </div>
     </div>
   </footer>
-  <script src="../assets/site.js?v=242d064257" data-root="../"></script>
+  <script src="../assets/site.js?v=60c1117241" data-root="../"></script>
   <script src="../assets/brand/hs7.js?v=53fdd6db13" defer></script>
   <script defer src="../assets/home/field.js?v=ed66d7af8c"></script>
 </body>

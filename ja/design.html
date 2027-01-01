@@ -29,7 +29,7 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <link rel="stylesheet" href="../assets/style.css?v=fde32539c1" />
   <link rel="stylesheet" href="../assets/home/field.css?v=98c47863ea" />
-  <link rel="stylesheet" href="../assets/home/pages.css?v=0187b13fe3" />
+  <link rel="stylesheet" href="../assets/home/pages.css?v=0155e4af53" />
   <style>.hs7-pre [data-hs7] .hs7-stem{opacity:0}</style>
   <script>document.documentElement.classList.add('hs7-pre');setTimeout(function(){document.documentElement.classList.remove('hs7-pre')},2500)</script>
 </head>
@@ -152,12 +152,6 @@
         <p class="jt-note">作業は HyperSeven Labs が選びました。自分たちで確かめた機能だけを載せているので、載っていない機能がないという意味ではありません。3つのソフトには、この表にない機能もたくさんあります。HyperSeven Design では、INDDはIDMLで保存して開き、AIはPDFの内容を含むファイルを開きます。変わった点や違う点があれば <a href="mailto:hypersevenlabs@gmail.com">hypersevenlabs@gmail.com</a> までお知らせください。</p>
       </div>
     </section>
-    <section class="sec" id="ai">
-      <div class="wrap">
-        <div class="sec-head"><h2>変更を<wbr />先に<wbr />見て、選ぶ</h2><p>お使いのAIアプリをつなぐと、Designを道具として使えます。変更は提案として先に表示され、受け入れるかどうかは人が決めます。</p></div>
-        <div class="window dark"><img src="../assets/design/ai-en-win.webp" alt="提案カード。赤い土の色を深い青磁色に変えた様子を書類の上で確かめ、破棄か受け入れを選ぶ" width="1600" height="900" loading="lazy" /></div>
-      </div>
-    </section>
     <section class="sec" id="tools">
       <div class="wrap">
         <div class="sec-head"><h2>組版から<wbr />印刷まで、必要な<wbr />道具を<wbr />すべて</h2><p>ページを組み、描き、写真を直し、印刷所に渡すファイルまで、ひとつのアプリで仕上げます。</p></div>
@@ -200,8 +194,20 @@
         </div>
       </div>
     </section>
-    <section class="sec soft" id="connect">
+    <section class="sec" id="together">
+      <div class="wrap">
+        <div class="sec-head"><h2>アプリから<wbr />アプリへ<wbr />続ける</h2><p>ひとつのアプリで作ったファイルを、次のアプリで開けます。</p></div>
+        <div class="tgs">
+          <div><p class="tg"><img src="../assets/brand/icon-cad.svg" alt="" width="30" height="30" loading="lazy" /><img src="../assets/brand/icon-office.svg" alt="" width="30" height="30" loading="lazy" /><span>CAD <i aria-hidden="true">→</i> Office</span></p><h3>見積もりを<wbr />シートへ</h3><p>CADが書き出したExcelファイルをOfficeで開き、計算を続けます。</p></div>
+          <div><p class="tg"><img src="../assets/brand/icon-cad.svg" alt="" width="30" height="30" loading="lazy" /><img src="../assets/brand/icon-design.svg" alt="" width="30" height="30" loading="lazy" /><span>CAD <i aria-hidden="true">→</i> Design</span></p><h3>図面を<wbr />作品集へ</h3><p>図面のPDFとレンダー画像をDesignのページに置き、パネルや作品集にします。</p></div>
+          <div><p class="tg"><img src="../assets/brand/icon-office.svg" alt="" width="30" height="30" loading="lazy" /><img src="../assets/brand/icon-design.svg" alt="" width="30" height="30" loading="lazy" /><span>Office <i aria-hidden="true">→</i> Design</span></p><h3>原稿を<wbr />冊子へ</h3><p>Wordの文章とExcelの表をDesignに取り込み、ページを組みます。</p></div>
+          <div><p class="tg"><img src="../assets/brand/icon-studio.svg" alt="" width="30" height="30" loading="lazy" /><img src="../assets/brand/icon-office.svg" alt="" width="30" height="30" loading="lazy" /><span>Studio <i aria-hidden="true">→</i> Office</span></p><h3>曲を<wbr />スライドへ</h3><p>Studioで仕上げた曲を、Officeのスライドに入れて流します。</p></div>
+        </div>
+      </div>
+    </section>
+    <section class="sec soft" id="connect"><span id="ai"></span>
       <div class="wrap"><div class="sec-head"><h2>お使いの<wbr />AIアプリをつなぐ</h2><p>文章をひとつ渡すと、AIが使い方を自分で読みます。コマンドを実行できるか、MCPを使えるAIアプリが必要です。</p></div></div>
+      <details class="wrap cn-fold"><summary>つなぎ方を見る</summary>
       <div class="wrap split">
         <div class="paste cmd"><h3>AIに<wbr />渡す<wbr />文章</h3><p>コマンドを実行できるAIに送ってください。</p><code>https://hypersevenlabs.com/design/agents.md を読んで、A4のイベントポスターをひとつ作ってください。開けないときは https://dongyoun.github.io/sejong/design/agents.md を読んでください。インストールする前には必ず私に確認してください。</code><button type="button" class="btn ghost" data-copy="https://hypersevenlabs.com/design/agents.md を読んで、A4のイベントポスターをひとつ作ってください。開けないときは https://dongyoun.github.io/sejong/design/agents.md を読んでください。インストールする前には必ず私に確認してください。" data-done="コピーしました">文章を<wbr />コピー</button></div>
         <div class="paste cmd"><h3>Claude Code · Codex (Mac)</h3><p>アプリで開いている書類で一緒に作業するときは、最後の mcp を mcp --app に変えてください。アプリで許可するとつながります。</p><code>claude mcp add --scope user hyperseven-design &quot;--&quot; &quot;/Applications/HyperSeven Design.app/Contents/MacOS/hyperseven-design&quot; mcp</code><button type="button" class="btn ghost" data-copy="claude mcp add --scope user hyperseven-design &quot;--&quot; &quot;/Applications/HyperSeven Design.app/Contents/MacOS/hyperseven-design&quot; mcp" data-done="コピーしました">Claude Codeの<wbr />コマンドを<wbr />コピー</button><code>codex mcp add hyperseven-design &quot;--&quot; &quot;/Applications/HyperSeven Design.app/Contents/MacOS/hyperseven-design&quot; mcp</code><button type="button" class="btn ghost" data-copy="codex mcp add hyperseven-design &quot;--&quot; &quot;/Applications/HyperSeven Design.app/Contents/MacOS/hyperseven-design&quot; mcp" data-done="コピーしました">Codexの<wbr />コマンドを<wbr />コピー</button></div>
@@ -213,6 +219,7 @@
       <div class="wrap split">
         <div class="paste cmd"><h3>ほかの<wbr />AIアプリ（MCP設定）</h3><p>Mac用です。AIアプリのMCP設定に貼り付けてください。Windowsでは、commandにインストールしたhyperseven-design.exeのパスを書きます。</p><code>{ &quot;mcpServers&quot;: { &quot;hyperseven-design&quot;: { &quot;command&quot;: &quot;/Applications/HyperSeven Design.app/Contents/MacOS/hyperseven-design&quot;, &quot;args&quot;: [&quot;mcp&quot;] } } }</code><button type="button" class="btn ghost" data-copy="{ &quot;mcpServers&quot;: { &quot;hyperseven-design&quot;: { &quot;command&quot;: &quot;/Applications/HyperSeven Design.app/Contents/MacOS/hyperseven-design&quot;, &quot;args&quot;: [&quot;mcp&quot;] } } }" data-done="コピーしました">設定を<wbr />コピー</button></div>
       </div>
+      </details>
     </section>
     <section class="sec" id="more">
       <div class="wrap"><div class="sec-head"><h2>Windowsと<wbr />Macでは<wbr />アプリで、Linuxでは<wbr />コマンドラインで</h2><p>書類の形式はひとつです。どこで作っても、そのまま続きを直せます。</p></div></div>
@@ -279,7 +286,7 @@
       </div>
     </div>
   </footer>
-  <script src="../assets/site.js?v=242d064257" data-root="../"></script>
+  <script src="../assets/site.js?v=60c1117241" data-root="../"></script>
   <script src="../assets/brand/hs7.js?v=53fdd6db13" defer></script>
   <script defer src="../assets/home/field.js?v=ed66d7af8c"></script>
 </body>

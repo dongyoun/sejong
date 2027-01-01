@@ -30,7 +30,7 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <link rel="stylesheet" href="../assets/style.css?v=fde32539c1" />
   <link rel="stylesheet" href="../assets/home/field.css?v=98c47863ea" />
-  <link rel="stylesheet" href="../assets/home/pages.css?v=0187b13fe3" />
+  <link rel="stylesheet" href="../assets/home/pages.css?v=0155e4af53" />
   <style>.hs7-pre [data-hs7] .hs7-stem{opacity:0}</style>
   <script>document.documentElement.classList.add('hs7-pre');setTimeout(function(){document.documentElement.classList.remove('hs7-pre')},2500)</script>
 </head>
@@ -386,32 +386,21 @@
       </div>
     </section>
 
-    <section class="sec" id="ai">
+    <section class="sec" id="together">
       <div class="wrap">
-        <div class="sec-head">
-          <h2>複数の<wbr />文書をまとめて<wbr />編集</h2>
-          <p>MCPサーバーとコマンドラインを、アプリに内蔵しています。<b>Tools › Connect AI…</b> でClaudeやCodexなどのAIアプリをつなぐと、エージェントが文書を直接扱えます。</p>
-        </div>
-        <div class="ai-wrap">
-          <div class="ai-cards">
-            <div class="ai-card"><b>まず構造を読む</b><p>見出しや表、文書の長さから編集箇所を絞ります。</p></div>
-            <div class="ai-card"><b>変更だけを送る</b><p>変える段落とセルだけを命令で送ります。文書全体は書き直しません。</p></div>
-            <div class="ai-card key"><b>表をまとめる</b><p>複数のファイルから表を集めたり、同じ項目を一括で変更したりできます。</p></div>
-          </div>
-          <div class="session" role="img" aria-label="報告書の表でセルを2つ修正">
-  <div class="h"><span>報告書の表でセルを2つ修正</span></div>
-  <div class="row"><span class="call"><em>office_outline</em> 報告書.docx</span><span class="res">見出し12 · 表3 · 空欄5</span></div>
-  <div class="row"><span class="call"><em>office_table</em> t0.3.0</span><span class="res">表をひとつだけ · 6行 × 4列</span></div>
-  <div class="row"><span class="call"><em>office_apply</em> set_cell ×2</span><span class="res">2セルを修正</span></div>
-  <div class="row"><span class="call"><em>office_save</em></span><span class="res">保存 · .bak を残す</span></div>
-</div>
-
+        <div class="sec-head"><h2>アプリから<wbr />アプリへ<wbr />続ける</h2><p>ひとつのアプリで作ったファイルを、次のアプリで開けます。</p></div>
+        <div class="tgs">
+          <div><p class="tg"><img src="../assets/brand/icon-cad.svg" alt="" width="30" height="30" loading="lazy" /><img src="../assets/brand/icon-office.svg" alt="" width="30" height="30" loading="lazy" /><span>CAD <i aria-hidden="true">→</i> Office</span></p><h3>見積もりを<wbr />シートへ</h3><p>CADが書き出したExcelファイルをOfficeで開き、計算を続けます。</p></div>
+          <div><p class="tg"><img src="../assets/brand/icon-cad.svg" alt="" width="30" height="30" loading="lazy" /><img src="../assets/brand/icon-design.svg" alt="" width="30" height="30" loading="lazy" /><span>CAD <i aria-hidden="true">→</i> Design</span></p><h3>図面を<wbr />作品集へ</h3><p>図面のPDFとレンダー画像をDesignのページに置き、パネルや作品集にします。</p></div>
+          <div><p class="tg"><img src="../assets/brand/icon-office.svg" alt="" width="30" height="30" loading="lazy" /><img src="../assets/brand/icon-design.svg" alt="" width="30" height="30" loading="lazy" /><span>Office <i aria-hidden="true">→</i> Design</span></p><h3>原稿を<wbr />冊子へ</h3><p>Wordの文章とExcelの表をDesignに取り込み、ページを組みます。</p></div>
+          <div><p class="tg"><img src="../assets/brand/icon-studio.svg" alt="" width="30" height="30" loading="lazy" /><img src="../assets/brand/icon-office.svg" alt="" width="30" height="30" loading="lazy" /><span>Studio <i aria-hidden="true">→</i> Office</span></p><h3>曲を<wbr />スライドへ</h3><p>Studioで仕上げた曲を、Officeのスライドに入れて流します。</p></div>
         </div>
       </div>
     </section>
     <section class="sec soft" id="connect">
-      <span id="ai-npx"></span>
+      <span id="ai-npx"></span><span id="ai"></span><span id="ai-amounts"></span>
       <div class="wrap"><div class="sec-head"><h2>お使いの<wbr />AIアプリをつなぐ</h2><p>文章をひとつ渡すと、AIが使い方を自分で読みます。つなぐと、AIが文書の構造を読み、変える段落とセルを見つけて直します。</p></div></div>
+      <details class="wrap cn-fold"><summary>つなぎ方を見る</summary>
       <div class="wrap split">
         <div class="paste cmd"><h3>AIに<wbr />渡す<wbr />文章</h3><p>書式のファイルも一緒に添付してください。</p><code>https://hypersevenlabs.com/office/agents.md を読んで、添付した書式の空欄を埋めてください。開けないときは https://dongyoun.github.io/sejong/office/agents.md を読んでください。わからない欄は空けておき、私に聞いてください。</code><button type="button" class="btn ghost" data-copy="https://hypersevenlabs.com/office/agents.md を読んで、添付した書式の空欄を埋めてください。開けないときは https://dongyoun.github.io/sejong/office/agents.md を読んでください。わからない欄は空けておき、私に聞いてください。" data-done="コピーしました">文章を<wbr />コピー</button></div>
         <div class="paste cmd"><h3>Claude Code · Codex</h3><p>macOS・Windows・Linuxで同じコマンドです。Node.js 20以降が必要です。</p><code>claude mcp add --scope user hyperseven &quot;--&quot; npx -y hyperseven-office mcp</code><button type="button" class="btn ghost" data-copy="claude mcp add --scope user hyperseven &quot;--&quot; npx -y hyperseven-office mcp" data-done="コピーしました">Claude Codeの<wbr />コマンドを<wbr />コピー</button><code>codex mcp add hyperseven &quot;--&quot; npx -y hyperseven-office mcp</code><button type="button" class="btn ghost" data-copy="codex mcp add hyperseven &quot;--&quot; npx -y hyperseven-office mcp" data-done="コピーしました">Codexの<wbr />コマンドを<wbr />コピー</button></div>
@@ -421,29 +410,8 @@
         <div class="paste cmd"><h3>Linuxで<wbr />使う</h3><p>アプリなしで、コマンドラインから文書を読んで直します。</p><code>npx -y hyperseven-office help</code><button type="button" class="btn ghost" data-copy="npx -y hyperseven-office help" data-done="コピーしました">コマンドを<wbr />コピー</button></div>
       </div>
       <div class="wrap"><p class="note">アプリをお使いの場合は、<b>Tools › Connect AI…</b> からつないでください。PDFへの保存、PDFの読み取り、ページの画像化には、MacまたはWindowsにアプリが必要です。 <a href="../en/manual.html#agents">コマンドの一覧（英語）</a> · <a href="https://www.npmjs.com/package/hyperseven-office" target="_blank" rel="noopener">npmで見る</a></p></div>
-    </section>
-    <section class="sec">
-      <div class="wrap" id="ai-amounts">
-        <div class="sec-head sub">
-          <h3>Excelと<wbr />Wordの<wbr />金額を<wbr />一緒に<wbr />直す</h3>
-          <p>単価が変わると、表計算も文書も直すことになります。下の2つのファイルをAIに渡して、単価を変えるよう頼んでみてください。どちらも$3,111.68になれば成功です。</p>
-        </div>
-      </div>
-      <div class="wrap split">
-        <div class="paste">
-          <h3>AIに<wbr />渡す<wbr />文章</h3>
-          <code>https://hypersevenlabs.com/office/agents.md を読んでください。開けないときは https://dongyoun.github.io/sejong/office/agents.md を読んでください。<br>添付したExcelの単価を1㎡あたり$52に変え、数式はそのまま残してください。<br>Wordのメモの単価と合計も同じ金額に直してください。<br>元のファイルは残して別名で保存し、2つとも開き直して金額が同じか見せてください。インストールする前には必ず私に確認してください。</code>
-          <button type="button" class="btn ghost" data-copy="https://hypersevenlabs.com/office/agents.md を読んでください。開けないときは https://dongyoun.github.io/sejong/office/agents.md を読んでください。&#10;添付したExcelの単価を1㎡あたり$52に変え、数式はそのまま残してください。&#10;Wordのメモの単価と合計も同じ金額に直してください。&#10;元のファイルは残して別名で保存し、2つとも開き直して金額が同じか見せてください。インストールする前には必ず私に確認してください。" data-done="コピーしました">文章を<wbr />コピー</button>
-        </div>
-        <div class="cbox office">
-          <dl class="crows" aria-label="使うファイル">
-            <div><dt>計算表</dt><dd><a href="../assets/global/samples/pricing/finish-65.xlsx" download><span class="fmt">Excel</span></a><span class="via">1㎡ $65、合計 $3,889.60</span></dd></div>
-            <div><dt>メモ</dt><dd><a href="../assets/global/samples/pricing/memo-65.docx" download><span class="fmt">Word</span></a><span class="via">1㎡ $65、合計 $3,889.60</span></dd></div>
-            <div><dt>直したあと</dt><dd><span class="via">どちらも$3,111.68</span></dd></div>
-          </dl>
-        </div>
-      </div>
-      <div class="wrap"><p class="note">単価は例です。材料の割増と人件費は入っていないので、実際の見積もりには使えません。2つのファイルはつながっていないので、AIがひとつずつ直します。</p></div>
+      <div class="wrap"><p class="note">サンプルで試す: <a href="agents.html">Excelの表とメモの金額をまとめて直す</a></p></div>
+      </details>
     </section>
 
     <style>
@@ -658,7 +626,7 @@
       </div>
     </div>
   </footer>
-  <script src="../assets/site.js?v=242d064257" data-root="../"></script>
+  <script src="../assets/site.js?v=60c1117241" data-root="../"></script>
   <script src="../assets/brand/hs7.js?v=53fdd6db13" defer></script>
   <script defer src="../assets/home/field.js?v=ed66d7af8c"></script>
 </body>

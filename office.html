@@ -30,7 +30,7 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <link rel="stylesheet" href="assets/style.css?v=fde32539c1" />
   <link rel="stylesheet" href="assets/home/field.css?v=98c47863ea" />
-  <link rel="stylesheet" href="assets/home/pages.css?v=0187b13fe3" />
+  <link rel="stylesheet" href="assets/home/pages.css?v=0155e4af53" />
   <style>.hs7-pre [data-hs7] .hs7-stem{opacity:0}</style>
   <script>document.documentElement.classList.add('hs7-pre');setTimeout(function(){document.documentElement.classList.remove('hs7-pre')},2500)</script>
 </head>
@@ -386,32 +386,21 @@
       </div>
     </section>
 
-    <section class="sec" id="ai">
+    <section class="sec" id="together">
       <div class="wrap">
-        <div class="sec-head">
-          <h2>Edit many files at once</h2>
-          <p>An MCP server and a command line come built into the app. Connect an AI app such as Claude or Codex under <b>Tools › Connect AI…</b>, and agents work on your documents directly.</p>
-        </div>
-        <div class="ai-wrap">
-          <div class="ai-cards">
-            <div class="ai-card"><b>Structure first</b><p>The agent checks headings, tables and document length to locate the edit.</p></div>
-            <div class="ai-card"><b>Send only the changes</b><p>Agents send commands for just the paragraphs and cells that change. They do not rewrite the whole document.</p></div>
-            <div class="ai-card key"><b>Combine tables</b><p>Collect tables from different files or update the same field across documents.</p></div>
-          </div>
-          <div class="session" role="img" aria-label="Edit two cells in a report">
-  <div class="h"><span>Edit two cells in a report</span></div>
-  <div class="row"><span class="call"><em>office_outline</em> report.docx</span><span class="res">12 headings · 3 tables · 5 blanks</span></div>
-  <div class="row"><span class="call"><em>office_table</em> t0.3.0</span><span class="res">just one table · 6 × 4</span></div>
-  <div class="row"><span class="call"><em>office_apply</em> set_cell ×2</span><span class="res">2 cells changed</span></div>
-  <div class="row"><span class="call"><em>office_save</em></span><span class="res">saved · .bak kept</span></div>
-</div>
-
+        <div class="sec-head"><h2>Pass work from app to app</h2><p>A file made in one app opens in the next.</p></div>
+        <div class="tgs">
+          <div><p class="tg"><img src="assets/brand/icon-cad.svg" alt="" width="30" height="30" loading="lazy" /><img src="assets/brand/icon-office.svg" alt="" width="30" height="30" loading="lazy" /><span>CAD <i aria-hidden="true">→</i> Office</span></p><h3>Estimates into sheets</h3><p>Export an estimate from CAD as an Excel file, then work on the numbers in Office.</p></div>
+          <div><p class="tg"><img src="assets/brand/icon-cad.svg" alt="" width="30" height="30" loading="lazy" /><img src="assets/brand/icon-design.svg" alt="" width="30" height="30" loading="lazy" /><span>CAD <i aria-hidden="true">→</i> Design</span></p><h3>Drawings into portfolios</h3><p>Place drawing PDFs and renders on a page in Design to make panels and portfolios.</p></div>
+          <div><p class="tg"><img src="assets/brand/icon-office.svg" alt="" width="30" height="30" loading="lazy" /><img src="assets/brand/icon-design.svg" alt="" width="30" height="30" loading="lazy" /><span>Office <i aria-hidden="true">→</i> Design</span></p><h3>Drafts into booklets</h3><p>Bring text from Word and tables from Excel into Design and lay out the pages.</p></div>
+          <div><p class="tg"><img src="assets/brand/icon-studio.svg" alt="" width="30" height="30" loading="lazy" /><img src="assets/brand/icon-office.svg" alt="" width="30" height="30" loading="lazy" /><span>Studio <i aria-hidden="true">→</i> Office</span></p><h3>Songs into slides</h3><p>Add a track finished in Studio to a presentation in Office.</p></div>
         </div>
       </div>
     </section>
     <section class="sec soft" id="connect">
-      <span id="ai-npx"></span>
+      <span id="ai-npx"></span><span id="ai"></span><span id="ai-amounts"></span>
       <div class="wrap"><div class="sec-head"><h2>Connect the AI app you use</h2><p>Send one message and your AI reads the instructions itself. Once connected, it reads the structure of a document, then finds and edits the paragraphs and cells that need changing.</p></div></div>
+      <details class="wrap cn-fold"><summary>Show how to connect</summary>
       <div class="wrap split">
         <div class="paste cmd"><h3>Message for your AI</h3><p>Attach the form to the same message.</p><code>Read https://hypersevenlabs.com/office/agents.md and fill in the blanks in the attached form. If it does not open, read https://dongyoun.github.io/sejong/office/agents.md instead. Leave anything you do not know blank and ask me.</code><button type="button" class="btn ghost" data-copy="Read https://hypersevenlabs.com/office/agents.md and fill in the blanks in the attached form. If it does not open, read https://dongyoun.github.io/sejong/office/agents.md instead. Leave anything you do not know blank and ask me." data-done="Copied">Copy message</button></div>
         <div class="paste cmd"><h3>Claude Code · Codex</h3><p>The commands are the same on macOS, Windows and Linux. They need Node.js 20 or later.</p><code>claude mcp add --scope user hyperseven &quot;--&quot; npx -y hyperseven-office mcp</code><button type="button" class="btn ghost" data-copy="claude mcp add --scope user hyperseven &quot;--&quot; npx -y hyperseven-office mcp" data-done="Copied">Copy Claude Code command</button><code>codex mcp add hyperseven &quot;--&quot; npx -y hyperseven-office mcp</code><button type="button" class="btn ghost" data-copy="codex mcp add hyperseven &quot;--&quot; npx -y hyperseven-office mcp" data-done="Copied">Copy Codex command</button></div>
@@ -421,29 +410,8 @@
         <div class="paste cmd"><h3>On Linux</h3><p>Read and edit documents from the command line, without the app.</p><code>npx -y hyperseven-office help</code><button type="button" class="btn ghost" data-copy="npx -y hyperseven-office help" data-done="Copied">Copy command</button></div>
       </div>
       <div class="wrap"><p class="note">If you already use the app, connect from <b>Tools › Connect AI…</b> instead. Saving as PDF, reading PDFs and page pictures need the app on a Mac or Windows PC. <a href="manual.html#agents">Command list</a> · <a href="https://www.npmjs.com/package/hyperseven-office" target="_blank" rel="noopener">View on npm</a></p></div>
-    </section>
-    <section class="sec">
-      <div class="wrap" id="ai-amounts">
-        <div class="sec-head sub">
-          <h3>Change a price in an Excel sheet and a Word memo</h3>
-          <p>When a unit price changes, the workbook and the memo both need the new number. Give your AI these two files and ask it to change the price. If both show $3,111.68, it worked.</p>
-        </div>
-      </div>
-      <div class="wrap split">
-        <div class="paste">
-          <h3>Message for your AI</h3>
-          <code>Read https://hypersevenlabs.com/office/agents.md first. If it does not open, read https://dongyoun.github.io/sejong/office/agents.md instead.<br>In the attached Excel file, change the rate to $52 per square metre and keep the formula.<br>Update the rate and the total in the Word memo to match.<br>Leave the originals alone and save under new names. Then open both files again and show me that the totals agree. Ask me before you install anything.</code>
-          <button type="button" class="btn ghost" data-copy="Read https://hypersevenlabs.com/office/agents.md first. If it does not open, read https://dongyoun.github.io/sejong/office/agents.md instead.&#10;In the attached Excel file, change the rate to $52 per square metre and keep the formula.&#10;Update the rate and the total in the Word memo to match.&#10;Leave the originals alone and save under new names. Then open both files again and show me that the totals agree. Ask me before you install anything." data-done="Copied">Copy message</button>
-        </div>
-        <div class="cbox office">
-          <dl class="crows" aria-label="The files">
-            <div><dt>Cost sheet</dt><dd><a href="assets/global/samples/pricing/finish-65.xlsx" download><span class="fmt">Excel</span></a><span class="via">$65/m², total $3,889.60</span></dd></div>
-            <div><dt>Memo</dt><dd><a href="assets/global/samples/pricing/memo-65.docx" download><span class="fmt">Word</span></a><span class="via">$65/m², total $3,889.60</span></dd></div>
-            <div><dt>After the edit</dt><dd><span class="via">$3,111.68 in both files</span></dd></div>
-          </dl>
-        </div>
-      </div>
-      <div class="wrap"><p class="note">The price is a sample. It leaves out waste allowance and labour, so do not use the total as a quote. The two files are not linked. The AI edits each one.</p></div>
+      <div class="wrap"><p class="note">Try it with sample files: <a href="agents.html">change a price in an Excel sheet and a memo</a></p></div>
+      </details>
     </section>
 
     <style>
@@ -658,7 +626,7 @@
       </div>
     </div>
   </footer>
-  <script src="assets/site.js?v=242d064257" data-root=""></script>
+  <script src="assets/site.js?v=60c1117241" data-root=""></script>
   <script src="assets/brand/hs7.js?v=53fdd6db13" defer></script>
   <script defer src="assets/home/field.js?v=ed66d7af8c"></script>
 </body>

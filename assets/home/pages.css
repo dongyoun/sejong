@@ -146,3 +146,11 @@
 [data-page] .firm p { min-width: 0; max-width: none; margin: 0; font-size: 16px; line-height: 1.55; color: var(--text); text-wrap: pretty } [data-page] .firm b { display: block; text-wrap: balance; font-size: 19px; line-height: 1.4; font-weight: var(--w3); letter-spacing: -.04em; color: var(--ink) }
 [data-page] .firm a { flex: none; display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 8px 22px; border-radius: var(--rs); background: var(--tint); color: var(--ink); font-size: 15.5px; font-weight: var(--w4); letter-spacing: -.034em; text-decoration: none } [data-page] .firm a:hover { background: rgb(96 30 14 / .11) }
 @media (max-width: 640px) { [data-page] .firm { flex-direction: column; align-items: stretch } }
+/* 앱에서 앱으로 이어서(제품 쪽) · 접어 둔 AI 연결 방법 */
+.tgs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px var(--gap) } .tgs > div { padding-top: 18px; border-top: 1px solid var(--line) }
+.tgs .tg { display: flex; align-items: center; gap: 6px; margin: 0 0 16px; font-size: 14.5px; font-weight: 600; color: var(--muted) } .tgs .tg img { width: 28px; height: 28px } .tgs .tg span { margin-left: 4px } .tgs .tg i { font-style: normal }
+.tgs h3 { margin: 0 0 6px; font-size: 18px; font-weight: var(--w3); letter-spacing: -.034em } .tgs h3 + p { margin: 0; color: var(--muted); line-height: 1.6 }
+@media (max-width: 980px) { .tgs { grid-template-columns: repeat(2, minmax(0, 1fr)) } } @media (max-width: 520px) { .tgs { grid-template-columns: minmax(0, 1fr); gap: 26px } }
+.cn-fold > summary { display: inline-flex; align-items: center; gap: 9px; min-height: 46px; padding: 0 20px; border-radius: 8px; background: var(--tint); font-weight: 600; cursor: pointer; list-style: none } .cn-fold > summary::-webkit-details-marker { display: none }
+.cn-fold > summary::after { content: ""; width: 7px; height: 7px; margin-top: -4px; border: solid currentColor; border-width: 0 1.6px 1.6px 0; transform: rotate(45deg); transition: transform .2s } .cn-fold[open] > summary::after { margin-top: 4px; transform: rotate(-135deg) }
+[data-page] .cn-fold[open] > summary { margin-bottom: 24px } [data-page] .cn-fold > .wrap { width: 100% }

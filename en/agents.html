@@ -28,7 +28,7 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <link rel="stylesheet" href="../assets/style.css?v=fde32539c1" />
   <link rel="stylesheet" href="../assets/home/field.css?v=98c47863ea" />
-  <link rel="stylesheet" href="../assets/home/pages.css?v=0187b13fe3" />
+  <link rel="stylesheet" href="../assets/home/pages.css?v=0155e4af53" />
   <style>.hs7-pre [data-hs7] .hs7-stem{opacity:0}</style>
   <script>document.documentElement.classList.add('hs7-pre');setTimeout(function(){document.documentElement.classList.remove('hs7-pre')},2500)</script>
 </head>
@@ -169,6 +169,7 @@
     </section>
     <section class="sec soft" id="connect">
       <div class="wrap"><div class="sec-head"><h2>Connect the AI app you use</h2><p>Send one message and your AI reads the instructions itself. Connect it with the app open and it draws in the same window. Its changes appear as purple proposals, and you make the final call.</p></div></div>
+      <details class="wrap cn-fold" open><summary>Show how to connect</summary>
       <div class="wrap split">
         <div class="paste cmd"><h3>Message for your AI</h3><p>Send it to an AI that can run commands.</p><code>Read https://hypersevenlabs.com/cad/agents.md and build me a two-storey house. If it does not open, read https://dongyoun.github.io/sejong/cad/agents.md instead. Ask me before you install anything.</code><button type="button" class="btn ghost" data-copy="Read https://hypersevenlabs.com/cad/agents.md and build me a two-storey house. If it does not open, read https://dongyoun.github.io/sejong/cad/agents.md instead. Ask me before you install anything." data-done="Copied">Copy message</button></div>
         <div class="paste cmd"><h3>Claude Code · Codex</h3><p>These are for Mac. On Windows, connect from the AI panel in the app.</p><code>claude mcp add --scope user hyperseven-cad &quot;--&quot; &quot;/Applications/HyperSeven CAD.app/Contents/MacOS/supercad&quot; mcp</code><button type="button" class="btn ghost" data-copy="claude mcp add --scope user hyperseven-cad &quot;--&quot; &quot;/Applications/HyperSeven CAD.app/Contents/MacOS/supercad&quot; mcp" data-done="Copied">Copy Claude Code command</button><code>codex mcp add hyperseven-cad &quot;--&quot; &quot;/Applications/HyperSeven CAD.app/Contents/MacOS/supercad&quot; mcp</code><button type="button" class="btn ghost" data-copy="codex mcp add hyperseven-cad &quot;--&quot; &quot;/Applications/HyperSeven CAD.app/Contents/MacOS/supercad&quot; mcp" data-done="Copied">Copy Codex command</button></div>
@@ -178,6 +179,7 @@
         <div class="paste cmd"><h3>On Linux</h3><p>A command line and MCP server without an app window. With glibc 2.28 and Node.js 18 or later, there is nothing to install.</p><code>claude mcp add --scope user hyperseven-cad &quot;--&quot; npx -y hyperseven-cad mcp</code><button type="button" class="btn ghost" data-copy="claude mcp add --scope user hyperseven-cad &quot;--&quot; npx -y hyperseven-cad mcp" data-done="Copied">Copy command</button></div>
       </div>
       <div class="wrap"><p class="note">See example requests and their results in <a href="agents.html">Give your AI a building to model</a>.</p></div>
+      </details>
 
     </section>
   </main>
@@ -233,7 +235,7 @@
       </div>
     </div>
   </footer>
-  <script src="../assets/site.js?v=242d064257" data-root="../"></script>
+  <script src="../assets/site.js?v=60c1117241" data-root="../"></script>
   <script src="../assets/brand/hs7.js?v=53fdd6db13" defer></script>
   <script defer src="../assets/home/field.js?v=ed66d7af8c"></script>
 </body>

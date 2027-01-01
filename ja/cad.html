@@ -30,7 +30,7 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <link rel="stylesheet" href="../assets/style.css?v=fde32539c1" />
   <link rel="stylesheet" href="../assets/home/field.css?v=98c47863ea" />
-  <link rel="stylesheet" href="../assets/home/pages.css?v=0187b13fe3" />
+  <link rel="stylesheet" href="../assets/home/pages.css?v=0155e4af53" />
   <style>.hs7-pre [data-hs7] .hs7-stem{opacity:0}</style>
   <script>document.documentElement.classList.add('hs7-pre');setTimeout(function(){document.documentElement.classList.remove('hs7-pre')},2500)</script>
 </head>
@@ -202,14 +202,26 @@
           <div><h3>企画と<wbr />検討</h3><ul><li>建蔽率、容積率、高さ、駐車場の検討</li><li>法定最大ボリュームとマス案</li><li>日照と影、日射量の分析</li><li>熱貫流率の計算</li><li>面積表と求積図</li></ul></div>
           <div><h3>構造と<wbr />設備</h3><ul><li>鉄筋、接合部、ボルト、溶接</li><li>柱と梁の架構解析</li><li>ダクト、配管と圧力損失</li><li>電気の分電盤一覧表</li><li>スプリンクラーと歩行距離の確認</li></ul></div>
           <div><h3>数量と<wbr />現場</h3><ul><li>数量、見積もり、工程表</li><li>現場写真と指摘事項の記録</li><li>干渉チェックとBCF 3.0</li><li>COBieの引き渡し</li><li>点検と瑕疵補修の期限</li></ul></div>
-          <div><h3>自動化と<wbr />共同作業</h3><ul><li>ウィンドウなしで動くコマンドライン</li><li>Grasshopper定義の読み込み</li><li>バージョン比較とIDSの検査</li><li>中央モデルでの共同作業</li><li>点群の読み込み（LAS、PLY、PTS、XYZ）</li></ul></div>
+          <div><h3>自動化と<wbr />共同作業</h3><ul><li>ウィンドウなしで動くコマンドライン</li><li>Grasshopper定義の読み込み</li><li>バージョン比較とIDSの検査</li><li>中央モデルでの共同作業</li><li>点群（LAS、PLY、PTS、XYZ）</li></ul></div>
         </div>
         <p class="ref-more"><a href="features.html#cad">機能をひと目で <span aria-hidden="true">→</span></a> · <a href="../en/cad-quick.html">10分ウォークスルー（英語） <span aria-hidden="true">→</span></a> · <a href="references.html#ref-timber-office">木造オフィスのモデルを入手 <span aria-hidden="true">→</span></a></p>
+      </div>
+    </section>
+    <section class="sec" id="together">
+      <div class="wrap">
+        <div class="sec-head"><h2>アプリから<wbr />アプリへ<wbr />続ける</h2><p>ひとつのアプリで作ったファイルを、次のアプリで開けます。</p></div>
+        <div class="tgs">
+          <div><p class="tg"><img src="../assets/brand/icon-cad.svg" alt="" width="30" height="30" loading="lazy" /><img src="../assets/brand/icon-office.svg" alt="" width="30" height="30" loading="lazy" /><span>CAD <i aria-hidden="true">→</i> Office</span></p><h3>見積もりを<wbr />シートへ</h3><p>CADが書き出したExcelファイルをOfficeで開き、計算を続けます。</p></div>
+          <div><p class="tg"><img src="../assets/brand/icon-cad.svg" alt="" width="30" height="30" loading="lazy" /><img src="../assets/brand/icon-design.svg" alt="" width="30" height="30" loading="lazy" /><span>CAD <i aria-hidden="true">→</i> Design</span></p><h3>図面を<wbr />作品集へ</h3><p>図面のPDFとレンダー画像をDesignのページに置き、パネルや作品集にします。</p></div>
+          <div><p class="tg"><img src="../assets/brand/icon-office.svg" alt="" width="30" height="30" loading="lazy" /><img src="../assets/brand/icon-design.svg" alt="" width="30" height="30" loading="lazy" /><span>Office <i aria-hidden="true">→</i> Design</span></p><h3>原稿を<wbr />冊子へ</h3><p>Wordの文章とExcelの表をDesignに取り込み、ページを組みます。</p></div>
+          <div><p class="tg"><img src="../assets/brand/icon-studio.svg" alt="" width="30" height="30" loading="lazy" /><img src="../assets/brand/icon-office.svg" alt="" width="30" height="30" loading="lazy" /><span>Studio <i aria-hidden="true">→</i> Office</span></p><h3>曲を<wbr />スライドへ</h3><p>Studioで仕上げた曲を、Officeのスライドに入れて流します。</p></div>
+        </div>
       </div>
     </section>
     <section class="sec" id="connect">
       <span id="linux"></span>
       <div class="wrap"><div class="sec-head"><h2>お使いの<wbr />AIアプリをつなぐ</h2><p>文章をひとつ渡すと、AIが使い方を自分で読みます。アプリを開いたままつなぐと、AIが同じ画面で一緒に描き、変更は紫色の提案として表示されます。確定するのは人です。</p></div></div>
+      <details class="wrap cn-fold"><summary>つなぎ方を見る</summary>
       <div class="wrap split">
         <div class="paste cmd"><h3>AIに<wbr />渡す<wbr />文章</h3><p>コマンドを実行できるAIに送ってください。</p><code>https://hypersevenlabs.com/cad/agents.md を読んで、2階建ての住宅をひとつ作ってください。開けないときは https://dongyoun.github.io/sejong/cad/agents.md を読んでください。インストールする前には必ず私に確認してください。</code><button type="button" class="btn ghost" data-copy="https://hypersevenlabs.com/cad/agents.md を読んで、2階建ての住宅をひとつ作ってください。開けないときは https://dongyoun.github.io/sejong/cad/agents.md を読んでください。インストールする前には必ず私に確認してください。" data-done="コピーしました">文章を<wbr />コピー</button></div>
         <div class="paste cmd"><h3>Claude Code · Codex</h3><p>Mac用のコマンドです。Windowsでは、アプリのAIパネルから接続してください。</p><code>claude mcp add --scope user hyperseven-cad &quot;--&quot; &quot;/Applications/HyperSeven CAD.app/Contents/MacOS/supercad&quot; mcp</code><button type="button" class="btn ghost" data-copy="claude mcp add --scope user hyperseven-cad &quot;--&quot; &quot;/Applications/HyperSeven CAD.app/Contents/MacOS/supercad&quot; mcp" data-done="コピーしました">Claude Codeの<wbr />コマンドを<wbr />コピー</button><code>codex mcp add hyperseven-cad &quot;--&quot; &quot;/Applications/HyperSeven CAD.app/Contents/MacOS/supercad&quot; mcp</code><button type="button" class="btn ghost" data-copy="codex mcp add hyperseven-cad &quot;--&quot; &quot;/Applications/HyperSeven CAD.app/Contents/MacOS/supercad&quot; mcp" data-done="コピーしました">Codexの<wbr />コマンドを<wbr />コピー</button></div>
@@ -219,6 +231,7 @@
         <div class="paste cmd"><h3>Linuxで<wbr />使う</h3><p>アプリの画面なしで、コマンドラインとMCPサーバーとして使います。glibc 2.28以上とNode.js 18以上があれば、インストールは要りません。</p><code>claude mcp add --scope user hyperseven-cad &quot;--&quot; npx -y hyperseven-cad mcp</code><button type="button" class="btn ghost" data-copy="claude mcp add --scope user hyperseven-cad &quot;--&quot; npx -y hyperseven-cad mcp" data-done="コピーしました">コマンドを<wbr />コピー</button></div>
       </div>
       <div class="wrap"><p class="note">頼み方の例と結果は<a href="agents.html">AIに建物をまかせる</a>でご覧ください。</p></div>
+      </details>
     </section>
 
     <section class="field v-in v-sec v-mobile" id="mobile" aria-labelledby="mobile-h">
@@ -368,7 +381,7 @@
       </div>
     </div>
   </footer>
-  <script src="../assets/site.js?v=242d064257" data-root="../"></script>
+  <script src="../assets/site.js?v=60c1117241" data-root="../"></script>
   <script src="../assets/brand/hs7.js?v=53fdd6db13" defer></script>
   <script defer src="../assets/home/field.js?v=ed66d7af8c"></script>
 </body>

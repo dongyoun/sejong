@@ -28,7 +28,7 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <link rel="stylesheet" href="../assets/style.css?v=fde32539c1" />
   <link rel="stylesheet" href="../assets/home/field.css?v=98c47863ea" />
-  <link rel="stylesheet" href="../assets/home/pages.css?v=0187b13fe3" />
+  <link rel="stylesheet" href="../assets/home/pages.css?v=0155e4af53" />
   <style>.hs7-pre [data-hs7] .hs7-stem{opacity:0}</style>
   <script>document.documentElement.classList.add('hs7-pre');setTimeout(function(){document.documentElement.classList.remove('hs7-pre')},2500)</script>
 </head>
@@ -169,6 +169,7 @@
     </section>
     <section class="sec soft" id="connect">
       <div class="wrap"><div class="sec-head"><h2>お使いの<wbr />AIアプリをつなぐ</h2><p>文章をひとつ渡すと、AIが使い方を自分で読みます。アプリを開いたままつなぐと、AIが同じ画面で一緒に描き、変更は紫色の提案として表示されます。確定するのは人です。</p></div></div>
+      <details class="wrap cn-fold" open><summary>つなぎ方を見る</summary>
       <div class="wrap split">
         <div class="paste cmd"><h3>AIに<wbr />渡す<wbr />文章</h3><p>コマンドを実行できるAIに送ってください。</p><code>https://hypersevenlabs.com/cad/agents.md を読んで、2階建ての住宅をひとつ作ってください。開けないときは https://dongyoun.github.io/sejong/cad/agents.md を読んでください。インストールする前には必ず私に確認してください。</code><button type="button" class="btn ghost" data-copy="https://hypersevenlabs.com/cad/agents.md を読んで、2階建ての住宅をひとつ作ってください。開けないときは https://dongyoun.github.io/sejong/cad/agents.md を読んでください。インストールする前には必ず私に確認してください。" data-done="コピーしました">文章を<wbr />コピー</button></div>
         <div class="paste cmd"><h3>Claude Code · Codex</h3><p>Mac用のコマンドです。Windowsでは、アプリのAIパネルから接続してください。</p><code>claude mcp add --scope user hyperseven-cad &quot;--&quot; &quot;/Applications/HyperSeven CAD.app/Contents/MacOS/supercad&quot; mcp</code><button type="button" class="btn ghost" data-copy="claude mcp add --scope user hyperseven-cad &quot;--&quot; &quot;/Applications/HyperSeven CAD.app/Contents/MacOS/supercad&quot; mcp" data-done="コピーしました">Claude Codeの<wbr />コマンドを<wbr />コピー</button><code>codex mcp add hyperseven-cad &quot;--&quot; &quot;/Applications/HyperSeven CAD.app/Contents/MacOS/supercad&quot; mcp</code><button type="button" class="btn ghost" data-copy="codex mcp add hyperseven-cad &quot;--&quot; &quot;/Applications/HyperSeven CAD.app/Contents/MacOS/supercad&quot; mcp" data-done="コピーしました">Codexの<wbr />コマンドを<wbr />コピー</button></div>
@@ -178,6 +179,7 @@
         <div class="paste cmd"><h3>Linuxで<wbr />使う</h3><p>アプリの画面なしで、コマンドラインとMCPサーバーとして使います。glibc 2.28以上とNode.js 18以上があれば、インストールは要りません。</p><code>claude mcp add --scope user hyperseven-cad &quot;--&quot; npx -y hyperseven-cad mcp</code><button type="button" class="btn ghost" data-copy="claude mcp add --scope user hyperseven-cad &quot;--&quot; npx -y hyperseven-cad mcp" data-done="コピーしました">コマンドを<wbr />コピー</button></div>
       </div>
       <div class="wrap"><p class="note">頼み方の例と結果は<a href="agents.html">AIに建物をまかせる</a>でご覧ください。</p></div>
+      </details>
 
     </section>
   </main>
@@ -233,7 +235,7 @@
       </div>
     </div>
   </footer>
-  <script src="../assets/site.js?v=242d064257" data-root="../"></script>
+  <script src="../assets/site.js?v=60c1117241" data-root="../"></script>
   <script src="../assets/brand/hs7.js?v=53fdd6db13" defer></script>
   <script defer src="../assets/home/field.js?v=ed66d7af8c"></script>
 </body>
