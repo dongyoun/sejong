@@ -60,12 +60,16 @@
 [data-plate="studio"] .source { background: url(assets/brand/icon-studio.svg) center / contain no-repeat }
 [data-plate="studio"] [data-os="mac"] .btn.os { background: #141418; color: #fff } [data-plate="studio"] [data-os="mac"] .btn.os[href]:hover { background: #000 }
 [data-page] .st-note { margin: 0; text-align: left; padding: 8px 2px 0; font-size: 14px; color: var(--muted) }
-.st-play audio { display: block; width: 100% } .st-play audio::-webkit-media-controls-enclosure { border-radius: 8px }
+.st-songs { margin: 0; padding: 0; list-style: none } .st-songs li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 420px); gap: 14px 48px; align-items: center; padding: 24px 0; border-top: 1px solid var(--line, #e6e6ea) } .st-songs li:last-child { padding-bottom: 0 }
+[data-page] .st-songs h3 { margin: 0; font-size: 20px; line-height: 1.3; font-weight: 740; letter-spacing: -.02em; color: var(--ink) } .st-songs p { margin: 6px 0 0; max-width: 620px; font-size: 16px; line-height: 1.6; color: var(--text); text-wrap: pretty } .st-songs .st-meta { margin-top: 3px; font-size: 14px; color: var(--muted) }
+.st-songs audio { display: block; width: 100% } .st-songs audio::-webkit-media-controls-enclosure { border-radius: 8px }
+@media (max-width: 860px) { .st-songs li { grid-template-columns: minmax(0, 1fr); padding: 22px 0 } }
 .st-term { box-sizing: border-box; display: grid; align-content: center; aspect-ratio: 1600 / 913; border-radius: 10px; background: #0b0b10; overflow: hidden; padding: 20px 28px } .st-term pre { margin: 0; font: 400 13px/1.62 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: #b9b9c6; white-space: pre-wrap } .st-term b { font-weight: 600; color: #fff }
 @media (max-width: 1100px) { .st-term { aspect-ratio: auto } }
 .st-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--gap); margin: 0; padding: 0; list-style: none } .st-list li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 20px; padding: 15px 0; border-top: 1px solid var(--line, #e6e6ea) } .st-list b { font-weight: 660; color: var(--ink) } .st-list span { color: var(--muted) }
 @media (max-width: 760px) { .st-list { grid-template-columns: minmax(0, 1fr) } .st-list li { flex-direction: column } }
 </style>
+<script>/* 한 곡을 틀면 다른 곡은 멈춘다 */document.addEventListener('play',function(e){document.querySelectorAll('audio').forEach(function(a){if(a!==e.target)a.pause()})},true)</script>
 
   <style>
 /* 오피스·디자인·스튜디오 비교표 (2027-01-01): 작업 | 지금 쓰는 프로그램 | 하이퍼세븐 */
@@ -118,9 +122,26 @@
       </figure>
     </div>
     <section class="sec soft" id="listen">
-      <div class="wrap st-play">
-        <div class="sec-head"><h2>먼저 들어 보세요</h2><p>Gold Leaf. 세상에 없던 옛 소울 음반을 연주하고, 잘라서 다시 이어 붙인 곡입니다. 모든 소리가 악기의 음표이고, 앱의 Samples에서 열면 한 음씩 볼 수 있습니다.</p></div>
-        <audio controls preload="none" src="assets/studio/gold-leaf.mp4" aria-label="Gold Leaf 듣기"></audio>
+      <div class="wrap">
+        <div class="sec-head"><h2>먼저 들어 보세요</h2><p>HyperSeven Studio로 만든 네 곡입니다. 들리는 소리는 모두 악기가 내는 음표입니다. 앱의 Samples에서 Gold Leaf를 열면 한 음씩 볼 수 있습니다.</p></div>
+        <ul class="st-songs">
+          <li>
+            <div><h3>Gold Leaf</h3><p class="st-meta">소울 · 80 BPM · 2:12</p><p>세상에 없던 옛 소울 음반을 연주하고, 잘라서 다시 이어 붙인 곡입니다.</p></div>
+            <audio controls preload="none" src="assets/studio/gold-leaf.mp4" aria-label="Gold Leaf 듣기"></audio>
+          </li>
+          <li>
+            <div><h3>Copper Weather</h3><p class="st-meta">록 · 148 BPM · 1:16</p><p>깨끗한 기타 리프가 양쪽의 두꺼운 기타와 노래하는 리드로 커집니다. 밴드 전체가 음표입니다.</p></div>
+            <audio controls preload="none" src="assets/studio/copper-weather.mp4" aria-label="Copper Weather 듣기"></audio>
+          </li>
+          <li>
+            <div><h3>The Long Hall</h3><p class="st-meta">힙합 · 72 BPM · 1:31</p><p>파이프 오르간과 낮은 목소리, 첼로. 그다음 건물만 한 비트가 들어옵니다. 오르간, 목소리, 현악, 브라스, 피아노는 실제로 녹음한 악기입니다.</p></div>
+            <audio controls preload="none" src="assets/studio/the-long-hall.mp4" aria-label="The Long Hall 듣기"></audio>
+          </li>
+          <li>
+            <div><h3>Second Sun</h3><p class="st-meta">하우스 · 124 BPM · 1:27</p><p>일렉트릭 피아노, 잘라 붙인 목소리, 색소폰. 필터가 열리고 닫히는 것은 눈으로 보고 고칠 수 있는 자동화 선입니다.</p></div>
+            <audio controls preload="none" src="assets/studio/second-sun.mp4" aria-label="Second Sun 듣기"></audio>
+          </li>
+        </ul>
       </div>
     </section>
     <section class="sec" id="ai">
