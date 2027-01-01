@@ -1748,6 +1748,13 @@ h3 {
 :lang(ja) :is(h1, h2, h3, .btn, .facts dd:not(.sub)) {
   word-break: auto-phrase;
 }
+/* 사파리는 auto-phrase 를 모른다: 만들 때 넣은 자리(<wbr>, scripts/site/ja-breaks.mjs)와 문장 부호에서만 줄을 바꾼다 */
+@supports not (word-break: auto-phrase) {
+  html:lang(ja) :is(h1, h2, h3, .btn, .v-dl, .v-lecs b) {
+    word-break: keep-all !important;
+    overflow-wrap: anywhere;
+  }
+}
 /* 영어·일본어 제목의 <br> 은 한국어 길이에 맞춘 것이라 줄 길이에 맡긴다 (끝맺음 세 줄은 둔다) */
 :lang(en) main h2 br,
 :lang(ja) main h2 br {
