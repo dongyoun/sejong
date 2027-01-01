@@ -71,11 +71,12 @@
     const r = steps[0].querySelector('.v-wrap').getBoundingClientRect(); wrap = [r.left, r.right]; tw.style.removeProperty('--tt'); tw.removeAttribute('data-tt'); if (mode === 'tall') { // 글이 가장 긴 층에 맞춰 방의 자리를 정한다. 첫 화면은 제목과 받기 사이가 건물의 자리다
       foot = Math.min(...steps.slice(1).map((s) => { const el = s.querySelector('article'), b = el.getBoundingClientRect().top; return Math.min(...[...el.children].filter((q) => q.offsetHeight).map((q) => q.getBoundingClientRect().top - b)) })) - 10; tw.style.setProperty('--tt', `${foot + 10}px`); tw.setAttribute('data-tt', '');
       const el = steps[0].querySelector('.tw-lead'), b = el.getBoundingClientRect().top; spare = [el.querySelector('.v-lead').getBoundingClientRect().bottom - b + 6, el.querySelector('.tw-grab').getBoundingClientRect().top - b - 16];
+      rows.forEach((li) => { li.style.right = '' });
       // 낮은 화면에서는 층 목록의 줄을 좁히고, 그래도 넘치면 이름만 남긴다 — 첫 줄이 문구를 덮지 않게
       for (const v of ['', 'snug', 'bare']) { tw.dataset.rows = v; if ((rows[0].offsetHeight + 1) * N <= spare[1] + 6 - spare[0]) break }
       for (let k = 0; k <= N; k++) cam[k] = pose(k);
       // 층 이름: 건물 오른쪽에 층 차례로 세운다. 층 사이가 글보다 좁으면 가운데서부터 고르게 벌리고, 선이 비스듬히 잇는다
-      { const C = cam[0], x = at(C, 874 + 356, 0)[0], y = rows.map((li) => foot0(+li.dataset.f, C)[1]), h = rows[0].offsetHeight, gap = Math.min(Math.max(H * C.z, h + 1), Math.max(h + 1, (spare[1] + 6 - spare[0] - h) / (N - 1))), mid = (y[0] + y[N - 1]) / 2, last = Math.min(Math.max(mid + gap * (N - 1) / 2, spare[0] + h + gap * (N - 1)), spare[1] + 6); const need = listW(); rows.forEach((li, i) => { li._x = x; li._w = need; li.style.left = `${x}px`; li.style.top = `${Math.round(last - gap * (N - 1 - i))}px` }) }
+      { const C = cam[0], x = at(C, 874 + 356, 0)[0], y = rows.map((li) => foot0(+li.dataset.f, C)[1]), h = rows[0].offsetHeight, gap = Math.min(Math.max(H * C.z, h + 1), Math.max(h + 1, (spare[1] + 6 - spare[0] - h) / (N - 1))), mid = (y[0] + y[N - 1]) / 2, last = Math.min(Math.max(mid + gap * (N - 1) / 2, spare[0] + h + gap * (N - 1)), spare[1] + 6); const need = listW(); rows.forEach((li, i) => { li._x = x; li._w = need; li.style.right = ''; li.style.left = `${x}px`; li.style.top = `${Math.round(last - gap * (N - 1 - i))}px` }) }
       // 방 안의 이름표: 방의 윗변 위로 선을 세우고, 왼쪽 것은 왼쪽으로 · 오른쪽 것은 오른쪽으로 눕힌다
       tags = steps.map((s, k) => { const C = cam[k], f = FLOOR[k], m = meta[`n${f}`]?.at, all = [...s.querySelectorAll('.tw-tags li')].map((li) => { const [px, py] = m[li.dataset.at], p = at(C, px, (7 - f) * H + py), dir = px < 0 ? -1 : 1, skip = !f || (f === 7 && px > -200); li.hidden = skip; return { li, skip, dir, w: li.offsetWidth, p, wall: 1, y: at(C, 0, (7 - f) * H + Math.abs(px) * .57735 - 262)[1], world: [px, (7 - f) * H + py] } }).filter((q) => !q.skip);
         for (const d of [-1, 1]) { let low = 1e9; for (const q of all.filter((v) => v.dir === d).sort((a, b) => Math.abs(b.world[0]) - Math.abs(a.world[0]))) { q.y = Math.min(q.y, low - 19); low = q.y } }
@@ -83,6 +84,7 @@
         const kept = []; for (const q of all) { const hit = kept.some((v) => Math.abs(v.y - q.y) < 17 && q.x0 < v.x0 + v.w + 6 && v.x0 < q.x0 + q.w + 6); q.li.hidden = hit; if (!hit) kept.push(q) } return kept });
       read(); if (!ride) a = goal; wake(); return;
     }
+    tw.querySelectorAll('.tw-tags li').forEach((li) => { li.hidden = false }); tw.dataset.rows = ''; // 세로에서 가린 이름표를 되살린다(태블릿을 돌릴 때)
     room = steps.map((s) => { const at = meta[`n${s.dataset.f}`]?.at || {}; return Math.max(58, ...[...s.querySelectorAll('.tw-tags li')].filter((li) => { const [x, y] = at[li.dataset.at]; return !onWall(x, y) }).map((li) => li.offsetWidth + 12)) }); for (let k = 0; k <= N; k++) cam[k] = pose(k);
     rows.forEach((li) => { const f = +li.dataset.f; li.style.left = ''; li.style.top = `${at(cam[0], 0, (7 - f) * H + 385)[1]}px`; li.style.right = `${W - wrap[1]}px` });
     // 이름표: 표시점 높이 순으로 오른쪽 끝에 세우고, 서로 겹치지 않게 벌린다

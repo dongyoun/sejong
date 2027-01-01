@@ -17,6 +17,15 @@ try {
   PV_S = s ? 's=' + encodeURIComponent(s) : u ? 'u=' + encodeURIComponent(u) : '';
   TAG = s ? '?s=' + encodeURIComponent(s) : u ? '?utm_source=' + encodeURIComponent(u) : '';
 } catch (e) {}
+// 첫 화면에서 소개 쪽으로 옮겨 가도 꼬리표가 이어지게 이 탭에서만 기억한다. 쪽 보기는 지금처럼 주소에 있을 때만 세고, 받기와 '컴퓨터로 보내기'에만 쓴다 (2027-01-02)
+let PV_DL = PV_S;
+try {
+  if (TAG) sessionStorage.setItem('hs.site.tag', TAG);
+  else if (/^\?(s|utm_source)=[\w%.-]{1,90}$/.test(sessionStorage.getItem('hs.site.tag') || '')) {
+    TAG = sessionStorage.getItem('hs.site.tag');
+    PV_DL = TAG.replace('?utm_source=', 'u=').replace('?', '');
+  }
+} catch (e) {}
 try {
   if (PV_ON) {
     let fromOutside = 1;
@@ -66,7 +75,7 @@ if (PV_ON)
       const h = a ? a.href : '';
       const app = /9NZLHSVCKQ55|id6849680558|\/HyperSeven-Office-\d/.test(h) ? 'office' : /9N3V14L2F5MW|id6851400660|\/HyperSeven-CAD-\d/.test(h) ? 'cad' : /\/HyperSeven-Studio-(Tool-)?\d/.test(h) ? 'studio' : /\/hyperseven-design-\d/i.test(h) ? 'design' : '';
       const via = /apps\.microsoft\.com/.test(h) ? 'win-store' : /apps\.apple\.com/.test(h) ? 'ios-store' : /\.exe$/.test(h) ? 'win-file' : /\.dmg$/.test(h) ? 'mac-file' : /\.tar\.[gx]z$/.test(h) ? 'linux-file' : '';
-      if (app && via) navigator.sendBeacon('/api/pv?dl=' + app + '-' + via + '&p=' + encodeURIComponent(location.pathname) + (PV_S ? '&' + PV_S : ''));
+      if (app && via) navigator.sendBeacon('/api/pv?dl=' + app + '-' + via + '&p=' + encodeURIComponent(location.pathname) + (PV_DL ? '&' + PV_DL : ''));
     } catch (e) {}
   });
 // 받기 쪽(/download)의 '컴퓨터로 보내기': 들어온 꼬리표를 지킨다 (2027-01-01)
