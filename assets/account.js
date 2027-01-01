@@ -3,7 +3,7 @@
 // 공급자가 준 이름·메일은 textContent 로만 넣는다(HTML 로 읽지 않는다).
 (() => {
   const LANG = (document.documentElement.lang || 'ko').slice(0, 2);
-  const PRE = LANG === 'ko' ? '' : '/' + LANG;
+  const PRE = location.pathname.startsWith('/ko/') ? '/ko' : LANG === 'ko' ? '' : '/' + LANG;
   const LOCALE = { ko: 'ko-KR', en: 'en-US', ja: 'ja-JP' }[LANG] || 'ko-KR';
   const T = {
     ko: {
@@ -128,7 +128,7 @@
 
   // ───────── 로그인 쪽 ─────────
   if (root.dataset.acctPage === 'login') {
-    const next = /^\/(?:(?:en|ja)\/)?[a-z0-9-]{0,40}(?:\.html)?$/.test(q.get('next') || '') ? q.get('next') : PRE + '/account';
+    const next = /^\/(?:(?:ko|en|ja)\/)?[a-z0-9-]{0,40}(?:\.html)?$/.test(q.get('next') || '') ? q.get('next') : PRE + '/account';
     const from = PRE + '/login';
     const msg = $('[data-acct-msg]');
     const err = q.get('error');

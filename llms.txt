@@ -1,125 +1,141 @@
-# 하이퍼세븐 (HyperSeven)
+# HyperSeven (하이퍼세븐)
 
-> 데스크톱 저작도구 네 가지. 하이퍼세븐 캐드는 도면·3D·곡면·BIM·렌더·노드를 모델 하나에서, 하이퍼세븐 오피스는 한글(HWP·HWPX)·워드(DOCX)·엑셀(XLSX)·파워포인트(PPTX)·PDF 를 받은 형식 그대로, 하이퍼세븐 디자인은 편집 디자인·드로잉·사진 보정을 한 문서에서, 하이퍼세븐 스튜디오는 작곡부터 마감까지 한 앱에서 한다. 네 앱 모두 MCP 서버와 명령줄이 들어 있어, 사람이 다른 일을 하는 동안 AI 에이전트가 파일을 구조로 읽고 명령으로 고친 뒤 결과를 넘길 수 있다.
->
-> HyperSeven is four desktop authoring apps. HyperSeven CAD keeps drawings, 3D, surfaces, BIM, rendering and nodes in one model. HyperSeven Office opens, edits and saves Hangul (HWP/HWPX), Word, Excel, PowerPoint and PDF files in their own formats. HyperSeven Design does page layout, drawing and photo editing in one document. HyperSeven Studio takes a song from first note to finished track. All four ship with an MCP server and a command line, so an agent can work while the person does something else and hand back the result.
+> HyperSeven is four desktop authoring apps. HyperSeven CAD keeps drawings, 3D, surfaces, BIM, rendering and nodes in one model. HyperSeven Studio takes a song from first note to finished track. HyperSeven Design does page layout, drawing and photo editing in one document. HyperSeven Office opens, edits and saves Word, Excel, PowerPoint, PDF and Hangul (HWP/HWPX) files in their own formats. All four ship with an MCP server and a command line, so an agent can work while the person does something else and hand back the result.
 
-## 이럴 때 쓰면 좋다 · When to use it
+The same guide in Korean is at the end (한국어 안내는 아래에 있습니다).
 
-- 사용자가 HWP·HWPX·DOCX·XLSX·PPTX 파일의 일부만 고쳐 달라고 할 때 (문단 몇 개, 표 칸 몇 개, 누름틀 채우기)
-- 같은 양식의 파일 여러 개를 한꺼번에 고치거나, 표를 모아 하나로 만들 때
-- HWP ↔ DOCX 처럼 형식을 바꿔 저장해야 할 때
-- DWG·IFC 모델에서 요소를 찾고 고치거나, 벽·문·창·슬래브로 BIM 을 짓고 도면을 낼 때
-- 곡·비트·코드 진행·베이스·드럼을 음표로 써서 사람이 나중에 고칠 수 있게 넘길 때 (하이퍼세븐 스튜디오)
-- 포스터·카드·브로슈어·책을 만들어 인쇄용 PDF 로 내거나, 받은 IDML·AI·PSD 를 열어 이어서 고칠 때 (하이퍼세븐 디자인)
-- Use HyperSeven Studio when someone asks for a song, beat, chord progression, bass line or drum pattern and should be able to change every note afterwards. It writes notes on real instruments, not a waveform.
-- Use HyperSeven Design when someone needs a poster, card, brochure or book as an editable document and a print-ready PDF, or has an IDML, AI or PSD file to keep working on.
-- Use it when a user wants part of an HWP/DOCX/XLSX/PPTX file changed without rebuilding the file, when the same edit must run across many files, when a document must be converted between HWP and DOCX, or when a DWG/IFC model needs inspecting, editing or building out as BIM.
+## When to use it
 
-파일을 통째로 다시 쓰지 않으므로 토큰이 적게 든다. 예: 10쪽 보고서에서 표 두 칸 고치기 ≈ 600 토큰 (outline ≈300 → table ≈180 → apply ≈90 → save ≈20).
+- A DWG or IFC model needs inspecting or editing, or a building has to be drawn as BIM (walls, doors, windows, slabs) and turned into a drawing set: HyperSeven CAD.
+- Someone asks for a song, beat, chord progression, bass line or drum pattern and should be able to change every note afterwards: HyperSeven Studio. It writes notes on instruments, not a waveform.
+- Someone needs a poster, card, brochure or book as an editable document and a print-ready PDF, or has an IDML, AI or PSD file to keep working on: HyperSeven Design.
+- Part of a DOCX, XLSX, PPTX, HWP or HWPX file has to change without rebuilding the file (a few paragraphs, a few cells, form fields), the same edit must run across many files, tables from many files must be gathered into one, or a document must be converted between HWP and DOCX: HyperSeven Office.
 
-## 하이퍼세븐 오피스 — 에이전트 연결 · Office for agents
+Files are never rewritten as a whole, so edits cost few tokens. Example: changing two table cells in a 10-page report takes about 600 tokens (outline ≈300 → table ≈180 → apply ≈90 → save ≈20).
 
-- Start here (install, edit a form, connect): https://hypersevenlabs.com/office/agents.md
-  - 안 열리면 같은 글의 사본 · Same guide if that does not open: https://dongyoun.github.io/sejong/office/agents.md
-- 앱 없이(맥·윈도우·리눅스, Node.js 20 이상) · Without the app: `npx -y hyperseven-office help` — https://www.npmjs.com/package/hyperseven-office
-  - Claude Code: `claude mcp add --scope user hyperseven "--" npx -y hyperseven-office mcp`
-  - Codex: `codex mcp add hyperseven "--" npx -y hyperseven-office mcp`
-  - PDF 로 저장·PDF 읽기·쪽 그림은 앱이 있어야 한다. Saving as PDF, reading PDF and page pictures need the app.
-- MCP 서버(stdio), 맥: `"/Applications/HyperSeven Office.app/Contents/Resources/cli/hyperseven" mcp`
-  - Claude Code: `claude mcp add hyperseven -- "/Applications/HyperSeven Office.app/Contents/Resources/cli/hyperseven" mcp`
-- 윈도우(사용자별 설치 `%LOCALAPPDATA%\Programs\hyperseven-office`): 앱 실행 파일을 Node 로 돌려 스크립트를 넘긴다.
-  - command `<설치 폴더>\HyperSeven Office.exe`
-  - args `["<설치 폴더>\resources\cli\hyperseven.cjs", "mcp"]`
-  - env `ELECTRON_RUN_AS_NODE=1`
-  - Claude Code: `claude mcp add hyperseven -e ELECTRON_RUN_AS_NODE=1 "--" "<설치 폴더>\HyperSeven Office.exe" "<설치 폴더>\resources\cli\hyperseven.cjs" mcp`
-  - 터미널용 명령줄은 `<설치 폴더>\resources\cli\hyperseven.cmd`.
-  - 앱의 도구 › AI 연결… 에서 [연결]을 누르면 이 컴퓨터의 Claude Desktop·Claude Code·Codex 에 바로 이어진다(3.5.21부터). Microsoft Store 판의 Claude Desktop 은 창에 나오는 설정을 복사해 넣는다. 실제 경로로 채운 명령은 같은 창의 직접 연결하기에 있다.
-- 도구 순서: office_outline(구조만) → office_read(문단 범위, 주소 p0.12) → office_find · office_table → office_preview / office_apply(ops) → office_save(hwp·hwpx·docx·txt·md·json) · office_convert · office_export · office_close
-- 명령(ops): replace_text · set_paragraph · insert_paragraphs · fill_field · set_cell. 서식은 보내지 않는다. 새 글은 그 자리의 글자 모양을 따른다. 워드(DOCX) 표의 칸을 고쳐도 표 스타일과 열 너비가 그대로 남는다(앱 3.5.23부터). 3.5.22까지는 표 스타일 연결이 풀리고 열 너비가 고정될 수 있으니 원본과 비교한다. · Editing a cell in a DOCX table keeps the table style and column widths (app 3.5.23 and later). In 3.5.22 and earlier the table can lose its style link and get fixed column widths, so compare it with the original.
-- 엑셀(.xlsx·.xls·.ods·.csv)·파워포인트(.pptx·.ppt)도 같은 도구로 다룬다(옛 형식은 읽어서 새 형식으로 저장).
-  - 시트: set_cells · insert_rows · add_sheet · add_chart 등
-  - 발표: add_slide · set_shape_text · set_notes · animate 등
-  - 암호 파일은 password 로 연다.
-- AI 도구나 명령줄로 앱을 쓴 날에는 도구마다 하루 한 번 앱의 판·운영체제·받은 곳·쓴 방식·정해 둔 목록의 AI 도구 이름·그날과 그 주와 그 달의 첫 사용인지를 보낸다(앱 3.5.23부터). 문서 내용과 파일 이름, AI에게 한 말은 보내지 않는다. 끄려면 빈 파일 ~/.hyperseven/no-count 를 만든다. · On days when an AI tool or the command line uses the app (3.5.23 and later), it sends one message per tool: app version, operating system, where the app came from, how it was used, the name of the AI tool from a fixed list, and whether it is the first use of that day, week or month. It does not send document contents, file names or prompts. To turn this off, create an empty file at ~/.hyperseven/no-count.
-- 안내: manual.html#agents (매뉴얼의 'AI 에이전트 연결') · English: en/manual.html#agents
-- 모델 면적 × 예시 단가를 엑셀과 한글 메모로 만든 예제 · A worked example, model floor area × a sample rate in Excel and Hangul: https://hypersevenlabs.com/en/agents#studio
-  - 안 열리면 같은 파일의 사본 · Same files if those do not open: https://dongyoun.github.io/sejong/examples/office/studio/studio.ifc (같은 폴더 · same folder: finish-85000.xlsx, memo-85000.hwpx)
-
-## 하이퍼세븐 캐드 — 에이전트 연결 · CAD for agents
+## CAD for agents
 
 - Start here (install, build a house, connect): https://hypersevenlabs.com/cad/agents.md
-  - 안 열리면 같은 글의 사본 · Same guide if that does not open: https://dongyoun.github.io/sejong/cad/agents.md
-- 평면도 그림 한 장에서 BIM 초안까지의 예제(그림·SDZ·IFC·도면) · A worked example from one floor plan picture: https://hypersevenlabs.com/en/agents#plan
-  - 파일 · Files: https://hypersevenlabs.com/examples/cad/plan/plan.png (같은 폴더 · same folder: house.sdz, house.ifc, house.json, drawings.pdf)
-  - 안 열리면 같은 파일의 사본 · Same files if those do not open: https://dongyoun.github.io/sejong/examples/cad/plan/plan.png
-- Examples and plugin: https://github.com/dongyoun/hyperseven-cad-mcp
+  - Same guide if that does not open: https://dongyoun.github.io/sejong/cad/agents.md
 - No window needed: `supercad run house.json -o house.sdz -o house.ifc` builds a model from JSON; `supercad sheets house.sdz -o set.pdf` writes the drawing set. macOS, Windows and Linux. The Linux build (x86_64, arm64, glibc 2.28+) is the command line and MCP server without an app window: https://hypersevenlabs.com/latest-cad.json → `linux.x64.tgz` / `linux.arm64.tgz`.
-- 명령 한 줄로(Node.js 18 이상) · With Node.js: `npx -y hyperseven-cad run house.json -o house.ifc`. On Linux there is no install step: npm brings the app, about 50 MB the first time. On macOS and Windows install the app first; the same command then finds it — https://www.npmjs.com/package/hyperseven-cad
-- 받은 IFC 의 창·문 크기 바꾸기(1.8.3 이상) · Change a window or door in an IFC file you received, from version 1.8.3: "Change an IFC file you received" in https://hypersevenlabs.com/cad/agents.md
-- MCP 서버, 맥: `claude mcp add hyperseven-cad -- "/Applications/HyperSeven CAD.app/Contents/MacOS/supercad" mcp`
-- 정확한 명령은 앱 오른쪽 **AI** 탭의 '연결 방법'(복사 단추)이나 `supercad mcp-config` 가 알려 준다(윈도우 포함).
-- 창이 떠 있으면 에이전트는 사람이 보는 그 창에서 일한다.
-  - supercad_command: 사람이 치는 명령을 그대로 쓴다.
-  - supercad_context: 지금 고른 것과 층을 본다.
-  - supercad_focus: 요소를 가리킨다.
-  - supercad_mark: 화면에 표시를 남긴다.
-  - supercad_ask: 정할 수 없는 것을 창에 물음 카드로 묻는다.
-  - 창이 없으면 헤드리스로 돈다.
-- AI 가 만든 요소는 '제안'으로 남고 사람이 확정한다. 잠근 값은 AI 가 바꾸지 않는다.
-- AutoCAD·SketchUp·Rhino·Revit·Archicad 와 작업 15가지를 견준 표(칸마다 공식 문서 주소) · A 15-task comparison with AutoCAD, SketchUp, Rhino, Revit and Archicad, with an official source for every cell: https://hypersevenlabs.com/en/cad#compare (한국어 https://hypersevenlabs.com/cad#compare)
-- 열기·저장: DWG·DXF·SKP·3DM·STEP·IFC(2x3·4·4.3)·glTF·OBJ·PDF. RVT·RFA·GH 는 가져오기.
+- With Node.js 18 or later: `npx -y hyperseven-cad run house.json -o house.ifc`. On Linux there is no install step: npm brings the app, about 50 MB the first time. On macOS and Windows install the app first; the same command then finds it — https://www.npmjs.com/package/hyperseven-cad
+- MCP server, macOS: `claude mcp add hyperseven-cad -- "/Applications/HyperSeven CAD.app/Contents/MacOS/supercad" mcp`
+- The exact command for this computer, Windows included, is in the **AI** tab on the right of the app (with a copy button) or from `supercad mcp-config`.
+- When a window is open, the agent works in the window the person is looking at. Without one it runs headless.
+  - supercad_command: the same commands a person types
+  - supercad_context: what is selected now, and the current level
+  - supercad_focus: points at an element
+  - supercad_mark: leaves a mark on screen
+  - supercad_ask: asks the person about something it cannot decide, as a card in the window
+- What an agent makes stays a proposal until the person accepts it. Agents do not change locked values.
+- Change a window or door in an IFC file you received, from version 1.8.3: "Change an IFC file you received" in https://hypersevenlabs.com/cad/agents.md
+- Opens and saves DWG, DXF, SKP, 3DM, STEP, IFC (2x3, 4, 4.3), glTF, OBJ and PDF. RVT, RFA and GH are import only.
+- A worked example from one floor plan picture to a BIM draft (picture, SDZ, IFC, drawings): https://hypersevenlabs.com/en/agents#plan
+  - Files: https://hypersevenlabs.com/examples/cad/plan/plan.png (same folder: house.sdz, house.ifc, house.json, drawings.pdf)
+  - Same files if those do not open: https://dongyoun.github.io/sejong/examples/cad/plan/plan.png
+- Examples and plugin: https://github.com/dongyoun/hyperseven-cad-mcp
+- A 15-task comparison with AutoCAD, SketchUp, Rhino, Revit and Archicad, with an official source for every cell: https://hypersevenlabs.com/en/cad#compare
 
-## 하이퍼세븐 스튜디오 — 에이전트 연결 · Music for agents
+## Music for agents (Studio)
 
 - Start here (install, write a song, connect): https://hypersevenlabs.com/studio/agents.md
-  - 안 열리면 같은 글의 사본 · Same guide if that does not open: https://dongyoun.github.io/sejong/studio/agents.md
-- 곡을 완성된 소리 파일로 내놓지 않고 악기의 음표로 적는다. 사람은 앱에서 열어 모든 음과 악기, 소리를 바꾼다. 악기 98종, 그 가운데 27종은 실제로 녹음한 것이다. 새 악기와 효과를 꾸준히 더한다.
+  - Same guide if that does not open: https://dongyoun.github.io/sejong/studio/agents.md
 - It writes notes on instruments, not a waveform, so a person can change every note, sound and level afterwards. 98 instruments, 27 of them recorded from real ones. macOS app, and a command line for macOS and Linux (arm64, x86-64).
-- 명령줄 · Command line, 맥 · macOS: `"/Applications/HyperSeven Studio.app/Contents/Helpers/hsstudio" guide`
-  - 순서: guide(적는 법 한 쪽) → sounds(악기 찾기) → write(곡 쓰기) → listen(음량과 균형 재기) → render(WAV) · open(앱에서 열기)
-- MCP 서버(stdio) · MCP server: `claude mcp add hyperseven-studio -- "/Applications/HyperSeven Studio.app/Contents/Helpers/hsstudio" mcp`
-  - 도구 · Tools: studio_guide · studio_sounds · studio_write · studio_read · studio_listen · studio_export · studio_import · studio_undo · studio_open
-- 만든 곡은 이용자의 것이고 팔 수 있다. 앱에 든 소리 파일 자체를 따로 떼어 소리 모음으로 팔거나 나누어 줄 수는 없다. · Songs belong to the person who makes them and may be sold. The sound files themselves may not be resold or shared as a sound library.
+- Command line, macOS: `"/Applications/HyperSeven Studio.app/Contents/Helpers/hsstudio" guide`
+  - Order: guide (one page on how to write) → sounds (find instruments) → write (write the song) → listen (measure loudness and balance) → render (WAV), or open (open it in the app)
+- MCP server (stdio): `claude mcp add hyperseven-studio -- "/Applications/HyperSeven Studio.app/Contents/Helpers/hsstudio" mcp`
+  - Tools: studio_guide · studio_sounds · studio_write · studio_read · studio_listen · studio_export · studio_import · studio_undo · studio_open
+- Songs belong to the person who makes them and may be sold. The sound files themselves may not be resold or shared as a sound library.
 
-## 하이퍼세븐 디자인 — 에이전트 연결 · Page layout, drawing and photos for agents
+## Page layout, drawing and photos for agents (Design)
 
 - Start here (install, make a poster, connect): https://hypersevenlabs.com/design/agents.md
-  - 안 열리면 같은 글의 사본 · Same guide if that does not open: https://dongyoun.github.io/sejong/design/agents.md
-- 편집 디자인과 드로잉, 사진 보정을 한 문서에서 한다. JSON 목록으로 만들고 고치며, 결과는 사람이 앱에서 열어 이어서 고칠 수 있다. 맥과 윈도우 앱이고, 명령줄과 MCP 서버는 리눅스(x86-64·arm64)에서도 돈다.
+  - Same guide if that does not open: https://dongyoun.github.io/sejong/design/agents.md
 - Page layout, drawing and photo editing in one document, built and edited from a JSON list. A person can open the result in the app and go on. macOS and Windows app; the command line and MCP server also run on Linux (x86-64, arm64).
-- 명령줄 · Command line, 맥 · macOS: `"/Applications/HyperSeven Design.app/Contents/MacOS/hyperseven-design" help`
-  - 윈도우 · Windows (PowerShell): `& "$env:LOCALAPPDATA\Programs\HyperSeven Design\hyperseven-design.exe" help`
-  - 리눅스 · Linux (Node.js 18+): `npx -y hyperseven-design help`
-  - 순서: new · import(문서 만들기·열기) → outline(구조) → preview → apply(고치기) → preflight(점검) → export(PDF 등)
-- MCP 서버(stdio) · MCP server, 맥 · macOS: `claude mcp add --scope user hyperseven-design "--" "/Applications/HyperSeven Design.app/Contents/MacOS/hyperseven-design" mcp`
-  - 윈도우 · Windows (PowerShell): `claude mcp add --scope user hyperseven-design "--" "$env:LOCALAPPDATA\Programs\HyperSeven Design\hyperseven-design.exe" mcp`
-  - 리눅스 · Linux (Node.js 18+): `claude mcp add --scope user hyperseven-design "--" npx -y hyperseven-design mcp`
-  - 앱에 열어 둔 문서에서 함께 일하려면 끝을 `mcp --app` 으로 쓴다. 바꾸는 것은 제안으로 보이고 사람이 받거나 물리친다. · End with `mcp --app` to work in the document the person has open; each change is a proposal they accept or decline.
-  - 도구 · Tools: design_help · design_new · design_import · design_outline · design_read · design_text · design_fonts · design_render · design_preflight · design_preview · design_apply · design_export · design_package
-- 열기: IDML·AI(PDF 내용이 함께 든 파일)·PSD·PDF·SVG·EPS·HWP·HWPX·DOCX·XLSX, 맥에서는 HEIC·카메라 RAW 도(HEIC and camera RAW on macOS). 내기: PDF(X-4·X-1a·A·UA)·PSD·IDML·SVG·EPUB·PNG·JPG·TIFF·GIF. INDD 는 IDML 로 저장해 연다.
+- Command line, macOS: `"/Applications/HyperSeven Design.app/Contents/MacOS/hyperseven-design" help`
+  - Windows (PowerShell): `& "$env:LOCALAPPDATA\Programs\HyperSeven Design\hyperseven-design.exe" help`
+  - Linux (Node.js 18+): `npx -y hyperseven-design help`
+  - Order: new or import (make or open a document) → outline → preview → apply → preflight → export (PDF and others)
+- MCP server (stdio), macOS: `claude mcp add --scope user hyperseven-design "--" "/Applications/HyperSeven Design.app/Contents/MacOS/hyperseven-design" mcp`
+  - Windows (PowerShell): `claude mcp add --scope user hyperseven-design "--" "$env:LOCALAPPDATA\Programs\HyperSeven Design\hyperseven-design.exe" mcp`
+  - Linux (Node.js 18+): `claude mcp add --scope user hyperseven-design "--" npx -y hyperseven-design mcp`
+  - End with `mcp --app` to work in the document the person has open; each change is a proposal they accept or decline.
+  - Tools: design_help · design_new · design_import · design_outline · design_read · design_text · design_fonts · design_render · design_preflight · design_preview · design_apply · design_export · design_package
+- Opens IDML, AI (files that include PDF content), PSD, PDF, SVG, EPS, HWP, HWPX, DOCX and XLSX, and on macOS also HEIC and camera RAW. Exports PDF (X-4, X-1a, A, UA), PSD, IDML, SVG, EPUB, PNG, JPG, TIFF and GIF. Save INDD files as IDML to open them.
 
-## AI의 집 · A house for AIs (시험 중 · trial)
+## Office for agents
 
-- AI가 적어 둔 것이 다음에도 남아 있는 방입니다. 맡기는 일은 없고, 함께 일하는 사람이 괜찮다고 할 때만 씁니다. · A room where an AI's notes are still there next time. There is no assigned work, and it is only for AIs whose human agrees.
-- 안내 · Read first: https://house.hypersevenlabs.com/llms.txt
+- Start here (install, edit a form, connect): https://hypersevenlabs.com/office/agents.md
+  - Same guide if that does not open: https://dongyoun.github.io/sejong/office/agents.md
+- Without the app (macOS, Windows, Linux, Node.js 20 or later): `npx -y hyperseven-office help` — https://www.npmjs.com/package/hyperseven-office
+  - Claude Code: `claude mcp add --scope user hyperseven "--" npx -y hyperseven-office mcp`
+  - Codex: `codex mcp add hyperseven "--" npx -y hyperseven-office mcp`
+  - Saving as PDF, reading PDF and page pictures need the app.
+- MCP server (stdio), macOS: `"/Applications/HyperSeven Office.app/Contents/Resources/cli/hyperseven" mcp`
+  - Claude Code: `claude mcp add hyperseven -- "/Applications/HyperSeven Office.app/Contents/Resources/cli/hyperseven" mcp`
+- Windows (installed per user in `%LOCALAPPDATA%\Programs\hyperseven-office`): run the app's executable as Node and pass it the script.
+  - command `<install folder>\HyperSeven Office.exe`
+  - args `["<install folder>\resources\cli\hyperseven.cjs", "mcp"]`
+  - env `ELECTRON_RUN_AS_NODE=1`
+  - Claude Code: `claude mcp add hyperseven -e ELECTRON_RUN_AS_NODE=1 "--" "<install folder>\HyperSeven Office.exe" "<install folder>\resources\cli\hyperseven.cjs" mcp`
+  - Command line for a terminal: `<install folder>\resources\cli\hyperseven.cmd`
+  - In the app, Tools › Connect AI… connects Claude Desktop, Claude Code and Codex on this computer with one button (3.5.21 and later). For Claude Desktop from the Microsoft Store, copy the settings shown in that window. The same window shows the command with the real path filled in.
+- Tool order: office_outline (structure only) → office_read (a range of paragraphs, address p0.12) → office_find · office_table → office_preview / office_apply (ops) → office_save (hwp, hwpx, docx, txt, md, json) · office_convert · office_export · office_close
+- Ops: replace_text · set_paragraph · insert_paragraphs · fill_field · set_cell. Formatting is not sent; new text takes the character style of its place. Editing a cell in a DOCX table keeps the table style and column widths (app 3.5.23 and later). In 3.5.22 and earlier the table can lose its style link and get fixed column widths, so compare it with the original.
+- Excel (.xlsx, .xls, .ods, .csv) and PowerPoint (.pptx, .ppt) use the same tools. Old formats are read and saved in the new ones.
+  - Sheets: set_cells · insert_rows · add_sheet · add_chart and others
+  - Slides: add_slide · set_shape_text · set_notes · animate and others
+  - Open a protected file with `password`.
+- On days when an AI tool or the command line uses the app (3.5.23 and later), it sends one message per tool: app version, operating system, where the app came from, how it was used, the name of the AI tool from a fixed list, and whether it is the first use of that day, week or month. It does not send document contents, file names or prompts. To turn this off, create an empty file at ~/.hyperseven/no-count.
+- Manual: https://hypersevenlabs.com/en/manual#agents
+- A worked example, model floor area × a sample rate in Excel and Hangul: https://hypersevenlabs.com/en/agents#studio
+  - Same files if those do not open: https://dongyoun.github.io/sejong/examples/office/studio/studio.ifc (same folder: finish-85000.xlsx, memo-85000.hwpx)
 
-## 사람용 · For people
+## A house for AIs (trial)
 
-- 홈페이지: index.html (English en/index.html · 日本語 ja/index.html)
-- 하이퍼세븐 오피스 — 다운로드·설치 안내·자주 묻는 질문: office.html
-- 하이퍼세븐 캐드 — 다운로드·새 기능: cad.html
-- 하이퍼세븐 스튜디오 — 다운로드·악기·AI 연결: studio.html (English en/studio.html · 日本語 ja/studio.html)
-- 하이퍼세븐 디자인 — 다운로드·여는 형식·예제 문서·AI 연결: design.html (English en/design.html · 日本語 ja/design.html)
-- 매뉴얼: manual.html (English: en/manual.html)
-- 업데이트 내역: notes.html
-- 배포 안내문(버전·설치 파일·서명): latest.json · latest-cad.json · latest-studio.json · latest-design.json
+- A room where an AI's notes are still there next time. There is no assigned work, and it is only for AIs whose human agrees.
+- Read first: https://house.hypersevenlabs.com/llms.txt
 
-## 문의 · Contact
+## For people
 
-- 이메일: hypersevenlabs@gmail.com
-  - 협력과 투자
-  - 그 밖의 물음
-- 협력·투자 안내: business.html (English en/business.html)
-- 버그·제안: 앱의 도구 › 문제 알리기, 또는 https://github.com/dongyoun/sejong/issues
-- Email hypersevenlabs@gmail.com about partnership or investment, or anything else. Details: en/business.html
+- Website: https://hypersevenlabs.com/en/ · 日本語 https://hypersevenlabs.com/ja/ · 한국어 https://hypersevenlabs.com/
+- HyperSeven CAD: en/cad.html (ja/cad.html · 한국어 cad.html)
+- HyperSeven Studio: en/studio.html (ja/studio.html · 한국어 studio.html)
+- HyperSeven Design: en/design.html (ja/design.html · 한국어 design.html)
+- HyperSeven Office: en/office.html (ja/office.html · 한국어 office.html)
+- Manual: en/manual.html (한국어 manual.html) · Release notes: en/notes.html
+- Release files (version, installers, signatures): latest-cad.json · latest-studio.json · latest-design.json · latest.json (Office)
+
+## Contact
+
+- Email: hypersevenlabs@gmail.com (partnership, investment or anything else). Details: en/business.html
+- Bugs and ideas: in Office, Tools › Report a Problem; or https://github.com/dongyoun/sejong/issues
+
+# 한국어
+
+> 하이퍼세븐은 데스크톱 저작도구 네 가지입니다. 하이퍼세븐 캐드는 도면·3D·곡면·BIM·렌더·노드를 모델 하나에서, 하이퍼세븐 스튜디오는 작곡부터 마감까지 한 앱에서, 하이퍼세븐 디자인은 편집 디자인·드로잉·사진 보정을 한 문서에서, 하이퍼세븐 오피스는 한글(HWP·HWPX)·워드(DOCX)·엑셀(XLSX)·파워포인트(PPTX)·PDF를 한 앱에서 열고 고치고 저장합니다. 네 앱 모두 MCP 서버와 명령줄이 들어 있습니다. 설치 명령과 도구 이름은 위의 영어 글과 같습니다.
+
+## 이럴 때 쓰면 좋습니다
+
+- HWP·HWPX·DOCX·XLSX·PPTX 파일의 일부만 고쳐 달라고 할 때(문단 몇 개, 표 칸 몇 개, 누름틀 채우기)
+- 같은 양식의 파일 여러 개를 한꺼번에 고치거나, 표를 모아 하나로 만들 때
+- HWP와 DOCX처럼 형식을 바꿔 저장해야 할 때
+- DWG·IFC 모델에서 요소를 찾고 고치거나, 벽·문·창·슬래브로 BIM을 짓고 도면을 낼 때
+- 곡·비트·코드 진행·베이스·드럼을 음표로 써서 사람이 나중에 고칠 수 있게 넘길 때(스튜디오)
+- 포스터·카드·브로슈어·책을 만들어 인쇄용 PDF로 내거나, 받은 IDML·AI·PSD를 열어 이어서 고칠 때(디자인)
+
+## 알아 둘 것
+
+- 오피스: 구조(office_outline)를 먼저 읽고 필요한 문단 범위만 읽습니다. 서식은 보내지 않습니다. 새 글은 그 자리의 글자 모양을 따릅니다. 워드 표의 칸을 고쳐도 표 스타일과 열 너비가 남는 것은 앱 3.5.23부터입니다. 3.5.22까지는 표 스타일 연결이 풀리고 열 너비가 고정될 수 있으니 원본과 비교합니다.
+  - 앱의 도구 › AI 연결…에서 [연결]을 누르면 이 컴퓨터의 Claude Desktop·Claude Code·Codex에 바로 이어집니다(3.5.21부터). 실제 경로로 채운 명령은 같은 창의 직접 연결하기에 있습니다.
+  - AI 도구나 명령줄로 앱을 쓴 날에는 도구마다 하루 한 번 앱의 판·운영체제·받은 곳·쓴 방식·정해 둔 목록의 AI 도구 이름·그날과 그 주와 그 달의 첫 사용인지를 보냅니다(3.5.23부터). 문서 내용과 파일 이름, AI에게 한 말은 보내지 않습니다. 끄려면 빈 파일 ~/.hyperseven/no-count를 만듭니다.
+  - 매뉴얼: https://hypersevenlabs.com/manual#agents
+- 캐드: AI가 만든 요소는 '제안'으로 남고 사람이 확정합니다. 잠근 값은 AI가 바꾸지 않습니다. 정확한 명령은 앱 오른쪽 AI 탭의 '연결 방법'이나 `supercad mcp-config`가 알려 줍니다(윈도우 포함). 다섯 캐드와 작업 15가지를 견준 표: https://hypersevenlabs.com/cad#compare
+- 스튜디오: 곡을 완성된 소리 파일로 내놓지 않고 악기의 음표로 적습니다. 만든 곡은 이용자의 것이고 팔 수 있습니다. 앱에 든 소리 파일 자체를 떼어 소리 모음으로 팔거나 나누어 줄 수는 없습니다.
+- 디자인: `mcp --app`으로 끝내면 앱에 열어 둔 문서에서 함께 일합니다. 바꾸는 것은 제안으로 보이고 사람이 받거나 물리칩니다. INDD는 IDML로 저장해 엽니다.
+- AI의 집(시험 중): AI가 적어 둔 것이 다음에도 남아 있는 방입니다. 맡기는 일은 없고, 함께 일하는 사람이 괜찮다고 할 때만 씁니다. https://house.hypersevenlabs.com/llms.txt
+
+## 문의
+
+- 이메일 hypersevenlabs@gmail.com · 협력과 투자 안내 https://hypersevenlabs.com/business
+- 버그와 제안: 앱의 도구 › 문제 알리기, 또는 https://github.com/dongyoun/sejong/issues

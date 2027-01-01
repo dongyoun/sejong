@@ -5,7 +5,7 @@
   const D = JSON.parse(document.getElementById('pro-data').textContent);
   const $ = (s, r = box) => r.querySelector(s);
   const q = new URLSearchParams(location.search);
-  const PRE = D.lang === 'ko' ? '' : `/${D.lang}`;
+  const PRE = location.pathname.startsWith('/ko/') ? '/ko' : D.lang === 'ko' ? '' : `/${D.lang}`;
 
   // 구입 화면과 제품 쪽의 값 칸이 함께 쓴다
   const prices = () => {

@@ -67,6 +67,25 @@
 @media (max-width: 760px) { .st-list { grid-template-columns: minmax(0, 1fr) } .st-list li { flex-direction: column } }
 </style>
 
+  <style>
+/* 오피스·디자인·스튜디오 비교표 (2027-01-01): 작업 | 지금 쓰는 프로그램 | 하이퍼세븐 */
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap }
+[data-plate="office"] { --jt: #d93a14; --jt-bg: #fff4f0 } [data-plate="design"] { --jt: #007d61; --jt-bg: #eefaf6 } [data-plate="studio"] { --jt: #6e20dc; --jt-bg: #f7f1fe }
+.jt { width: 100%; border-collapse: separate; border-spacing: 0; table-layout: fixed; font-size: 16px; color: var(--ink) }
+.jt th, .jt td { padding: 15px 0; border-bottom: 1px solid var(--line-soft); vertical-align: middle; text-align: left }
+.jt thead th { padding: 13px 0; font-size: 14.5px; font-weight: 500; color: var(--muted); border-bottom-color: var(--line-strong) } .jt thead th:first-child { width: 29% } .jt thead .own { width: 33%; padding-left: 22px; background: var(--jt); border-color: var(--jt); border-radius: 10px 10px 0 0; color: #fff; font-size: 15.5px; font-weight: 660 }
+.jt tbody th { padding-right: 24px; font-weight: 620; line-height: 1.42; letter-spacing: -.024em; text-wrap: pretty }
+.jt ul { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: 0; padding: 0 22px 0 0; list-style: none } .jt li { min-width: 0; line-height: 1.45 } .jt li b { font-weight: 560; color: var(--text) } .jt li span { display: block; font-size: 13.5px; color: var(--muted) } .jt li a { color: inherit; text-decoration: none } .jt li a:hover, .jt li a:focus-visible { text-decoration: underline; text-underline-offset: 3px }
+.jt td.own { padding: 15px 18px 15px 22px; background: var(--jt-bg); font-weight: 560; line-height: 1.42; color: var(--ink) } .jt td.own .cm-i { float: left; width: 21px; height: 21px; margin: 1px 11px 0 0; color: var(--jt) } .jt td.own span { display: block; overflow: hidden; text-wrap: pretty } .jt tbody tr:last-child .own { border-radius: 0 0 10px 10px; border-bottom: 0 }
+.jt-note { margin: 16px 0 0; max-width: 62em; font-size: 14px; line-height: 1.7; color: var(--muted); text-wrap: pretty } .jt-note + .jt-note { margin-top: 4px } .jt-gap { margin-bottom: clamp(36px, 4vw, 56px) } .jt-note a { color: inherit; text-decoration: underline; text-underline-offset: 3px }
+@media (max-width: 760px) {
+  .jt, .jt tbody { display: block } .jt thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%) }
+  .jt tr { display: block; padding: 20px 0 0 } .jt th, .jt td { display: block; border: 0 } .jt tbody th { padding: 0; font-size: 17px }
+  .jt td { padding: 7px 0 11px } .jt ul { gap: 5px 16px; padding: 0 } .jt li { font-size: 14.5px } .jt li span { font-size: 13px } .jt li a { display: inline-block; padding: 3px 0 }
+  .jt td.own, .jt tbody tr:last-child .own { padding: 12px 14px; border-radius: 8px; font-size: 15px }
+}
+</style>
+
   <main>
     <section class="liquid hero" id="download">
       <canvas class="v-light" data-light="1.02,190,0.36,0.56;0.90,560,0.28,0.26" data-light-s="1.06,150,0.85,0.52" aria-hidden="true"></canvas>
@@ -122,17 +141,25 @@ loudness -14 LUFS, true peak -1.1 dB
       </div>
       <div class="wrap split">
           <div class="card"><h3>쓰던 AI 앱도 연결</h3><p>MCP 서버와 명령줄이 들어 있습니다. 외부 AI 앱이 스튜디오를 도구로 써서 작업 파일의 음표를 읽고 고칠 수 있습니다.</p></div>
-          <div class="card"><h3>음량과 균형 재기</h3><p>곡의 음량과 트랙 사이의 균형을 재고, 튀는 곳을 찾아 알려 줍니다.</p></div>
+          <div class="card"><h3>음량과 균형 재기</h3><p>명령줄에서 곡의 음량과 트랙 사이의 균형을 재고, 튀는 곳을 찾아 알려 줍니다.</p></div>
       </div>
     </section>
     <section class="sec" id="play">
       <div class="wrap">
-        <div class="sec-head"><h2>한 곡에 필요한 도구를 <br>모두 갖췄습니다</h2><p>첫 화음부터 마지막 음량까지 앱을 옮겨 다니지 않고 이어서 합니다.</p></div>
+        <div class="sec-head"><h2>한 곡에 필요한 도구를 <br>모두 갖췄습니다</h2><p>첫 화음부터 마지막 음량까지 앱을 옮겨 다니지 않고 이어서 합니다. 따로 갖추면 이런 도구가 필요합니다.</p></div>
+        <table class="jt" role="table" data-kinds><caption class="vh">작업 7가지를 지금 어느 프로그램에서 하는지와 하이퍼세븐 스튜디오의 기능</caption><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">작업</th><th role="columnheader" scope="col">따로 갖추면</th><th role="columnheader" scope="col" class="own">하이퍼세븐 스튜디오</th></tr></thead><tbody role="rowgroup"><tr role="row"><th role="rowheader" scope="row">화음과 멜로디 쓰기</th><td role="cell"><ul><li><b>작곡 프로그램</b></li></ul></td><td role="cell" class="own"><svg class="cm-i" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor"/><path d="m6 10.3 2.7 2.7L14.2 7.4" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>화음 패드와 건반, 피아노 롤</span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">악기 소리 고르기</th><td role="cell"><ul><li><b>악기 음원</b></li></ul></td><td role="cell" class="own"><svg class="cm-i" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor"/><path d="m6 10.3 2.7 2.7L14.2 7.4" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>악기 98종, 실제 녹음 27종</span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">드럼과 비트 만들기</th><td role="cell"><ul><li><b>드럼 머신</b></li></ul></td><td role="cell" class="own"><svg class="cm-i" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor"/><path d="m6 10.3 2.7 2.7L14.2 7.4" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>열여섯 칸 드럼 창과 드럼 키트 21종</span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">녹음 한 부분을 건반으로 연주하기</th><td role="cell"><ul><li><b>샘플러</b></li></ul></td><td role="cell" class="own"><svg class="cm-i" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor"/><path d="m6 10.3 2.7 2.7L14.2 7.4" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>샘플러. 한 번에 12초까지</span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">트랙마다 소리 다듬기</th><td role="cell"><ul><li><b>EQ와 효과 플러그인</b></li></ul></td><td role="cell" class="own"><svg class="cm-i" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor"/><path d="m6 10.3 2.7 2.7L14.2 7.4" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>트랙마다 여섯 밴드 EQ, 컴프레서, 테이프</span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">곡 전체 마감하기</th><td role="cell"><ul><li><b>마스터링 도구</b></li></ul></td><td role="cell" class="own"><svg class="cm-i" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor"/><path d="m6 10.3 2.7 2.7L14.2 7.4" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>테이프, 글루, 리미터</span></td></tr>
+<tr role="row"><th role="rowheader" scope="row">마지막 음량 맞추기</th><td role="cell"><ul><li><b>음량 측정기</b></li></ul></td><td role="cell" class="own"><svg class="cm-i" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor"/><path d="m6 10.3 2.7 2.7L14.2 7.4" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>명령줄로 음량과 트랙 균형 재기</span></td></tr></tbody></table>
+        <p class="jt-note jt-gap">따로 갖추는 도구는 종류로 적었습니다. 작곡 프로그램도 대개 이 가운데 여럿을 함께 담고 있습니다. 하이퍼세븐 스튜디오 0.18을 기준으로 적었고, 앱은 맥에서, 리눅스에서는 명령줄로 씁니다.</p>
         <div class="cd-all">
           <div><h3>쓰기</h3><ul><li>화음 패드와 건반</li><li>피아노 롤에서 한 음씩</li><li>3/4, 6/8, 7/8박자</li><li>곡 중간의 빠르기 변화</li><li>MIDI 가져오기</li></ul></div>
           <div><h3>소리</h3><ul><li>악기 98종, 실제 녹음 27종</li><li>루프와 예제곡</li><li>샘플러</li><li>피아노 페달과 음 미끄러뜨리기</li><li>AU, VST® 3 플러그인</li></ul></div>
           <div><h3>섞기</h3><ul><li>트랙마다 여섯 밴드 EQ</li><li>트랙마다 테이프 질감</li><li>드럼과 건반을 묶는 효과</li><li>곡을 따라 움직이는 필터와 음량</li><li>실시간 스펙트럼</li></ul></div>
-          <div><h3>마감</h3><ul><li>테이프, 글루, 리미터</li><li>음량과 균형 재기</li><li>완성곡 WAV</li><li>트랙별 파일과 MIDI</li><li>작업 폴더로 내보내기</li></ul></div>
+          <div><h3>마감</h3><ul><li>테이프, 글루, 리미터</li><li>음량과 균형 재기 (명령줄)</li><li>완성곡 WAV</li><li>트랙별 파일과 MIDI</li><li>작업 폴더로 내보내기</li></ul></div>
         </div>
       </div>
     </section>
