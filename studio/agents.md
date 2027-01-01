@@ -13,7 +13,7 @@ Use it when the music should stay editable after you hand it over:
 
 It writes notes, not a waveform. If the request is for a finished recording with a singer from one sentence, this tool does not do that. It does not open project files of other music programs.
 
-What is inside: 98 instruments, 27 of them recorded from real ones (pianos, a 1977 electric piano, a pipe organ, basses, a double bass, guitars, strings, a cello, horns, a muted trumpet, a tenor saxophone, a flute, a low voice on "ah", vibraphone, thumb piano, drum kits and hand percussion), a sustain pedal, pitch bend, controls that move over time, a six-band EQ, group effects, tape on every track, tempo changes, and meters such as 3/4, 6/8 and 7/8. New instruments and effects are added in updates.
+What is inside: 98 instruments, 27 of them recorded from real ones (pianos, a 1977 electric piano, a pipe organ, basses, a double bass, guitars, strings, a cello, horns, a muted trumpet, a tenor saxophone, a flute, a low voice on "ah", vibraphone, thumb piano, drum kits and hand percussion), a sustain pedal, pitch bend, controls that move over time, a six-band EQ, group effects, tape and a guitar amplifier on every track, tempo changes, and meters such as 3/4, 6/8 and 7/8. New instruments and effects are added in updates.
 
 ## 1. Install
 
@@ -94,6 +94,8 @@ A song is a folder ending in `.madi`. Operations are applied all or nothing: if 
 
 - Build one section of 4 or 8 bars that already feels good. Then copy and vary it into a form.
 - `listen` measures loudness, balance and the level of every track, and names what stands out. You cannot hear the song, so trust the numbers and fix what it names.
+- `amp` in a track's `mix` is a guitar amplifier with its speaker: 20 breaks up, 50 crunches, 80 and more is a wall of distortion.
+- The app can also hold Audio Unit and VST3 plug-ins on a track. This tool renders and measures without them, so when the person uses plug-ins, let them export from the app.
 - Let velocities differ. Use `loose` 10 to 25, and swing 54 to 60 for soul and hip-hop.
 - Hold the `pedal` under pianos. Let a bass or a cello slide into a few notes with `bend`. Open a filter slowly over a section with `curve`.
 - Fewer parts are better than more. Bring one element in or out every four or eight bars.
@@ -122,7 +124,7 @@ On Linux, give the path of the program there instead. Tools: `studio_guide`, `st
 - Which sounds you chose, where each section starts, and that every note can be changed in the app.
 - That you measured the song and did not hear it. Ask what to change.
 - **The songs are theirs.** They can release and sell them, with the instruments, loops and example songs of the app in them. The sound files themselves may not be taken out and sold or shared as a sound library. Original recordings published under CC0 or CC BY keep their own terms.
-- **What goes over the network.** `hsstudio` opens no network connection. The Mac app looks for a new version at most once a day.
+- **What goes over the network.** `hsstudio` reads one public file, https://hypersevenlabs.com/pro.json, at most once a day. Nothing about the person, their songs or their computer is attached. The Mac app reads the same file when it starts and looks for a new version at most once a day. Signing in, sending feedback and connecting an AI app are separate and happen only when the person chooses them: see https://hypersevenlabs.com/en/privacy#studio.
 
 Credit: the electric piano samples are from [jRhodes3d](https://github.com/sfzinstruments/jlearman.jRhodes3d) by Jeff Learman, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 

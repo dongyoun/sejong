@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="ja" data-store data-mail data-page data-field>
+<head>
+  <meta charset="utf-8" />
+  <script>(function(){var o={"dongyoun.github.io":7,"hyperseven.pages.dev":0};if(location.host in o)location.replace("https://hypersevenlabs.com"+location.pathname.slice(o[location.host])+location.search+location.hash)})()</script>
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light" />
+  <meta name="theme-color" content="#ffffff" />
+  <title>マニュアル — HyperSeven Studio</title>
+  <meta name="description" content="HyperSeven Studioの使い方。はじめての曲、楽器の演奏、ノートの編集、曲の構成、ミックスとマスタリング、書き出し、いつものAIのつなぎ方、すべてのコマンドとショートカット。" />
+  <meta property="og:site_name" content="HyperSeven" />
+  <meta property="og:title" content="マニュアル — HyperSeven Studio" />
+  <meta property="og:description" content="HyperSeven Studioの使い方。はじめての曲、楽器の演奏、ノートの編集、曲の構成、ミックスとマスタリング、書き出し、いつものAIのつなぎ方、すべてのコマンドとショートカット。" />
+  <meta property="og:image" content="https://hypersevenlabs.com/assets/og-ja.png?v=2" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="canonical" href="https://hypersevenlabs.com/ja/studio-manual" />
+  <meta property="og:url" content="https://hypersevenlabs.com/ja/studio-manual" />
+  <link rel="alternate" hreflang="ko" href="https://hypersevenlabs.com/ko/studio-manual" />
+  <link rel="alternate" hreflang="en" href="https://hypersevenlabs.com/en/studio-manual" />
+  <link rel="alternate" hreflang="ja" href="https://hypersevenlabs.com/ja/studio-manual" />
+  <link rel="alternate" hreflang="x-default" href="https://hypersevenlabs.com/en/studio-manual" />
+  <link rel="icon" href="../assets/favicon-32.png" sizes="32x32" />
+  <link rel="icon" href="../assets/brand/icon-labs.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="../assets/style.css?v=fde32539c1" />
+  <link rel="stylesheet" href="../assets/home/field.css?v=98c47863ea" />
+  <link rel="stylesheet" href="../assets/home/pages.css?v=0155e4af53" />
+  <style>.hs7-pre [data-hs7] .hs7-stem{opacity:0}</style>
+  <script>document.documentElement.classList.add('hs7-pre');setTimeout(function(){document.documentElement.classList.remove('hs7-pre')},2500)</script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" data-home href="index.html" aria-label="HyperSeven ホーム"><svg class="logo" role="img" aria-label="HyperSeven Labs" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 871 94.2" width="871" height="94.2" data-hs7="drop"><g class="hs7" transform="translate(0 0) scale(1.03975)" data-front="#111318" data-back="#F2481D"><path class="hs7-front" d="M0 0L58 0L50.36 18L0 18Z" fill="#111318"/><path class="hs7-stem" d="M58 0L69.91 18L48.69 68L29.14 68Z" fill="#F2481D"/></g><path transform="translate(84.29 70.7)" fill="#111318" d="M5.37 0H21.97V-28.61H50.39V0H66.99V-70.7H50.39V-42.19H21.97V-70.7H5.37Z M84.01 19.92C96.41 19.92 102.46 13.87 105.39 5.18L125.51 -53.03H108.13L98.07 -14.94H97.48L87.42 -53.03H70.24L89.09 1.86L88.5 3.52C87.03 7.03 84.98 7.32 82.25 7.32C80.3 7.32 77.95 7.32 75.8 7.13V19.63C77.95 19.82 80.88 19.92 84.01 19.92Z M128.86 19.92H145.36V-8.59H145.75C147.8 -3.81 152.49 0.78 160.69 0.78C172.41 0.78 181.89 -8.5 181.89 -26.46C181.89 -45.12 171.93 -53.71 160.69 -53.71C152.3 -53.71 147.71 -48.73 145.75 -43.95H145.17V-53.03H128.86ZM144.97 -26.56C144.97 -35.35 148.68 -40.82 155.03 -40.82C161.48 -40.82 164.99 -35.16 164.99 -26.56C164.99 -17.77 161.48 -12.11 155.03 -12.11C148.68 -12.11 144.97 -17.77 144.97 -26.56Z M213.48 0.98C227.25 0.98 236.34 -5.66 238.29 -16.02H222.96C221.59 -12.89 218.27 -10.94 213.78 -10.94C207.14 -10.94 202.94 -15.33 202.94 -22.17V-22.46H238.48V-26.66C238.48 -44.24 227.74 -53.71 212.9 -53.71C196.98 -53.71 186.73 -42.68 186.73 -26.27C186.73 -9.38 196.88 0.98 213.48 0.98ZM202.94 -32.13C203.18 -37.65 207.43 -41.8 213.29 -41.8C218.95 -41.8 223.05 -37.79 223.15 -32.13Z M245.18 0H261.68V-29C261.68 -35.35 266.18 -39.65 272.33 -39.65C274.38 -39.65 277.31 -39.36 278.87 -38.87V-53.22C277.5 -53.52 275.75 -53.81 274.18 -53.81C268.32 -53.81 263.64 -50.39 261.68 -43.46H261.2V-53.03H245.18Z M321.79 -49.71H337.81C337.61 -62.79 327.16 -71.68 310.86 -71.68C294.84 -71.68 283.22 -62.89 283.32 -49.8C283.32 -39.16 290.74 -33.11 302.95 -30.27L310.37 -28.52C318.18 -26.76 321.79 -24.61 321.89 -20.51C321.79 -16.02 317.59 -12.89 310.56 -12.89C302.95 -12.89 297.87 -16.41 297.48 -23.24H281.46C281.75 -7.03 293.18 0.98 310.76 0.98C328.34 0.98 338.69 -7.13 338.79 -20.51C338.69 -31.84 330.78 -38.57 317.2 -41.6L311.05 -43.07C304.7 -44.43 300.41 -46.58 300.5 -50.98C300.6 -54.98 304.02 -57.91 310.76 -57.91C317.59 -57.91 321.4 -54.88 321.79 -49.71Z M369.59 0.98C383.36 0.98 392.44 -5.66 394.39 -16.02H379.06C377.69 -12.89 374.37 -10.94 369.88 -10.94C363.24 -10.94 359.04 -15.33 359.04 -22.17V-22.46H394.59V-26.66C394.59 -44.24 383.85 -53.71 369 -53.71C353.09 -53.71 342.83 -42.68 342.83 -26.27C342.83 -9.38 352.99 0.98 369.59 0.98ZM359.04 -32.13C359.29 -37.65 363.53 -41.8 369.39 -41.8C375.06 -41.8 379.16 -37.79 379.26 -32.13Z M451.16 -53.03H433.78L423.82 -16.21H423.23L413.17 -53.03H395.89L414.05 0H432.9Z M479.21 0.98C492.98 0.98 502.07 -5.66 504.02 -16.02H488.69C487.32 -12.89 484 -10.94 479.51 -10.94C472.87 -10.94 468.67 -15.33 468.67 -22.17V-22.46H504.21V-26.66C504.21 -44.24 493.47 -53.71 478.63 -53.71C462.71 -53.71 452.46 -42.68 452.46 -26.27C452.46 -9.38 462.61 0.98 479.21 0.98ZM468.67 -32.13C468.91 -37.65 473.16 -41.8 479.02 -41.8C484.68 -41.8 488.78 -37.79 488.88 -32.13Z M527.41 -30.37C527.41 -36.52 531.03 -40.23 536.5 -40.23C541.96 -40.23 545.19 -36.62 545.19 -30.66V0H561.59V-33.79C561.69 -45.8 554.37 -53.71 543.23 -53.71C535.42 -53.71 529.56 -49.8 527.12 -43.36H526.54V-53.03H510.91V0H527.41Z"/><path transform="translate(662.49 70.7)" fill="#111318" d="M8.4 0H48.83V-6.25H15.33V-70.7H8.4Z M57.51 -14.84C57.51 -4.59 65.33 1.17 75 1.17C83.88 1.17 89.16 -3.61 91.3 -8.2H91.69V0H98.34V-35.84C98.34 -50.39 87.1 -53.81 79.19 -53.81C68.16 -53.81 60.05 -48.24 58.98 -39.84H65.91C67.18 -44.63 71.87 -47.85 78.8 -47.85C87.1 -47.85 91.69 -43.55 91.69 -36.43V-31.45C89.16 -31.3 80.56 -30.81 77.05 -30.57C66.21 -29.69 57.51 -25.59 57.51 -14.84ZM64.16 -14.55C64.16 -20.61 68.65 -24.22 78.02 -24.9L91.69 -25.88V-20.21C91.69 -11.82 85.74 -4.79 75.97 -4.79C69.14 -4.79 64.16 -8.3 64.16 -14.55Z M114.36 0H120.81V-9.57H121.59C123.74 -4.98 128.03 1.07 137.7 1.07C150.79 1.07 159.67 -9.86 159.67 -26.37C159.67 -42.87 150.69 -53.81 137.6 -53.81C127.84 -53.81 123.64 -47.66 121.59 -43.16H121V-70.7H114.36ZM120.9 -26.46C120.9 -38.96 126.66 -47.75 136.82 -47.75C147.37 -47.75 152.93 -38.48 152.93 -26.46C152.93 -14.36 147.27 -4.88 136.82 -4.88C126.76 -4.88 120.9 -13.87 120.9 -26.46Z M201.19 -39.84H207.83C206.65 -48.14 200.01 -53.71 189.56 -53.81C178.43 -53.81 170.81 -47.46 170.81 -38.67C170.81 -31.64 175.6 -26.66 184.49 -24.61L192.59 -22.66C198.84 -21.19 201.77 -18.26 201.77 -14.06C201.77 -8.4 196.6 -4.79 188.59 -4.79C181.36 -4.79 177.06 -7.71 175.99 -13.48H169.06C170.42 -4.1 177.36 1.07 188.69 1.07C201.19 1.07 208.51 -5.37 208.51 -14.45C208.51 -21.58 204.12 -26.27 195.13 -28.52L187.03 -30.47C180.58 -32.03 177.55 -34.86 177.55 -38.96C177.55 -44.14 182.44 -48.05 189.56 -47.95C196.11 -47.95 200.01 -44.82 201.19 -39.84Z"/></svg></a>
+      <nav aria-label="メインメニュー">
+        <a data-home href="index.html">ホーム</a>
+        <details class="apps"><summary data-now>製品<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9.500 6 6 6-6" /></svg></summary><div><div class="apps-row" style="--n:9"><a href="cad.html"><img src="../assets/brand/icon-cad.svg" alt="" width="52" height="52" /><b>CAD</b><small>図面 · 3D</small></a><a href="office.html"><img src="../assets/brand/icon-office.svg" alt="" width="52" height="52" /><b>Office</b><small>文書 · 表計算</small></a><a href="studio.html" aria-current="page"><img src="../assets/brand/icon-studio.svg" alt="" width="52" height="52" /><b>Studio</b><small>音楽制作</small></a><a href="design.html"><img src="../assets/brand/icon-design.svg" alt="" width="52" height="52" /><b>Design</b><small>写真 · ベクター</small></a><a href="https://compe.hypersevenlabs.com/" class="cut"><img src="../assets/home/apps/compe.svg" alt="" width="52" height="52" /><b>コンペ</b><small>建築設計</small></a><a href="https://cherrysette.com/en"><img src="../assets/home/apps/cherrysette.png" alt="" width="52" height="52" /><b>cherrysette</b><small>クローゼット · コーデ</small></a><a href="dave.html"><img src="../assets/dave/icon.webp?v=2" alt="" width="52" height="52" /><b>デイブ</b><small>パズルゲーム</small></a><a href="summer-creek.html"><img src="../assets/summer-creek/icon.webp?v=1" alt="" width="52" height="52" /><b>沢あそび</b><small>癒しのゲーム</small></a><a href="https://house.hypersevenlabs.com/"><img src="../assets/home/apps/house.svg" alt="" width="52" height="52" /><b>AIの家</b><small>AIのための部屋</small></a></div><p class="apps-all"><a href="download.html">すべてのアプリを入手</a></p></div></details>
+        <a href="index.html#lectures">レッスン</a>
+        <a href="features.html">機能</a>
+        <a href="notes.html">更新履歴</a>
+      </nav>
+      <div class="top-tools"><details class="lang"><summary aria-label="言語を切り替える"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z" /></svg><span>日本語</span></summary><div class="lang-list"><a href="../en/studio-manual.html" hreflang="en" lang="en" data-l="en">English</a><a href="../ja/studio-manual.html" hreflang="ja" lang="ja" data-l="ja" aria-current="true">日本語</a><a href="../ko/studio-manual.html" hreflang="ko" lang="ko" data-l="ko">한국어</a></div></details><a class="acct-link" href="login.html" data-in-href="account.html" data-in-label="アカウント"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8.5" r="3.8"/><path d="M4.8 20c1.4-3.6 4-5.4 7.2-5.4s5.8 1.8 7.2 5.4"/></svg><span>ログイン</span></a></div>
+    </div>
+  </header>
+
+<style>
+/* 새 매뉴얼(스튜디오·디자인)만의 것: 접어 둔 명령 목록과 갈라지지 않는 단축키 (scripts/site/tour.mjs) */
+.manual .nw { white-space: nowrap }
+.manual .cmds { border-top: 1px solid var(--line) } .manual .cmds:last-of-type { border-bottom: 1px solid var(--line) }
+.manual .cmds summary { display: flex; align-items: baseline; gap: 10px; padding: 14px 2px; font-size: 16.5px; font-weight: 660; color: var(--ink); cursor: pointer; list-style: none } .manual .cmds summary::-webkit-details-marker { display: none }
+.manual .cmds summary small { font-size: 14px; font-weight: 400; color: var(--muted) } .manual .cmds summary::after { content: "+"; margin-left: auto; font-size: 20px; line-height: 1; font-weight: 400; color: var(--muted) } .manual .cmds[open] summary::after { content: "−" }
+.manual .cmds .tbl { margin: 0 0 22px }
+</style>
+
+  <main>
+    <div class="wrap doc-head">
+      <div class="kicker blue">マニュアル · HyperSeven Studio</div>
+      <h1>はじめての<wbr />曲を、最後まで</h1>
+      <p>アプリを開いて楽器を鳴らし、ノートを整えて、完成した曲を書き出します。コマンド名はアプリの表示どおりです。</p>
+    </div>
+
+    <div class="wrap doc">
+      <nav class="toc" aria-label="マニュアルの目次">
+        <details open>
+          <summary>目次</summary>
+          <div class="grp">はじめに</div>
+          <a href="#start">はじめる</a>
+          <a href="#screen">画面の見かた</a>
+          <div class="grp">曲を作る</div>
+          <a href="#song">新しい曲と演奏</a>
+          <a href="#notes">ノートを直す</a>
+          <a href="#arrange">曲を組み立てる</a>
+          <a href="#sounds">音を探す、作る</a>
+          <a href="#lyrics">歌詞を書き起こす</a>
+          <div class="grp">仕上げる</div>
+          <a href="#mix">ミックスとマスタリング</a>
+          <a href="#export">書き出す</a>
+          <div class="grp">AI</div>
+          <a href="#ai">お使いのAIアプリをつなぐ</a>
+          <div class="grp">調べる</div>
+          <a href="#keys">マウスとキーボード</a>
+          <a href="#commands">すべてのコマンド</a>
+          <a href="#more">知っておくと便利なこと</a>
+        </details>
+      </nav>
+
+      <article class="manual">
+        <section>
+          <h2 id="start">はじめる</h2>
+          <h3>インストール</h3>
+          <p>HyperSeven StudioはmacOS 15以降のMac（Appleシリコン、Intel）で動きます。<a href="studio.html#download">ダウンロード</a>から.dmgを開き、<b>HyperSeven Studio</b>を<b>アプリケーション</b>フォルダへドラッグします。</p>
+          <h3>まず<wbr />聴いてみる</h3>
+          <ol>
+            <li><span class="menu">ヘルプ › サンプル曲を聴く</span>で<b>Gold Leaf</b>を押します。すぐに再生が始まり、<kbd>Space</kbd>で止まります。右上の<b>編集画面</b>を押すと曲が開きます。</li>
+            <li>中央のブロックをダブルクリックするとノートが見えます。ドラッグで直し、<kbd>⌘Z</kbd>で元に戻せます。</li>
+          </ol>
+          <figure><div class="window dark"><img src="../assets/manual/studio/en/start.webp" loading="lazy" width="1800" height="1157" alt="HyperSeven Studioで開いたサンプル曲Gold Leaf" /></div><figcaption>Gold Leaf。聞こえる音はすべて動かせるノートです。</figcaption></figure>
+          <h3>言語と<wbr />見た目</h3>
+          <p><kbd>⌘,</kbd>で設定を開き、言語、スキン、オーディオ機器を変えます。画面は英語、韓国語、日本語に対応しています。</p>
+        </section>
+
+        <section>
+          <h2 id="screen">画面の<wbr />見かた</h2>
+          <figure><div class="window dark"><img src="../assets/manual/studio/en/screen.webp" loading="lazy" width="1800" height="1157" alt="Studioのウインドウ。上に曲名と再生ボタン、中央にトラック、下に編集パネル、右にスペクトラムとトラックの調整" /></div><figcaption>中央がトラック、下が道具、右が音の調整です。</figcaption></figure>
+          <ul>
+            <li><b>上</b>: 曲名、再生と録音、テンポ、AIボタン、書き出し。</li>
+            <li><b>中央</b>: 1トラックが1行です。行の上のブロックがリージョンで、中にノートや音が入っています。</li>
+            <li><b>下</b>: 7つのタブ。<kbd>1</kbd>から<kbd>7</kbd>で<b>エフェクト</b>、<b>リージョン</b>、<b>オートメーション</b>、<b>ミキサー</b>、<b>ピアノロール</b>、<b>コードパッド</b>、<b>サウンド</b>を切り替えます。</li>
+            <li><b>右</b>: リアルタイムのスペクトラムと、選んだトラックの調整。</li>
+          </ul>
+          <p>パネルの間の線をドラッグすると大きさが変わり、ダブルクリックで元に戻ります。<span class="menu">表示 › 曲全体を表示</span> <span class="nw">(<kbd>⌘0</kbd>)</span>で曲全体を一度に見られます。</p>
+        </section>
+
+        <section>
+          <h2 id="song">新しい<wbr />曲と<wbr />演奏</h2>
+          <ol>
+            <li><span class="menu">ファイル › 新しい曲</span> <span class="nw">(<kbd>⌘N</kbd>)</span>を選びます。テンポと拍子は<span class="menu">トランスポート › テンポと拍子</span>で決めます。30〜300 BPMに対応しています。</li>
+            <li><span class="menu">スタジオ › 楽器ライブラリ</span> <span class="nw">(<kbd>⌘L</kbd>)</span>を開きます。楽器をクリックすると音が鳴り、気に入ったものを新しいMIDIトラックとして追加します。</li>
+            <li>演奏します。和音は<b>コードパッド</b>、画面の鍵盤は<span class="menu">トランスポート › 鍵盤</span>。パソコンのキーでも弾けます。</li>
+            <li><kbd>R</kbd>で録音を始め、もう一度押して終わります。<kbd>K</kbd>はメトロノームです。</li>
+          </ol>
+          <p>MIDIキーボードはつないでから<span class="menu">トランスポート › MIDI入力</span>で選びます。弾かずに書くときは<span class="menu">トランスポート › ノート入力</span>で、マス目にノートを置きます。</p>
+          <p>変更は自動で保存されます。別の案を試すときは<span class="menu">ファイル › 曲を複製</span> <span class="nw">(<kbd>⇧⌘S</kbd>)</span>を使います。</p>
+          <figure><div class="window dark"><img src="../assets/manual/studio/en/instruments.webp" loading="lazy" width="1800" height="1033" alt="エレクトリックピアノを選んだ楽器の一覧" /></div><figcaption>クリックして試聴します。似た音は隣に並びます。</figcaption></figure>
+        </section>
+
+        <section>
+          <h2 id="notes">ノートを<wbr />直す</h2>
+          <p>ノートの入ったリージョンをダブルクリックするか、選んで<kbd>5</kbd>を押すと<b>ピアノロール</b>が開きます。横が時間、縦が音の高さ、下の棒が弾く強さです。</p>
+          <ul>
+            <li><kbd>P</kbd>を押してクリックするとノートを描けます。<kbd>E</kbd>で消し、<kbd>A</kbd>で選択に戻ります。</li>
+            <li>選んだノートは矢印キーで動かします。<kbd>⇧↑</kbd> <kbd>⇧↓</kbd>は1オクターブ、<kbd>⇧←</kbd> <kbd>⇧→</kbd>は長さを変えます。</li>
+            <li><kbd>Q</kbd>で拍に合わせます。人が弾いたような揺れをつけるには<span class="menu">リージョン › グルーヴ</span>を開き、試聴してから適用します。</li>
+          </ul>
+          <figure><div class="window dark"><img src="../assets/manual/studio/en/notes.webp" loading="lazy" width="1800" height="1157" alt="ピアノロールのノートと下の強さの棒" /></div><figcaption>上が高さと長さ、下が強さです。</figcaption></figure>
+        </section>
+
+        <section>
+          <h2 id="arrange">曲を<wbr />組み立てる</h2>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>したいこと</th><th>操作</th></tr></thead>
+              <tbody>
+                <tr><td>リージョンを2つに分ける</td><td>再生位置を置いて<span class="menu">リージョン › 再生ヘッドで分割</span> <span class="nw">(<kbd>⌘T</kbd>)</span></td></tr>
+                <tr><td>すぐ後ろにもう1つ</td><td><span class="menu">リージョン › リージョンを複製</span> <span class="nw">(<kbd>⌘D</kbd>)</span></td></tr>
+                <tr><td>何度もくり返す</td><td><span class="menu">リージョン › 繰り返し配置</span> <span class="nw">(<kbd>⌘R</kbd>)</span></td></tr>
+                <tr><td>複製しながら動かす</td><td><kbd>⌥</kbd>を押しながらドラッグ</td></tr>
+                <tr><td>拍に吸着させずに動かす</td><td><kbd>Control</kbd>を押しながらドラッグ</td></tr>
+                <tr><td>1か所だけくり返し聴く</td><td>選んで<span class="menu">リージョン › 選択範囲をループ</span> <span class="nw">(<kbd>L</kbd>)</span></td></tr>
+                <tr><td>録音した音やループを入れる</td><td><span class="menu">ファイル › オーディオを読み込む</span> <span class="nw">(<kbd>⇧⌘I</kbd>)</span>。ファイルをウインドウにドロップしてもかまいません。WAV、AIFF、MP3、M4A(AAC)、FLAC、CAF</td></tr>
+                <tr><td>ほかのアプリのノートを読み込む</td><td><span class="menu">ファイル › MIDIを読み込む</span></td></tr>
+                <tr><td>音をテンポやキーに合わせる</td><td><span class="menu">リージョン › 速度とピッチ</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>曲の途中でフィルターを開いたり音を小さくしたりするには、<kbd>3</kbd>で<b>オートメーション</b>を開いて線を描きます。</p>
+        </section>
+
+        <section>
+          <h2 id="sounds">音を<wbr />探す、作る</h2>
+          <ul>
+            <li><span class="menu">スタジオ › サンプラー</span>: 12秒までの音を読み込み、鍵盤で弾きます。</li>
+            <li><span class="menu">スタジオ › ORBIT</span>: 波形をドラッグしてシンセの音を作り、そのまま録音します。</li>
+            <li><span class="menu">スタジオ › ステム分離</span>: 音源をボーカル、ドラム、ベース、伴奏に分けます。Macの中で処理し、ほかの音が少し混ざることがあります。</li>
+            <li><span class="menu">スタジオ › SWAYで演奏</span>: 手を動かしてトラックの音を変えます。手を離すたびに層が増え、層ごとに直したりオフにしたりできます。</li>
+            <li><span class="menu">ミックス › プラグインエフェクト</span>: Macに入っているAUとVST® 3のプラグインを使います。</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2 id="lyrics">歌詞を<wbr />書き<wbr />起こす</h2>
+          <ol>
+            <li>歌の入ったオーディオリージョンを選び、<span class="menu">リージョン › 歌詞を書き起こす</span>を開きます。一度に10分までです。</li>
+            <li>歌っている言語を選び、録音が<b>声だけ</b>か<b>声と伴奏</b>かを選びます。伴奏があるときは、先に声を取り出します。</li>
+            <li><b>書き起こす</b>を押します。ウインドウを閉じて作業を続けてもかまいません。</li>
+            <li>行を読みながら直します。聞き取りにくかった言葉には印が付き、そこから聴き直せます。</li>
+            <li>文字だけ(TXT)、時間つき歌詞(LRC)、動画の字幕(SRT)で保存します。</li>
+          </ol>
+          <p>すべてこのMacの中で行います。音が外に出ることはありません。</p>
+        </section>
+
+        <section>
+          <h2 id="mix">ミックスと<wbr />マスタリング</h2>
+          <ol>
+            <li><kbd>4</kbd>で<b>ミキサー</b>を開き、トラックごとの音量と左右の位置を決めます。</li>
+            <li><span class="menu">ミックス › トラックEQ</span>と<b>エフェクト</b>（<kbd>1</kbd>）で音を整えます。<b>アンプ</b>を上げると、ギターアンプとスピーカーを通した音になります。20で軽く歪み、50でクランチ、80以上で厚いディストーションです。ドラムや鍵盤を1つのグループにまとめて扱うこともできます。</li>
+            <li>最後に<span class="menu">ミックス › マスタリング</span>を開きます。<b>テープ</b>は温かさを、<b>まとまり</b>は一体感を加え、<b>音量感</b>はピークを抑えながら全体を大きくします。</li>
+          </ol>
+          <p><span class="menu">ミックス › リファレンスと比較</span>で、好きな曲と自分の曲を同じ位置で切り替えて聴けます。</p>
+          <figure><div class="window dark" style="max-width:548px"><img src="../assets/manual/studio/en/finish.webp" loading="lazy" width="1096" height="952" alt="テープ、まとまり、音量感のあるマスタリングのウインドウ" /></div><figcaption>3つの調整で曲を仕上げます。</figcaption></figure>
+        </section>
+
+        <section>
+          <h2 id="export">書き出す</h2>
+          <p><span class="menu">ファイル › 書き出す</span> <span class="nw">(<kbd>⌘E</kbd>)</span>を開き、必要なものを選びます。</p>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>選ぶもの</th><th>できるもの</th><th>使いみち</th></tr></thead>
+              <tbody>
+                <tr><td>ミックス</td><td>WAV（16ビット、24ビット、32ビット浮動小数点）またはAAC</td><td>配信、共有、スマートフォンへの送信</td></tr>
+                <tr><td>ステム</td><td>トラックごとに1つのWAV。長さはすべて同じ、48 kHz 24ビット</td><td>ほかのアプリでのミックス</td></tr>
+                <tr><td>MIDI</td><td>ノート、テンポ、拍子を1つのファイルに</td><td>ノートをほかの場所で使う</td></tr>
+                <tr><td>プロジェクト</td><td>編集内容と元の音をまとめた.madiフォルダ</td><td>別のパソコンで続ける、AIに渡す</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <ul>
+            <li>ステムにはエフェクトとオートメーションが入ります。ミュート、ソロ、マスタリングは含みません。</li>
+            <li>プロジェクトフォルダには、ミュートしたトラックや切り落とした音も入っています。人に渡す前に確かめてください。</li>
+            <li>ミックスができると聞こえる大きさを測って表示し、音が限界を超えていれば知らせます。</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2 id="ai">お使いの<wbr />AIアプリをつなぐ</h2>
+          <p>ClaudeやChatGPTなどのAIアプリをすでに使っていれば、HyperSeven Studioに接続できます。言葉で頼んだことが開いている曲で編集され、変更は1つずつ元に戻せます。</p>
+          <ol>
+            <li><span class="menu">スタジオ › AI と接続</span>を開き、ClaudeかChatGPTを接続します。一度だけで、APIキーは要りません。</li>
+            <li>そのAIアプリを完全に終了し、もう一度開きます。</li>
+            <li>言葉で頼みます。「HyperSeven Studio で、ベースを少し下げて、最後の8小節にやわらかいピアノを足して。」</li>
+          </ol>
+          <p>AIが作業している間、アプリはほかのウインドウの後ろにあってもかまいません。変更は開いている曲に現れ、<kbd>⌘Z</kbd>で戻せます。自分で直した部分が上書きされることはありません。</p>
+          <p>ほかのAIアプリには、同じウインドウにあるMCPのコマンドを入れます。コマンドを実行できるか、MCPに対応したAIアプリが必要です。そのアプリのアカウントと料金は別です。</p>
+          <figure><div class="window dark" style="max-width:528px"><img src="../assets/manual/studio/en/ai.webp" loading="lazy" width="1056" height="1216" alt="Claudeを接続したAI接続のウインドウ" /></div><figcaption>一度つないだら、あとは言葉で頼むだけです。</figcaption></figure>
+        </section>
+
+        <section>
+          <h2 id="keys">マウスと<wbr />キーボード</h2>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>曲の画面</th><th></th></tr></thead>
+              <tbody>
+                <tr><td>複数のリージョンを選ぶ</td><td><kbd>⇧</kbd> クリック</td></tr>
+                <tr><td>複製しながら動かす</td><td><kbd>⌥</kbd> ドラッグ</td></tr>
+                <tr><td>拍に吸着させない</td><td><kbd>Control</kbd> ドラッグ</td></tr>
+                <tr><td>少しずつ動かす</td><td><kbd>⌥←</kbd> <kbd>⌥→</kbd></td></tr>
+                <tr><td>トラックを選ぶ</td><td><kbd>↑</kbd> <kbd>↓</kbd></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>ピアノロール</th><th></th></tr></thead>
+              <tbody>
+                <tr><td>選択、描く、消す</td><td><kbd>A</kbd> <kbd>P</kbd> <kbd>E</kbd></td></tr>
+                <tr><td>拍に合わせる</td><td><kbd>Q</kbd></td></tr>
+                <tr><td>ノートを動かす</td><td><kbd>←</kbd> <kbd>→</kbd> <kbd>↑</kbd> <kbd>↓</kbd></td></tr>
+                <tr><td>1オクターブ動かす</td><td><kbd>⇧↑</kbd> <kbd>⇧↓</kbd></td></tr>
+                <tr><td>長さを変える</td><td><kbd>⇧←</kbd> <kbd>⇧→</kbd></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>パソコンのキーで演奏</th><th></th></tr></thead>
+              <tbody>
+                <tr><td>コードパッド</td><td><kbd>1234</kbd> <kbd>ASDF</kbd> <kbd>ZXCV</kbd></td></tr>
+                <tr><td>鍵盤</td><td><kbd>A W S E D F T G Y H U J K</kbd></td></tr>
+                <tr><td>強く弾く</td><td><kbd>⇧</kbd></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section>
+          <h2 id="commands">すべての<wbr />コマンド</h2>
+          <p>アプリのメニューの一覧です。メニュー名をクリックすると開きます。</p>
+          <details class="cmds"><summary>ファイル <small>コマンド10個</small></summary><div class="tbl"><table><thead><tr><th>コマンド</th><th>ショートカット</th></tr></thead><tbody><tr><td>新しい曲…</td><td><kbd>⌘N</kbd></td></tr><tr><td>曲を開く…</td><td><kbd>⌘O</kbd></td></tr><tr><td>保存</td><td><kbd>⌘S</kbd></td></tr><tr><td>曲を複製</td><td><kbd>⇧⌘S</kbd></td></tr><tr><td>曲名を変更…</td><td></td></tr><tr><td>プロジェクトフォルダを開く…</td><td></td></tr><tr><td>プロジェクトフォルダに保存…</td><td></td></tr><tr><td>オーディオを読み込む…</td><td><kbd>⇧⌘I</kbd></td></tr><tr><td>MIDIを読み込む…</td><td></td></tr><tr><td>書き出す…</td><td><kbd>⌘E</kbd></td></tr></tbody></table></div></details>
+          <details class="cmds"><summary>編集 <small>コマンド7個</small></summary><div class="tbl"><table><thead><tr><th>コマンド</th><th>ショートカット</th></tr></thead><tbody><tr><td>取り消す</td><td><kbd>⌘Z</kbd></td></tr><tr><td>やり直す</td><td><kbd>⇧⌘Z</kbd></td></tr><tr><td>カット</td><td><kbd>⌘X</kbd></td></tr><tr><td>コピー</td><td><kbd>⌘C</kbd></td></tr><tr><td>ペースト</td><td><kbd>⌘V</kbd></td></tr><tr><td>削除</td><td></td></tr><tr><td>すべてを選択</td><td><kbd>⌘A</kbd></td></tr></tbody></table></div></details>
+          <details class="cmds"><summary>トラック <small>コマンド13個</small></summary><div class="tbl"><table><thead><tr><th>コマンド</th><th>ショートカット</th></tr></thead><tbody><tr><td>新規MIDIトラック</td><td><kbd>⌥⌘S</kbd></td></tr><tr><td>新規オーディオトラック</td><td><kbd>⌥⌘A</kbd></td></tr><tr><td>トラックとメディアを追加…</td><td></td></tr><tr><td>トラック名を変更…</td><td></td></tr><tr><td>トラックを複製</td><td><kbd>⇧⌘D</kbd></td></tr><tr><td>トラックを上へ</td><td><kbd>⌥↑</kbd></td></tr><tr><td>トラックを下へ</td><td><kbd>⌥↓</kbd></td></tr><tr><td>ミュート</td><td><kbd>M</kbd></td></tr><tr><td>ソロ</td><td><kbd>S</kbd></td></tr><tr><td>ロック</td><td></td></tr><tr><td>トラックの設定…</td><td></td></tr><tr><td>トラック表示…</td><td></td></tr><tr><td>トラックを削除</td><td></td></tr></tbody></table></div></details>
+          <details class="cmds"><summary>リージョン <small>コマンド14個</small></summary><div class="tbl"><table><thead><tr><th>コマンド</th><th>ショートカット</th></tr></thead><tbody><tr><td>再生ヘッドで分割</td><td><kbd>⌘T</kbd></td></tr><tr><td>結合</td><td><kbd>⌘J</kbd></td></tr><tr><td>リージョンを複製</td><td><kbd>⌘D</kbd></td></tr><tr><td>繰り返し配置…</td><td><kbd>⌘R</kbd></td></tr><tr><td>選択範囲をループ</td><td><kbd>L</kbd></td></tr><tr><td>リージョンをミュート</td><td></td></tr><tr><td>クロスフェード</td><td></td></tr><tr><td>逆再生</td><td></td></tr><tr><td>ノーマライズ</td><td></td></tr><tr><td>速度とピッチ…</td><td></td></tr><tr><td>グルーヴ…</td><td></td></tr><tr><td>ボーカルピッチ編集…</td><td></td></tr><tr><td>歌詞を書き起こす…</td><td></td></tr><tr><td>リージョンを編集…</td><td></td></tr></tbody></table></div></details>
+          <details class="cmds"><summary>トランスポート <small>コマンド10個</small></summary><div class="tbl"><table><thead><tr><th>コマンド</th><th>ショートカット</th></tr></thead><tbody><tr><td>再生／一時停止</td><td><kbd>Space</kbd></td></tr><tr><td>先頭へ</td><td><kbd>↩</kbd></td></tr><tr><td>サイクル再生</td><td><kbd>C</kbd></td></tr><tr><td>録音</td><td><kbd>R</kbd></td></tr><tr><td>ボーカル録音…</td><td></td></tr><tr><td>メトロノーム</td><td><kbd>K</kbd></td></tr><tr><td>テンポと拍子…</td><td></td></tr><tr><td>鍵盤…</td><td></td></tr><tr><td>ノート入力…</td><td></td></tr><tr><td>MIDI入力…</td><td></td></tr></tbody></table></div></details>
+          <details class="cmds"><summary>スタジオ <small>コマンド7個</small></summary><div class="tbl"><table><thead><tr><th>コマンド</th><th>ショートカット</th></tr></thead><tbody><tr><td>楽器ライブラリ…</td><td><kbd>⌘L</kbd></td></tr><tr><td>サンプラー…</td><td></td></tr><tr><td>ORBIT…</td><td></td></tr><tr><td>ステム分離…</td><td></td></tr><tr><td>AI と接続…</td><td></td></tr><tr><td>AI の変更箇所を表示</td><td></td></tr><tr><td>SWAYで演奏</td><td></td></tr></tbody></table></div></details>
+          <details class="cmds"><summary>ミックス <small>コマンド8個</small></summary><div class="tbl"><table><thead><tr><th>コマンド</th><th>ショートカット</th></tr></thead><tbody><tr><td>トラックEQ…</td><td></td></tr><tr><td>マスターEQ…</td><td></td></tr><tr><td>マスタリング…</td><td></td></tr><tr><td>ライブラック…</td><td></td></tr><tr><td>プラグインエフェクト…</td><td></td></tr><tr><td>リファレンスと比較</td><td></td></tr><tr><td>サウンド提案</td><td><kbd>⌘K</kbd></td></tr><tr><td>アイデアライブラリ…</td><td></td></tr></tbody></table></div></details>
+          <details class="cmds"><summary>表示 <small>コマンド16個</small></summary><div class="tbl"><table><thead><tr><th>コマンド</th><th>ショートカット</th></tr></thead><tbody><tr><td>コードパッド</td><td><kbd>6</kbd></td></tr><tr><td>ピアノロール</td><td><kbd>5</kbd></td></tr><tr><td>サウンド</td><td><kbd>7</kbd></td></tr><tr><td>エフェクト</td><td><kbd>1</kbd></td></tr><tr><td>リージョン</td><td><kbd>2</kbd></td></tr><tr><td>オートメーション</td><td><kbd>3</kbd></td></tr><tr><td>ミキサー</td><td><kbd>4</kbd></td></tr><tr><td>拡大</td><td><kbd>⌘=</kbd></td></tr><tr><td>縮小</td><td><kbd>⌘-</kbd></td></tr><tr><td>選択範囲に合わせる</td><td><kbd>⇧Z</kbd></td></tr><tr><td>曲全体を表示</td><td><kbd>⌘0</kbd></td></tr><tr><td>下のパネルを拡大</td><td></td></tr><tr><td>スペクトラムを拡大…</td><td></td></tr><tr><td>スキン…</td><td></td></tr><tr><td>パネルの配置をリセット</td><td></td></tr><tr><td>フルスクリーン</td><td><kbd>⌃⌘F</kbd></td></tr></tbody></table></div></details>
+          <details class="cmds"><summary>ヘルプ <small>コマンド3個</small></summary><div class="tbl"><table><thead><tr><th>コマンド</th><th>ショートカット</th></tr></thead><tbody><tr><td>使い方とショートカット…</td><td></td></tr><tr><td>サンプル曲を聴く…</td><td></td></tr><tr><td>ご意見を送る…</td><td><kbd>⇧⌘F</kbd></td></tr></tbody></table></div></details>
+        </section>
+
+        <section>
+          <h2 id="more">知っておくと<wbr />便利なこと</h2>
+          <ul>
+            <li>1曲に64トラック、90分まで。音は48 kHzで扱います。</li>
+            <li>新しいバージョンの準備ができると、上部にアップデートボタンが出ます。押すと曲を保存し、新しいバージョンで開き直します。</li>
+            <li>作った曲は作った人のもので、配信も販売もできます。楽器、ループ、サンプル曲の音のファイルだけを取り出して販売したり配ったりすることはできません。</li>
+            <li>困ったときや気になることがあれば、<span class="menu">ヘルプ › ご意見を送る</span> <span class="nw">(<kbd>⇧⌘F</kbd>)</span>で知らせてください。</li>
+          </ul>
+          <p>Linuxでコマンドラインツールを使う方は、<a href="studio.html#connect">接続のしかた</a>をご覧ください。</p>
+        </section>
+      </article>
+    </div>
+  </main>
+
+
+  <footer id="footer">
+    <div class="wrap">
+      <div>
+        <a class="brand" href="index.html"><svg class="logo" role="img" aria-label="HyperSeven Labs" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 871 94.2" width="871" height="94.2" data-hs7="still"><g class="hs7" transform="translate(0 0) scale(1.03975)" data-front="#111318" data-back="#F2481D"><path class="hs7-front" d="M0 0L58 0L50.36 18L0 18Z" fill="#111318"/><path class="hs7-stem" d="M58 0L69.91 18L48.69 68L29.14 68Z" fill="#F2481D"/></g><path transform="translate(84.29 70.7)" fill="#111318" d="M5.37 0H21.97V-28.61H50.39V0H66.99V-70.7H50.39V-42.19H21.97V-70.7H5.37Z M84.01 19.92C96.41 19.92 102.46 13.87 105.39 5.18L125.51 -53.03H108.13L98.07 -14.94H97.48L87.42 -53.03H70.24L89.09 1.86L88.5 3.52C87.03 7.03 84.98 7.32 82.25 7.32C80.3 7.32 77.95 7.32 75.8 7.13V19.63C77.95 19.82 80.88 19.92 84.01 19.92Z M128.86 19.92H145.36V-8.59H145.75C147.8 -3.81 152.49 0.78 160.69 0.78C172.41 0.78 181.89 -8.5 181.89 -26.46C181.89 -45.12 171.93 -53.71 160.69 -53.71C152.3 -53.71 147.71 -48.73 145.75 -43.95H145.17V-53.03H128.86ZM144.97 -26.56C144.97 -35.35 148.68 -40.82 155.03 -40.82C161.48 -40.82 164.99 -35.16 164.99 -26.56C164.99 -17.77 161.48 -12.11 155.03 -12.11C148.68 -12.11 144.97 -17.77 144.97 -26.56Z M213.48 0.98C227.25 0.98 236.34 -5.66 238.29 -16.02H222.96C221.59 -12.89 218.27 -10.94 213.78 -10.94C207.14 -10.94 202.94 -15.33 202.94 -22.17V-22.46H238.48V-26.66C238.48 -44.24 227.74 -53.71 212.9 -53.71C196.98 -53.71 186.73 -42.68 186.73 -26.27C186.73 -9.38 196.88 0.98 213.48 0.98ZM202.94 -32.13C203.18 -37.65 207.43 -41.8 213.29 -41.8C218.95 -41.8 223.05 -37.79 223.15 -32.13Z M245.18 0H261.68V-29C261.68 -35.35 266.18 -39.65 272.33 -39.65C274.38 -39.65 277.31 -39.36 278.87 -38.87V-53.22C277.5 -53.52 275.75 -53.81 274.18 -53.81C268.32 -53.81 263.64 -50.39 261.68 -43.46H261.2V-53.03H245.18Z M321.79 -49.71H337.81C337.61 -62.79 327.16 -71.68 310.86 -71.68C294.84 -71.68 283.22 -62.89 283.32 -49.8C283.32 -39.16 290.74 -33.11 302.95 -30.27L310.37 -28.52C318.18 -26.76 321.79 -24.61 321.89 -20.51C321.79 -16.02 317.59 -12.89 310.56 -12.89C302.95 -12.89 297.87 -16.41 297.48 -23.24H281.46C281.75 -7.03 293.18 0.98 310.76 0.98C328.34 0.98 338.69 -7.13 338.79 -20.51C338.69 -31.84 330.78 -38.57 317.2 -41.6L311.05 -43.07C304.7 -44.43 300.41 -46.58 300.5 -50.98C300.6 -54.98 304.02 -57.91 310.76 -57.91C317.59 -57.91 321.4 -54.88 321.79 -49.71Z M369.59 0.98C383.36 0.98 392.44 -5.66 394.39 -16.02H379.06C377.69 -12.89 374.37 -10.94 369.88 -10.94C363.24 -10.94 359.04 -15.33 359.04 -22.17V-22.46H394.59V-26.66C394.59 -44.24 383.85 -53.71 369 -53.71C353.09 -53.71 342.83 -42.68 342.83 -26.27C342.83 -9.38 352.99 0.98 369.59 0.98ZM359.04 -32.13C359.29 -37.65 363.53 -41.8 369.39 -41.8C375.06 -41.8 379.16 -37.79 379.26 -32.13Z M451.16 -53.03H433.78L423.82 -16.21H423.23L413.17 -53.03H395.89L414.05 0H432.9Z M479.21 0.98C492.98 0.98 502.07 -5.66 504.02 -16.02H488.69C487.32 -12.89 484 -10.94 479.51 -10.94C472.87 -10.94 468.67 -15.33 468.67 -22.17V-22.46H504.21V-26.66C504.21 -44.24 493.47 -53.71 478.63 -53.71C462.71 -53.71 452.46 -42.68 452.46 -26.27C452.46 -9.38 462.61 0.98 479.21 0.98ZM468.67 -32.13C468.91 -37.65 473.16 -41.8 479.02 -41.8C484.68 -41.8 488.78 -37.79 488.88 -32.13Z M527.41 -30.37C527.41 -36.52 531.03 -40.23 536.5 -40.23C541.96 -40.23 545.19 -36.62 545.19 -30.66V0H561.59V-33.79C561.69 -45.8 554.37 -53.71 543.23 -53.71C535.42 -53.71 529.56 -49.8 527.12 -43.36H526.54V-53.03H510.91V0H527.41Z"/><path transform="translate(662.49 70.7)" fill="#111318" d="M8.4 0H48.83V-6.25H15.33V-70.7H8.4Z M57.51 -14.84C57.51 -4.59 65.33 1.17 75 1.17C83.88 1.17 89.16 -3.61 91.3 -8.2H91.69V0H98.34V-35.84C98.34 -50.39 87.1 -53.81 79.19 -53.81C68.16 -53.81 60.05 -48.24 58.98 -39.84H65.91C67.18 -44.63 71.87 -47.85 78.8 -47.85C87.1 -47.85 91.69 -43.55 91.69 -36.43V-31.45C89.16 -31.3 80.56 -30.81 77.05 -30.57C66.21 -29.69 57.51 -25.59 57.51 -14.84ZM64.16 -14.55C64.16 -20.61 68.65 -24.22 78.02 -24.9L91.69 -25.88V-20.21C91.69 -11.82 85.74 -4.79 75.97 -4.79C69.14 -4.79 64.16 -8.3 64.16 -14.55Z M114.36 0H120.81V-9.57H121.59C123.74 -4.98 128.03 1.07 137.7 1.07C150.79 1.07 159.67 -9.86 159.67 -26.37C159.67 -42.87 150.69 -53.81 137.6 -53.81C127.84 -53.81 123.64 -47.66 121.59 -43.16H121V-70.7H114.36ZM120.9 -26.46C120.9 -38.96 126.66 -47.75 136.82 -47.75C147.37 -47.75 152.93 -38.48 152.93 -26.46C152.93 -14.36 147.27 -4.88 136.82 -4.88C126.76 -4.88 120.9 -13.87 120.9 -26.46Z M201.19 -39.84H207.83C206.65 -48.14 200.01 -53.71 189.56 -53.81C178.43 -53.81 170.81 -47.46 170.81 -38.67C170.81 -31.64 175.6 -26.66 184.49 -24.61L192.59 -22.66C198.84 -21.19 201.77 -18.26 201.77 -14.06C201.77 -8.4 196.6 -4.79 188.59 -4.79C181.36 -4.79 177.06 -7.71 175.99 -13.48H169.06C170.42 -4.1 177.36 1.07 188.69 1.07C201.19 1.07 208.51 -5.37 208.51 -14.45C208.51 -21.58 204.12 -26.27 195.13 -28.52L187.03 -30.47C180.58 -32.03 177.55 -34.86 177.55 -38.96C177.55 -44.14 182.44 -48.05 189.56 -47.95C196.11 -47.95 200.01 -44.82 201.19 -39.84Z"/></svg></a>
+        <p class="tagline">一行の文から、一棟の建物まで。</p>
+        <p class="social"><span>フォロー</span><a href="https://x.com/hypersevenlabs" target="_blank" rel="noopener">X</a><a href="https://www.instagram.com/hypersevenlabs/" target="_blank" rel="noopener">Instagram</a><a href="https://www.threads.com/@hypersevenlabs" target="_blank" rel="noopener">Threads</a><a href="https://www.youtube.com/@hypersevenlabs" target="_blank" rel="noopener">YouTube</a></p>
+        <p class="seven-mail mail-only"><img src="../assets/seven/letter.webp" alt="" width="44" height="44" loading="lazy" /><span>使っていて引っかかった一行、セブンが研究所へ届けます。 <a data-email href="#"></a></span></p>
+                <p class="legal">運営：HyperSeven Labs · hypersevenlabs@gmail.com</p>
+        <p class="legal">© 2027 HyperSeven Labs · HyperSeven は HyperSeven Labs の製品です。</p>
+      </div>
+      <div class="cols">
+        <div>
+          <h4>製品</h4>
+          <ul>
+            <li><a href="cad.html">HyperSeven CAD</a></li>
+            <li><a href="office.html">HyperSeven Office</a></li>
+            <li><a href="studio.html">HyperSeven Studio</a></li>
+            <li><a href="design.html">HyperSeven Design</a></li>
+            <li><a href="https://compe.hypersevenlabs.com/">HyperSeven Competitions</a></li>
+            <li><a href="https://cherrysette.com/en">cherrysette</a></li>
+            <li><a href="dave.html">No Way Out, Dave</a></li>
+            <li><a href="summer-creek.html">沢あそび</a></li>
+            <li><a href="https://house.hypersevenlabs.com/">AIの家</a></li><li><a href="references.html">リファレンスギャラリー</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>ヘルプ</h4>
+          <ul>
+            <li><a href="download.html">すべてのアプリを入手</a></li>
+            <li><a href="features.html">機能</a></li>
+            <li><a href="notes.html">更新履歴</a></li>
+            <li><a href="office.html#faq">よくある質問</a></li>
+            <li><a href="../llms.txt">AIエージェント向けガイド</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>お問い合わせ</h4>
+          <ul>
+            <li><a href="business.html">協業・投資</a></li>
+            <li><a data-contact href="https://github.com/dongyoun/sejong/issues">GitHubで報告</a></li>
+            <li class="mail-only"><a data-email href="#">メールで連絡</a></li>
+            <li><a href="terms.html">利用規約</a></li>
+            <li><a href="refund.html">返金ポリシー</a></li>
+            <li><a href="privacy.html">プライバシーポリシー</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="../assets/site.js?v=60c1117241" data-root="../"></script>
+  <script src="../assets/brand/hs7.js?v=53fdd6db13" defer></script>
+  <script src="../assets/seven.js?v=462602d61c" defer></script>
+</body>
+</html>
