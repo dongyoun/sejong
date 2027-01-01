@@ -44,7 +44,7 @@
   </header>
 
 <main class="signin" data-acct-page="login">
-    
+    <style>.signin-more:not(:has(a:not([hidden]))) { display: none } .signin-more summary { padding: 10px 0; font-size: 14.5px; text-align: center; color: var(--muted); cursor: pointer; list-style: none } .signin-more summary::-webkit-details-marker { display: none } .signin-more summary:hover { color: var(--ink) } .signin-more[open] summary { padding-bottom: 12px }</style>
     <div class="wrap">
       <div class="signin-card">
         <img class="signin-mark" src="../assets/brand/icon-labs.svg" width="52" height="52" alt="" />
@@ -55,7 +55,7 @@
           <a class="signin-btn apple" data-provider="apple" href="/api/web/start?provider=apple&amp;next=/ja/account&amp;from=/ja/login">Appleでサインイン</a>
           <a class="signin-btn google" data-provider="google" href="/api/web/start?provider=google&amp;next=/ja/account&amp;from=/ja/login">Googleでログイン</a>
           <a class="signin-btn email" data-provider="email" href="/api/web/start?provider=email&amp;next=/ja/account&amp;from=/ja/login" hidden>メールでログイン</a>
-          <a class="signin-btn kakao" data-provider="kakao" href="/api/web/start?provider=kakao&amp;next=/ja/account&amp;from=/ja/login">カカオログイン</a>
+          <details class="signin-more"><summary>ほかの方法でログイン</summary><a class="signin-btn kakao" data-provider="kakao" href="/api/web/start?provider=kakao&amp;next=/ja/account&amp;from=/ja/login">カカオログイン</a></details>
         </div>
         <p class="signin-foot">初めての方はログインするとアカウントが作られます。Office や CAD で使ったログイン方法を選ぶと同じアカウントに入ります。</p>
         <p class="signin-legal">ログインすると<a href="../en/terms.html">利用規約</a>と<a href="../en/privacy.html">プライバシーポリシー</a>に従います。</p>
