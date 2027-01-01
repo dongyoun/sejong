@@ -123,7 +123,7 @@
     const i = k0, e = ease(t), bg = BG[i].map((v, j) => Math.round(mix(v, BG[i + 1][j], i > 6 ? span(t, .36, .64) : span(t, .15, .85)))), css = `rgb(${bg})`; /* 휴대폰은 쪽의 바탕만 칠한다. 붙박이 판(stage)에 색을 주면 사파리가 그 색을 아래 막대 뒤에 남긴다 → 마지막 층의 색은 캔버스 안에 그린다(아래) */ clip = null; if (!all) { const u = now && prev ? [Math.min(now[0], prev[0]), Math.min(now[1], prev[1]), Math.max(now[2], prev[2]), Math.max(now[3], prev[3])] : now || prev; prev = now; if (!u) return; clip = [Math.max(0, Math.floor(u[0])), Math.max(0, Math.floor(u[1])), Math.min(PW, Math.ceil(u[2])), Math.min(PH, Math.ceil(u[3]))]; if (clip[2] <= clip[0] || clip[3] <= clip[1]) return } prev = now;
     set(stage, 'backgroundColor', mode === 'tall' ? '' : css); set(bar, '--tw-bg', bg.join(' ')); if (mode === 'tall') set(document.body, '--tw-page', bg.map((v) => Math.round(mix(v, 255, clamp(tail * 3)))).join(' ')); set(bar, '--tw-bar', ((mode === 'tall' ? 1 : .94) * Math.max(clamp((a - 1) * 6), out)).toFixed(2));
     if (light) { const g = clamp(1 - (a - 1) * 1.7).toFixed(3), off = g === '0.000'; set(light, '--glow', g); set(light, 'visibility', off ? 'hidden' : ''); if (light.hasAttribute('data-off') !== off) { light.toggleAttribute('data-off', off); if (!off) light.dispatchEvent(new Event('lit')) } } // 빛이 다 스러지면 그리는 일도 쉰다
-    c.save(); if (clip) { c.beginPath(); c.rect(clip[0], clip[1], clip[2] - clip[0], clip[3] - clip[1]); c.clip() } c.clearRect(0, 0, PW + 2, PH + 2); c.imageSmoothingQuality = quick ? 'medium' : 'high'; /* 움직이는 동안은 한 단계 낮춰 그린다: 줄여 그리는 값의 대부분이 여기서 나온다 */
+    c.save(); if (clip) { c.beginPath(); c.rect(clip[0], clip[1], clip[2] - clip[0], clip[3] - clip[1]); c.clip() } c.clearRect(0, 0, PW + 2, PH + 2); c.imageSmoothingQuality = quick ? 'medium' : 'high'; /* 움직이는 동안은 한 단계 낮춰 그린다: 줄여 그리는 값의 대부분이 여기서 나온다. 사파리는 낮춰도 같고 되돌릴 때 걸려서 그대로 둔다 */
     // 주인공 아래쪽은 바탕색으로 옅게 덮는다
     const fogOf = (f) => { const k = act(f); return k > a ? (mode === 'tall' ? .93 : .80) * span(a, 1.35, 1.95) * clamp((k - a) * 1.6) : 0 };
     const veil = (al) => { if (al > .01) { c.globalCompositeOperation = 'destination-out'; c.globalAlpha = al; c.fillStyle = '#000'; c.fillRect(0, 0, PW, PH); c.globalCompositeOperation = 'source-over' } };
@@ -165,7 +165,7 @@
   const lively = () => !calm.matches && !root.hasAttribute('data-still') && seen && (a < 1.9 || Math.abs(a - 6) < .4 || a > N - .2);
   // 박자: 층을 옮기는 동안은 화면이 주는 대로 다 그리고, 멈춰서 7 이나 불빛만 움직일 때는 그 자리만 1초에 30번 그린다.
   // 옮기는 동안 화면이 밀리는 기기에서는 그동안만 그림을 조금 성기게 그렸다가, 멈추면 곧바로 원래대로 또렷하게 그린다. 다시 잘 돌면 한 번은 되돌린다. 그래픽카드가 없는 기기에서는 처음부터 성기게 그린다
-  let vel = 0, stale = true, seenAt = 0, beat = 99, lag = 0, n = 0, soft = gpu ? 1 : .5, still0 = 0, easy = 0, fell = 0;
+  let vel = 0, stale = true, seenAt = 0, beat = 99, lag = 0, webkit = /apple/i.test(navigator.vendor), n = 0, soft = gpu ? 1 : .5, still0 = 0, easy = 0, fell = 0;
   const tick = (t) => {
     raf = 0; if (!mode || document.hidden || !started) return; const raw = seenAt ? t - seenAt : 0; seenAt = t; if (raw > 4) beat = Math.min(beat, raw);
     const d = goal - a, moving = Math.abs(d) > .0006 || Math.abs(vel) > .004, flow = moving || !!ride;
@@ -175,7 +175,7 @@
     if (lively()) time += dt; const lean = sway; sway += (clamp((lastY - scrollY) * .0016, -.10, .10) - sway) * (1 - Math.exp(-dt * 3)); if (Math.abs(sway) < .0004) sway = 0; lastY = scrollY; let busy = moving || Math.abs(sway) > .001, all = stale || a !== was; stale = false;
     pull.forEach((p, f) => { const g = f === hot && a < .3 ? 1 : 0, q = p + (g - p) * (calm.matches ? 1 : 1 - Math.exp(-dt * 8)); if (Math.abs(q - g) > .003) busy = true; pull[f] = Math.abs(q - g) > .003 ? q : g; if (pull[f] !== p) all = true });
     if (mode === 'tall') { if (toys(dt)) busy = true; const k = level(); if (!tapped && !still() && k > 0 && Math.abs(a - k) < .04 && !busy) { idle += dt; busy = true } else if (Math.abs(a - k) >= .04) idle = 0 }
-    if (flow) { still0 = 0; if (raw > 0 && raw < 250) { lag = n++ ? lag * .88 + raw * .12 : raw; if (n > 10 && lag > Math.max(24, beat * 1.5) && soft > .5) { soft -= .25; n = easy = 0; fell++ } else if (gpu && soft < 1 && fell < 2 && lag < Math.max(18, beat * 1.15)) { if (++easy > 90) { soft += .25; easy = n = 0 } } else easy = 0 } quick = true; if (soft < 1) res(Math.max(Math.min(full, .8), full * soft)) }
+    if (flow) { still0 = 0; if (raw > 0 && raw < 250) { lag = n++ ? lag * .88 + raw * .12 : raw; if (n > 10 && lag > Math.max(24, beat * 1.5) && soft > .5) { soft -= .25; n = easy = 0; fell++ } else if (gpu && soft < 1 && fell < 2 && lag < Math.max(18, beat * 1.15)) { if (++easy > 90) { soft += .25; easy = n = 0 } } else easy = 0 } quick = !webkit; if (soft < 1) res(Math.max(Math.min(full, .8), full * soft)) }
     else { still0 ||= t; n = 0; if (quick) { quick = false; all = true } if (dpr !== full) { if (t - still0 > 140) { res(full); all = true } else busy = true } if (fresh.length) { for (const [k, i] of fresh.splice(0)) (img[k] ??= {})[0] = i; all = true } }
     if (stale) { stale = false; all = true } if (seen) paint(all); if (all) feed(); if (busy || ride || lively()) raf = requestAnimationFrame(tick); else then = seenAt = 0;
   };
