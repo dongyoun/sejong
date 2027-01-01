@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="ja" data-store data-mail data-page data-field>
+<head>
+  <meta charset="utf-8" />
+  <script>(function(){var o={"dongyoun.github.io":7,"hyperseven.pages.dev":0};if(location.host in o)location.replace("https://hypersevenlabs.com"+location.pathname.slice(o[location.host])+location.search+location.hash)})()</script>
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light" />
+  <meta name="theme-color" content="#ffffff" />
+  <title>マニュアル — HyperSeven CAD</title>
+  <meta name="description" content="HyperSeven CADのマニュアル。インストールと最初の起動、画面の見方、2D図面・3Dモデル・BIM・組み合わせの手順、Hyper AIとAIエージェントの接続、ご意見の送り方、ショートカットまで。" />
+  <meta property="og:site_name" content="HyperSeven" />
+  <meta property="og:title" content="マニュアル — HyperSeven CAD" />
+  <meta property="og:description" content="HyperSeven CADのマニュアル。インストールと最初の起動、画面の見方、2D図面・3Dモデル・BIM・組み合わせの手順、Hyper AIとAIエージェントの接続、ご意見の送り方、ショートカットまで。" />
+  <meta property="og:image" content="https://hypersevenlabs.com/assets/og-ja.png?v=2" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="canonical" href="https://hypersevenlabs.com/ja/cad-manual" />
+  <meta property="og:url" content="https://hypersevenlabs.com/ja/cad-manual" />
+  <link rel="alternate" hreflang="ko" href="https://hypersevenlabs.com/ko/cad-manual" />
+  <link rel="alternate" hreflang="en" href="https://hypersevenlabs.com/en/cad-manual" />
+  <link rel="alternate" hreflang="ja" href="https://hypersevenlabs.com/ja/cad-manual" />
+  <link rel="alternate" hreflang="x-default" href="https://hypersevenlabs.com/en/cad-manual" />
+  <link rel="icon" href="../assets/favicon-32.png" sizes="32x32" />
+  <link rel="icon" href="../assets/brand/icon-labs.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="../assets/style.css?v=fde32539c1" />
+  <link rel="stylesheet" href="../assets/home/field.css?v=3913e79427" />
+  <link rel="stylesheet" href="../assets/home/pages.css?v=0155e4af53" />
+  <style>.hs7-pre [data-hs7] .hs7-stem{opacity:0}</style>
+  <script>document.documentElement.classList.add('hs7-pre');setTimeout(function(){document.documentElement.classList.remove('hs7-pre')},2500)</script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" data-home href="index.html" aria-label="HyperSeven ホーム"><svg class="logo" role="img" aria-label="HyperSeven Labs" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 871 94.2" width="871" height="94.2" data-hs7="drop"><g class="hs7" transform="translate(0 0) scale(1.03975)" data-front="#111318" data-back="#F2481D"><path class="hs7-front" d="M0 0L58 0L50.36 18L0 18Z" fill="#111318"/><path class="hs7-stem" d="M58 0L69.91 18L48.69 68L29.14 68Z" fill="#F2481D"/></g><path transform="translate(84.29 70.7)" fill="#111318" d="M5.37 0H21.97V-28.61H50.39V0H66.99V-70.7H50.39V-42.19H21.97V-70.7H5.37Z M84.01 19.92C96.41 19.92 102.46 13.87 105.39 5.18L125.51 -53.03H108.13L98.07 -14.94H97.48L87.42 -53.03H70.24L89.09 1.86L88.5 3.52C87.03 7.03 84.98 7.32 82.25 7.32C80.3 7.32 77.95 7.32 75.8 7.13V19.63C77.95 19.82 80.88 19.92 84.01 19.92Z M128.86 19.92H145.36V-8.59H145.75C147.8 -3.81 152.49 0.78 160.69 0.78C172.41 0.78 181.89 -8.5 181.89 -26.46C181.89 -45.12 171.93 -53.71 160.69 -53.71C152.3 -53.71 147.71 -48.73 145.75 -43.95H145.17V-53.03H128.86ZM144.97 -26.56C144.97 -35.35 148.68 -40.82 155.03 -40.82C161.48 -40.82 164.99 -35.16 164.99 -26.56C164.99 -17.77 161.48 -12.11 155.03 -12.11C148.68 -12.11 144.97 -17.77 144.97 -26.56Z M213.48 0.98C227.25 0.98 236.34 -5.66 238.29 -16.02H222.96C221.59 -12.89 218.27 -10.94 213.78 -10.94C207.14 -10.94 202.94 -15.33 202.94 -22.17V-22.46H238.48V-26.66C238.48 -44.24 227.74 -53.71 212.9 -53.71C196.98 -53.71 186.73 -42.68 186.73 -26.27C186.73 -9.38 196.88 0.98 213.48 0.98ZM202.94 -32.13C203.18 -37.65 207.43 -41.8 213.29 -41.8C218.95 -41.8 223.05 -37.79 223.15 -32.13Z M245.18 0H261.68V-29C261.68 -35.35 266.18 -39.65 272.33 -39.65C274.38 -39.65 277.31 -39.36 278.87 -38.87V-53.22C277.5 -53.52 275.75 -53.81 274.18 -53.81C268.32 -53.81 263.64 -50.39 261.68 -43.46H261.2V-53.03H245.18Z M321.79 -49.71H337.81C337.61 -62.79 327.16 -71.68 310.86 -71.68C294.84 -71.68 283.22 -62.89 283.32 -49.8C283.32 -39.16 290.74 -33.11 302.95 -30.27L310.37 -28.52C318.18 -26.76 321.79 -24.61 321.89 -20.51C321.79 -16.02 317.59 -12.89 310.56 -12.89C302.95 -12.89 297.87 -16.41 297.48 -23.24H281.46C281.75 -7.03 293.18 0.98 310.76 0.98C328.34 0.98 338.69 -7.13 338.79 -20.51C338.69 -31.84 330.78 -38.57 317.2 -41.6L311.05 -43.07C304.7 -44.43 300.41 -46.58 300.5 -50.98C300.6 -54.98 304.02 -57.91 310.76 -57.91C317.59 -57.91 321.4 -54.88 321.79 -49.71Z M369.59 0.98C383.36 0.98 392.44 -5.66 394.39 -16.02H379.06C377.69 -12.89 374.37 -10.94 369.88 -10.94C363.24 -10.94 359.04 -15.33 359.04 -22.17V-22.46H394.59V-26.66C394.59 -44.24 383.85 -53.71 369 -53.71C353.09 -53.71 342.83 -42.68 342.83 -26.27C342.83 -9.38 352.99 0.98 369.59 0.98ZM359.04 -32.13C359.29 -37.65 363.53 -41.8 369.39 -41.8C375.06 -41.8 379.16 -37.79 379.26 -32.13Z M451.16 -53.03H433.78L423.82 -16.21H423.23L413.17 -53.03H395.89L414.05 0H432.9Z M479.21 0.98C492.98 0.98 502.07 -5.66 504.02 -16.02H488.69C487.32 -12.89 484 -10.94 479.51 -10.94C472.87 -10.94 468.67 -15.33 468.67 -22.17V-22.46H504.21V-26.66C504.21 -44.24 493.47 -53.71 478.63 -53.71C462.71 -53.71 452.46 -42.68 452.46 -26.27C452.46 -9.38 462.61 0.98 479.21 0.98ZM468.67 -32.13C468.91 -37.65 473.16 -41.8 479.02 -41.8C484.68 -41.8 488.78 -37.79 488.88 -32.13Z M527.41 -30.37C527.41 -36.52 531.03 -40.23 536.5 -40.23C541.96 -40.23 545.19 -36.62 545.19 -30.66V0H561.59V-33.79C561.69 -45.8 554.37 -53.71 543.23 -53.71C535.42 -53.71 529.56 -49.8 527.12 -43.36H526.54V-53.03H510.91V0H527.41Z"/><path transform="translate(662.49 70.7)" fill="#111318" d="M8.4 0H48.83V-6.25H15.33V-70.7H8.4Z M57.51 -14.84C57.51 -4.59 65.33 1.17 75 1.17C83.88 1.17 89.16 -3.61 91.3 -8.2H91.69V0H98.34V-35.84C98.34 -50.39 87.1 -53.81 79.19 -53.81C68.16 -53.81 60.05 -48.24 58.98 -39.84H65.91C67.18 -44.63 71.87 -47.85 78.8 -47.85C87.1 -47.85 91.69 -43.55 91.69 -36.43V-31.45C89.16 -31.3 80.56 -30.81 77.05 -30.57C66.21 -29.69 57.51 -25.59 57.51 -14.84ZM64.16 -14.55C64.16 -20.61 68.65 -24.22 78.02 -24.9L91.69 -25.88V-20.21C91.69 -11.82 85.74 -4.79 75.97 -4.79C69.14 -4.79 64.16 -8.3 64.16 -14.55Z M114.36 0H120.81V-9.57H121.59C123.74 -4.98 128.03 1.07 137.7 1.07C150.79 1.07 159.67 -9.86 159.67 -26.37C159.67 -42.87 150.69 -53.81 137.6 -53.81C127.84 -53.81 123.64 -47.66 121.59 -43.16H121V-70.7H114.36ZM120.9 -26.46C120.9 -38.96 126.66 -47.75 136.82 -47.75C147.37 -47.75 152.93 -38.48 152.93 -26.46C152.93 -14.36 147.27 -4.88 136.82 -4.88C126.76 -4.88 120.9 -13.87 120.9 -26.46Z M201.19 -39.84H207.83C206.65 -48.14 200.01 -53.71 189.56 -53.81C178.43 -53.81 170.81 -47.46 170.81 -38.67C170.81 -31.64 175.6 -26.66 184.49 -24.61L192.59 -22.66C198.84 -21.19 201.77 -18.26 201.77 -14.06C201.77 -8.4 196.6 -4.79 188.59 -4.79C181.36 -4.79 177.06 -7.71 175.99 -13.48H169.06C170.42 -4.1 177.36 1.07 188.69 1.07C201.19 1.07 208.51 -5.37 208.51 -14.45C208.51 -21.58 204.12 -26.27 195.13 -28.52L187.03 -30.47C180.58 -32.03 177.55 -34.86 177.55 -38.96C177.55 -44.14 182.44 -48.05 189.56 -47.95C196.11 -47.95 200.01 -44.82 201.19 -39.84Z"/></svg></a>
+      <nav aria-label="メインメニュー">
+        <a data-home href="index.html">ホーム</a>
+        <details class="apps"><summary>製品<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9.500 6 6 6-6" /></svg></summary><div><div class="apps-row" style="--n:9"><a href="cad.html"><img src="../assets/brand/icon-cad.svg" alt="" width="52" height="52" /><b>CAD</b><small>図面 · 3D</small></a><a href="office.html"><img src="../assets/brand/icon-office.svg" alt="" width="52" height="52" /><b>Office</b><small>文書 · 表計算</small></a><a href="studio.html"><img src="../assets/brand/icon-studio.svg" alt="" width="52" height="52" /><b>Studio</b><small>音楽制作</small></a><a href="design.html"><img src="../assets/brand/icon-design.svg" alt="" width="52" height="52" /><b>Design</b><small>写真 · ベクター</small></a><a href="https://compe.hypersevenlabs.com/" class="cut"><img src="../assets/home/apps/compe.svg" alt="" width="52" height="52" /><b>コンペ</b><small>建築設計</small></a><a href="https://cherrysette.com/en"><img src="../assets/home/apps/cherrysette.png" alt="" width="52" height="52" /><b>cherrysette</b><small>クローゼット · コーデ</small></a><a href="dave.html"><img src="../assets/dave/icon.webp?v=2" alt="" width="52" height="52" /><b>デイブ</b><small>パズルゲーム</small></a><a href="summer-creek.html"><img src="../assets/summer-creek/icon.webp?v=1" alt="" width="52" height="52" /><b>沢あそび</b><small>癒しのゲーム</small></a><a href="https://house.hypersevenlabs.com/"><img src="../assets/home/apps/house.svg" alt="" width="52" height="52" /><b>AIの家</b><small>AIのための部屋</small></a></div><p class="apps-all"><a href="download.html">すべてのアプリを入手</a></p></div></details>
+                <a href="features.html" aria-current="page">機能</a>
+        <a href="notes.html">更新履歴</a>
+      </nav>
+      <div class="top-tools"><details class="lang"><summary aria-label="言語を切り替える"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z" /></svg><span>日本語</span></summary><div class="lang-list"><a href="../en/cad-manual.html" hreflang="en" lang="en" data-l="en">English</a><a href="../ja/cad-manual.html" hreflang="ja" lang="ja" data-l="ja" aria-current="true">日本語</a><a href="../ko/cad-manual.html" hreflang="ko" lang="ko" data-l="ko">한국어</a></div></details><a class="acct-link" href="login.html" data-in-href="account.html" data-in-label="アカウント"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8.5" r="3.8"/><path d="M4.8 20c1.4-3.6 4-5.4 7.2-5.4s5.8 1.8 7.2 5.4"/></svg><span>ログイン</span></a></div>
+    </div>
+  </header>
+
+<!-- このページはCADリポジトリのscripts/manual/build.pyがdocs/manual/から作ります。ここでは編集しません。 -->
+  <main>
+    <div class="wrap doc-head">
+      <div class="kicker blue">マニュアル · HyperSeven CAD</div>
+      <h1>最初の<wbr />起動から<wbr />手になじむまで</h1>
+      <p>インストールして最初の画面を選び、手順どおりに図面1枚と家1軒を作ります。メニュー名とショートカットは、アプリの日本語画面に出るとおりに書いています。</p>
+      <div class="fmts hero-fmts" aria-label="開ける形式"><span class="fmt">DWG</span><span class="fmt">DXF</span><span class="fmt">SKP</span><span class="fmt">3DM</span><span class="fmt">RVT</span><span class="fmt">IFC</span><span class="fmt">PDF</span></div>
+    </div>
+
+    <div class="wrap doc">
+      <nav class="toc" aria-label="マニュアルの目次">
+        <details open>
+          <summary>目次</summary>
+          <div class="grp">はじめに</div>
+          <a href="#start">はじめる</a>
+          <a href="#screen">画面の見方</a>
+          <div class="grp">手順</div>
+          <a href="#g-2d">2D図面を描く</a>
+          <a href="#g-3d">3Dモデルを作る</a>
+          <a href="#g-bim">BIMで家を1軒建てる</a>
+          <a href="#g-mix">3Dのかたまりを建物に変え、平面に寸法を入れる</a>
+          <div class="grp">AI</div>
+          <a href="#assistant">Hyper AIを使う</a>
+          <a href="#agents">AIエージェントの接続</a>
+          <div class="grp">ヘルプ</div>
+          <a href="#report">ご意見を送る</a>
+          <a href="#keys">ショートカット</a>
+          <a href="#next">これから</a>
+        </details>
+      </nav>
+
+      <article class="manual">
+        <section>
+          <h2 id="start">はじめる</h2>
+          <h3>インストール</h3>
+          <p>HyperSeven CADは、Mac（Appleシリコン・Intel）とWindows 10・11（64ビット）で動きます。</p>
+          <ul>
+            <li><b>Mac</b> — <a href="cad.html#download">ダウンロード</a>から.dmgを入手して開き、<b>HyperSeven CAD</b>を<b>アプリケーション</b>フォルダーへドラッグします。Intel Macの方は、ダウンロードボタンの下の<b>Intel Mac版</b>を使ってください。</li>
+            <li><b>Windows</b> — <b>Windows版をダウンロード</b>を押して、Microsoft Storeからインストールします。その下の<b>インストーラー (.exe)</b>を使う場合は、ダウンロードしたファイルを開いてインストールします。</li>
+          </ul>
+          <h3>最初の<wbr />起動</h3>
+          <p>Macでインターネットからダウンロードしたアプリを開くか聞かれたら、<b>開く</b>を押します。Windowsでインストーラー（.exe）を開いて「WindowsによってPCが保護されました」と出たら、<b>詳細情報 → 実行</b>を押します。</p>
+          <p>最初に開くと、スタート画面が1つだけたずねます。<b>何を作りますか?</b> <b>図面</b>（平面図・製作図）、<b>モデリング</b>（家具・製品・曲面）、<b>BIM</b>（壁・ドア・階でできた建物）のどれかを押すと、新しいドキュメントが開き、ツールとショートカットもそれに合わせて整います。上のバーでいつでも切り替えられます。<b>あとで</b>を押すとモデリングで始まります。</p>
+          <figure><div class="window dark"><img src="../assets/manual/cad/ja/start.webp" loading="lazy" width="1600" height="1004" alt="「何を作りますか?」という質問と「はじめる」の一覧があるスタート画面"></div><figcaption>スタート画面。上で作りたいものを押すか、下でファイルやサンプルを開きます。</figcaption></figure>
+          <ul>
+            <li><b>はじめる</b> — <b>ファイルを開く…</b>、<b>サンプルを見る</b>、<b>Claude · Codexに接続</b>のどれかを押します。<b>10分チュートリアル: 自分の家を1軒</b>を押すと、次に押す場所をアプリが示しながら、家を1軒一緒に建てます（下の「BIMで家を1軒建てる」と同じ手順です）。</li>
+            <li><b>最近使ったファイル</b> — <b>ファイルを開く…</b>を押すか、ファイルをウィンドウにドラッグします。</li>
+          </ul>
+          <h3>キー・マウスの<wbr />操作方式を<wbr />選ぶ</h3>
+          <p>ショートカットとマウスのドラッグは、4つの方式のどれかに従います。最初の画面の<b>キーボードとマウス</b>で手になじんだ方式を選びます。選ばなければ、作るものに合わせます。一度決めた方式は、作業を切り替えても変わりません。<span class="menu">設定 › 一般 › キー・マウスの操作方式</span>でいつでも変えられます。設定は<kbd>⌘,</kbd>（<kbd>Ctrl+,</kbd>）か、左のツールバーの下にある<b>設定</b>で開きます。</p>
+          <figure><div class="window dark"><img src="../assets/manual/cad/ja/keys.webp" loading="lazy" width="1600" height="1120" alt="設定の一般タブ。キー・マウスの操作方式にコマンド形式、1キー形式、曲面形式、2文字形式がある"></div><figcaption>設定 › 一般。選んだ方式の内容がすぐ下に出ます。</figcaption></figure>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>方式</th><th>ツールの選び方</th><th>自動で選ばれるとき</th></tr></thead>
+              <tbody>
+                <tr><td>コマンド形式</td><td>コマンド名か略称（<kbd>L</kbd> 線、<kbd>C</kbd> 円、<kbd>TR</kbd> トリム）を入力して<kbd>Enter</kbd>か<kbd>Space</kbd></td><td>図面を選んだとき</td></tr>
+                <tr><td>1キー形式</td><td>1文字ですぐに（<kbd>L</kbd> 線、<kbd>R</kbd> 長方形、<kbd>P</kbd> プッシュ/プル）。<kbd>Space</kbd>は選択</td><td>モデリングか「あとで」を選んだとき</td></tr>
+                <tr><td>曲面形式</td><td>コマンド名を入力して<kbd>Enter</kbd>か<kbd>Space</kbd>。曲面コマンドの略称が優先されます</td><td>最初の画面か設定で自分で選んだときだけ（3DMファイルに慣れた方向け）</td></tr>
+                <tr><td>2文字形式</td><td>2文字ですぐに（<kbd>WA</kbd> 壁、<kbd>DR</kbd> ドア、<kbd>WN</kbd> 窓）</td><td>BIMを選んだとき</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>どの方式でも、<kbd>⌘K</kbd>（<kbd>Ctrl+K</kbd>）でコマンドを名前から探せます。キーを個別に変えるには<span class="menu">設定 › ショートカット</span>を開きます。</p>
+          <h3>単位</h3>
+          <p>新しいドキュメントは、コンピューターの地域が米国ならフィート・インチ、それ以外ならミリメートルで始まります。自分で決めるには<span class="menu">設定 › 一般 › 新しいドキュメントの単位</span>を使います。開いたファイルは、そのファイルの単位のままです。</p>
+          <ul>
+            <li>フィート・インチのドキュメントでは、<code>12'-6"</code>、<code>8"</code>、<code>1/2"</code>のように長さを入力します。数だけならフィートです。<code>mm</code>や<code>m</code>を付ければ、どのドキュメントでもメートル法で入力できます。</li>
+            <li>最初の大きさも単位に合わせます。新しい壁の厚さは8"か200 mm、新しいドアは36" × 84"か900 × 2100 mmです。</li>
+            <li>このマニュアルの手順はミリメートルです。アプリの中のチュートリアルは、ドキュメントの単位に合った数を示します。</li>
+          </ul>
+          <h3>手持ちの<wbr />ファイルを<wbr />開く</h3>
+          <p>ファイルをウィンドウにドラッグするか、<span class="menu">ファイル › 開く…</span>（<kbd>⌘O</kbd>、Windowsは<kbd>Ctrl+O</kbd>）を選びます。DWG・DXF・SKP・3DM・RVT・IFC・PDFをそのまま開けます。</p>
+          <ul>
+            <li>ほかの形式のファイルを開くと、何を読み込んだかをカードで知らせ、形式に合わせて図面・モデリング・BIMのどれかで開きます。</li>
+            <li>PDFは線・塗り・文字として入ります。大きさは用紙どおりなので、実寸に合わせて拡大してください。</li>
+            <li>サンプルは、スタート画面の<b>サンプルを見る</b>か<span class="menu">ファイル › サンプル集…</span>で選びます。選んだものは新しいドキュメントとして開きます。</li>
+          </ul>
+          <h3>保存</h3>
+          <p><kbd>⌘S</kbd>（<kbd>Ctrl+S</kbd>）で保存します。最初に名前を付けると、1つの設計ソースファイル（.sdz）になります。2D図面・3Dモデル・建物モデル・シートがすべてこの中に入ります。</p>
+          <ul>
+            <li>ほかの形式で渡すには、<span class="menu">ファイル › 名前を付けて保存…</span>（<kbd>⇧⌘S</kbd>、Windowsは<kbd>Ctrl+Shift+S</kbd>）か<span class="menu">ファイル › 書き出し…</span>（<kbd>⇧⌘E</kbd>、Windowsは<kbd>Ctrl+Shift+E</kbd>）を使います。</li>
+            <li>印刷もPDFも、<span class="menu">ファイル › 出力…</span>（<kbd>⌘P</kbd>、Windowsは<kbd>Ctrl+P</kbd>）の1つのウィンドウで行います。図面枠がいくつもある図面は<b>図面枠ごとに1ページ</b>に設定されていて、複数ページの1つのPDFになります。図面に保存されたページ設定（用紙・縮尺・印刷スタイル）もそのまま使います。</li>
+            <li>保存先は書類フォルダーから始まり、既存のファイルを上書きする前に一度確認します。</li>
+          </ul>
+          <p>新しい版が出るとアプリが知らせます。Macでは新しい版を裏でダウンロードし、<b>今すぐ更新</b>を押すと、変更したドキュメントを保存するか確認してから終了し、新しい版に入れ替えて開き直します（1.4.0から）。開き直したあと、ダウンロードフォルダーに残ったインストール用ファイル（dmg・zip）をゴミ箱に入れるか確認します。<b>アプリケーション</b>フォルダーに入れずにディスクイメージから直接開いたアプリは入れ替えられず、代わりに<b>ダウンロード</b>が出ます。Microsoft Storeから入れたアプリはストアが更新します。Windowsでインストーラーか.zipから入れたアプリは、1.7.2から<b>今すぐ更新</b>を押すと新しい版をダウンロードして入れ替えます（1.7.1以前の.zip版は、一度だけ新しくダウンロードしてください）。</p>
+        </section>
+
+        <section>
+          <h2 id="screen">画面の<wbr />見方</h2>
+          <p>上から順に、<b>上のバー</b>、中央に<b>ツールバー・ブラウザー・ビューポート・プロパティパネル</b>、その下に<b>コマンドライン</b>と<b>ステータスバー</b>があります。</p>
+          <figure><div class="window dark"><img src="../assets/manual/cad/ja/screen.webp" loading="lazy" width="1600" height="1004" alt="サンプル「木造オフィス」を開いた画面。左にツールバーとブラウザー、中央に3Dビューポート、右にプロパティパネル、下にコマンドライン"></div><figcaption>サンプル「木造オフィス」でドアを1つ選んだ画面。ビューポートに寸法と位置が数字で出て、プロパティパネルにそのドアの値が出ます。</figcaption></figure>
+          <ul>
+            <li><b>上のバー</b> — 左はドキュメント名と、元に戻す・やり直し。中央は3つの作業（<b>図面</b>・<b>モデリング</b>・<b>BIM</b>）と2つの切り替え（<b>レンダリング</b>・<b>ノード</b>）。右は<b>検索</b>、ブラウザーとプロパティパネルを開閉するボタン、ご意見のボタンです。</li>
+            <li><b>ワークスペース</b> — 図面・モデリング・BIMは別々のプログラムではなく、ツールのまとまりです。モデルは1つで、どこで作ったものもそこに入ります。切り替えてもショートカットとマウスの操作は変わりません。検索（<kbd>⌘K</kbd>）の<b>全ツール</b>で<b>すべてのワークスペース</b>を選ぶと、すべてのツールが一目で見えます。</li>
+            <li><b>レンダリング</b>と<b>ノード</b> — 作業から離れず、横に開きます。<b>レンダリング</b>をオンにすると、編集中のビューの右に材質と光の入った画像が並び、編集と視点に付いてきます。<b>拡大表示</b>で中央全体を使い、<kbd>Esc</kbd>で戻ります。<b>視点を固定</b>はレンダリングの視点だけを止めます。<b>ノード</b>をオンにすると、ビューの下にノードエディターが開きます。もう一度押すと閉じます。</li>
+            <li><b>ツールバー</b> — 左に、いまのワークスペースのツールが名前付きで並びます。下の<b>たたむ</b>でアイコンだけになります。そのすぐ上に<b>全ツール</b>（検索の同じ画面が開きます）と<b>設定</b>があります。</li>
+            <li><b>ブラウザー</b> — ツールバーの隣で、モデルを<b>空間</b>・<b>種類</b>・<b>アウトライナー</b>で一覧します。上のアイコンのタブ（名前はアイコンの下）で、レイヤー、ビューとシート、ライブラリ、マテリアルに切り替えます。</li>
+            <li><b>ビューのタブ</b> — 3D・平面・断面・シートは、ビューポートの上にタブで開きます。隣の<b>+</b>で新しいビューを開きます。モジュールもここにタブで開きます。ブラウザーの<b>ビュー</b>にある<b>モジュール</b>か、<kbd>⌘K</kbd>で名前から開きます。</li>
+            <li><b>プロパティパネル</b> — 右に、選んだものの値が出ます。何も選んでいないときは<b>次の作業</b>が先に出て、確認することのあるモジュールと、いまのビューでよくする作業が並びます。平面では<b>壁を描く</b>・<b>ドアを入れる</b>・<b>窓を入れる</b>・<b>断面を作成</b>・<b>このビューをPDFに</b>・<b>図面セットを作成</b>がそれぞれワンクリックです。いまのビューとドキュメントの設定は、下の<b>ビュー設定</b>にたたんであります。10分チュートリアルのような進行中の作業はいつも一番上に出て、パネルを閉じるとビューポートの左下にカードで残ります。要素を1つ選んで下の<b>履歴</b>を開くと、いつ作られ、何が変わり、誰が変えたか、最後の変更は何かが新しい順に出ます（1.4.0から）。ファイルを開いてからの変更の記録はファイルに保存されず、ファイルには要素ごとの最後の変更だけが残ります。</li>
+            <li><b>コマンドライン</b> — ウィンドウの下の1行です。どこで入力しても文字はここに入り、コマンドの質問と選択肢もここに出ます。コマンドを実行していないときに何かを選ぶと、それに合うツールがここに出ます。立体の面ならスケッチとプッシュ、エッジならフィレットと面取りです。</li>
+            <li><b>ステータスバー</b> — 一番下です。スナップや直交などの作図補助、座標、いまのレイヤーと階、要素の数が出ます。</li>
+          </ul>
+          <p>空のドキュメントは、両側のパネルをたたんだ広いビューポートで始まります。何かを描くとブラウザーが、何かを選ぶとプロパティパネルが開きます。ウィンドウ幅が1440以下のノートパソコンでは、ブラウザーはたたんだまま始まります（上のバーのブラウザーボタンで開きます）。<kbd>⌘0</kbd>（<kbd>Ctrl+0</kbd>）を押すと、枠をすべて隠してビューポートだけを見られます。</p>
+          <h3>検索 — ⌘K</h3>
+          <p><kbd>⌘K</kbd>（<kbd>Ctrl+K</kbd>）を押すか上のバーの<b>検索</b>を押して、知っている名前を入力します。正式な名前でも略称でも見つかり、<kbd>Enter</kbd>でコマンドが始まります。どのコマンドにも、何をするかの1行と分類が付きます。検索欄の下にはタブが2つあります。<b>検索</b>はほかのソフトでの名前も知っています。<b>全ツール</b>はいまのワークスペースのツールで、<b>すべてのワークスペース</b>を選ぶと全部出ます。どちらのタブでも、入力した文字で一覧が絞られます。</p>
+          <figure><div class="window dark"><img src="../assets/manual/cad/ja/palette.webp" loading="lazy" width="1174" height="1030" alt="検索に「寸法」と入力した画面。寸法のコマンドが並び、一番上に説明が付いている"></div><figcaption>検索に「寸法」と入力したところ。↑↓で選び、Enterで実行します。</figcaption></figure>
+          <h3>PDFをひと息で — この<wbr />ビューを<wbr />PDFに</h3>
+          <p><b>このビューをPDFに</b>は用紙と縮尺だけをたずね、いま見ている平面・断面・立面・3Dビューをシートに置いてPDFを書き出します。元に戻すを1回押せばシートは消え、同じビューをもう一度書き出すとそのシートが更新されます。同じウィンドウで<b>図面セット</b>を選ぶと、全階の平面、4つの立面、断面を同じ縮尺で1枚ずつシートに置き、1つのPDFにします。ドア・窓・部屋があれば集計表のシートも加わります（1.3.13から）。<b>次の作業</b>、出力ウィンドウの上部、<b>ファイル</b>メニュー、<kbd>⌘K</kbd>から使えます。</p>
+          <h3>いまの<wbr />コマンドの<wbr />使い方 — F1</h3>
+          <p>コマンドの途中で<kbd>F1</kbd>を押します。<b>コマンドヘルプ</b>ウィンドウが、いまのコマンドの使い方を3行で示し、いま何を聞いているか、どの選択肢があるかを見せます。ツールのボタンにポインターを合わせると、何をするかが1行で出ます。</p>
+          <figure><div class="window dark"><img src="../assets/manual/cad/ja/f1.webp" loading="lazy" width="1448" height="805" alt="線コマンドの途中で開いたコマンドヘルプ。現在のコマンドの欄に使い方が3行ある"></div><figcaption>線を描く途中でF1を押したところ。</figcaption></figure>
+        </section>
+
+        <section>
+          <h2 id="guides">手順</h2>
+          <p>2Dだけ、3Dから、BIMから、組み合わせて。4つの進め方を最初から最後までたどります。どこから始めても同じファイルの中で作業が続きます。図はすべて実際のアプリの画面です。</p>
+          <div class="g-index"><div><b>4つの進め方</b><a href="#g-2d">2D図面を描く</a><a href="#g-3d">3Dモデルを作る</a><a href="#g-bim">BIMで家を1軒建てる</a><a href="#g-mix">3Dのかたまりを建物に変え、平面に寸法を入れる</a></div></div>
+          <article class="guide" id="g-2d" data-script="flow_manual_01_d2_plan" data-digest="0369e47b5d12">
+            <div class="g-kicker">2D</div>
+            <h3>2D図面を<wbr />描く</h3>
+            <p class="g-lead">8 × 6 mの部屋を描き、寸法と文字を入れて、出力ウィンドウまで進みます。コマンド名を入力して<kbd>Enter</kbd>を押す進め方です。</p>
+            <ol class="g-steps">
+              <li data-mark="시작"><p>スタート画面で<b>図面</b>を押すと、空の図面が開きます。「何を作りますか?」が出ていなければ、<b>空の図面</b>を押します。</p></li>
+              <li data-mark="외곽"><p><kbd>REC</kbd>と入力して<kbd>Enter</kbd>を押します。最初の角に<kbd>0,0</kbd>と入力して<kbd>Enter</kbd>、反対の角に<kbd>@8000,6000</kbd>と入力して<kbd>Enter</kbd>を押すと、幅8000 mm、高さ6000 mmの長方形ができます。入力した文字はウィンドウの下のコマンドラインに入ります。</p></li>
+              <li data-mark="벽 두께"><p><kbd>O</kbd>と入力して<kbd>Enter</kbd>を押し、オフセットの距離<kbd>200</kbd>を入力して<kbd>Enter</kbd>を押します。長方形をクリックしてから内側を一度クリックすると、200 mm内側に平行な長方形ができます。<kbd>Enter</kbd>で終わります。</p><figure><div class="window dark"><img src="../assets/manual/cad/ja/g-2d-offset.webp" loading="lazy" width="1600" height="1004" alt="8000 × 6000の長方形と、200内側にオフセットしたもう1つの長方形がある図面"></div></figure></li>
+              <li data-mark="치수"><p><kbd>DLI</kbd>と入力して<kbd>Enter</kbd>を押します。下の辺の左端と右端を順にクリックし、寸法線を置く場所をクリックします。もう一度<kbd>DLI</kbd>を実行し、右の辺の下端と上端をクリックして縦の寸法も入れます。</p></li>
+              <li data-mark="글자"><p><kbd>DT</kbd>と入力して<kbd>Enter</kbd>を押し、文字を置く場所をクリックします。高さ<kbd>300</kbd>を入力して<kbd>Enter</kbd>、回転角度はそのまま<kbd>Enter</kbd>を押します。<kbd>リビング</kbd>と入力して<kbd>Enter</kbd>を2回押すと文字が入ります。</p></li>
+              <li data-mark="범위"><p><kbd>Z</kbd>と入力して<kbd>Enter</kbd>、続けて<kbd>E</kbd>と<kbd>Enter</kbd>を押します。描いたもの全体がウィンドウに収まります。</p><figure><div class="window dark"><img src="../assets/manual/cad/ja/g-2d-done.webp" loading="lazy" width="1600" height="1004" alt="8000と6000の寸法、文字「リビング」が入った部屋の図面"></div></figure></li>
+              <li data-mark="출력"><p><kbd>⌘P</kbd>（<kbd>Ctrl+P</kbd>）で出力ウィンドウを開きます。中央のプレビューは、PDFになる内容と同じです。右で<b>出力先</b>、<b>範囲</b>、<b>用紙・縮尺</b>、<b>線と色</b>を順に決めます。</p><figure><div class="window dark"><img src="../assets/manual/cad/ja/g-2d-output.webp" loading="lazy" width="1600" height="1004" alt="中央にプレビュー、右に設定カードがある出力ウィンドウ"></div></figure></li>
+            </ol>
+            <div class="tbl">
+              <table>
+                <thead><tr><th>ここで使ったコマンド</th><th>使い方</th></tr></thead>
+                <tbody>
+                  <tr><td>長方形 <kbd>REC</kbd></td><td>1つ目の角をクリックします → 反対側の角をクリックすると長方形が描かれます → 大きさを指定するには、角の代わりに@横,縦を入力してEnterを押します</td></tr>
+                  <tr><td>オフセット <kbd>O</kbd></td><td>オフセットする距離を入力してEnterを押します → オフセットするオブジェクトをクリックし、オフセットする側をクリックします → 別のオブジェクトで繰り返し、Enterで終了します</td></tr>
+                  <tr><td>水平・垂直寸法 <kbd>DLI</kbd></td><td>測る1点目をクリックします → 2点目をクリックします → 寸法線を置く位置をクリックします</td></tr>
+                  <tr><td>文字 <kbd>DT</kbd></td><td>文字の始点をクリックします → 高さと回転角度を入力するか、Enterで次へ進みます → 文字を入力してEnterを押し、空の行でもう一度Enterを押します</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="g-tips"><b>知っておくと便利</b><ul><li>コマンドは正式な名前でも実行できます。<kbd>RECTANG</kbd>や<kbd>DIMLINEAR</kbd>と入力して<kbd>Enter</kbd>を押してください。</li><li>コマンドの途中で<kbd>F1</kbd>を押すと、使い方が3行で出ます。</li><li>寸法は最初、ミリメートルの整数で出ます。描いた寸法を選び、プロパティパネルの<b>寸法の単位</b>で<kbd>0.0</kbd> · <kbd>0.00</kbd>（小数2桁まで）、<kbd>ft-in</kbd>（フィート・インチ）、<kbd>in</kbd>（インチ）を選ぶと、ドキュメントのすべての寸法が変わります。<kbd>⌘Z</kbd>1回で元に戻ります。</li><li><kbd>⌘S</kbd>（<kbd>Ctrl+S</kbd>）で保存します。ほかの形式で渡すには<span class="menu">ファイル › 名前を付けて保存…</span>か<span class="menu">ファイル › 書き出し…</span>を使います。</li></ul></div>
+          </article>
+          <article class="guide" id="g-3d" data-script="flow_manual_02_m3d_mass" data-digest="8b80151c4902">
+            <div class="g-kicker">3D</div>
+            <h3>3Dモデルを<wbr />作る</h3>
+            <p class="g-lead">長方形を描いて持ち上げ、8 × 6 × 4 mの箱を作ります。真ん中に穴を開け、マテリアルを付けます。ツールはどれも1キーです。</p>
+            <ol class="g-steps">
+              <li data-mark="시작"><p>スタート画面で<b>モデリング</b>を押すと、空の3Dモデルが開きます。「何を作りますか?」が出ていなければ、<b>空の3Dモデル</b>を押します。</p></li>
+              <li data-mark="사각형"><p><kbd>R</kbd>を押して地面の原点をクリックします。<kbd>8000,6000</kbd>と入力して<kbd>Enter</kbd>を押すと、幅8 m、奥行き6 mの面ができます。</p></li>
+              <li data-mark="상자"><p><kbd>P</kbd>を押して面をクリックし、ポインターを少し上へ動かします。<kbd>4000</kbd>と入力して<kbd>Enter</kbd>を押すと、面が4 m上がって箱になります。<kbd>Space</kbd>で選択ツールに戻ります。</p><figure><div class="window dark"><img src="../assets/manual/cad/ja/g-3d-box.webp" loading="lazy" width="1600" height="1004" alt="長方形の面を4 m持ち上げて作った箱"></div></figure></li>
+              <li data-mark="뚫기"><p><kbd>R</kbd>を押して上の面の1点をクリックし、<kbd>4000,2000</kbd>と入力して<kbd>Enter</kbd>を押します。<kbd>P</kbd>を押していま描いた面をクリックし、ポインターを下へ動かして<kbd>4000</kbd>と入力し、<kbd>Enter</kbd>を押します。面が底まで抜けて穴になります。<kbd>Space</kbd>でツールを終えます。</p><figure><div class="window dark"><img src="../assets/manual/cad/ja/g-3d-hole.webp" loading="lazy" width="1600" height="1004" alt="上の面から底まで長方形の穴を開けた箱"></div></figure></li>
+              <li data-mark="그룹"><p>箱の面をすばやく3回クリックすると、つながった面とエッジがすべて選ばれます。<kbd>⌘K</kbd>（<kbd>Ctrl+K</kbd>）を押し、<kbd>グループを作成</kbd>と入力して<kbd>Enter</kbd>を押すと、1つのグループになります。</p></li>
+              <li data-mark="재질"><p><kbd>Space</kbd>を押してから<kbd>B</kbd>を押すと、左にマテリアルのパネルが開きます。<b>レンガ</b>を選び、箱の正面をクリックして付けます。<kbd>Space</kbd>で終わります。</p><figure><div class="window dark"><img src="../assets/manual/cad/ja/g-3d-paint.webp" loading="lazy" width="1600" height="1004" alt="穴の開いた箱にレンガのマテリアルを付けた画面"></div></figure></li>
+            </ol>
+            <div class="tbl">
+              <table>
+                <thead><tr><th>ここで使ったコマンド</th><th>使い方</th></tr></thead>
+                <tbody>
+                  <tr><td>長方形 <kbd>R</kbd></td><td>1つ目の角をクリックします → 反対側の角をクリックします — 横,縦を入力してEnterでもかまいません → 閉じた四角形はすぐに面になります</td></tr>
+                  <tr><td>プッシュ/プル <kbd>P</kbd></td><td>押し引きする面をクリックします → 動かしてクリックするか、距離を入力してEnterを押します → 続けてすぐに距離を入力し直すと、直前の値が修正されます</td></tr>
+                  <tr><td>グループを作成</td><td>まとめる形状を選択します → コマンドを実行すると、選択したものがグループになります → グループをダブルクリックすると、中に入って編集できます</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="g-tips"><b>知っておくと便利</b><ul><li>グループをダブルクリックすると中に入って編集でき、<kbd>Esc</kbd>で外に出ます。</li><li>右ボタンでドラッグすると視点が回り、<kbd>Shift</kbd>を押しながら右ボタンでドラッグすると画面が動きます。スクロールでポインターの位置を中心に拡大・縮小します。</li><li>いまの操作は<kbd>⌘Z</kbd>（<kbd>Ctrl+Z</kbd>）で元に戻せます。</li></ul></div>
+          </article>
+          <article class="guide" id="g-bim" data-script="flow_manual_03_bim_house" data-digest="115ab16b79f4">
+            <div class="g-kicker">BIM</div>
+            <h3>BIMで<wbr />家を<wbr />1軒建てる</h3>
+            <p class="g-lead">壁・ドア・窓・床・屋根・部屋を置いて8 × 6 mの家を作り、断面線を描いて断面を開きます。ツールはどれも2文字です。</p>
+            <ol class="g-steps">
+              <li data-mark="시작"><p>スタート画面で<b>BIM</b>を押します。1Fと2Fの階ができ、1F平面のタブが開きます。「何を作りますか?」が出ていなければ、<b>新しい建築プロジェクト</b>を押します。</p></li>
+              <li data-mark="외벽"><p><kbd>WA</kbd>を押して家の四隅を順にクリックし、最初の点をもう一度クリックして閉じます。<kbd>Esc</kbd>を2回押します。1回目で壁の連続が終わり、2回目でツールが終わります。</p><figure><div class="window dark"><img src="../assets/manual/cad/ja/g-bim-walls.webp" loading="lazy" width="1600" height="1004" alt="1F平面で4枚の壁に囲まれた8 × 6 mの家"></div></figure></li>
+              <li data-mark="문과 창"><p><kbd>DR</kbd>を押して下の壁をクリックし、ドアを置きます。<kbd>Esc</kbd>のあと<kbd>WN</kbd>を押し、上の壁を2か所クリックして窓を2つ置きます。<kbd>Esc</kbd>でツールを終えます。</p></li>
+              <li data-mark="3D 로 보기"><p>平面タブの隣の<b>3D</b>タブを押すと、いま描いた壁・ドア・窓が立ち上がって見えます。平面と3Dは1つのモデルなので、どちらで直しても両方に反映されます。</p></li>
+              <li data-mark="바닥과 지붕"><p><b>1F平面</b>タブを押して平面に戻ります。<kbd>FL</kbd>を押して壁の外側の四隅を順にクリックし、<kbd>Enter</kbd>を押すと床ができます。<kbd>Esc</kbd>のあと<kbd>RF</kbd>を押し、同じ四隅をクリックして<kbd>Enter</kbd>を押すと、壁の上に屋根が載ります。<kbd>Esc</kbd>でツールを終えます。</p></li>
+              <li data-mark="실"><p><kbd>RM</kbd>を押して壁の内側をクリックすると部屋ができます。<kbd>Esc</kbd>でツールを終えます。</p><figure><div class="window dark"><img src="../assets/manual/cad/ja/g-bim-plan.webp" loading="lazy" width="1600" height="1004" alt="ドア1つ、窓2つ、部屋が入った1F平面"></div></figure></li>
+              <li data-mark="단면"><p><kbd>VSE</kbd>と入力して<kbd>Enter</kbd>を押し、家の左の外側と右の外側をクリックして、家を横切る断面線を描きます。<kbd>Esc</kbd>のあと断面線をダブルクリックすると、断面のタブが開きます。</p><figure><div class="window dark"><img src="../assets/manual/cad/ja/g-bim-section.webp" loading="lazy" width="1600" height="1004" alt="断面線をダブルクリックして開いた断面ビュー"></div></figure></li>
+            </ol>
+            <div class="tbl">
+              <table>
+                <thead><tr><th>ここで使ったコマンド</th><th>使い方</th></tr></thead>
+                <tbody>
+                  <tr><td>壁 <kbd>WA</kbd></td><td>壁の始点をクリックします → 次の点をクリックします — 方向を決めて長さを入力してもかまいません → 続けて描き、Enterで終了します</td></tr>
+                  <tr><td>ドア <kbd>DR</kbd></td><td>ドアを入れる壁の上の位置をクリックします → ほかの位置も続けてクリックします → Enterで終了します</td></tr>
+                  <tr><td>窓 <kbd>WN</kbd></td><td>窓を入れる壁の上の位置をクリックします → ほかの位置も続けてクリックします → Enterで終了します</td></tr>
+                  <tr><td>スラブ <kbd>FL</kbd></td><td>「壁の外形」オプションを選ぶと、壁に沿ってすぐに作成されます → 自分で描くには、輪郭の点をクリックし、1点目をもう一度クリックします → Enterを押すとスラブが作成されます</td></tr>
+                  <tr><td>屋根 <kbd>RF</kbd></td><td>「壁の外形」オプションを選ぶと、壁に沿ってすぐに作成されます → 自分で描くには、輪郭の点をクリックし、1点目をもう一度クリックします → Enterを押すと屋根が作成されます</td></tr>
+                  <tr><td>部屋 <kbd>RM</kbd></td><td>「名前」オプションで室名を指定します → 部屋にする区画の内側をクリックします — 面積も表示されます → Enterで終了します</td></tr>
+                  <tr><td>断面ビュー <kbd>VSE</kbd></td><td>切断線の始点をクリックします → 終点をクリックします — 見る向きはオプションで変更します → 引いた切断線をダブルクリックすると断面ビューが開きます</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="g-tips"><b>知っておくと便利</b><ul><li>ビューのタブの隣の<b>+</b>で、ほかの階の平面、断面、立面、集計表をタブで開けます。</li><li>壁をクリックすると、長さと隣の壁までの距離が数字で出ます。数字をクリックして値を入力すると壁が動き、つながった壁・部屋・寸法も付いてきます。</li><li>ツールは左のツールバーのボタンでも選べます。名前から探すには<kbd>⌘K</kbd>（<kbd>Ctrl+K</kbd>）を押します。</li></ul></div>
+          </article>
+          <article class="guide" id="g-mix" data-script="flow_manual_04_mass_to_bim" data-digest="7d74514bd61a">
+            <div class="g-kicker">組み合わせ</div>
+            <h3>3Dのかたまりを<wbr />建物に<wbr />変え、平面に<wbr />寸法を<wbr />入れる</h3>
+            <p class="g-lead">先に3Dで形を決め、それを壁・床・屋根に変えてから、平面に寸法を入れます。モデルは1つで、どこで作っても同じモデルに加わります。</p>
+            <ol class="g-steps">
+              <li data-mark="시작"><p>スタート画面で<b>モデリング</b>を押すと、空の3Dモデルが開きます。「何を作りますか?」が出ていなければ、<b>空の3Dモデル</b>を押します。</p></li>
+              <li data-mark="덩어리"><p><kbd>R</kbd>を押して地面の原点をクリックし、<kbd>8000,6000</kbd>と入力して<kbd>Enter</kbd>を押します。<kbd>P</kbd>を押して面をクリックし、ポインターを上へ動かして<kbd>6600</kbd>と入力し、<kbd>Enter</kbd>を押すと、2階分の高さのかたまりになります。<kbd>Space</kbd>でツールを終えます。</p><figure><div class="window dark"><img src="../assets/manual/cad/ja/g-mix-mass.webp" loading="lazy" width="1600" height="1004" alt="8 × 6 mの底面を6.6 m持ち上げたかたまり"></div></figure></li>
+              <li data-mark="BIM"><p>かたまりの面をすばやく3回クリックして全体を選びます。<kbd>⌘K</kbd>（<kbd>Ctrl+K</kbd>）を押し、<kbd>BIMに変換</kbd>と入力して<kbd>Enter</kbd>を押します。階高を聞かれたら<kbd>Enter</kbd>で、すすめられた3300を受け入れます。階ごとに壁と床が、一番上に屋根ができます。<kbd>Space</kbd>で選択ツールに戻ります。</p><figure><div class="window dark"><img src="../assets/manual/cad/ja/g-mix-bim.webp" loading="lazy" width="1600" height="1004" alt="かたまりが2階分の壁・床・屋根に変わった3D画面"></div></figure></li>
+              <li data-mark="평면"><p><kbd>⌘K</kbd>（<kbd>Ctrl+K</kbd>）を押し、<kbd>平面ビュー</kbd>と入力して<kbd>Enter</kbd>を押すと、1F平面のタブが開きます。</p></li>
+              <li data-mark="치수"><p><kbd>⌘K</kbd>（<kbd>Ctrl+K</kbd>）を押し、<kbd>寸法</kbd>と入力して<kbd>Enter</kbd>を押します。下の壁の外側の面をクリックし、寸法線を置く場所をクリックすると8000と出ます。<kbd>Esc</kbd>で終わります。</p><figure><div class="window dark"><img src="../assets/manual/cad/ja/g-mix-dim.webp" loading="lazy" width="1600" height="1004" alt="下の壁の外側の面を測って8000の寸法を入れた1F平面"></div></figure></li>
+            </ol>
+            <div class="tbl">
+              <table>
+                <thead><tr><th>ここで使ったコマンド</th><th>使い方</th></tr></thead>
+                <tbody>
+                  <tr><td>長方形 <kbd>R</kbd></td><td>1つ目の角をクリックします → 反対側の角をクリックします — 横,縦を入力してEnterでもかまいません → 閉じた四角形はすぐに面になります</td></tr>
+                  <tr><td>プッシュ/プル <kbd>P</kbd></td><td>押し引きする面をクリックします → 動かしてクリックするか、距離を入力してEnterを押します → 続けてすぐに距離を入力し直すと、直前の値が修正されます</td></tr>
+                  <tr><td>BIMに変換</td><td>変換するソリッドを選択してEnterを押します → 階高を入力してEnterを押します — Enterだけなら提案値になります → 元のオブジェクトはマスのレイヤーに移して非表示にします — 「元のオブジェクトを残す」ならそのままです</td></tr>
+                  <tr><td>寸法</td><td>測る線や壁面をクリックします — 2点を順にクリックしてもかまいません → 寸法線を置く位置をクリックします → 続けて別の場所を測り、Enterで終了します</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="g-tips"><b>知っておくと便利</b><ul><li>変換したあと、元のかたまりはマスのレイヤーに隠してあります。<kbd>⌘K</kbd>（<kbd>Ctrl+K</kbd>）で<kbd>マスの表示切り替え</kbd>を実行すると、また見えます。</li><li>平面に入れた寸法や線はそのビューだけのものです。壁の面に付けた寸法は、壁を動かすと付いてきます。</li><li>2Dから始めても構いません。2D図面・3Dモデル・建物モデルは、1つのファイルの中で行き来できます。</li></ul></div>
+          </article>
+        </section>
+
+        <section>
+          <h2 id="assistant">Hyper AIを<wbr />使う</h2>
+          <p>ClaudeやCodexをすでに使っているなら、下の「AIエージェントの接続」のほうが簡単です。そのアプリで頼むだけで、APIキーも要りません。Hyper AIは、このアプリの中で作業するためのものです。ログインして自分のAPIキー（Claude・GPT・Gemini）を入れると使え、使った分の料金はそのAI会社に支払います。Hyper AIはモデルを読み、頼んだことを紫色の提案にします。</p>
+          <ol class="g-steps">
+            <li data-script="fixF2_05_signed_out_free_ai_panel"><p>プロパティパネルを開き、上の<b>Hyper AI</b>タブを押します。一番上のカードに2つの方法が出ます。<b>自分のAPIキー</b>の下の<b>Appleでサインイン</b>か<b>Googleでログイン</b>を押します。<b>ほかの方法でログイン</b>を押すと、残りの方法が出ます。</p><figure><div class="window dark"><img src="../assets/manual/cad/ja/ai-login.webp" loading="lazy" width="1184" height="1022" alt="Hyper AIパネル。カード「AIは使いやすい方法でお使いください。」に自分のAPIキーの欄とログインボタン、Claude・Codexに接続するボタンがある"></div><figcaption>ログイン前のHyper AIパネル。AIの使い方は2つです。</figcaption></figure></li>
+            <li><p>ログインすると、パネルの上に<b>自分のAIキー</b>カードが出ます。キーを持っている会社を<b>Claude</b>・<b>GPT</b>・<b>Gemini</b>から選び、その会社のAPIキーを2行の欄に貼り付けて（<b>貼り付け</b>ボタンも使えます）<b>保存</b>を押します。会社はキーの先頭（<kbd>sk-ant-</kbd> · <kbd>sk-</kbd> · <kbd>AIza</kbd>）から見分けます。キーがまだなければ、<b>キーを作成</b>でその会社のキーのページが開きます。キーはこのコンピューターのキーチェーンだけに保管するので、入力は一度だけです。保存すると、そのキーで使えるモデルを読み込み、カードの<b>モデル</b>で選べます。別の会社に変えると新しい会話になります（1.4.0から）。</p><figure><div class="window dark"><img src="../assets/manual/cad/ja/ai-key.webp" loading="lazy" width="1184" height="879" alt="ログイン後のHyper AIパネル。上の自分のAIキーカードにClaude・GPT・Geminiの選択、2行のキー欄、貼り付けと保存のボタンがある"></div><figcaption>ログイン後。自分のAIキーカードにキーを入れます。</figcaption></figure></li>
+            <li><p>パネルの下の欄にしてほしいことを書き、<b>送信</b>を押します。AIが作ったものは紫色の提案として画面に置かれ、ビューの下中央の提案カードに数とチェックの結果が出ます。<b>承認</b>を押したときだけモデルが変わり、<b>破棄</b>を押すと提案が消えます。すでにあるものの編集・移動・削除も提案になり、<b>破棄</b>で元に戻ります（1.3.12から）。</p><figure><div class="window dark shot-ex"><span class="shot-tag">例の画面</span><img src="../assets/manual/cad/ja/ai-proposal.webp" loading="lazy" width="1600" height="1004" alt="屋上に太陽光パネルを置くよう頼み、AIが104枚を紫色の提案として配置した画面。ビューの下中央の提案カードに承認と破棄のボタンがある"></div><figcaption>言葉で頼むと、結果は紫色の提案として残ります。この例の画面は、用意した会話で撮影しました。</figcaption></figure></li>
+          </ol>
+          <div class="g-tips"><b>知っておくと便利</b><ul><li>Hyper AIは、あなたのキーで、頼んだ内容をそのAI会社（Anthropic・OpenAI・Google）へ直接送ります。MCPでつないだいつものAIにはキーが要りません。</li><li>入力の代わりに話すこともできます。<b>送信</b>の隣のマイクを押すか<kbd>⌘⇧D</kbd>（Windowsは<kbd>Ctrl+Shift+D</kbd>）を押して話し、<kbd>Enter</kbd>で送ります。送らずに文字だけ残すにはマイクをもう一度押し、取り消すには<kbd>Esc</kbd>を押します。Macでは音声をコンピューターの中で文字に変え、音声を外へ送りません。WindowsではWindowsの音声入力（<kbd>Win+H</kbd>）が開きます。</li><li>AIの答えは間違うことがあります。確認してから承認してください。</li><li>ログインはHyperSeven Officeと同じアカウントです。</li></ul></div>
+        </section>
+
+        <section>
+          <h2 id="agents">AIエージェントの<wbr />接続（MCP）</h2>
+          <p>いつものClaude Code・Codex・Claudeデスクトップで頼むと、HyperSeven CADが描きます。MCPサーバーはアプリに入っているので、別にインストールするものはありません。HyperSevenのログインもAPIキーも要りません。</p>
+          <h3>最初に<wbr />一度だけ<wbr />接続する</h3>
+          <ol class="g-steps">
+            <li><p>スタート画面の<b>Claude · Codexに接続</b>を押します。作業中なら<span class="menu">ツール › Claude · Codexに接続…</span>で同じウィンドウが開きます。</p></li>
+            <li><p>このコンピューターにあるアプリごとに、接続ボタンが1行ずつあります。Claude CodeとCodexは、押すと何が変わるかを先に見せ、<b>設定に追加</b>を押すまで何も変わりません。追加したあとは<b>元に戻す</b>で外せます。Claudeデスクトップは、接続したあと完全に終了してから開き直してください。</p></li>
+            <li><p>そのアプリで頼みます。例文の隣の<b>コピー</b>を押して、貼り付けても構いません。</p></li>
+          </ol>
+          <p>そのアプリのほかの設定はそのまま残し、変更前の設定も控えを取ります。設定と一緒に使い方（スキル）も入るので、AIは単位やコマンドの調べ方を知っています。アプリを別のフォルダーへ移したときは<b>再接続</b>を押します。</p>
+          <h3>手動で<wbr />接続</h3>
+          <p>同じウィンドウの下にある<b>手動で接続</b>を開くと、このコンピューターに合ったコマンドと設定が<b>コピー</b>ボタン付きで出ます。Macのターミナルでは、次のどちらかを一度実行します。</p>
+          <pre class="code">claude mcp add hyperseven-cad -- "/Applications/HyperSeven CAD.app/Contents/MacOS/supercad" mcp</pre>
+          <pre class="code">codex mcp add hyperseven-cad -- "/Applications/HyperSeven CAD.app/Contents/MacOS/supercad" mcp</pre>
+          <h3>変更は<wbr />提案として<wbr />残る</h3>
+          <p>アプリのウィンドウが開いている間、エージェントはあなたが見ているのと同じドキュメントを編集します。作ったものは紫色の提案として残り、<b>承認</b>か<b>破棄</b>を選びます。すでにあるものの編集・移動・削除も提案です。編集した要素は新しい形が紫色で、元の形がその後ろに薄く見え、ビューの下中央の提案カードに「幅 1200 mm → 1800 mm」のように何が変わるかが出ます。エージェントが削除したものは、承認するまで半透明の紫色で残ります。<b>破棄</b>を押すと、すべて元に戻ります。1つの部品を直すと、それを共有するほかの部品も変わる場合は、いくつ変わるかを承認の前にカードで知らせます。下のステータスバーの緑の点は、AIがこのウィンドウに接続できる状態を示します。押すと接続のウィンドウが開きます。</p>
+          <h3>直す<wbr />場所を<wbr />指す</h3>
+          <p>画面で面かエッジを選び、「ここを20 mm広げて」のように頼みます。AIは、どの面やエッジが選ばれているかを知って編集します。アプリのウィンドウが閉じているときは、AIはファイル（.sdz・IFC・DWG・STEPなど）を書き出します。</p>
+        </section>
+
+        <section>
+          <h2 id="report">ご意見を<wbr />送る</h2>
+          <p>改善、ほしい機能、不具合を、使っているその場から短い言葉で送れます。いただいた内容は次の版に反映します。</p>
+          <ol>
+            <li>上のバーの右端の<b>吹き出し</b>を押します（<kbd>⌘⇧F</kbd>、Windowsは<kbd>Ctrl+Shift+F</kbd>。<span class="menu">ヘルプ › ご意見を送る…</span>、<kbd>⌘K</kbd>の「ご意見を送る」でも開きます）。</li>
+            <li>種類（<b>改善</b>・<b>機能の提案</b>・<b>不具合</b>）を選び、欄に書いて<b>送信</b>を押します。いまの画面の画像も送るには、チェックボックスをオンにします（オンにすると画像が見えます）。返信がほしいときはメールアドレスを書いてください（任意）。</li>
+            <li><b>受付番号</b>が出ます。インターネットにつながっていなければこのコンピューターに保管し、次にアプリを開いたときに送ります。対応が済むと、次にアプリを開いたときにお知らせします。</li>
+          </ol>
+          <p>一緒に送るのは、版、OS、ワークスペース、ツール、最近のコマンド、最後のメッセージとエラーです。図面ファイルは送りません。InstagramのDMやホームページからもご連絡いただけます（リンクはウィンドウの下にあります）。エラーや行き詰まりの自動報告（図面ファイルは含みません）は、<span class="menu">設定 › 一般</span>でオフにできます。</p>
+        </section>
+
+        <section>
+          <h2 id="keys">ショートカット</h2>
+          <p>どの操作方式でも同じキーです。Macのキーを先に、Windowsのキーをかっこの中に書きました。ツールを選ぶ文字は方式ごとに違います。<a href="#start">キー・マウスの操作方式を選ぶ</a>をご覧ください。</p>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>動作</th><th>キー</th></tr></thead>
+              <tbody>
+                <tr><td>検索</td><td><kbd>⌘K</kbd>（<kbd>Ctrl+K</kbd>）</td></tr>
+                <tr><td>コマンドヘルプ</td><td><kbd>F1</kbd></td></tr>
+                <tr><td>新規・開く</td><td><kbd>⌘N</kbd>・<kbd>⌘O</kbd>（<kbd>Ctrl+N</kbd>・<kbd>Ctrl+O</kbd>）</td></tr>
+                <tr><td>保存・名前を付けて保存</td><td><kbd>⌘S</kbd>・<kbd>⇧⌘S</kbd>（<kbd>Ctrl+S</kbd>・<kbd>Ctrl+Shift+S</kbd>）</td></tr>
+                <tr><td>書き出し・出力</td><td><kbd>⇧⌘E</kbd>・<kbd>⌘P</kbd>（<kbd>Ctrl+Shift+E</kbd>・<kbd>Ctrl+P</kbd>）</td></tr>
+                <tr><td>元に戻す</td><td><kbd>⌘Z</kbd>（<kbd>Ctrl+Z</kbd>）</td></tr>
+                <tr><td>タブを閉じる</td><td><kbd>⌘W</kbd>（<kbd>Ctrl+W</kbd>）</td></tr>
+                <tr><td>開いているドキュメントを切り替え（前・次）</td><td><kbd>⇧⌘[</kbd>・<kbd>⇧⌘]</kbd>（<kbd>Ctrl+Shift+[</kbd>・<kbd>Ctrl+Shift+]</kbd>）</td></tr>
+                <tr><td>設定</td><td><kbd>⌘,</kbd>（<kbd>Ctrl+,</kbd>）</td></tr>
+                <tr><td>集中モード</td><td><kbd>⌘0</kbd>（<kbd>Ctrl+0</kbd>）</td></tr>
+                <tr><td>ご意見を送る</td><td><kbd>⌘⇧F</kbd>（<kbd>Ctrl+Shift+F</kbd>）</td></tr>
+                <tr><td>Hyper AIに音声で入力</td><td><kbd>⌘⇧D</kbd>（<kbd>Ctrl+Shift+D</kbd>）</td></tr>
+                <tr><td>決定・1段階戻る</td><td><kbd>Enter</kbd>・<kbd>Esc</kbd></td></tr>
+                <tr><td>基準軸に固定（線・移動・コピー）・3Dで回転軸を選ぶ</td><td><kbd>→</kbd> X・<kbd>←</kbd> Y・<kbd>↑</kbd> Z（3D）・<kbd>↓</kbd> 解除</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>マウスと<wbr />トラックパッド</h3>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>操作</th><th>働き</th></tr></thead>
+              <tbody>
+                <tr><td>スクロール（ホイール・トラックパッドは2本指）</td><td>ポインターの位置を中心に拡大・縮小</td></tr>
+                <tr><td>右ドラッグ</td><td>3Dではどの方式でも視点を回転（1.4.0から）。平面と2Dでは画面を移動</td></tr>
+                <tr><td><kbd>Shift</kbd>+右ドラッグ</td><td>3Dで画面を移動</td></tr>
+                <tr><td>中ドラッグ（ホイールを押したまま）</td><td>3Dでは、コマンド形式と2文字形式は画面を移動、1キー形式と曲面形式は視点を回転（<kbd>Shift</kbd>で入れ替わります）。平面と2Dでは画面を移動</td></tr>
+                <tr><td>何もない場所から左ドラッグ</td><td>囲んで選択。左から右は完全に入ったものだけ、右から左は枠にかかったものも選びます</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section>
+          <h2 id="next">これから</h2>
+          <div class="callout blue"><p>コマンドごとの使い方をまとめたコマンド一覧と、図面セット・出力・ファイルの受け渡しの詳しい手順を準備しています。それまでは、作業中の<kbd>F1</kbd>と、名前から探す<kbd>⌘K</kbd>（<kbd>Ctrl+K</kbd>）がいちばん早い助けになります。機能の概要は<a href="cad.html">CAD</a>のページをご覧ください。</p></div>
+          <p>본 제품은 한컴의 HWP 문서 파일(.hwp) 공개 문서를 참고하여 개발하였습니다.（本製品は、Hancomが公開しているHWP文書ファイル（.hwp）の文書を参考に開発しました。）</p>
+        </section>
+      </article>
+    </div>
+  </main>
+
+
+  <footer id="footer">
+    <div class="wrap">
+      <div>
+        <a class="brand" href="index.html"><svg class="logo" role="img" aria-label="HyperSeven Labs" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 871 94.2" width="871" height="94.2" data-hs7="still"><g class="hs7" transform="translate(0 0) scale(1.03975)" data-front="#111318" data-back="#F2481D"><path class="hs7-front" d="M0 0L58 0L50.36 18L0 18Z" fill="#111318"/><path class="hs7-stem" d="M58 0L69.91 18L48.69 68L29.14 68Z" fill="#F2481D"/></g><path transform="translate(84.29 70.7)" fill="#111318" d="M5.37 0H21.97V-28.61H50.39V0H66.99V-70.7H50.39V-42.19H21.97V-70.7H5.37Z M84.01 19.92C96.41 19.92 102.46 13.87 105.39 5.18L125.51 -53.03H108.13L98.07 -14.94H97.48L87.42 -53.03H70.24L89.09 1.86L88.5 3.52C87.03 7.03 84.98 7.32 82.25 7.32C80.3 7.32 77.95 7.32 75.8 7.13V19.63C77.95 19.82 80.88 19.92 84.01 19.92Z M128.86 19.92H145.36V-8.59H145.75C147.8 -3.81 152.49 0.78 160.69 0.78C172.41 0.78 181.89 -8.5 181.89 -26.46C181.89 -45.12 171.93 -53.71 160.69 -53.71C152.3 -53.71 147.71 -48.73 145.75 -43.95H145.17V-53.03H128.86ZM144.97 -26.56C144.97 -35.35 148.68 -40.82 155.03 -40.82C161.48 -40.82 164.99 -35.16 164.99 -26.56C164.99 -17.77 161.48 -12.11 155.03 -12.11C148.68 -12.11 144.97 -17.77 144.97 -26.56Z M213.48 0.98C227.25 0.98 236.34 -5.66 238.29 -16.02H222.96C221.59 -12.89 218.27 -10.94 213.78 -10.94C207.14 -10.94 202.94 -15.33 202.94 -22.17V-22.46H238.48V-26.66C238.48 -44.24 227.74 -53.71 212.9 -53.71C196.98 -53.71 186.73 -42.68 186.73 -26.27C186.73 -9.38 196.88 0.98 213.48 0.98ZM202.94 -32.13C203.18 -37.65 207.43 -41.8 213.29 -41.8C218.95 -41.8 223.05 -37.79 223.15 -32.13Z M245.18 0H261.68V-29C261.68 -35.35 266.18 -39.65 272.33 -39.65C274.38 -39.65 277.31 -39.36 278.87 -38.87V-53.22C277.5 -53.52 275.75 -53.81 274.18 -53.81C268.32 -53.81 263.64 -50.39 261.68 -43.46H261.2V-53.03H245.18Z M321.79 -49.71H337.81C337.61 -62.79 327.16 -71.68 310.86 -71.68C294.84 -71.68 283.22 -62.89 283.32 -49.8C283.32 -39.16 290.74 -33.11 302.95 -30.27L310.37 -28.52C318.18 -26.76 321.79 -24.61 321.89 -20.51C321.79 -16.02 317.59 -12.89 310.56 -12.89C302.95 -12.89 297.87 -16.41 297.48 -23.24H281.46C281.75 -7.03 293.18 0.98 310.76 0.98C328.34 0.98 338.69 -7.13 338.79 -20.51C338.69 -31.84 330.78 -38.57 317.2 -41.6L311.05 -43.07C304.7 -44.43 300.41 -46.58 300.5 -50.98C300.6 -54.98 304.02 -57.91 310.76 -57.91C317.59 -57.91 321.4 -54.88 321.79 -49.71Z M369.59 0.98C383.36 0.98 392.44 -5.66 394.39 -16.02H379.06C377.69 -12.89 374.37 -10.94 369.88 -10.94C363.24 -10.94 359.04 -15.33 359.04 -22.17V-22.46H394.59V-26.66C394.59 -44.24 383.85 -53.71 369 -53.71C353.09 -53.71 342.83 -42.68 342.83 -26.27C342.83 -9.38 352.99 0.98 369.59 0.98ZM359.04 -32.13C359.29 -37.65 363.53 -41.8 369.39 -41.8C375.06 -41.8 379.16 -37.79 379.26 -32.13Z M451.16 -53.03H433.78L423.82 -16.21H423.23L413.17 -53.03H395.89L414.05 0H432.9Z M479.21 0.98C492.98 0.98 502.07 -5.66 504.02 -16.02H488.69C487.32 -12.89 484 -10.94 479.51 -10.94C472.87 -10.94 468.67 -15.33 468.67 -22.17V-22.46H504.21V-26.66C504.21 -44.24 493.47 -53.71 478.63 -53.71C462.71 -53.71 452.46 -42.68 452.46 -26.27C452.46 -9.38 462.61 0.98 479.21 0.98ZM468.67 -32.13C468.91 -37.65 473.16 -41.8 479.02 -41.8C484.68 -41.8 488.78 -37.79 488.88 -32.13Z M527.41 -30.37C527.41 -36.52 531.03 -40.23 536.5 -40.23C541.96 -40.23 545.19 -36.62 545.19 -30.66V0H561.59V-33.79C561.69 -45.8 554.37 -53.71 543.23 -53.71C535.42 -53.71 529.56 -49.8 527.12 -43.36H526.54V-53.03H510.91V0H527.41Z"/><path transform="translate(662.49 70.7)" fill="#111318" d="M8.4 0H48.83V-6.25H15.33V-70.7H8.4Z M57.51 -14.84C57.51 -4.59 65.33 1.17 75 1.17C83.88 1.17 89.16 -3.61 91.3 -8.2H91.69V0H98.34V-35.84C98.34 -50.39 87.1 -53.81 79.19 -53.81C68.16 -53.81 60.05 -48.24 58.98 -39.84H65.91C67.18 -44.63 71.87 -47.85 78.8 -47.85C87.1 -47.85 91.69 -43.55 91.69 -36.43V-31.45C89.16 -31.3 80.56 -30.81 77.05 -30.57C66.21 -29.69 57.51 -25.59 57.51 -14.84ZM64.16 -14.55C64.16 -20.61 68.65 -24.22 78.02 -24.9L91.69 -25.88V-20.21C91.69 -11.82 85.74 -4.79 75.97 -4.79C69.14 -4.79 64.16 -8.3 64.16 -14.55Z M114.36 0H120.81V-9.57H121.59C123.74 -4.98 128.03 1.07 137.7 1.07C150.79 1.07 159.67 -9.86 159.67 -26.37C159.67 -42.87 150.69 -53.81 137.6 -53.81C127.84 -53.81 123.64 -47.66 121.59 -43.16H121V-70.7H114.36ZM120.9 -26.46C120.9 -38.96 126.66 -47.75 136.82 -47.75C147.37 -47.75 152.93 -38.48 152.93 -26.46C152.93 -14.36 147.27 -4.88 136.82 -4.88C126.76 -4.88 120.9 -13.87 120.9 -26.46Z M201.19 -39.84H207.83C206.65 -48.14 200.01 -53.71 189.56 -53.81C178.43 -53.81 170.81 -47.46 170.81 -38.67C170.81 -31.64 175.6 -26.66 184.49 -24.61L192.59 -22.66C198.84 -21.19 201.77 -18.26 201.77 -14.06C201.77 -8.4 196.6 -4.79 188.59 -4.79C181.36 -4.79 177.06 -7.71 175.99 -13.48H169.06C170.42 -4.1 177.36 1.07 188.69 1.07C201.19 1.07 208.51 -5.37 208.51 -14.45C208.51 -21.58 204.12 -26.27 195.13 -28.52L187.03 -30.47C180.58 -32.03 177.55 -34.86 177.55 -38.96C177.55 -44.14 182.44 -48.05 189.56 -47.95C196.11 -47.95 200.01 -44.82 201.19 -39.84Z"/></svg></a>
+        <p class="tagline">一行の文から、一棟の建物まで。</p>
+        <p class="social"><span>フォロー</span><a href="https://x.com/hypersevenlabs" target="_blank" rel="noopener">X</a><a href="https://www.instagram.com/hypersevenlabs/" target="_blank" rel="noopener">Instagram</a><a href="https://www.threads.com/@hypersevenlabs" target="_blank" rel="noopener">Threads</a><a href="https://www.youtube.com/@hypersevenlabs" target="_blank" rel="noopener">YouTube</a></p>
+        <p class="seven-mail mail-only"><img src="../assets/seven/letter.webp" alt="" width="44" height="44" loading="lazy" /><span>使っていて引っかかった一行、セブンが研究所へ届けます。 <a data-email href="#"></a></span></p>
+        <p class="legal">HangulおよびHWPはHancom社の商標です。</p>
+        <p class="legal">運営：HyperSeven Labs · hypersevenlabs@gmail.com</p>
+        <p class="legal">© 2027 HyperSeven Labs · HyperSeven は HyperSeven Labs の製品です。</p>
+      </div>
+      <div class="cols">
+        <div>
+          <h4>製品</h4>
+          <ul>
+            <li><a href="cad.html">HyperSeven CAD</a></li>
+            <li><a href="office.html">HyperSeven Office</a></li>
+            <li><a href="studio.html">HyperSeven Studio</a></li>
+            <li><a href="design.html">HyperSeven Design</a></li>
+            <li><a href="https://compe.hypersevenlabs.com/">HyperSeven Competitions</a></li>
+            <li><a href="https://cherrysette.com/en">cherrysette</a></li>
+            <li><a href="dave.html">No Way Out, Dave</a></li>
+            <li><a href="summer-creek.html">沢あそび</a></li>
+            <li><a href="https://house.hypersevenlabs.com/">AIの家</a></li><li><a href="references.html">リファレンスギャラリー</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>ヘルプ</h4>
+          <ul>
+            <li><a href="download.html">すべてのアプリを入手</a></li>
+            <li><a href="features.html">機能</a></li>
+            <li><a href="notes.html">更新履歴</a></li>
+            <li><a href="office.html#faq">よくある質問</a></li>
+            <li><a href="../llms.txt">AIエージェント向けガイド</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>お問い合わせ</h4>
+          <ul>
+            <li><a href="business.html">協業・投資</a></li>
+            <li><a data-contact href="https://github.com/dongyoun/sejong/issues">GitHubで報告</a></li>
+            <li class="mail-only"><a data-email href="#">メールで連絡</a></li>
+            <li><a href="terms.html">利用規約</a></li>
+            <li><a href="refund.html">返金ポリシー</a></li>
+            <li><a href="privacy.html">プライバシーポリシー</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="../assets/site.js?v=72cefd1e3c" data-root="../"></script>
+  <script src="../assets/brand/hs7.js?v=53fdd6db13" defer></script>
+  <script src="../assets/seven.js?v=462602d61c" defer></script>
+</body>
+</html>

@@ -1,64 +1,66 @@
 {
   "product": "hyperseven-cad",
-  "version": "1.9.0",
-  "date": "2026-12-28",
+  "version": "2027.0.0",
+  "date": "2027-01-02",
   "minVersion": "0.0.0",
-  "page": "https://github.com/dongyoun/hyperseven-cad/releases/tag/v1.9.0",
-  "notes": "메뉴와 기본 도구가 어디서나 같은 자리에 있습니다. 윈도우와 리눅스에도 창 맨 위에 메뉴가 생겼고, 이동 · 복사 · 회전 · 삭제 · 치수는 CAD · 3D · BIM 에서 늘 도구 막대 맨 위에 있습니다. 탐색기와 속성 패널, 도구 막대의 자리와 폭을 화면에 맞춰 놓을 수 있습니다. 사각형 · 선 · 벽 · 치수를 눌러 끌어서도 그립니다. 받은 DWG 가 빈 PDF 로 나오던 경우를 고쳤습니다. 1.8.5 이하에서 IGES 로 주고받은 입체의 넓이와 부피는 틀릴 수 있었으니, 쓰신 값을 한 번 확인해 주세요.",
-  "notes_en": "Menus and basic tools now sit in the same place everywhere. Windows and Linux have menus at the top of the window, and Move, Copy, Rotate, Delete and Dimension stay at the top of the toolbar in CAD, 3D and BIM. You can arrange the panels and toolbar to fit your screen, and draw rectangles, lines, walls and dimensions by pressing and dragging. Some received DWG files no longer print to blank PDFs. Areas and volumes of IGES solids could be wrong in 1.8.5 or earlier, so please check any you have used.",
+  "page": "https://github.com/dongyoun/hyperseven-cad/releases/tag/v2027.0.0",
+  "notes": "도면과 모델링, BIM을 더 단순해진 한 화면에 모았습니다. 만든 입체를 나중에도 고칩니다. 면이나 모서리를 고르고, 구멍의 지름과 깊이를 바꾸고, 평평한 면에 스케치해 밀어 넣거나 당깁니다. 모깎기와 껍데기, 로프트는 결과를 보면서 값을 고릅니다. STEP을 열거나 내보낼 때 곡면이 정확하게 남습니다. 화면 언어는 영어, 일본어, 한국어입니다. 명령과 단축키, 파일은 쓰던 그대로입니다.",
+  "notes_en": "Drawings, modeling and BIM now share one simpler window. Solids can be changed after they are made: pick a face or an edge, change a hole by its diameter or depth, or sketch on any flat face and push it in or pull it out. Fillet, shell and loft show the result while you choose the value. Curved faces stay exact when you open or export STEP. The app speaks English, Japanese and Korean. Commands, shortcuts and files work as before.",
+  "notes_ja": "図面・モデリング・BIMを、よりわかりやすい1つの画面にまとめました。立体は作ったあとでも直せます。面やエッジを選び、穴の直径や深さを変え、平らな面にスケッチして押し込んだり引き出したりできます。フィレット・シェル・ロフトは結果を見ながら値を決められます。STEPを開くときも書き出すときも、曲面は正確なままです。表示言語は英語・日本語・韓国語です。コマンド・ショートカット・ファイルはこれまでどおりです。",
+  "built": "2027-01-01",
   "mac": {
     "arm64": {
       "dmg": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.9.0/HyperSeven-CAD-1.9.0-arm64.dmg",
-        "size": 67749384,
-        "sha256": "bfcb788cd40af57d9054daa1de3973849e7e5d4df1a20a4c88b094fcf6571f02"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v2027.0.0/HyperSeven-CAD-2027.0.0-arm64.dmg",
+        "size": 76385904,
+        "sha256": "df9d378455cef0e6bad9f09800dff6c623d1209dc5c035e13e2f4b0f567a46f7"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.9.0/HyperSeven-CAD-1.9.0-arm64.zip",
-        "size": 61019441,
-        "sha256": "a871a4ba6ca05380fab1eef8cb47fdc781362627f4098ac02273c27f5d7800a7"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v2027.0.0/HyperSeven-CAD-2027.0.0-arm64.zip",
+        "size": 69134032,
+        "sha256": "3d0953e9ecbb72fb908f395d27c4e35d7f8b120ed3e9de9a9686ebae3779f837"
       }
     },
     "x64": {
       "dmg": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.9.0/HyperSeven-CAD-1.9.0-x64.dmg",
-        "size": 77390685,
-        "sha256": "d61909e98b4c31fc08eb73b3be98fe6c7a7ab843ff54c1edb2488d6ca5666644"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v2027.0.0/HyperSeven-CAD-2027.0.0-x64.dmg",
+        "size": 86445677,
+        "sha256": "3f997ef12425897bdfd9d6336407bb1cdccac6a9273b4b1b044c35b13f606e3d"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.9.0/HyperSeven-CAD-1.9.0-x64.zip",
-        "size": 68845457,
-        "sha256": "7d9557fb04358e581e6cb5994cb9fc106d47288e6a812c707ec955087b68c95c"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v2027.0.0/HyperSeven-CAD-2027.0.0-x64.zip",
+        "size": 77319310,
+        "sha256": "fb4fdb8e7e41dc4f6bd542c663b677dead42e6b8ebc10b78a42e1d2b235923f6"
       }
     }
   },
   "win": {
     "x64": {
       "zip": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.9.0/HyperSeven-CAD-1.9.0-win-x64.zip",
-        "size": 79958250,
-        "sha256": "e901b0ee0d65503ac68863e56ee13e511d6c2f6321bfb6c64e7fb8a09e92ac73"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v2027.0.0/HyperSeven-CAD-2027.0.0-win-x64.zip",
+        "size": 87797586,
+        "sha256": "5d9477051ebb48075f59f31617eca1aef04cbcf8f1b58a80d95dd1a448bdad8b"
       },
       "exe": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.9.0/HyperSeven-CAD-1.9.0-win-x64.exe",
-        "size": 54026881,
-        "sha256": "893c375efeb722e99ce6f8b7b7ea5f8ea8584997cfee7c6de2ec7f469b2e4c19"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v2027.0.0/HyperSeven-CAD-2027.0.0-win-x64.exe",
+        "size": 60747293,
+        "sha256": "956a9287828f5a48c591ad5845d89a5d93a069770e9e7c971cc618959f052e57"
       }
     }
   },
   "linux": {
     "x64": {
       "tgz": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.9.0/HyperSeven-CAD-1.9.0-linux-x64.tar.gz",
-        "size": 51451818,
-        "sha256": "4c23aad27184e3c182fb9b65153ae32c493fa3e7c84c0ebd11a4f46ca01fa60f"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v2027.0.0/HyperSeven-CAD-2027.0.0-linux-x64.tar.gz",
+        "size": 59263449,
+        "sha256": "ec36f41817173af79f7f0d8706e6ca9d1ff7ca2bac981512fdb5d6ebd8ec8104"
       }
     },
     "arm64": {
       "tgz": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v1.9.0/HyperSeven-CAD-1.9.0-linux-arm64.tar.gz",
-        "size": 46486873,
-        "sha256": "be6143d254ffdf355f3746b37671b0d77b5db916a00f71e7c7e003b7fe8d0a4b"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v2027.0.0/HyperSeven-CAD-2027.0.0-linux-arm64.tar.gz",
+        "size": 54142622,
+        "sha256": "ecf4961fe9e65ecb4aebd71c2a67179562be038af20637e6e9de0150c8c8c19f"
       }
     }
   }
