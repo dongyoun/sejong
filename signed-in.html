@@ -23,7 +23,7 @@
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <link rel="stylesheet" href="assets/style.css?v=86897d8ce1" />
-  <link rel="stylesheet" href="assets/home/field.css?v=2dd279f9a1" />
+  <link rel="stylesheet" href="assets/home/field.css?v=98c47863ea" />
   <link rel="stylesheet" href="assets/home/pages.css?v=0187b13fe3" />
   <style>.hs7-pre [data-hs7] .hs7-stem{opacity:0}</style>
   <script>document.documentElement.classList.add('hs7-pre');setTimeout(function(){document.documentElement.classList.remove('hs7-pre')},2500)</script>
@@ -86,6 +86,8 @@
 .si-foot{margin-top:18px!important;font-size:14px;line-height:1.6;color:var(--muted);text-wrap:pretty}
 .si-foot+.si-foot{margin-top:8px!important}
 .si-foot a{text-underline-offset:3px}
+/* 사파리는 일본어를 낱말 가운데서도 끊는다 */
+.si-nw,.si-foot a:is([href*=terms],[href*=privacy]){white-space:nowrap}
 .si-help{margin-top:10px!important;font-size:14.5px}
 .si-help a{display:inline-flex;align-items:center;min-height:44px;color:var(--ink);text-underline-offset:4px}
 .signin-msg{margin-top:16px!important;padding:12px 14px;border-radius:8px;background:#fff1ea;color:#a22c06;font-size:14.5px;line-height:1.5;text-align:left}

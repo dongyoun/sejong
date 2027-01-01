@@ -14,7 +14,8 @@
       if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button) return;
       e.preventDefault(); if (a.hasAttribute('aria-current')) return fold();   // 다시 누르면 접힌다
       const f = document.createElement('iframe');
-      f.src = `https://www.youtube-nocookie.com/embed/${a.dataset.video}?autoplay=1&rel=0&playsinline=1`;
+      const l = document.documentElement.lang.slice(0, 2);   // 영어·일본어 쪽은 그 언어의 자막을 켜고 연다 (목소리는 한국어)
+      f.src = `https://www.youtube-nocookie.com/embed/${a.dataset.video}?autoplay=1&rel=0&playsinline=1${l === 'ko' ? '' : `&cc_load_policy=1&cc_lang_pref=${l}&hl=${l}`}`;
       f.title = a.querySelector('b').textContent; f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true; f.referrerPolicy = 'strict-origin-when-cross-origin';
       box.replaceChildren(f); mark(a);
       if (!lecs.classList.contains('on')) { lecs.classList.add('on'); lecs.scrollIntoView({ behavior: calm.matches ? 'auto' : 'smooth', block: 'start' }); }

@@ -129,7 +129,7 @@ html[data-field], [data-field] body { background: #fff }
 }
 @media (max-width: 640px) {
   .v-hero { padding-top: calc(var(--top-height) + 26px) } .field h1 { font-size: clamp(42px, 12.800vw, 58px); margin-block: 18px 18px } .v-lead { font-size: 17.5px; max-width: 17em } #get { margin-top: 34px } .v-card, .rest .v-card { --pad: 22px; display: block; padding-block: 24px } .v-card > p { margin: 16px 0 20px } .v-card > .v-get { margin: 0 } .v-card > .v-mini { padding-top: 22px; border-top: 1px solid var(--line) } .v-get + .v-mini { margin-top: 12px }
-  .v-lecs { margin-inline: -20px } .v-lecs-head { padding-inline: 42px } .v-lecs-head > a { margin-right: 0 } .v-lecs-head button { display: none } .v-lecs ul { grid-auto-columns: 200px; gap: 14px; padding-inline: 42px; scroll-padding-inline: 42px } .v-lecs-fold { margin-inline: 20px }
+  .v-lecs { margin-inline: -20px } .v-lecs-head { padding-inline: 42px } .v-lecs-head > a { margin-right: 0 } .v-lecs-head button { display: none } .v-lecs h2 small { display: block; margin: 2px 0 0 } .v-lecs ul { grid-auto-columns: 200px; gap: 14px; padding-inline: 42px; scroll-padding-inline: 42px } .v-lecs-fold { margin-inline: 20px }
   .v-pair { grid-template-columns: minmax(0, 1fr) } .v-pair:has(figure) { gap: 34px } .v-qr { display: none } .v-mo-app { padding-inline: 22px }
   .v-go .v-dl { flex: 1 1 40%; padding-inline: 12px }
 }
