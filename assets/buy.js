@@ -50,7 +50,17 @@
     const phase = prices();
 
     const P = D.prices || {};
-    let ready = false;
+    // Paddle 의 파일은 쪽이 뜬 뒤에 부른다. 광고 차단이나 끊긴 연결로 못 받으면 단추를 누를 때 한 번 더 부르고, 그래도 안 되면 알린다
+    let file = null, ready = false;
+    const load = () => (window.Paddle ? Promise.resolve() : (file ??= new Promise((ok, no) => {
+      const s = document.createElement('script');
+      s.src = 'https://cdn.paddle.com/paddle/v2/paddle.js';
+      s.onload = () => (window.Paddle ? ok() : no());
+      s.onerror = no;
+      setTimeout(no, 10000);
+      document.head.append(s);
+    }).catch((e) => { file = null; throw e; })));
+    if (P.token) addEventListener('load', () => load().catch(() => {}));
     const paddle = () => {
       if (ready || !window.Paddle || !P.token) return ready;
       if (P.env === 'sandbox') window.Paddle.Environment.set('sandbox');
@@ -62,7 +72,7 @@
       const school = $('[data-school]', f), input = $('input', school);
       const who = () => f.elements.who.value;
       f.addEventListener('change', () => { school.hidden = who() !== 'student'; f.querySelectorAll('.pr-price').forEach((p) => (p.hidden = p.dataset.who !== who())); });
-      f.addEventListener('submit', (e) => {
+      f.addEventListener('submit', async (e) => {
         e.preventDefault();
         const mail = input.value.trim(), student = who() === 'student';
         const bad = student && !/^\S+@\S+\.\S+$/.test(mail);
@@ -70,8 +80,16 @@
         if (bad) return input.focus();
         // 보이는 값과 청구하는 값이 늘 같게: 날짜로 고른 때(sale·regular)의 가격 번호를 쓴다
         const id = P.ids?.[f.dataset.buy]?.[who()]?.[phase(f.dataset.buy) === 'regular' ? 'regular' : 'sale'];
-        if (!id || !paddle()) return;
-        window.Paddle.Checkout.open({ items: [{ priceId: id, quantity: 1 }], ...(student ? { customer: { email: mail } } : {}) });
+        const btn = $('button[type=submit]', f), sorry = $('[data-fail]', f);
+        sorry.hidden = btn.disabled = true;
+        try {
+          await load();
+          if (!id || !paddle()) throw 0;
+          window.Paddle.Checkout.open({ items: [{ priceId: id, quantity: 1 }], ...(student ? { customer: { email: mail } } : {}) });
+        } catch {
+          sorry.hidden = false;
+        }
+        btn.disabled = false;
       });
     }
     return;
