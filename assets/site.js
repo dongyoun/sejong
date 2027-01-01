@@ -9,11 +9,13 @@ const LANG = (document.documentElement.lang || 'ko').slice(0, 2);
 const PV_ON = /^(www\.)?hypersevenlabs\.com$/.test(location.hostname) && !!navigator.sendBeacon;
 // ?s= 가 없으면 utm_source(스레드 등이 링크에 저절로 붙이는 것, 11-24)를 u= 로 — 서버가 같은 이름(th·ig·fb…)으로 바꾼다.
 let PV_S = '';
+let TAG = ''; // 휴대폰에서 컴퓨터로 보내는 받기 쪽 주소에 그대로 이어 붙인다
 try {
   const q = new URLSearchParams(location.search);
   const s = (q.get('s') || '').slice(0, 20);
   const u = (q.get('utm_source') || '').slice(0, 30);
   PV_S = s ? 's=' + encodeURIComponent(s) : u ? 'u=' + encodeURIComponent(u) : '';
+  TAG = s ? '?s=' + encodeURIComponent(s) : u ? '?utm_source=' + encodeURIComponent(u) : '';
 } catch (e) {}
 try {
   if (PV_ON) {
@@ -67,6 +69,13 @@ if (PV_ON)
       if (app && via) navigator.sendBeacon('/api/pv?dl=' + app + '-' + via + '&p=' + encodeURIComponent(location.pathname) + (PV_S ? '&' + PV_S : ''));
     } catch (e) {}
   });
+// 받기 쪽(/download)의 '컴퓨터로 보내기': 들어온 꼬리표를 지킨다 (2027-01-01)
+if (TAG)
+  document.querySelectorAll('.dn-send').forEach((box) => {
+    box.querySelectorAll('[data-share]').forEach((b) => (b.dataset.share += TAG));
+    box.querySelectorAll('[data-copy]').forEach((b) => (b.dataset.copy += TAG));
+    box.querySelectorAll('code').forEach((c) => (c.textContent += TAG));
+  });
 // 컴퓨터로 주소 보내기 (2026-12-28): 휴대폰에서 기기의 공유 창을 연다. 공유 창이 없는 기기와 컴퓨터에서는 '설치 안내' 그대로.
 if (!OS && navigator.maxTouchPoints > 0 && navigator.share)
   document.querySelectorAll('[data-share]').forEach((b) => {
@@ -82,7 +91,7 @@ document.querySelectorAll('[data-copy]').forEach((b) =>
       await navigator.clipboard.writeText(b.dataset.copy);
     } catch {
       // 클립보드를 못 쓰면 주소 글자를 골라 옛 방식으로 복사해 보고, 그것도 안 되면 골라 둔 채로 (직접 복사하게)
-      const code = b.parentElement && b.parentElement.querySelector('code');
+      const code = (b.closest('[data-inapp], .dn-send') || b.parentElement || b).querySelector('code');
       if (code) getSelection().selectAllChildren(code);
       let ok = false;
       try {

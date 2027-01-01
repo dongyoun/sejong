@@ -70,6 +70,7 @@ html[data-dev="win"] .dn [data-os="win"] .btn.os, html[data-dev="mac"] .dn [data
 html:is([data-dev="ios"], [data-dev="android"]) :is(.dn .get-btns, .dn-help) { display: none }
 html:is([data-dev="ios"], [data-dev="android"]) .dn-on { display: block; margin: 0; font-size: 14px; color: var(--muted) }
 html:is([data-dev="ios"], [data-dev="android"]) .dn-hero .dn-send { display: block; margin-top: 24px; padding: 16px 18px 18px; border: 1px solid var(--line); border-radius: 8px; background: rgb(255 255 255 / .72) } .dn-send p { margin: 0; font-size: 15px; line-height: 1.6; color: var(--ink) } .dn-send .dn-send-go { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px }
+.dn-send code { display: block; margin-top: 10px; overflow-wrap: anywhere; font-size: 12.5px; color: var(--muted) }
 .dn-send button { min-height: 46px; padding: 0 18px; border: 1px solid var(--line-strong); border-radius: 8px; background: #fff; font: inherit; font-weight: 660; color: var(--ink); cursor: pointer } .dn-send button[hidden] { display: none } .dn-send button:not([hidden]):first-child { border-color: #141418; background: #141418; color: #fff }
 html[data-dev="ios"][data-noapp] .dn-hero .dn-no { display: block; margin-top: 14px; font-size: 15px }
 html[data-dev="ios"] .dn-app:not([data-dev-app="ios"]), html[data-dev="android"] .dn-app:not([data-dev-app="android"]) { display: none }
@@ -86,7 +87,7 @@ html[data-dev="android"] .dn-on, html[data-dev="ios"] .dn-row:not(:has(.dn-app))
       <div class="wrap">
         <h1>앱 내려받기</h1>
         <p>캐드, 오피스, 스튜디오, 디자인을 한곳에서 받습니다.</p>
-        <div class="dn-send"><p>컴퓨터에서 받으시려면 이 주소를 보내 두세요.</p><p class="dn-send-go"><button type="button" data-share="https://hypersevenlabs.com/download" data-share-title="HyperSeven" hidden>주소 보내기</button><button type="button" data-copy="https://hypersevenlabs.com/download" data-done="복사했습니다">주소 복사</button></p></div>
+        <div class="dn-send"><p>컴퓨터에서 받으시려면 이 주소를 보내 두세요.</p><p class="dn-send-go"><button type="button" data-share="https://hypersevenlabs.com/download" data-share-title="HyperSeven" hidden>주소 보내기</button><button type="button" data-copy="https://hypersevenlabs.com/download" data-done="복사했습니다">주소 복사</button></p><code>https://hypersevenlabs.com/download</code></div>
         <p class="dn-no">지금 계신 나라에서는 컴퓨터용으로 쓰실 수 있습니다.</p>
       </div>
     </section>
@@ -150,7 +151,7 @@ html[data-dev="android"] .dn-on, html[data-dev="ios"] .dn-row:not(:has(.dn-app))
       </div>
     </div>
   </footer>
-  <script src="assets/site.js?v=da621fd6fd" data-root=""></script>
+  <script src="assets/site.js?v=242d064257" data-root=""></script>
   <script src="assets/brand/hs7.js?v=53fdd6db13" defer></script>
   <script defer src="assets/home/field.js?v=379b4a96d5"></script>
 </body>

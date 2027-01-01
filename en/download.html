@@ -70,6 +70,7 @@ html[data-dev="win"] .dn [data-os="win"] .btn.os, html[data-dev="mac"] .dn [data
 html:is([data-dev="ios"], [data-dev="android"]) :is(.dn .get-btns, .dn-help) { display: none }
 html:is([data-dev="ios"], [data-dev="android"]) .dn-on { display: block; margin: 0; font-size: 14px; color: var(--muted) }
 html:is([data-dev="ios"], [data-dev="android"]) .dn-hero .dn-send { display: block; margin-top: 24px; padding: 16px 18px 18px; border: 1px solid var(--line); border-radius: 8px; background: rgb(255 255 255 / .72) } .dn-send p { margin: 0; font-size: 15px; line-height: 1.6; color: var(--ink) } .dn-send .dn-send-go { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px }
+.dn-send code { display: block; margin-top: 10px; overflow-wrap: anywhere; font-size: 12.5px; color: var(--muted) }
 .dn-send button { min-height: 46px; padding: 0 18px; border: 1px solid var(--line-strong); border-radius: 8px; background: #fff; font: inherit; font-weight: 660; color: var(--ink); cursor: pointer } .dn-send button[hidden] { display: none } .dn-send button:not([hidden]):first-child { border-color: #141418; background: #141418; color: #fff }
 html[data-dev="ios"][data-noapp] .dn-hero .dn-no { display: block; margin-top: 14px; font-size: 15px }
 html[data-dev="ios"] .dn-app:not([data-dev-app="ios"]), html[data-dev="android"] .dn-app:not([data-dev-app="android"]) { display: none }
@@ -86,7 +87,7 @@ html[data-dev="android"] .dn-on, html[data-dev="ios"] .dn-row:not(:has(.dn-app))
       <div class="wrap">
         <h1>Download</h1>
         <p>CAD, Office, Studio and Design, all in one place.</p>
-        <div class="dn-send"><p>To get the apps on a computer, send yourself this page.</p><p class="dn-send-go"><button type="button" data-share="https://hypersevenlabs.com/en/download" data-share-title="HyperSeven" hidden>Send this page</button><button type="button" data-copy="https://hypersevenlabs.com/en/download" data-done="Copied">Copy address</button></p></div>
+        <div class="dn-send"><p>To get the apps on a computer, send yourself this page.</p><p class="dn-send-go"><button type="button" data-share="https://hypersevenlabs.com/en/download" data-share-title="HyperSeven" hidden>Send this page</button><button type="button" data-copy="https://hypersevenlabs.com/en/download" data-done="Copied">Copy address</button></p><code>https://hypersevenlabs.com/en/download</code></div>
         <p class="dn-no">In your country, HyperSeven is available for computers.</p>
       </div>
     </section>
@@ -150,7 +151,7 @@ html[data-dev="android"] .dn-on, html[data-dev="ios"] .dn-row:not(:has(.dn-app))
       </div>
     </div>
   </footer>
-  <script src="../assets/site.js?v=da621fd6fd" data-root="../"></script>
+  <script src="../assets/site.js?v=242d064257" data-root="../"></script>
   <script src="../assets/brand/hs7.js?v=53fdd6db13" defer></script>
   <script defer src="../assets/home/field.js?v=379b4a96d5"></script>
 </body>
