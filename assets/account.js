@@ -135,6 +135,25 @@
     if (err) say(msg, T.err[err] || T.err.provider);
     if (err) cleanUrl();
     const btns = $('[data-signin-btns]');
+    // 인스타그램·스레드·페이스북·카카오톡 같은 앱 안에서 열린 화면(2027-01-01 본부): Google 은 이런 화면의 로그인을 막는다 → 바깥 브라우저로 여는 길을 보인다.
+    // 단추는 잠그지 않는다(표식이 틀릴 수 있고, 애플과 카카오는 그대로 된다). 여는 것은 늘 이 로그인 쪽이다 — /api/web/start 를 열면 확인 쿠키가 다른 브라우저에 남는다.
+    const ua = navigator.userAgent;
+    const inApp = /Instagram|Barcelona|FBAN|FBAV|FB_IAB|KAKAOTALK|NAVER\(inapp|DaumApps|\bLine\/|musical_ly|trill_|BytedanceWebview|Snapchat|LinkedInApp|Twitter|MicroMessenger|; wv\)/i.test(ua) || (/\b(iPhone|iPad|iPod)\b/.test(ua) && /AppleWebKit/.test(ua) && !/Safari\//.test(ua));
+    const out = $('[data-inapp]');
+    if (inApp && out) {
+      const u = new URL(location.pathname, location.origin);
+      if (next !== PRE + '/account') u.searchParams.set('next', next);
+      if (q.get('s')) u.searchParams.set('s', q.get('s').slice(0, 20));
+      const copy = out.querySelector('[data-copy]');
+      copy.dataset.copy = out.querySelector('code').textContent = u.href;
+      const line = new URL(u);
+      line.searchParams.set('openExternalBrowser', '1');
+      const go = /KAKAOTALK/i.test(ua) ? 'kakaotalk://web/openExternal?url=' + encodeURIComponent(u.href) : /\bLine\//i.test(ua) ? line.href : /Android/i.test(ua) ? `intent://${u.host}${u.pathname}${u.search}#Intent;scheme=https;action=android.intent.action.VIEW;category=android.intent.category.BROWSABLE;end` : '';
+      const open = out.querySelector('[data-inapp-open]');
+      if (go) open.href = go;
+      open.hidden = !go;
+      out.hidden = false;
+    }
     for (const a of btns.querySelectorAll('a[data-provider]')) a.href = startUrl(a.dataset.provider, { next, from });
     // 앱의 '계정 관리'에서 넘어왔으면: 어느 계정으로 들어가는지 보이고 묻는다 (/api/web/switch)
     const switching = q.get('switch') === '1';
