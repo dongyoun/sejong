@@ -3869,6 +3869,38 @@ footer .seven-mail a {
   line-height: 1.65;
   color: var(--muted);
 }
+.help-back {
+  margin: 0 0 22px;
+}
+.help-back[hidden] {
+  display: none;
+}
+.help-back button {
+  min-height: 44px;
+  padding: 0 16px;
+  border: 1px solid var(--line-strong);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+  font-size: 15px;
+  font-weight: 660;
+  cursor: pointer;
+}
+.signin-help {
+  margin: 16px 0 0;
+  font-size: 14px;
+}
+.signin-help a {
+  display: inline-block;
+  padding: 8px 10px;
+  color: var(--text);
+  text-underline-offset: 4px;
+}
+.acct-one {
+  font-weight: 560;
+  color: var(--ink);
+}
 .signin-legal {
   margin: 12px 0 0;
   font-size: 12.5px;

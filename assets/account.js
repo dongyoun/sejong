@@ -303,6 +303,8 @@
 
   function renderIdentities(v) {
     const have = new Map(v.identities.map((i) => [i.provider, i]));
+    const one = $('[data-acct-one]'); // 하나뿐이면 하나 더 잇기를 권한다 (2027-01-01, 메일 로그인과 함께 켜진다)
+    if (one) one.hidden = have.size !== 1;
     const shown = ORDER.filter((p) => have.has(p) || v.providers.includes(p));
     for (const p of have.keys()) if (!shown.includes(p)) shown.push(p);
     $('[data-acct-ids]').replaceChildren(

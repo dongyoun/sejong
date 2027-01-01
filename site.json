@@ -29,6 +29,7 @@
   },
   "tour": ["cad", "office"],
   "webAccount": true,
+  "mailLogin": "2027-01-01",
   "early": ["ko", "ja"],
   "verify": {
     "google-site-verification": "wkoWrRZsDibrETesO2gaxx5NlfQxjyRj25LeMOwFz4M",
