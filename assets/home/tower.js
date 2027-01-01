@@ -1,6 +1,8 @@
 // 일곱 층과 지하 1층 (2026-12-26, 지하는 12-27): 층마다 투명한 그림 두 장(방 n6, 앞면 n6_front)이고, 정축 투상이라 층을 드는 일은 위아래로 옮기는 것뿐이다.
 // 화면은 둘이다: 넓은 화면(wide)은 글이 왼쪽 · 건물이 오른쪽, 세로로 든 휴대폰(tall)은 방이 위 · 글이 아래 · 엘리베이터가 오른쪽 아래. 그 밖(눕힌 휴대폰, 스크립트 없음)은 CSS 의 흐름만 쓴다.
-// 스크롤 자리를 a 로 바꾼다 — 0 건물 전체, 1~7 = 7층~1층, 8 = 지하 1층(위에서 아래로). 지하 1층의 층 번호는 0 이다. 걸음(.tw-step)마다 머무는 구간이 있고 그 사이 한 화면 동안 옮겨 간다.
+// 스크롤 자리를 a 로 바꾼다 — 0 건물 전체, 1~7 = 7층~1층, 8 = 지하 1층(위에서 아래로). 지하 1층의 층 번호는 0 이다.
+// 어느 자리에서 멈춰도 한 층이 온전히 보인다 (2027-01-01, 대표 "스크롤이 중간에서 멈추는 경우가 많은데 층마다 걸리는 범위는 넓혀서"): 걸음(.tw-step)의 구간 전체가 그 층이고,
+// 경계 가까이에서는 다음 층이 조금 열려 보이다가, 경계를 넘으면 그 층으로 끝까지 간다. 스크롤 자리는 건드리지 않는다.
 (() => {
   const tw = document.querySelector('.tw'), wide = matchMedia('(min-width: 1081px)'), tall = matchMedia('(max-width: 1080px) and (orientation: portrait) and (min-height: 460px)'), calm = matchMedia('(prefers-reduced-motion: reduce)'), modeNow = () => (wide.matches ? 'wide' : tall.matches && CSS.supports('height', '1svh') ? 'tall' : ''); let mode = modeNow();
   if (!tw) return;
@@ -63,9 +65,9 @@
     if (!mode) { sized = ''; root.removeAttribute('data-tw'); root.removeAttribute('data-night'); return } start();
     // 휴대폰: 주소창이 접히고 펴질 때마다 resize 가 온다. svh·lvh 는 그대로이므로 폭과 두 높이가 같으면 다시 재지 않는다
     if (mode === 'tall') { const h = stage.clientHeight, v = tw.querySelector('article').offsetHeight, key = [root.clientWidth, h, v, document.fonts?.status].join(); if (key === sized) return; sized = key; Vh = v } else sized = '';
-    W = root.clientWidth; Ht = stage.clientHeight; S = steps[1].offsetHeight; full = Math.min(2, devicePixelRatio || 1); dpr = 0; res(full); lay();
-    const r = steps[0].querySelector('.v-wrap').getBoundingClientRect(); wrap = [r.left, r.right]; tw.style.removeProperty('--tt'); if (mode === 'tall') { // 글이 가장 긴 층에 맞춰 방의 자리를 정한다. 첫 화면은 제목과 받기 사이가 건물의 자리다
-      foot = Math.min(...steps.slice(1).map((s) => { const el = s.querySelector('article'), b = el.getBoundingClientRect().top; return Math.min(...[...el.children].filter((q) => q.offsetHeight).map((q) => q.getBoundingClientRect().top - b)) })) - 10; tw.style.setProperty('--tt', `${foot + 10}px`);
+    W = root.clientWidth; Ht = stage.clientHeight; S = steps[1].getBoundingClientRect().height; full = Math.min(2, devicePixelRatio || 1); dpr = 0; res(full); lay();
+    const r = steps[0].querySelector('.v-wrap').getBoundingClientRect(); wrap = [r.left, r.right]; tw.style.removeProperty('--tt'); tw.removeAttribute('data-tt'); if (mode === 'tall') { // 글이 가장 긴 층에 맞춰 방의 자리를 정한다. 첫 화면은 제목과 받기 사이가 건물의 자리다
+      foot = Math.min(...steps.slice(1).map((s) => { const el = s.querySelector('article'), b = el.getBoundingClientRect().top; return Math.min(...[...el.children].filter((q) => q.offsetHeight).map((q) => q.getBoundingClientRect().top - b)) })) - 10; tw.style.setProperty('--tt', `${foot + 10}px`); tw.setAttribute('data-tt', '');
       const el = steps[0].querySelector('.tw-lead'), b = el.getBoundingClientRect().top; spare = [el.querySelector('.v-lead').getBoundingClientRect().bottom - b + 6, el.querySelector('.tw-grab').getBoundingClientRect().top - b - 16];
       for (let k = 0; k <= N; k++) cam[k] = pose(k); tags = steps.map(() => []); read(); if (!ride) a = goal; wake(); return;
     }
@@ -79,21 +81,27 @@
     read(); if (!ride) a = goal; wake();
   };
   // 지금 보고 있는 층(건물을 지나 내려갔으면 0). 화면을 돌리는 동안에는 바꾸지 않는다
-  const mark = () => { if (innerWidth !== hereW) { hereW = innerWidth; turn = Math.max(turn, performance.now() + 900) } if (performance.now() < turn) return; const mid = innerHeight / 2; here = Math.max(0, tops.findIndex(([t, h]) => { const y = T0 + t - scrollY; return y <= mid && y + h > mid })) };
+  const mark = () => { if (innerWidth !== hereW) { hereW = innerWidth; turn = Math.max(turn, performance.now() + 900) } if (performance.now() < turn) return; const mid = innerHeight / 2; if (mode === 'wide') { const y = scrollY - T0; here = y > TH - mid ? 0 : Math.max(0, tops.findLastIndex(([t]) => y >= t)); return } here = Math.max(0, tops.findIndex(([t, h]) => { const y = T0 + t - scrollY; return y <= mid && y + h > mid })) };
   // 건물이 화면에 있는 동안만 머리글이 층의 색을 따른다. 마지막 층이 어두우므로, 지나가면 흰 글씨도 함께 거둔다
   const inside = (on) => { root.toggleAttribute('data-tw', on); if (!on) root.removeAttribute('data-night') };
+  // u: 스크롤을 층으로 센 값(정수가 그 층의 한가운데). at0: 지금 걸린 층. 경계를 조금 넘어야 바뀌어 그 자리에서 떨리지 않는다
+  let at0 = 0, rest = true, restT = 0; const HOLD = .28, PEEK = .2;
+  const catchFloor = (u) => { if (Math.abs(u - at0) > .53) at0 = clamp(Math.round(u), 0, N); const d = u - at0, k = clamp((Math.abs(d) - HOLD) / (.5 - HOLD)); goal = rest || calm.matches ? at0 : clamp(at0 + Math.sign(d) * PEEK * k * k * (3 - 2 * k), 0, N) };
+  const settle = () => { clearTimeout(restT); if (rest) return; rest = true; if (mode) { read(); wake() } };
   const read = () => {
-    if (mode === 'tall') { // 걸음마다 가운데 7할은 그 층에 머문다
-      const y = scrollY - T0, g = clamp(y / S, 0, N), i = Math.min(N - 1, Math.floor(g)), t = clamp((g - i - .14) / .72); goal = calm.matches ? Math.round(g) : i + t * t * (3 - 2 * t);
+    if (mode === 'tall') {
+      const y = scrollY - T0; catchFloor(clamp(y / S, 0, N)); set(steps[N].querySelector('article'), 'position', y < N * S - 1 ? 'fixed' : ''); // 지하 1층 글은 닿기 전까지 다른 층처럼 제자리에, 닿은 뒤에는 쪽과 함께 올라간다
       const b = T0 + TH - scrollY; seen = b > 0; out = clamp((Vh - b) / 80); leave = clamp((y - N * S - 16) / 130); tail = leave; inside(b > top() + 8); set(lead, 'translate', scrollY < 0 ? `0 ${-scrollY}px` : ''); return;
     }
-    const y = scrollY; let g = 0; tops.forEach(([o, h], k) => { const t = o + T0, e = t + h - Ht; if (y >= t) g = k; if (y > e && k < N) g = k + clamp((y - e) / Ht); if (k === N) { tail = clamp((y - e + Ht * .10) / (Ht * .10)); leave = clamp((y - e) / (Ht * .2)) } }); goal = calm.matches ? Math.round(g) : g;
+    set(steps[N].querySelector('article'), 'position', ''); const y = scrollY - T0, end = tops[N][0] + tops[N][1] - Ht; let k = 0; while (k < N && y >= tops[k + 1][0]) k++; const s = tops[k][0], part = clamp((y - s) / ((k < N ? tops[k + 1][0] : end) - s)); catchFloor(k ? k - .5 + part : part / 2);
+    tail = clamp((y - end + Ht * .10) / (Ht * .10)); leave = clamp((y - end) / (Ht * .2));
     const b = T0 + TH - scrollY; seen = b > 0; out = clamp((Ht - b) / 80); inside(mode === 'wide' && b > top() + 8);
   };
 
   // clip: 다시 그릴 자리(없으면 화면 전체). 이 자리와 만나지 않는 그림은 그리지 않는다
-  let clip = null, prev = null; const miss = (x, y, w, h) => { const q = clip || [0, 0, cv.width, cv.height]; return x >= q[2] || y >= q[3] || x + w <= q[0] || y + h <= q[1] };
-  const res = (v) => { if (v === dpr) return; dpr = v; cv.width = Math.round(W * v); cv.height = Math.round(Ht * v); stale = true };
+  let clip = null, prev = null; const miss = (x, y, w, h) => { const q = clip || [0, 0, PW, PH]; return x >= q[2] || y >= q[3] || x + w <= q[0] || y + h <= q[1] };
+  // 성기게 그릴 때도 그림판은 그대로 두고 왼쪽 위만 써서 늘려 보인다. 그림판을 새로 잡으면 그때마다 한 번씩 걸린다(그래픽카드가 없으면 작은 그림판이 더 가벼워 새로 잡는다)
+  let PW = 0, PH = 0, quick = false; const res = (v) => { if (v === dpr) return; dpr = v; const k = gpu ? full : v, w = Math.round(W * k), h = Math.round(Ht * k); if (cv.width !== w) cv.width = w; if (cv.height !== h) cv.height = h; PW = Math.round(W * v); PH = Math.round(Ht * v); cv.style.transformOrigin = '0 0'; cv.style.transform = v === k ? '' : `scale(${w / PW}, ${h / PH})`; stale = true };
   const put = (k, y, al = 1, C, dx = 0) => { const m = meta[k], z = C.z * dpr, i = img[k]; if (!i || al <= .004) return; const s = z <= .5 && i[1] ? i[1] : i[0] || i[1]; const [px, py] = at(C, m.x + dx, m.y + y); if (miss(px * dpr, py * dpr, m.w * z, m.h * z)) return; c.globalAlpha = al; c.drawImage(s, px * dpr, py * dpr, m.w * z, m.h * z) };
   const film = (f, y, al, C) => { const q = TOY[f], t = meta.toy[f], i = Math.round(q.p), w = t.w / 2 /* 그림은 절반 크기 */, h = t.h / 2, z = C.z * dpr, [px, py] = at(C, t.x, t.y + y); if (i !== (q.back || !q.again ? 0 : q.n)) { c.globalAlpha = al; c.drawImage(q.img, i % t.c * w, Math.floor(i / t.c) * h, w, h, px * dpr, py * dpr, t.w * z, t.h * z) } };
   // 서버의 작은 불이 깜빡인다: 켜진 불 위에 꺼진 칸을 잠깐씩 덮는다 (선반 9개 × 10단, 자리는 그림의 n0 과 같다)
@@ -112,35 +120,35 @@
   // all 이 아니면 저절로 움직이는 것들이 있던 자리와 있을 자리만 다시 그린다. 그림은 전체를 그린 것과 점 하나까지 같다
   const paint = (all) => {
     const C = camera(a), now = spots(C), k0 = Math.floor(clamp(a, 0, N - .0001)), t = a - k0, near = Math.round(a);
-    const i = k0, e = ease(t), bg = BG[i].map((v, j) => Math.round(mix(v, BG[i + 1][j], i > 6 ? span(t, .36, .64) : span(t, .15, .85)))), css = `rgb(${bg})`; /* 휴대폰은 쪽의 바탕만 칠한다. 붙박이 판(stage)에 색을 주면 사파리가 그 색을 아래 막대 뒤에 남긴다 → 마지막 층의 색은 캔버스 안에 그린다(아래) */ clip = null; if (!all) { const u = now && prev ? [Math.min(now[0], prev[0]), Math.min(now[1], prev[1]), Math.max(now[2], prev[2]), Math.max(now[3], prev[3])] : now || prev; prev = now; if (!u) return; clip = [Math.max(0, Math.floor(u[0])), Math.max(0, Math.floor(u[1])), Math.min(cv.width, Math.ceil(u[2])), Math.min(cv.height, Math.ceil(u[3]))]; if (clip[2] <= clip[0] || clip[3] <= clip[1]) return } prev = now;
+    const i = k0, e = ease(t), bg = BG[i].map((v, j) => Math.round(mix(v, BG[i + 1][j], i > 6 ? span(t, .36, .64) : span(t, .15, .85)))), css = `rgb(${bg})`; /* 휴대폰은 쪽의 바탕만 칠한다. 붙박이 판(stage)에 색을 주면 사파리가 그 색을 아래 막대 뒤에 남긴다 → 마지막 층의 색은 캔버스 안에 그린다(아래) */ clip = null; if (!all) { const u = now && prev ? [Math.min(now[0], prev[0]), Math.min(now[1], prev[1]), Math.max(now[2], prev[2]), Math.max(now[3], prev[3])] : now || prev; prev = now; if (!u) return; clip = [Math.max(0, Math.floor(u[0])), Math.max(0, Math.floor(u[1])), Math.min(PW, Math.ceil(u[2])), Math.min(PH, Math.ceil(u[3]))]; if (clip[2] <= clip[0] || clip[3] <= clip[1]) return } prev = now;
     set(stage, 'backgroundColor', mode === 'tall' ? '' : css); set(bar, '--tw-bg', bg.join(' ')); if (mode === 'tall') set(document.body, '--tw-page', bg.map((v) => Math.round(mix(v, 255, clamp(tail * 3)))).join(' ')); set(bar, '--tw-bar', ((mode === 'tall' ? 1 : .94) * Math.max(clamp((a - 1) * 6), out)).toFixed(2));
     if (light) { const g = clamp(1 - (a - 1) * 1.7).toFixed(3), off = g === '0.000'; set(light, '--glow', g); set(light, 'visibility', off ? 'hidden' : ''); if (light.hasAttribute('data-off') !== off) { light.toggleAttribute('data-off', off); if (!off) light.dispatchEvent(new Event('lit')) } } // 빛이 다 스러지면 그리는 일도 쉰다
-    c.save(); if (clip) { c.beginPath(); c.rect(clip[0], clip[1], clip[2] - clip[0], clip[3] - clip[1]); c.clip() } c.clearRect(0, 0, cv.width, cv.height); c.imageSmoothingQuality = 'high';
+    c.save(); if (clip) { c.beginPath(); c.rect(clip[0], clip[1], clip[2] - clip[0], clip[3] - clip[1]); c.clip() } c.clearRect(0, 0, PW + 2, PH + 2); c.imageSmoothingQuality = quick ? 'medium' : 'high'; /* 움직이는 동안은 한 단계 낮춰 그린다: 줄여 그리는 값의 대부분이 여기서 나온다 */
     // 주인공 아래쪽은 바탕색으로 옅게 덮는다
     const fogOf = (f) => { const k = act(f); return k > a ? (mode === 'tall' ? .93 : .80) * span(a, 1.35, 1.95) * clamp((k - a) * 1.6) : 0 };
-    const veil = (al) => { if (al > .01) { c.globalCompositeOperation = 'destination-out'; c.globalAlpha = al; c.fillStyle = '#000'; c.fillRect(0, 0, cv.width, cv.height); c.globalCompositeOperation = 'source-over' } };
+    const veil = (al) => { if (al > .01) { c.globalCompositeOperation = 'destination-out'; c.globalAlpha = al; c.fillStyle = '#000'; c.fillRect(0, 0, PW, PH); c.globalCompositeOperation = 'source-over' } };
     const y0 = 6 * H + gap(1), hf = (f) => pull[f], see = 1 - ease(pull[0]);                      // see: 안내 줄의 지하 1층에 손을 대면 땅이 비쳐 방이 보인다
     // 지하 1층: 땅이 뚜껑이다. 1층이 들릴 때 땅이 먼저 걷히고, 이어 앞쪽 흙이 걷힌다
     { const y = y0 + H; put('n0', y, 1, C); if (mode === 'tall' && TOY[0].ok && Math.abs(a - N) < .9) film(0, y, 1, C); put('n0_front', y, (1 - open(0)) * see, C); blink(y, C); veil(fogOf(0) - fogOf(1)) }
     put('ground', y0, (1 - .5 * span(a, 6.4, 7)) * (1 - span(a, 7.02, 7.5)) * see, C); if (mode === 'wide') { // 글 기둥과 이름표 뒤의 나무는 지운다
-      const m = span(a, 6.2, 6.9) * (1 - span(a, 7.02, 7.5)); if (m > .01) { const w = 470 * dpr, x0 = wrap[0] * dpr, x1 = (wrap[1] + 40) * dpr, g = c.createLinearGradient(x0, 0, x0 + w, 0), q = c.createLinearGradient(x1 - 290 * dpr, 0, x1 - 150 * dpr, 0); g.addColorStop(0, '#000'); g.addColorStop(.8, 'rgba(0,0,0,.96)'); g.addColorStop(1, 'rgba(0,0,0,0)'); q.addColorStop(0, 'rgba(0,0,0,0)'); q.addColorStop(1, '#000'); c.globalCompositeOperation = 'destination-out'; c.globalAlpha = m; c.fillStyle = g; c.fillRect(0, 0, x0 + w, cv.height); c.fillStyle = q; c.fillRect(x1 - 290 * dpr, 0, cv.width, cv.height); c.globalCompositeOperation = 'source-over' } }
+      const m = span(a, 6.2, 6.9) * (1 - span(a, 7.02, 7.5)); if (m > .01) { const w = 470 * dpr, x0 = wrap[0] * dpr, x1 = (wrap[1] + 40) * dpr, g = c.createLinearGradient(x0, 0, x0 + w, 0), q = c.createLinearGradient(x1 - 290 * dpr, 0, x1 - 150 * dpr, 0); g.addColorStop(0, '#000'); g.addColorStop(.8, 'rgba(0,0,0,.96)'); g.addColorStop(1, 'rgba(0,0,0,0)'); q.addColorStop(0, 'rgba(0,0,0,0)'); q.addColorStop(1, '#000'); c.globalCompositeOperation = 'destination-out'; c.globalAlpha = m; c.fillStyle = g; c.fillRect(0, 0, x0 + w, PH); c.fillStyle = q; c.fillRect(x1 - 290 * dpr, 0, PW, PH); c.globalCompositeOperation = 'source-over' } }
     
     for (let f = 1; f <= 7; f++) {
       const u = up(f), al = 1 - span(u, .45, 1), y = rise(f), o = open(f), p = hf(f), dx = p * 150, dy = p * 86.6;
       if (f > 1) { const g = fogOf(f - 1); if (g > fogOf(f) + .02) veil(g - fogOf(f)) }
       put(`n${f}`, y + dy, al, C, dx); if (mode === 'tall' && al > .01 && TOY[f].ok && Math.abs(a - stop(f)) < .9) film(f, y + dy, al, C);
-      const fo = Math.max(o, p * .82); put(`n${f}_front`, y + dy + fo * 60, al * (1 - fo), C, dx); if (f === 1) { put('ground_front', y0, (1 - span(a, 6.3, 6.9)) * see, C); const m = mode === 'wide' ? span(a, 5.2, 5.85) * (1 - span(a, 6.9, 7.1)) : 0; if (m > .01) { const w = 440 * dpr, x0 = wrap[0] * dpr, g = c.createLinearGradient(x0, 0, x0 + w, 0); g.addColorStop(0, '#000'); g.addColorStop(.88, '#000'); g.addColorStop(1, 'rgba(0,0,0,0)'); c.globalCompositeOperation = 'destination-out'; c.globalAlpha = m; c.fillStyle = g; c.fillRect(0, 0, x0 + w, cv.height); c.globalCompositeOperation = 'source-over' } } // 2층은 글이 아래까지 내려오므로 글 기둥 뒤의 나무를 지운다
+      const fo = Math.max(o, p * .82); put(`n${f}_front`, y + dy + fo * 60, al * (1 - fo), C, dx); if (f === 1) { put('ground_front', y0, (1 - span(a, 6.3, 6.9)) * see, C); const m = mode === 'wide' ? span(a, 5.2, 5.85) * (1 - span(a, 6.9, 7.1)) : 0; if (m > .01) { const w = 440 * dpr, x0 = wrap[0] * dpr, g = c.createLinearGradient(x0, 0, x0 + w, 0); g.addColorStop(0, '#000'); g.addColorStop(.88, '#000'); g.addColorStop(1, 'rgba(0,0,0,0)'); c.globalCompositeOperation = 'destination-out'; c.globalAlpha = m; c.fillStyle = g; c.fillRect(0, 0, x0 + w, PH); c.globalCompositeOperation = 'source-over' } } // 2층은 글이 아래까지 내려오므로 글 기둥 뒤의 나무를 지운다
       if (f === 7 && al > .01) { const q = hang(C), m = meta.seven, z = q.z, s = img.seven?.[z <= .5 ? 1 : 0] || img.seven?.[1]; if (s) { c.save(); c.globalAlpha = al; c.translate(q.x, q.y); c.rotate(q.r); c.drawImage(s, m.x * z, m.y * z, m.w * z, m.h * z); c.restore() } }
     }
     // 휴대폰: 글이 놓이는 아래쪽은 그림을 풀어 바탕만 남긴다
-    if (mode === 'tall' && a > .3) { const y1 = foot * dpr, h = 70 * dpr, g = c.createLinearGradient(0, y1 - h, 0, y1); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, '#000'); c.globalCompositeOperation = 'destination-out'; c.globalAlpha = span(a, .3, .8); c.fillStyle = g; c.fillRect(0, y1 - h, cv.width, cv.height); c.globalCompositeOperation = 'source-over' }
+    if (mode === 'tall' && a > .3) { const y1 = foot * dpr, h = 70 * dpr, g = c.createLinearGradient(0, y1 - h, 0, y1); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, '#000'); c.globalCompositeOperation = 'destination-out'; c.globalAlpha = span(a, .3, .8); c.fillStyle = g; c.fillRect(0, y1 - h, PW, PH); c.globalCompositeOperation = 'source-over' }
     // 7층은 아래층들을 그대로 보이되 발치를 풀고, 마지막 층은 떠날 때 아래를 풀어 다음 글로 이어지게 한다
-    if (mode && a < .5) { const y1 = mode === 'tall' ? (spare[1] + 14) * dpr : cv.height, h = (mode === 'tall' ? 46 : 84) * dpr, g = c.createLinearGradient(0, y1 - h, 0, y1); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, '#000'); c.globalCompositeOperation = 'destination-out'; c.globalAlpha = 1 - span(a, .2, .5); c.fillStyle = g; c.fillRect(0, y1 - h, cv.width, cv.height); c.globalCompositeOperation = 'source-over' } // 첫 화면의 땅은 화면 아래로 이어진다
-    const foothold = Math.max(span(a, .3, .9) * (1 - span(a, 1.1, 1.7)), tail); if (mode === 'wide' && foothold > .01) { const h = 190 * dpr, g = c.createLinearGradient(0, cv.height - h, 0, cv.height); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, '#000'); c.globalCompositeOperation = 'destination-out'; c.globalAlpha = foothold; c.fillStyle = g; c.fillRect(0, cv.height - h, cv.width, h); c.globalCompositeOperation = 'source-over' }
+    if (mode && a < .5) { const y1 = mode === 'tall' ? (spare[1] + 14) * dpr : PH, h = (mode === 'tall' ? 46 : 84) * dpr, g = c.createLinearGradient(0, y1 - h, 0, y1); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, '#000'); c.globalCompositeOperation = 'destination-out'; c.globalAlpha = 1 - span(a, .2, .5); c.fillStyle = g; c.fillRect(0, y1 - h, PW, PH); c.globalCompositeOperation = 'source-over' } // 첫 화면의 땅은 화면 아래로 이어진다
+    const foothold = Math.max(span(a, .3, .9) * (1 - span(a, 1.1, 1.7)), tail); if (mode === 'wide' && foothold > .01) { const h = 190 * dpr, g = c.createLinearGradient(0, PH - h, 0, PH); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, '#000'); c.globalCompositeOperation = 'destination-out'; c.globalAlpha = foothold; c.fillStyle = g; c.fillRect(0, PH - h, PW, h); c.globalCompositeOperation = 'source-over' }
     // 데이브의 빛
     const { al: dv, x: dvx, y: dvy, r } = glint(C); if (dv > .01) { const g = c.createRadialGradient(dvx, dvy, 0, dvx, dvy, r); g.addColorStop(0, 'rgba(140,220,255,.50)'); g.addColorStop(1, 'rgba(80,150,255,0)'); c.globalCompositeOperation = 'lighter'; c.globalAlpha = dv; c.fillStyle = g; c.fillRect(dvx - r, dvy - r, r * 2, r * 2); c.globalCompositeOperation = 'source-over' }
     // 휴대폰의 마지막 층: 쪽이 희어지는 동안에도 이 층의 바탕은 그림 안에 남는다 (붙박이 판에 색을 주면 사파리 아래 막대 뒤에 띠가 남는다)
-    if (mode === 'tall' && a > N - .02) { c.globalCompositeOperation = 'destination-over'; c.globalAlpha = 1; c.fillStyle = css; c.fillRect(0, 0, cv.width, cv.height); c.globalCompositeOperation = 'source-over' }
+    if (mode === 'tall' && a > N - .02) { c.globalCompositeOperation = 'destination-over'; c.globalAlpha = 1; c.fillStyle = css; c.fillRect(0, 0, PW, PH); c.globalCompositeOperation = 'source-over' }
     // 안내선
     c.setTransform(dpr, 0, 0, dpr, 0, 0); const line = (pts, al, dot, col, rim) => { c.beginPath(); pts.forEach((p, j) => (j ? c.lineTo(...p) : c.moveTo(...p))); if (rim) { c.globalAlpha = al * .8; c.strokeStyle = rim; c.lineWidth = 3; c.stroke() } c.globalAlpha = al; c.strokeStyle = col; c.lineWidth = 1; c.stroke(); c.fillStyle = '#f2481d'; c.beginPath(); c.arc(dot[0], dot[1], 4, 0, 7); c.fill(); c.strokeStyle = '#fff'; c.lineWidth = 1.5; c.stroke() };
     const h0 = clamp(1 - a * 3.4); if (mode === 'wide' && h0 > 0) rows.forEach((li) => { const f = +li.dataset.f, dim = hot >= 0 && hot !== f ? .3 : 1, [px, py] = f ? at(C, 874 + pull[f] * 150, (7 - f) * H + 385 + pull[f] * 86.6) : at(C, meta.n0.at.edge[0], 7 * H + meta.n0.at.edge[1]), y = parseFloat(li.style.top); line([[wrap[1], Math.round(y) + .5], [px + Math.abs(py - y) * 1.732, Math.round(y) + .5], [px, py]], h0 * dim, [px, py], '#111215') });
@@ -156,19 +164,19 @@
 
   const lively = () => !calm.matches && !root.hasAttribute('data-still') && seen && (a < 1.9 || Math.abs(a - 6) < .4 || a > N - .2);
   // 박자: 층을 옮기는 동안은 화면이 주는 대로 다 그리고, 멈춰서 7 이나 불빛만 움직일 때는 그 자리만 1초에 30번 그린다.
-  // 옮기는 동안 화면이 밀리는 기기에서는 그동안만 그림을 조금 성기게 그렸다가, 멈추면 곧바로 원래대로 또렷하게 그린다
-  let stale = true, seenAt = 0, beat = 99, lag = 0, n = 0, soft = 1, still0 = 0;
+  // 옮기는 동안 화면이 밀리는 기기에서는 그동안만 그림을 조금 성기게 그렸다가, 멈추면 곧바로 원래대로 또렷하게 그린다. 다시 잘 돌면 한 번은 되돌린다. 그래픽카드가 없는 기기에서는 처음부터 성기게 그린다
+  let vel = 0, stale = true, seenAt = 0, beat = 99, lag = 0, n = 0, soft = gpu ? 1 : .5, still0 = 0, easy = 0, fell = 0;
   const tick = (t) => {
     raf = 0; if (!mode || document.hidden || !started) return; const raw = seenAt ? t - seenAt : 0; seenAt = t; if (raw > 4) beat = Math.min(beat, raw);
-    const d = goal - a, moving = Math.abs(d) > .0006, flow = moving || !!ride;
+    const d = goal - a, moving = Math.abs(d) > .0006 || Math.abs(vel) > .004, flow = moving || !!ride;
     if (!flow && !stale && Math.abs(sway) < .006 && t - then < 30) { raf = requestAnimationFrame(tick); return }
-    const dt = Math.min(.05, (t - (then || t)) / 1000), was = a; then = t; a = moving && !calm.matches ? a + d * (1 - Math.exp(-dt * (mode === 'tall' ? 16 : 9))) : goal;
-    if (ride) { ride.t += dt; const q = clamp(ride.t / ride.d); a = mix(ride.from, ride.to, q < .5 ? 4 * q * q * q : 1 - (2 - 2 * q) ** 3 / 2); if (q === 1) ride = null }
+    const dt = Math.min(.05, (t - (then || t)) / 1000), was = a; then = t; if (moving && !calm.matches) { const w = mode === 'tall' ? 15 : 10.5, x = -d, q = (vel + w * x) * dt, e = Math.exp(-w * dt); vel = clamp((vel - w * q) * e, -9, 9); a = clamp(Math.abs(d) > 1.6 ? a + vel * dt : goal + (x + q) * e, 0, N) } else { a = goal; vel = 0 }
+    if (ride) { ride.t += dt; const q = clamp(ride.t / ride.d); a = mix(ride.from, ride.to, q < .5 ? 4 * q * q * q : 1 - (2 - 2 * q) ** 3 / 2); vel = 0; if (q === 1) ride = null }
     if (lively()) time += dt; const lean = sway; sway += (clamp((lastY - scrollY) * .0016, -.10, .10) - sway) * (1 - Math.exp(-dt * 3)); if (Math.abs(sway) < .0004) sway = 0; lastY = scrollY; let busy = moving || Math.abs(sway) > .001, all = stale || a !== was; stale = false;
     pull.forEach((p, f) => { const g = f === hot && a < .3 ? 1 : 0, q = p + (g - p) * (calm.matches ? 1 : 1 - Math.exp(-dt * 8)); if (Math.abs(q - g) > .003) busy = true; pull[f] = Math.abs(q - g) > .003 ? q : g; if (pull[f] !== p) all = true });
     if (mode === 'tall') { if (toys(dt)) busy = true; const k = level(); if (!tapped && !still() && k > 0 && Math.abs(a - k) < .04 && !busy) { idle += dt; busy = true } else if (Math.abs(a - k) >= .04) idle = 0 }
-    if (flow) { still0 = 0; if (raw > 0 && raw < 250) { lag = n++ ? lag * .88 + raw * .12 : raw; if (n > 10 && lag > Math.max(24, beat * 1.5) && soft > .5) { soft -= .25; n = 0 } } if (soft < 1) res(Math.max(Math.min(full, .8), full * soft)) }
-    else { still0 ||= t; n = 0; if (dpr !== full) { if (t - still0 > 140) { res(full); all = true } else busy = true } if (fresh.length) { for (const [k, i] of fresh.splice(0)) (img[k] ??= {})[0] = i; all = true } }
+    if (flow) { still0 = 0; if (raw > 0 && raw < 250) { lag = n++ ? lag * .88 + raw * .12 : raw; if (n > 10 && lag > Math.max(24, beat * 1.5) && soft > .5) { soft -= .25; n = easy = 0; fell++ } else if (gpu && soft < 1 && fell < 2 && lag < Math.max(18, beat * 1.15)) { if (++easy > 90) { soft += .25; easy = n = 0 } } else easy = 0 } quick = true; if (soft < 1) res(Math.max(Math.min(full, .8), full * soft)) }
+    else { still0 ||= t; n = 0; if (quick) { quick = false; all = true } if (dpr !== full) { if (t - still0 > 140) { res(full); all = true } else busy = true } if (fresh.length) { for (const [k, i] of fresh.splice(0)) (img[k] ??= {})[0] = i; all = true } }
     if (stale) { stale = false; all = true } if (seen) paint(all); if (all) feed(); if (busy || ride || lively()) raf = requestAnimationFrame(tick); else then = seenAt = 0;
   };
   const wake = () => { stale = true; if (!raf) { then = seenAt = 0; raf = requestAnimationFrame(tick) } };
@@ -194,7 +202,7 @@
   let held = 0; const scrub = (e) => { const r = lift.getBoundingClientRect(), n = Math.round(clamp((e.clientY - r.top - 4) / (r.height - 8) * N - .5, 0, N - 1)), k = n + 1; if (k !== held) { held = k; navigator.vibrate?.(6); board(k) } };
   lift.addEventListener('pointerdown', (e) => { if (mode !== 'tall') return; held = Math.round(a); lift.setPointerCapture(e.pointerId); scrub(e) }); lift.addEventListener('pointermove', (e) => { if (mode === 'tall' && held && lift.hasPointerCapture(e.pointerId)) scrub(e) }); for (const n of ['pointerup', 'pointercancel']) lift.addEventListener(n, () => { held = 0 });
 
-  addEventListener('scroll', () => { mark(); read(); wake() }, { passive: true }); for (const n of ['touchstart', 'wheel']) addEventListener(n, (e) => { if (!lift.contains(e.target)) { ride = null; if (loose) resnap() } }, { passive: true }); addEventListener('resize', size); wide.addEventListener('change', size); tall.addEventListener('change', size); calm.addEventListener('change', size); document.addEventListener('visibilitychange', wake); document.querySelector('.motion')?.addEventListener('click', () => setTimeout(wake)); document.fonts?.ready.then(size);
+  addEventListener('scroll', () => { rest = false; clearTimeout(restT); restT = setTimeout(settle, 130); mark(); read(); wake() }, { passive: true }); addEventListener('scrollend', settle); for (const n of ['touchstart', 'wheel']) addEventListener(n, (e) => { if (!lift.contains(e.target)) { ride = null; if (loose) resnap() } }, { passive: true }); addEventListener('resize', size); wide.addEventListener('change', size); tall.addEventListener('change', size); calm.addEventListener('change', size); document.addEventListener('visibilitychange', wake); document.querySelector('.motion')?.addEventListener('click', () => setTimeout(wake)); document.fonts?.ready.then(size);
   document.documentElement.setAttribute('data-tower', ''); size(); // 주소 끝에 #house·#lectures 가 있으면 그 자리에 세운다. 글꼴·그림이 들어오며 쪽 길이가 바뀌므로, 손대기 전까지는 다 들어온 뒤에도 다시 맞춘다
   const aim = location.hash.slice(1), hands = new AbortController(), land = () => { const s = aim && !hands.signal.aborted && spot(aim); if (!s) return; if (!mode || !steps.includes(s)) s.scrollIntoView({ block: 'start', behavior: 'instant' }); else scrollTo({ top: mode === 'tall' ? tw.offsetTop + steps.indexOf(s) * S : s.offsetTop + tw.offsetTop + (s.offsetHeight - Ht) / 2, behavior: 'instant' }); read(); if (mode) a = goal; wake() };
   if (aim) { for (const n of ['wheel', 'touchstart', 'pointerdown', 'keydown']) addEventListener(n, () => hands.abort(), { passive: true, signal: hands.signal }); land(); setTimeout(land); document.fonts?.ready.then(() => setTimeout(land)); const full = () => { land(); setTimeout(() => { land(); hands.abort() }, 700) }; if (document.readyState === 'complete') full(); else addEventListener('load', full, { once: true }) }

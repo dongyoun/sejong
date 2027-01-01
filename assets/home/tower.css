@@ -1,5 +1,7 @@
 /* 일곱 층과 지하 1층 (2026-12-26, 지하는 12-27): 앱 여덟 개가 한 건물의 한 층씩이다. 넓은 화면에서는 건물이 뒤에 붙박이고(.tw-stage) 글이 그 앞을 지나며,
    스크롤하면 위층이 들려 다음 층이 열린다(tower.js). 좁은 화면은 층 그림과 글이 차례로 놓인다. */
+/* 장면마다 바뀌는 값은 그 칸에만 쓴다. 자식에게 물려주면 글자 하나하나까지 다시 계산해 버벅인다 */
+@property --on { syntax: '*'; inherits: false } @property --vis { syntax: '*'; inherits: false } @property --tw-bg { syntax: '*'; inherits: false } @property --tw-bar { syntax: '*'; inherits: false } @property --tw-page { syntax: '*'; inherits: false }
 :root[data-field]:has(.tw) { --wide: min(1320px, 100% - 48px) }
 :root[data-field]:has(.tw) :is(.v-wrap, .top .wrap, footer .wrap, .apps-row, :where(#maker) .wrap) { width: var(--wide) }
 .field:has(.tw) { overflow-x: visible }
@@ -19,7 +21,7 @@
 @media (min-width: 1081px) {
   .tw-still, .tw-room { display: none !important }
   .tw-bg, .tw-rail { display: block; position: absolute; inset: 0; z-index: 0 } .tw-rail { z-index: 3; pointer-events: none } .tw-stage { position: sticky; top: 0; height: 100svh; overflow: hidden; background: #fff } .tw-cv { position: absolute; inset: 0; width: 100%; height: 100% } .tw-stage .v-light { opacity: var(--glow, 1) }
-  :root[data-field]:has(.tw) { --wide: min(max(1320px, 78vw), 1560px, 100% - 112px) } .tw article h2 { white-space: nowrap } .tw-step { position: relative; z-index: 1; height: 134svh } .tw-last { height: 128svh } .tw-step.tw-first { height: 112svh }
+  :root[data-field]:has(.tw) { --wide: min(max(1320px, 78vw), 1560px, 100% - 112px) } .tw article h2 { white-space: nowrap } /* 걸음은 한 화면씩 겹쳐 놓인다: 한 층의 구간은 90svh 이고, 그동안 글이 제자리에 서 있다 */ .tw-step { position: relative; z-index: 1; height: 190svh; margin-bottom: -100svh; pointer-events: none } .tw-step.tw-last { height: 150svh; margin-bottom: 0 } .tw-step.tw-first { height: 155svh }
   .tw-step > .v-wrap { position: sticky; top: 0; height: 100svh; pointer-events: none }
   .tw article, .tw-lead { position: absolute; left: 0; top: calc(50% + var(--top-height) / 2); width: 392px; transform: translateY(-50%); pointer-events: auto; opacity: var(--on, 0); visibility: var(--vis, hidden) } .tw-lead { width: 500px; --on: 1; --vis: visible }
   .tw-first h1 { white-space: nowrap; margin: 20px 0 18px -.03em; font-size: clamp(46px, min(5.200vw, 9.400svh), 76px) }
@@ -68,13 +70,14 @@
   :root[data-tall] .tw-still, :root[data-tall] .tw-room { display: none }
   :root[data-tall] .tw-bg { display: block; position: absolute; inset: 0; z-index: 0 } :root[data-tall] .tw-stage { position: sticky; top: 0; height: 100lvh; overflow: hidden } :root[data-tall] .tw-cv { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: pan-y } :root[data-tall] .tw-stage .v-light { opacity: var(--glow, 1) }
   :root[data-tall][data-tw] body { background: rgb(var(--tw-page, 255 255 255)) } :root[data-tall] .tw { -webkit-tap-highlight-color: transparent; user-select: none; -webkit-user-select: none }
-  :root[data-tall] .tw-step { position: relative; z-index: 1; height: 64svh; padding: 0; background: none; scroll-snap-align: start; scroll-snap-stop: always; pointer-events: none } :root[data-tall] .tw-step.tw-last { height: 100lvh }
+  @media (hover: hover) and (pointer: fine) { :root[data-tall] { scroll-snap-type: none } } /* 마우스와 트랙패드는 조금씩 굴리므로, 끌어당기면 다음 층으로 못 넘어간다 */
+  :root[data-tall] .tw-step { position: relative; z-index: 1; margin-bottom: 0; height: 56svh; padding: 0; background: none; scroll-snap-align: start; scroll-snap-stop: always; pointer-events: none } :root[data-tall] .tw-step.tw-last { height: 100lvh }
   :root[data-tall] .tw-step > .v-wrap { position: static }
   :root[data-tall] .tw article, :root[data-tall] .tw-lead { position: fixed; z-index: 2; left: 0; top: 0; box-sizing: border-box; width: 100%; height: 100svh; max-width: none; margin: 0; padding: 0 calc(var(--side) + 58px) var(--foot) var(--side); align-content: end; opacity: var(--on, 0); visibility: var(--vis, hidden); pointer-events: none }
   :root[data-tall] .tw article :is(a, button), :root[data-tall] .tw-lead a { pointer-events: auto } :root[data-tall] .tw-line { max-width: 30em }
   :root[data-tall] .tw-lead { --on: 1; --vis: visible; display: flex; flex-direction: column; padding: calc(var(--top-height) + clamp(6px, 1.800svh, 20px)) var(--side) var(--foot) } :root[data-tall] .tw-lead h1 { margin: 0 0 clamp(6px, 1.200svh, 12px) -.03em; font-size: clamp(38px, min(12.400vw, 7.200svh), 92px); line-height: 1.08 } :root[data-tall] .tw-lead .v-lead { margin: 0; font-size: clamp(16px, 4.500vw, 24px) } :root[data-tall] .tw-grab { margin-top: auto } :root[data-tall] .tw-tap { display: block; position: absolute; left: var(--side); bottom: calc(var(--foot) + 60px + clamp(8px, 1.500svh, 16px)); margin: 0; font-size: 14.5px; letter-spacing: -.02em; color: var(--dim) }
   /* 이름은 층이 바뀌어도 같은 높이에 있다 (--tt 는 tower.js 가 잰다) */
-  :root[data-tall] .tw[style*='--tt'] .tw-step article { align-content: start; padding-top: var(--tt) }
+  :root[data-tall] .tw[data-tt] .tw-step article { align-content: start; padding-top: var(--tt) }
   :root[data-tall] .tw-last article { position: absolute }
   /* 엘리베이터: 손가락으로 훑으면 층이 따라온다 */
   :root[data-tall] .tw-rail { display: block; position: fixed; left: auto; right: calc(var(--side) - 8px); top: calc(100svh - var(--foot) - var(--key) * 8 - 8px); width: 46px; z-index: 3 }
