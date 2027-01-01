@@ -85,7 +85,7 @@
   :root[data-night] .tw-lift { background: rgb(255 255 255 / .1) !important; box-shadow: inset 0 0 0 1px rgb(255 255 255 / .12) !important } :root[data-night] .tw-lift a:not([aria-current]) { color: #b9c1e2 !important }
   :root[data-tw][data-tall] .top { background: rgb(var(--tw-bg, 255 255 255) / var(--tw-bar, 0)); transition: none; box-shadow: none; border-color: transparent; -webkit-backdrop-filter: none; backdrop-filter: none }
   :root[data-night][data-tall] .top:not([data-menu], :has(.apps[open])) { color: #fff !important; --hover: rgb(255 255 255 / .12) } :root[data-night][data-tall] .top:not([data-menu], :has(.apps[open])) .brand svg path:not(.hs7-stem) { fill: #fff }
-  :root[data-tall] .tw-lecs { padding-top: 28px }
+  :root[data-tall] .tw-lecs { padding-top: 60px } /* 아이폰은 화면 맨 아래가 lvh 보다 길어, 좁으면 지하 1층에서 이 제목이 비친다 */
 }
 @media (min-width: 640px) and (max-width: 1080px) { :root[data-tall] .tw article { padding-right: calc(var(--side) + 90px) } :root[data-tall] .tw-go, :root[data-tall] .tw-grab { max-width: 460px } :root[data-tall] .tw-rail { width: 54px } }
 
