@@ -1,70 +1,72 @@
 {
   "product": "hyperseven-design",
-  "version": "0.9.0",
-  "date": "2026-12-27",
+  "version": "2027.0.0",
+  "date": "2027-01-01",
+  "built": "2027-01-01",
   "page": "https://hypersevenlabs.com/design.html",
-  "notes": "첫 판입니다. 편집 디자인, 드로잉, 사진 보정을 한 앱, 한 문서에서 합니다.\n\n- 책: 상위 페이지, 이어지는 글 틀, 각주와 미주, 차례와 찾아보기, 상호 참조, 표, 일괄 만들기\n- 드로잉: 펜과 붓, 패스파인더, 블렌드, 엔벨로프, 원근 격자, 심볼, 이미지 추적\n- 사진: 레이어와 마스크, 조정, 복원, 선택과 마스크, RAW\n- 여는 형식: IDML, AI, PSD, PDF, SVG, EPS, HWP, DOCX\n- 내는 형식: PDF/X·A·UA, EPUB, PSD, IDML, SVG, 그림\n- AI: 사람과 같은 기능을 MCP 와 명령줄로 쓰고, 바꾼 것은 미리 본 뒤 받습니다.\n- 화면의 말은 한국어와 English 입니다.",
-  "notes_en": "The first release. Page layout, drawing and photo editing in one app and one document.\n\n- Books: master pages, threaded text, footnotes and endnotes, contents and index, cross-references, tables, data merge\n- Drawing: pen and brushes, pathfinder, blends, envelopes, perspective grid, symbols, image trace\n- Photos: layers and masks, adjustments, healing, select and mask, RAW\n- Opens IDML, AI, PSD, PDF, SVG, EPS, HWP and DOCX\n- Writes PDF/X, A and UA, EPUB, PSD, IDML, SVG and images\n- AI works through MCP and the command line; you preview changes before accepting\n- Korean and English interface",
+  "notes": "글이 넘치면 쪽이 저절로 늘고, 줄면 빈 쪽이 지워집니다. 새 책은 바로 치거나 원고를 끌어 놓으면 끝까지 흐릅니다.\n포토샵 파일의 고급 개체와 고급 필터를 살려서 열고 냅니다. 내용을 갈아 끼우고 필터 값을 다시 고칩니다. 글은 고칠 수 있는 글자 레이어로 나갑니다.\nSVG를 문서에 끌어 놓으면 그 자리에 고칠 수 있는 도형으로 놓입니다. 웹에 쓸 그림을 WebP로 작게 냅니다.\n긴 책과 큰 사진, 선이 아주 많은 도면을 여닫고 옮기는 속도가 크게 빨라졌습니다.\n고른 테두리와 손잡이, 안내선이 어느 바탕에서나 또렷합니다. 로고와 화면도 새로워졌습니다.\n시작 화면에 바로 열어 볼 수 있는 예제가 있습니다.\n인쇄 전 점검이 사진이나 바탕색에 묻혀 읽히지 않는 글을 찾습니다.\n화면이 일본어로도 나옵니다. 하이퍼세븐 계정으로 로그인할 수 있습니다.",
+  "notes_en": "Pages are added as your text grows and removed as it shrinks.\nPhotoshop smart objects and smart filters stay editable when opened and saved. Text goes out as type layers.\nDrop an SVG onto the page and it lands there as editable shapes. Export small WebP images for the web.\nLong books, large photos and dense drawings open and move much faster.\nSelection outlines, handles and guides are clear on any background, with a refreshed look and logo.\nSamples on the start screen.\nPreflight finds text that is hard to read.\nNow in Japanese. Sign in with a HyperSeven account.",
+  "notes_ja": "文章が増えるとページが自動で追加され、減ると空白ページが削除されます。\nPhotoshopのスマートオブジェクトとスマートフィルターを保ったまま開いて保存できます。テキストは編集できるテキストレイヤーで書き出されます。\nSVGをドロップすると、その位置に編集できる図形として配置されます。Web用の画像を小さなWebPで書き出せます。\n長いブック、大きな写真、線の多い図面を開いたり動かしたりする速度が大きく向上しました。\n選択枠、ハンドル、ガイドがどの背景でもはっきり見えます。ロゴと画面も新しくなりました。\nスタート画面にすぐ開けるサンプルがあります。\nプリフライトが読みにくいテキストを見つけます。\n画面が日本語に対応しました。HyperSevenアカウントでログインできます。",
   "mac": {
     "arm64": {
       "dmg": {
-        "url": "https://github.com/dongyoun/hyperseven-design/releases/download/v0.9.0/HyperSeven-Design-0.9.0.dmg",
-        "size": 153559408,
-        "sha256": "1e0bbbf4c312520d57808b1972e2c9699504024a1720ad43807a32b298110af5"
+        "url": "https://github.com/dongyoun/hyperseven-design/releases/download/v2027.0.0/HyperSeven-Design-2027.0.0.dmg",
+        "size": 166588336,
+        "sha256": "dc43c33744575e91666989e707b31a748796b94d42937f06e81db24ed42ff722"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/hyperseven-design/releases/download/v0.9.0/HyperSeven-Design-0.9.0.zip",
-        "size": 138624373,
-        "sha256": "0bf8a3ba6cede74be32ffad6b1cf7b9fa7800442a8198fb28dc6816246140481"
+        "url": "https://github.com/dongyoun/hyperseven-design/releases/download/v2027.0.0/HyperSeven-Design-2027.0.0.zip",
+        "size": 149927527,
+        "sha256": "35a9cc6ad5775877378f08a0ca31b3349e21e6449ecd98d8ffff2af10005b438"
       }
     },
     "x64": {
       "dmg": {
-        "url": "https://github.com/dongyoun/hyperseven-design/releases/download/v0.9.0/HyperSeven-Design-0.9.0.dmg",
-        "size": 153559408,
-        "sha256": "1e0bbbf4c312520d57808b1972e2c9699504024a1720ad43807a32b298110af5"
+        "url": "https://github.com/dongyoun/hyperseven-design/releases/download/v2027.0.0/HyperSeven-Design-2027.0.0.dmg",
+        "size": 166588336,
+        "sha256": "dc43c33744575e91666989e707b31a748796b94d42937f06e81db24ed42ff722"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/hyperseven-design/releases/download/v0.9.0/HyperSeven-Design-0.9.0.zip",
-        "size": 138624373,
-        "sha256": "0bf8a3ba6cede74be32ffad6b1cf7b9fa7800442a8198fb28dc6816246140481"
+        "url": "https://github.com/dongyoun/hyperseven-design/releases/download/v2027.0.0/HyperSeven-Design-2027.0.0.zip",
+        "size": 149927527,
+        "sha256": "35a9cc6ad5775877378f08a0ca31b3349e21e6449ecd98d8ffff2af10005b438"
       }
     },
     "universal": {
       "zip": {
-        "url": "https://github.com/dongyoun/hyperseven-design/releases/download/v0.9.0/HyperSeven-Design-0.9.0.zip",
-        "size": 138624373,
-        "sha256": "0bf8a3ba6cede74be32ffad6b1cf7b9fa7800442a8198fb28dc6816246140481"
+        "url": "https://github.com/dongyoun/hyperseven-design/releases/download/v2027.0.0/HyperSeven-Design-2027.0.0.zip",
+        "size": 149927527,
+        "sha256": "35a9cc6ad5775877378f08a0ca31b3349e21e6449ecd98d8ffff2af10005b438"
       }
     }
   },
   "linux": {
     "x64": {
       "tgz": {
-        "url": "https://github.com/dongyoun/hyperseven-design/releases/download/v0.9.0/hyperseven-design-0.9.0-linux-x64.tar.gz",
-        "size": 28944650,
-        "sha256": "d94e4975ef4c14e68bf52fc0d90be028feaf43c7affc54b4d1a75e6782eac864"
+        "url": "https://github.com/dongyoun/hyperseven-design/releases/download/v2027.0.0/hyperseven-design-2027.0.0-linux-x64.tar.gz",
+        "size": 31468018,
+        "sha256": "b246a22c4ce1619a6b660a8127ecee0aa14bfe4f5bc318950cdc0328a01e4fc7"
       }
     },
     "arm64": {
       "tgz": {
-        "url": "https://github.com/dongyoun/hyperseven-design/releases/download/v0.9.0/hyperseven-design-0.9.0-linux-arm64.tar.gz",
-        "size": 26564528,
-        "sha256": "7bb9cf5203108c281596a5831cdc6121db93745c6e60814bebc2a966f56532af"
+        "url": "https://github.com/dongyoun/hyperseven-design/releases/download/v2027.0.0/hyperseven-design-2027.0.0-linux-arm64.tar.gz",
+        "size": 29020400,
+        "sha256": "efb72a12737ea75186cb9e4483d656b6efadb6f8d62cf73350ea40542fcc2bf6"
       }
     }
   },
   "win": {
     "x64": {
       "exe": {
-        "url": "https://github.com/dongyoun/hyperseven-design/releases/download/v0.9.0/HyperSeven-Design-0.9.0-win-x64.exe",
-        "size": 73292018,
-        "sha256": "c5aed05d8dbbb09157a3dd418572dd3eb40cf3640d46f19f6a5eb2561a429764"
+        "url": "https://github.com/dongyoun/hyperseven-design/releases/download/v2027.0.0/HyperSeven-Design-2027.0.0-win-x64.exe",
+        "size": 76828996,
+        "sha256": "196df9fa7da0c332556aff178acd0d08054aadaa18a3ab3987ef1eab74451edf"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/hyperseven-design/releases/download/v0.9.0/HyperSeven-Design-0.9.0-win-x64.zip",
-        "size": 109086776,
-        "sha256": "f222afa0cf13e7d32ba6b12f2b6c7487066b3de9fbfe543f2a60c5bd4f3d06ef"
+        "url": "https://github.com/dongyoun/hyperseven-design/releases/download/v2027.0.0/HyperSeven-Design-2027.0.0-win-x64.zip",
+        "size": 115287286,
+        "sha256": "a33b71e0f210e00521f1b809fc3d6d958c2900f92ea148ee5c3cbff01baf4502"
       }
     }
   }
