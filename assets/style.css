@@ -882,9 +882,18 @@ footer .home-tm { grid-column: 1/-1; border-top: 1px solid var(--line); padding-
 }
 
 /* ── 2026-11-06 개편: 언어 고르기 · 플랫폼 판 · 같은 경험 · AI 예시 · 캐드 다섯 손 · 파일 부채 ── */
+/* 일본어: Pretendard 에는 가나와 한국에서 쓰는 한자 일부(435자)만 있어 한 낱말에 두 글꼴이 섞였다(方法·登録). 영문과 숫자만 Pretendard 로, 일본어 글자는 기기의 일본어 글꼴로 (2027-01-01) */
+@font-face { font-family: 'Pretendard Latin'; font-weight: 45 920; font-display: swap; src: url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/packages/pretendard/dist/web/variable/woff2-dynamic-subset/PretendardVariable.subset.91.woff2') format('woff2-variations'); unicode-range: U+20-22, U+27-2a, U+2c-3b, U+3f, U+41-5d, U+61-7b, U+7d, U+a0, U+b7, U+2122 }
+@font-face { font-family: 'Pretendard Latin'; font-weight: 45 920; font-display: swap; src: url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/packages/pretendard/dist/web/variable/woff2-dynamic-subset/PretendardVariable.subset.88.woff2') format('woff2-variations'); unicode-range: U+26, U+2b, U+3e, U+40, U+7e }
+@font-face { font-family: 'Pretendard Latin'; font-weight: 45 920; font-display: swap; src: url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/packages/pretendard/dist/web/variable/woff2-dynamic-subset/PretendardVariable.subset.87.woff2') format('woff2-variations'); unicode-range: U+23, U+25, U+5f, U+a9 }
+@font-face { font-family: 'Pretendard Latin'; font-weight: 45 920; font-display: swap; src: url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/packages/pretendard/dist/web/variable/woff2-dynamic-subset/PretendardVariable.subset.86.woff2') format('woff2-variations'); unicode-range: U+3c-3d }
+@font-face { font-family: 'Pretendard Latin'; font-weight: 45 920; font-display: swap; src: url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/packages/pretendard/dist/web/variable/woff2-dynamic-subset/PretendardVariable.subset.81.woff2') format('woff2-variations'); unicode-range: U+24, U+60 }
+html:lang(ja) {
+  --font: 'Pretendard Latin', 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', Meiryo, sans-serif;
+}
 :lang(ja) body,
 body:lang(ja) {
-  font-family: 'Pretendard Variable', Pretendard, 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', Meiryo, sans-serif;
+  font-family: var(--font);
   word-break: normal;
   line-break: strict;
 }
