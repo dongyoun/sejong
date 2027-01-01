@@ -1,7 +1,7 @@
 /* 일곱 층과 지하 1층 (2026-12-26, 지하는 12-27): 앱 여덟 개가 한 건물의 한 층씩이다. 넓은 화면에서는 건물이 뒤에 붙박이고(.tw-stage) 글이 그 앞을 지나며,
    스크롤하면 위층이 들려 다음 층이 열린다(tower.js). 좁은 화면은 층 그림과 글이 차례로 놓인다. */
 :root[data-field]:has(.tw) { --wide: min(1320px, 100% - 48px) }
-:root[data-field]:has(.tw) :is(.v-wrap, .top .wrap, footer .wrap, .apps-row) { width: var(--wide) }
+:root[data-field]:has(.tw) :is(.v-wrap, .top .wrap, footer .wrap, .apps-row, :where(#maker) .wrap) { width: var(--wide) }
 .field:has(.tw) { overflow-x: visible }
 .tw#get { margin-top: 0 } .tw { position: relative; --night: 0; color: var(--ink) }
 .tw-bg, .tw-rail, .tw-tags, .tw-go, .tw-grab, .tw-tap, .tw-menu, .tw-sheet { display: none }

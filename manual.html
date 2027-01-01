@@ -1,24 +1,24 @@
 <!doctype html>
-<html lang="ko" data-store data-mail data-page data-field>
+<html lang="en" data-store data-mail data-page data-field>
 <head>
   <meta charset="utf-8" />
   <script>(function(){var o={"dongyoun.github.io":7,"hyperseven.pages.dev":0};if(location.host in o)location.replace("https://hypersevenlabs.com"+location.pathname.slice(o[location.host])+location.search+location.hash)})()</script>
-  <script>(function(){try{if(["dongyoun.github.io","hyperseven.pages.dev"].indexOf(location.host)>=0)return;try{localStorage.removeItem('hs.site.lang')}catch(e){}var a={"en":"en/manual.html","ja":"en/manual.html"},s='';try{s=sessionStorage.getItem('hs.site.lang')||''}catch(e){}if(s==='ko'||/bot|crawl|spider|slurp|lighthouse|yeti|cs.daum.net/i.test(navigator.userAgent))return;var w=a[s]?s:'';if(!w){var ls=[].concat(navigator.languages&&navigator.languages.length?[].slice.call(navigator.languages):[navigator.language||'']).map(function(x){return String(x).slice(0,2).toLowerCase()}),tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}if(ls.indexOf('ko')>=0||tz==='Asia/Seoul')return;for(var i=0;i<ls.length&&!w;i++)if(a[ls[i]])w=ls[i];if(!w)w=tz==='Asia/Tokyo'&&a.ja?'ja':'en'}if(a[w])location.replace(a[w]+location.search+location.hash)}catch(e){}})()</script>
+  <script>(function(){try{if(["dongyoun.github.io","hyperseven.pages.dev"].indexOf(location.host)>=0||/bot|crawl|spider|slurp|lighthouse|yeti|cs.daum.net/i.test(navigator.userAgent))return;var a={"ko":"ko/manual.html","en":"en/manual.html","ja":"en/manual.html"},s='';try{s=sessionStorage.getItem('hs.site.lang')||''}catch(e){}var w=a[s]?s:'';if(!w){var ls=[].concat(navigator.languages&&navigator.languages.length?[].slice.call(navigator.languages):[navigator.language||'']).map(function(x){return String(x).slice(0,2).toLowerCase()}),tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}if(ls.indexOf('ko')>=0||tz==='Asia/Seoul')w='ko';for(var i=0;i<ls.length&&!w;i++)if(a[ls[i]])w=ls[i];if(!w)w=tz==='Asia/Tokyo'?'ja':'en'}location.replace((a[w]||a.en)+location.search+location.hash)}catch(e){}})()</script>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="light" />
   <meta name="theme-color" content="#ffffff" />
-  <title>한글 문서, 표, 시트, 발표, PDF 편집 방법 — 하이퍼세븐 오피스 매뉴얼</title>
-  <meta name="description" content="하이퍼세븐 오피스 매뉴얼: 설치와 처음 열기, 열기와 저장, 글 문서·표·쪽, 맞춤법, 셈, 발표, PDF, 글꼴, 하이퍼 AI와 AI 에이전트 연결, 단축키." />
+  <title>Manual — HyperSeven Office</title>
+  <meta name="description" content="The HyperSeven Office manual: installing and first launch, opening and saving, documents, tables and pages, spelling, Sheets, Slides, PDF, fonts, the AI assistant, connecting AI agents, and keyboard shortcuts." />
   <meta property="og:site_name" content="HyperSeven" />
-  <meta property="og:title" content="한글 문서, 표, 시트, 발표, PDF 편집 방법 — 하이퍼세븐 오피스 매뉴얼" />
-  <meta property="og:description" content="하이퍼세븐 오피스 매뉴얼: 설치와 처음 열기, 열기와 저장, 글 문서·표·쪽, 맞춤법, 셈, 발표, PDF, 글꼴, 하이퍼 AI와 AI 에이전트 연결, 단축키." />
-  <meta property="og:image" content="https://hypersevenlabs.com/assets/og.png?v=2" />
+  <meta property="og:title" content="Manual — HyperSeven Office" />
+  <meta property="og:description" content="The HyperSeven Office manual: installing and first launch, opening and saving, documents, tables and pages, spelling, Sheets, Slides, PDF, fonts, the AI assistant, connecting AI agents, and keyboard shortcuts." />
+  <meta property="og:image" content="https://hypersevenlabs.com/assets/og-en.png?v=2" />
   <meta property="og:type" content="website" />
-  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:locale" content="en_US" />
   <meta name="twitter:card" content="summary_large_image" />
-  <link rel="canonical" href="https://hypersevenlabs.com/manual" />
-  <meta property="og:url" content="https://hypersevenlabs.com/manual" />
-  <link rel="alternate" hreflang="ko" href="https://hypersevenlabs.com/manual" />
+  <link rel="canonical" href="https://hypersevenlabs.com/en/manual" />
+  <meta property="og:url" content="https://hypersevenlabs.com/en/manual" />
+  <link rel="alternate" hreflang="ko" href="https://hypersevenlabs.com/ko/manual" />
   <link rel="alternate" hreflang="en" href="https://hypersevenlabs.com/en/manual" />
   <link rel="alternate" hreflang="x-default" href="https://hypersevenlabs.com/en/manual" />
   <link rel="icon" href="assets/favicon-32.png" sizes="32x32" />
@@ -34,682 +34,670 @@
 <body>
   <header class="top">
     <div class="wrap">
-      <a class="brand" data-home href="index.html" aria-label="하이퍼세븐 처음 화면"><svg class="logo" role="img" aria-label="HyperSeven Labs" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 871 94.2" width="871" height="94.2" data-hs7="drop"><g class="hs7" transform="translate(0 0) scale(1.03975)" data-front="#111318" data-back="#F2481D"><path class="hs7-front" d="M0 0L58 0L50.36 18L0 18Z" fill="#111318"/><path class="hs7-stem" d="M58 0L69.91 18L48.69 68L29.14 68Z" fill="#F2481D"/></g><path transform="translate(84.29 70.7)" fill="#111318" d="M5.37 0H21.97V-28.61H50.39V0H66.99V-70.7H50.39V-42.19H21.97V-70.7H5.37Z M84.01 19.92C96.41 19.92 102.46 13.87 105.39 5.18L125.51 -53.03H108.13L98.07 -14.94H97.48L87.42 -53.03H70.24L89.09 1.86L88.5 3.52C87.03 7.03 84.98 7.32 82.25 7.32C80.3 7.32 77.95 7.32 75.8 7.13V19.63C77.95 19.82 80.88 19.92 84.01 19.92Z M128.86 19.92H145.36V-8.59H145.75C147.8 -3.81 152.49 0.78 160.69 0.78C172.41 0.78 181.89 -8.5 181.89 -26.46C181.89 -45.12 171.93 -53.71 160.69 -53.71C152.3 -53.71 147.71 -48.73 145.75 -43.95H145.17V-53.03H128.86ZM144.97 -26.56C144.97 -35.35 148.68 -40.82 155.03 -40.82C161.48 -40.82 164.99 -35.16 164.99 -26.56C164.99 -17.77 161.48 -12.11 155.03 -12.11C148.68 -12.11 144.97 -17.77 144.97 -26.56Z M213.48 0.98C227.25 0.98 236.34 -5.66 238.29 -16.02H222.96C221.59 -12.89 218.27 -10.94 213.78 -10.94C207.14 -10.94 202.94 -15.33 202.94 -22.17V-22.46H238.48V-26.66C238.48 -44.24 227.74 -53.71 212.9 -53.71C196.98 -53.71 186.73 -42.68 186.73 -26.27C186.73 -9.38 196.88 0.98 213.48 0.98ZM202.94 -32.13C203.18 -37.65 207.43 -41.8 213.29 -41.8C218.95 -41.8 223.05 -37.79 223.15 -32.13Z M245.18 0H261.68V-29C261.68 -35.35 266.18 -39.65 272.33 -39.65C274.38 -39.65 277.31 -39.36 278.87 -38.87V-53.22C277.5 -53.52 275.75 -53.81 274.18 -53.81C268.32 -53.81 263.64 -50.39 261.68 -43.46H261.2V-53.03H245.18Z M321.79 -49.71H337.81C337.61 -62.79 327.16 -71.68 310.86 -71.68C294.84 -71.68 283.22 -62.89 283.32 -49.8C283.32 -39.16 290.74 -33.11 302.95 -30.27L310.37 -28.52C318.18 -26.76 321.79 -24.61 321.89 -20.51C321.79 -16.02 317.59 -12.89 310.56 -12.89C302.95 -12.89 297.87 -16.41 297.48 -23.24H281.46C281.75 -7.03 293.18 0.98 310.76 0.98C328.34 0.98 338.69 -7.13 338.79 -20.51C338.69 -31.84 330.78 -38.57 317.2 -41.6L311.05 -43.07C304.7 -44.43 300.41 -46.58 300.5 -50.98C300.6 -54.98 304.02 -57.91 310.76 -57.91C317.59 -57.91 321.4 -54.88 321.79 -49.71Z M369.59 0.98C383.36 0.98 392.44 -5.66 394.39 -16.02H379.06C377.69 -12.89 374.37 -10.94 369.88 -10.94C363.24 -10.94 359.04 -15.33 359.04 -22.17V-22.46H394.59V-26.66C394.59 -44.24 383.85 -53.71 369 -53.71C353.09 -53.71 342.83 -42.68 342.83 -26.27C342.83 -9.38 352.99 0.98 369.59 0.98ZM359.04 -32.13C359.29 -37.65 363.53 -41.8 369.39 -41.8C375.06 -41.8 379.16 -37.79 379.26 -32.13Z M451.16 -53.03H433.78L423.82 -16.21H423.23L413.17 -53.03H395.89L414.05 0H432.9Z M479.21 0.98C492.98 0.98 502.07 -5.66 504.02 -16.02H488.69C487.32 -12.89 484 -10.94 479.51 -10.94C472.87 -10.94 468.67 -15.33 468.67 -22.17V-22.46H504.21V-26.66C504.21 -44.24 493.47 -53.71 478.63 -53.71C462.71 -53.71 452.46 -42.68 452.46 -26.27C452.46 -9.38 462.61 0.98 479.21 0.98ZM468.67 -32.13C468.91 -37.65 473.16 -41.8 479.02 -41.8C484.68 -41.8 488.78 -37.79 488.88 -32.13Z M527.41 -30.37C527.41 -36.52 531.03 -40.23 536.5 -40.23C541.96 -40.23 545.19 -36.62 545.19 -30.66V0H561.59V-33.79C561.69 -45.8 554.37 -53.71 543.23 -53.71C535.42 -53.71 529.56 -49.8 527.12 -43.36H526.54V-53.03H510.91V0H527.41Z"/><path transform="translate(662.49 70.7)" fill="#111318" d="M8.4 0H48.83V-6.25H15.33V-70.7H8.4Z M57.51 -14.84C57.51 -4.59 65.33 1.17 75 1.17C83.88 1.17 89.16 -3.61 91.3 -8.2H91.69V0H98.34V-35.84C98.34 -50.39 87.1 -53.81 79.19 -53.81C68.16 -53.81 60.05 -48.24 58.98 -39.84H65.91C67.18 -44.63 71.87 -47.85 78.8 -47.85C87.1 -47.85 91.69 -43.55 91.69 -36.43V-31.45C89.16 -31.3 80.56 -30.81 77.05 -30.57C66.21 -29.69 57.51 -25.59 57.51 -14.84ZM64.16 -14.55C64.16 -20.61 68.65 -24.22 78.02 -24.9L91.69 -25.88V-20.21C91.69 -11.82 85.74 -4.79 75.97 -4.79C69.14 -4.79 64.16 -8.3 64.16 -14.55Z M114.36 0H120.81V-9.57H121.59C123.74 -4.98 128.03 1.07 137.7 1.07C150.79 1.07 159.67 -9.86 159.67 -26.37C159.67 -42.87 150.69 -53.81 137.6 -53.81C127.84 -53.81 123.64 -47.66 121.59 -43.16H121V-70.7H114.36ZM120.9 -26.46C120.9 -38.96 126.66 -47.75 136.82 -47.75C147.37 -47.75 152.93 -38.48 152.93 -26.46C152.93 -14.36 147.27 -4.88 136.82 -4.88C126.76 -4.88 120.9 -13.87 120.9 -26.46Z M201.19 -39.84H207.83C206.65 -48.14 200.01 -53.71 189.56 -53.81C178.43 -53.81 170.81 -47.46 170.81 -38.67C170.81 -31.64 175.6 -26.66 184.49 -24.61L192.59 -22.66C198.84 -21.19 201.77 -18.26 201.77 -14.06C201.77 -8.4 196.6 -4.79 188.59 -4.79C181.36 -4.79 177.06 -7.71 175.99 -13.48H169.06C170.42 -4.1 177.36 1.07 188.69 1.07C201.19 1.07 208.51 -5.37 208.51 -14.45C208.51 -21.58 204.12 -26.27 195.13 -28.52L187.03 -30.47C180.58 -32.03 177.55 -34.86 177.55 -38.96C177.55 -44.14 182.44 -48.05 189.56 -47.95C196.11 -47.95 200.01 -44.82 201.19 -39.84Z"/></svg></a>
-      <nav aria-label="주 메뉴">
-        <a data-home href="index.html">홈</a>
-        <details class="apps"><summary>제품<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9.500 6 6 6-6" /></svg></summary><div><div class="apps-row" style="--n:9"><a href="cad.html"><img src="assets/brand/icon-cad.svg" alt="" width="52" height="52" /><b>캐드</b><small>도면 · 3D</small></a><a href="office.html"><img src="assets/brand/icon-office.svg" alt="" width="52" height="52" /><b>오피스</b><small>문서 · 시트</small></a><a href="studio.html"><img src="assets/brand/icon-studio.svg" alt="" width="52" height="52" /><b>스튜디오</b><small>음악 제작</small></a><a href="design.html"><img src="assets/brand/icon-design.svg" alt="" width="52" height="52" /><b>디자인</b><small>사진 · 벡터</small></a><a href="https://compe.hypersevenlabs.com/ko/" class="cut"><img src="assets/home/apps/compe.svg" alt="" width="52" height="52" /><b>컴페티션</b><small>건축 설계공모</small></a><a href="https://cherrysette.com/"><img src="assets/home/apps/cherrysette.png" alt="" width="52" height="52" /><b>체리셋</b><small>옷장 · 코디</small></a><a href="dave.html"><img src="assets/dave/icon.webp?v=2" alt="" width="52" height="52" /><b>데이브</b><small>퍼즐 게임</small></a><a href="summer-creek.html"><img src="assets/summer-creek/icon.webp?v=1" alt="" width="52" height="52" /><b>여름 계곡</b><small>쉬는 게임</small></a><a href="https://house.hypersevenlabs.com/"><img src="assets/home/apps/house.svg" alt="" width="52" height="52" /><b>AI의 집</b><small>AI를 위한 방</small></a></div><p class="apps-all"><a href="download.html">모든 앱 내려받기</a></p></div></details>
-        <a href="index.html#lectures">강의</a>
-        <a href="features.html" aria-current="page">기능 보기</a>
-        <a href="notes.html">업데이트</a>
+      <a class="brand" data-home href="en/index.html" aria-label="HyperSeven home"><svg class="logo" role="img" aria-label="HyperSeven Labs" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 871 94.2" width="871" height="94.2" data-hs7="drop"><g class="hs7" transform="translate(0 0) scale(1.03975)" data-front="#111318" data-back="#F2481D"><path class="hs7-front" d="M0 0L58 0L50.36 18L0 18Z" fill="#111318"/><path class="hs7-stem" d="M58 0L69.91 18L48.69 68L29.14 68Z" fill="#F2481D"/></g><path transform="translate(84.29 70.7)" fill="#111318" d="M5.37 0H21.97V-28.61H50.39V0H66.99V-70.7H50.39V-42.19H21.97V-70.7H5.37Z M84.01 19.92C96.41 19.92 102.46 13.87 105.39 5.18L125.51 -53.03H108.13L98.07 -14.94H97.48L87.42 -53.03H70.24L89.09 1.86L88.5 3.52C87.03 7.03 84.98 7.32 82.25 7.32C80.3 7.32 77.95 7.32 75.8 7.13V19.63C77.95 19.82 80.88 19.92 84.01 19.92Z M128.86 19.92H145.36V-8.59H145.75C147.8 -3.81 152.49 0.78 160.69 0.78C172.41 0.78 181.89 -8.5 181.89 -26.46C181.89 -45.12 171.93 -53.71 160.69 -53.71C152.3 -53.71 147.71 -48.73 145.75 -43.95H145.17V-53.03H128.86ZM144.97 -26.56C144.97 -35.35 148.68 -40.82 155.03 -40.82C161.48 -40.82 164.99 -35.16 164.99 -26.56C164.99 -17.77 161.48 -12.11 155.03 -12.11C148.68 -12.11 144.97 -17.77 144.97 -26.56Z M213.48 0.98C227.25 0.98 236.34 -5.66 238.29 -16.02H222.96C221.59 -12.89 218.27 -10.94 213.78 -10.94C207.14 -10.94 202.94 -15.33 202.94 -22.17V-22.46H238.48V-26.66C238.48 -44.24 227.74 -53.71 212.9 -53.71C196.98 -53.71 186.73 -42.68 186.73 -26.27C186.73 -9.38 196.88 0.98 213.48 0.98ZM202.94 -32.13C203.18 -37.65 207.43 -41.8 213.29 -41.8C218.95 -41.8 223.05 -37.79 223.15 -32.13Z M245.18 0H261.68V-29C261.68 -35.35 266.18 -39.65 272.33 -39.65C274.38 -39.65 277.31 -39.36 278.87 -38.87V-53.22C277.5 -53.52 275.75 -53.81 274.18 -53.81C268.32 -53.81 263.64 -50.39 261.68 -43.46H261.2V-53.03H245.18Z M321.79 -49.71H337.81C337.61 -62.79 327.16 -71.68 310.86 -71.68C294.84 -71.68 283.22 -62.89 283.32 -49.8C283.32 -39.16 290.74 -33.11 302.95 -30.27L310.37 -28.52C318.18 -26.76 321.79 -24.61 321.89 -20.51C321.79 -16.02 317.59 -12.89 310.56 -12.89C302.95 -12.89 297.87 -16.41 297.48 -23.24H281.46C281.75 -7.03 293.18 0.98 310.76 0.98C328.34 0.98 338.69 -7.13 338.79 -20.51C338.69 -31.84 330.78 -38.57 317.2 -41.6L311.05 -43.07C304.7 -44.43 300.41 -46.58 300.5 -50.98C300.6 -54.98 304.02 -57.91 310.76 -57.91C317.59 -57.91 321.4 -54.88 321.79 -49.71Z M369.59 0.98C383.36 0.98 392.44 -5.66 394.39 -16.02H379.06C377.69 -12.89 374.37 -10.94 369.88 -10.94C363.24 -10.94 359.04 -15.33 359.04 -22.17V-22.46H394.59V-26.66C394.59 -44.24 383.85 -53.71 369 -53.71C353.09 -53.71 342.83 -42.68 342.83 -26.27C342.83 -9.38 352.99 0.98 369.59 0.98ZM359.04 -32.13C359.29 -37.65 363.53 -41.8 369.39 -41.8C375.06 -41.8 379.16 -37.79 379.26 -32.13Z M451.16 -53.03H433.78L423.82 -16.21H423.23L413.17 -53.03H395.89L414.05 0H432.9Z M479.21 0.98C492.98 0.98 502.07 -5.66 504.02 -16.02H488.69C487.32 -12.89 484 -10.94 479.51 -10.94C472.87 -10.94 468.67 -15.33 468.67 -22.17V-22.46H504.21V-26.66C504.21 -44.24 493.47 -53.71 478.63 -53.71C462.71 -53.71 452.46 -42.68 452.46 -26.27C452.46 -9.38 462.61 0.98 479.21 0.98ZM468.67 -32.13C468.91 -37.65 473.16 -41.8 479.02 -41.8C484.68 -41.8 488.78 -37.79 488.88 -32.13Z M527.41 -30.37C527.41 -36.52 531.03 -40.23 536.5 -40.23C541.96 -40.23 545.19 -36.62 545.19 -30.66V0H561.59V-33.79C561.69 -45.8 554.37 -53.71 543.23 -53.71C535.42 -53.71 529.56 -49.8 527.12 -43.36H526.54V-53.03H510.91V0H527.41Z"/><path transform="translate(662.49 70.7)" fill="#111318" d="M8.4 0H48.83V-6.25H15.33V-70.7H8.4Z M57.51 -14.84C57.51 -4.59 65.33 1.17 75 1.17C83.88 1.17 89.16 -3.61 91.3 -8.2H91.69V0H98.34V-35.84C98.34 -50.39 87.1 -53.81 79.19 -53.81C68.16 -53.81 60.05 -48.24 58.98 -39.84H65.91C67.18 -44.63 71.87 -47.85 78.8 -47.85C87.1 -47.85 91.69 -43.55 91.69 -36.43V-31.45C89.16 -31.3 80.56 -30.81 77.05 -30.57C66.21 -29.69 57.51 -25.59 57.51 -14.84ZM64.16 -14.55C64.16 -20.61 68.65 -24.22 78.02 -24.9L91.69 -25.88V-20.21C91.69 -11.82 85.74 -4.79 75.97 -4.79C69.14 -4.79 64.16 -8.3 64.16 -14.55Z M114.36 0H120.81V-9.57H121.59C123.74 -4.98 128.03 1.07 137.7 1.07C150.79 1.07 159.67 -9.86 159.67 -26.37C159.67 -42.87 150.69 -53.81 137.6 -53.81C127.84 -53.81 123.64 -47.66 121.59 -43.16H121V-70.7H114.36ZM120.9 -26.46C120.9 -38.96 126.66 -47.75 136.82 -47.75C147.37 -47.75 152.93 -38.48 152.93 -26.46C152.93 -14.36 147.27 -4.88 136.82 -4.88C126.76 -4.88 120.9 -13.87 120.9 -26.46Z M201.19 -39.84H207.83C206.65 -48.14 200.01 -53.71 189.56 -53.81C178.43 -53.81 170.81 -47.46 170.81 -38.67C170.81 -31.64 175.6 -26.66 184.49 -24.61L192.59 -22.66C198.84 -21.19 201.77 -18.26 201.77 -14.06C201.77 -8.4 196.6 -4.79 188.59 -4.79C181.36 -4.79 177.06 -7.71 175.99 -13.48H169.06C170.42 -4.1 177.36 1.07 188.69 1.07C201.19 1.07 208.51 -5.37 208.51 -14.45C208.51 -21.58 204.12 -26.27 195.13 -28.52L187.03 -30.47C180.58 -32.03 177.55 -34.86 177.55 -38.96C177.55 -44.14 182.44 -48.05 189.56 -47.95C196.11 -47.95 200.01 -44.82 201.19 -39.84Z"/></svg></a>
+      <nav aria-label="Main menu">
+        <a data-home href="en/index.html">Home</a>
+        <details class="apps"><summary>Products<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9.500 6 6 6-6" /></svg></summary><div><div class="apps-row" style="--n:9"><a href="en/cad.html"><img src="assets/brand/icon-cad.svg" alt="" width="52" height="52" /><b>CAD</b><small>Drawings · 3D</small></a><a href="en/office.html"><img src="assets/brand/icon-office.svg" alt="" width="52" height="52" /><b>Office</b><small>Docs · Sheets</small></a><a href="en/studio.html"><img src="assets/brand/icon-studio.svg" alt="" width="52" height="52" /><b>Studio</b><small>Music</small></a><a href="en/design.html"><img src="assets/brand/icon-design.svg" alt="" width="52" height="52" /><b>Design</b><small>Photo · Vector</small></a><a href="https://compe.hypersevenlabs.com/" class="cut"><img src="assets/home/apps/compe.svg" alt="" width="52" height="52" /><b>Competitions</b><small>Architecture</small></a><a href="https://cherrysette.com/en"><img src="assets/home/apps/cherrysette.png" alt="" width="52" height="52" /><b>cherrysette</b><small>Closet · Outfits</small></a><a href="en/dave.html"><img src="assets/dave/icon.webp?v=2" alt="" width="52" height="52" /><b>Dave</b><small>Puzzle game</small></a><a href="en/summer-creek.html"><img src="assets/summer-creek/icon.webp?v=1" alt="" width="52" height="52" /><b>Summer Creek</b><small>Cozy game</small></a><a href="https://house.hypersevenlabs.com/"><img src="assets/home/apps/house.svg" alt="" width="52" height="52" /><b>AI House</b><small>Rooms for AIs</small></a></div><p class="apps-all"><a href="en/download.html">Download all apps</a></p></div></details>
+        <a href="en/index.html#lectures">Lessons</a>
+        <a href="en/features.html" aria-current="page">Features</a>
+        <a href="en/notes.html">Updates</a>
       </nav>
-      <div class="top-tools"><details class="lang"><summary aria-label="언어 바꾸기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z" /></svg><span>한국어</span></summary><div class="lang-list"><a href="en/manual.html" hreflang="en" lang="en" data-l="en">English</a><a href="ja/index.html" hreflang="ja" lang="ja" data-l="ja">日本語</a><a href="manual.html" hreflang="ko" lang="ko" data-l="ko" aria-current="true">한국어</a></div></details><a class="acct-link" href="login.html" data-in-href="account.html" data-in-label="내 계정"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8.5" r="3.8"/><path d="M4.8 20c1.4-3.6 4-5.4 7.2-5.4s5.8 1.8 7.2 5.4"/></svg><span>로그인</span></a></div>
+      <div class="top-tools"><details class="lang"><summary aria-label="Change language"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z" /></svg><span>English</span></summary><div class="lang-list"><a href="en/manual.html" hreflang="en" lang="en" data-l="en" aria-current="true">English</a><a href="ja/index.html" hreflang="ja" lang="ja" data-l="ja">日本語</a><a href="ko/manual.html" hreflang="ko" lang="ko" data-l="ko">한국어</a></div></details><a class="acct-link" href="en/login.html" data-in-href="en/account.html" data-in-label="Account"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8.5" r="3.8"/><path d="M4.8 20c1.4-3.6 4-5.4 7.2-5.4s5.8 1.8 7.2 5.4"/></svg><span>Sign in</span></a></div>
     </div>
   </header>
 
 <main>
     <div class="wrap doc-head">
-      <div class="kicker">매뉴얼 · 하이퍼세븐 오피스</div>
-      <h1>처음 여는 날부터 손에 익을 때까지</h1>
-      <p>받은 문서를 열고, 고치고, 상대가 쓰는 형식으로 저장하는 방법을 모두 모았습니다. 메뉴 이름과 단축키는 앱에 보이는 그대로 적었습니다. 10분 만에 둘러보려면 <a href="office-quick.html">퀵매뉴얼</a>로 갑니다.</p>
-      <div class="fmts hero-fmts" aria-label="여는 형식"><span class="fmt o">HWP</span><span class="fmt o">HWPX</span><span class="fmt o">DOCX</span><span class="fmt o">XLSX</span><span class="fmt o">PPTX</span><span class="fmt o">PDF</span></div>
+      <div class="kicker">Manual · HyperSeven Office</div>
+      <h1>From your first file to second nature</h1>
+      <p>How to open what you receive, edit it, and save it in the format the other side uses. Menu names and shortcuts are written exactly as they appear in the app's English interface. For a ten-minute tour, see the <a href="office-quick.html">quick guide</a>.</p>
+      <div class="fmts hero-fmts" aria-label="Formats it opens"><span class="fmt o">HWP</span><span class="fmt o">HWPX</span><span class="fmt o">DOCX</span><span class="fmt o">XLSX</span><span class="fmt o">PPTX</span><span class="fmt o">PDF</span></div>
     </div>
 
     <div class="wrap doc">
-      <nav class="toc" aria-label="매뉴얼 목차">
+      <nav class="toc" aria-label="Manual contents">
         <details open>
-          <summary>목차</summary>
-          <div class="grp">시작</div>
-          <a href="#start">시작하기</a>
-          <a href="#screen">화면 둘러보기</a>
-          <!--GTOC--><div class="grp">따라 하기</div>
-          <a href="#g-doc-letter">공문 한 장 쓰기</a>
-          <a href="#g-doc-convert">받은 한글 파일 고쳐 워드로 보내기</a>
-          <a href="#g-doc-table">표 넣고 채우기</a>
-          <a href="#g-doc-spell">맞춤법 고치기</a>
-          <a href="#g-doc-ink">첨삭 펜으로 표시하기</a>
-          <a href="#g-sheet-sum">합계와 함수 넣기</a>
-          <a href="#g-sheet-chart">차트 만들기</a>
-          <a href="#g-slide-new">새 발표 만들기</a>
-          <a href="#g-pdf-sign">받은 PDF 고치고 서명하기</a>
-          <a href="#g-ai-connect">하이퍼 AI 켜기</a>
-          <a href="#g-ai-mcp">AI 에이전트로 문서 고치기 (MCP)</a>
-          <a href="#g-report">버그·의견 알리기</a><!--/GTOC-->
-          <div class="grp">문서</div>
-          <a href="#files">열기와 저장</a>
-          <a href="#writer">글 문서 쓰기</a>
-          <a href="#tables">표</a>
-          <a href="#pages">쪽과 인쇄</a>
-          <a href="#proof">맞춤법과 교정</a>
-          <div class="grp">다른 문서</div>
-          <a href="#sheet">셈 (엑셀)</a>
-          <a href="#slides">발표 (파워포인트)</a>
+          <summary>Contents</summary>
+          <div class="grp">Start</div>
+          <a href="#start">Getting started</a>
+          <a href="#screen">The window</a>
+          <!--GTOC--><div class="grp">Step by step</div>
+          <a href="#g-doc-letter">Write a one-page notice</a>
+          <a href="#g-doc-convert">Edit a received Hangul file and send it as Word</a>
+          <a href="#g-doc-table">Insert and fill a table</a>
+          <a href="#g-doc-ink">Mark up with the markup pen</a>
+          <a href="#g-sheet-sum">Add a total and other functions</a>
+          <a href="#g-sheet-chart">Make a chart</a>
+          <a href="#g-slide-new">Create a presentation</a>
+          <a href="#g-pdf-sign">Edit and sign a PDF you received</a>
+          <a href="#g-ai-connect">Turn on HyperAI</a>
+          <a href="#g-ai-mcp">Edit documents with an AI agent (MCP)</a>
+          <a href="#g-report">Send feedback</a><!--/GTOC-->
+          <div class="grp">Documents</div>
+          <a href="#files">Opening and saving</a>
+          <a href="#writer">Writing</a>
+          <a href="#tables">Tables</a>
+          <a href="#pages">Pages and printing</a>
+          <a href="#proof">Spelling and AutoCorrect</a>
+          <div class="grp">Other files</div>
+          <a href="#sheet">Sheets (Excel)</a>
+          <a href="#slides">Slides (PowerPoint)</a>
           <a href="#pdf">PDF</a>
-          <div class="grp">도구</div>
-          <a href="#fonts">글꼴</a>
-          <a href="#assistant">하이퍼 AI</a>
-          <a href="#account">계정</a>
-          <a href="#agents">AI 에이전트 연결</a>
-          <a href="#keys">단축키</a>
-          <a href="#prefs">설정과 정보</a>
-          <a href="#trouble">문제가 생겼을 때</a>
-          <div class="grp">하이퍼세븐 캐드</div>
-          <a href="#cad">캐드 매뉴얼</a>
+          <div class="grp">Tools</div>
+          <a href="#fonts">Fonts</a>
+          <a href="#assistant">HyperAI</a>
+          <a href="#account">Account</a>
+          <a href="#agents">Connecting AI agents</a>
+          <a href="#keys">Keyboard shortcuts</a>
+          <a href="#prefs">Settings and info</a>
+          <a href="#trouble">Troubleshooting</a>
+          <div class="grp">HyperSeven CAD</div>
+          <a href="#cad">CAD manual</a>
         </details>
       </nav>
 
       <article class="manual">
         <section>
-          <h2 id="start">시작하기</h2>
-          <h3>설치</h3>
-          <p>macOS 11 이상의 맥(Apple Silicon·인텔)과 윈도우 10·11 (64비트)에서 돌아갑니다. 인텔 맥은 홈페이지 <b>맥용 다운로드</b> 단추 아래의 <b>인텔 맥용</b>을 받습니다.</p>
+          <h2 id="start">Getting started</h2>
+          <h3>Installing</h3>
+          <p>HyperSeven Office runs on Macs with macOS 11 or later (Apple Silicon and Intel), and on Windows 10 and 11 (64-bit). For an Intel Mac, use <b>Intel Mac (.dmg)</b> under the <b>Download for Mac</b> button.</p>
           <ul>
-            <li><b>맥</b> — <a href="office.html#download">내려받기</a>에서 .dmg를 받아 열고, <b>HyperSeven Office</b> 를 <b>응용 프로그램</b> 폴더로 끌어 놓습니다.</li>
-            <li class="exe-only"><b>윈도우</b> — .exe를 받아 실행하면 바로 설치되고 앱이 뜹니다. 내 계정에만 깔려 관리자 권한이 필요 없고, 바탕 화면과 시작 메뉴에 바로 가기가 생깁니다. 설치 없이 쓰려면 .zip을 풀어 <b>HyperSeven Office.exe</b> 를 실행합니다.</li>
-            <li class="store-only"><b>윈도우</b> — <a href="office.html#download">내려받기</a>의 <b>윈도우용 다운로드</b>를 누르면 Microsoft Store에서 설치하고 새 버전도 자동으로 받습니다. 그 아래 <b>설치 파일 다운로드 (.exe)</b>로 설치해도 됩니다 — 내 계정에만 깔려 관리자 권한이 필요 없고, 바탕 화면과 시작 메뉴에 바로 가기가 생깁니다.</li>
+            <li><b>Mac</b> — Get the .dmg from <a href="office.html#download">Download</a>, open it and drag <b>HyperSeven Office</b> into the <b>Applications</b> folder.</li>
+            <li class="exe-only"><b>Windows</b> — Run the .exe. It installs right away and opens the app — just for your account, so no admin rights are needed — and adds shortcuts to the desktop and Start menu. To use it without installing, unzip the .zip and run <b>HyperSeven Office.exe</b>.</li>
+            <li class="store-only"><b>Windows</b> — Click <b>Download for Windows</b> under <a href="office.html#download">Download</a>; the Microsoft Store installs the app and keeps it up to date. You can also use <b>Installer (.exe)</b> below it — it installs just for your account, so no admin rights are needed, and adds shortcuts to the desktop and Start menu.</li>
           </ul>
-          <h3>처음 열 때</h3>
-          <p class="store-only">설치 파일(.exe)로 설치했을 때 “Windows의 PC 보호” 창이 뜨면 <b>추가 정보 → 실행</b>을 누릅니다. Microsoft Store에서 설치하면 이 창 없이 바로 열립니다.</p>
-          <p class="exe-only">윈도우에서 “Windows의 PC 보호” 창이 뜨면 <b>추가 정보 → 실행</b>을 누릅니다. 아직 코드 서명 인증서가 없어서 뜨는 창입니다.</p>
-          <p>맥에서 인터넷에서 받은 앱을 열지 묻는 창이 나오면 <b>열기</b>를 누릅니다.</p>
-          <h3>업데이트</h3>
-          <p>앱을 켜면 곧바로, 그 뒤로는 6시간마다 새 버전이 있는지 확인합니다. 새 버전이 있으면 앱이 미리 받아 두고 ‘새 버전’ 창을 띄우며, 상태 표시줄에도 표시합니다. <b>지금 업데이트</b>를 누르면 저장할 문서를 물은 뒤 새 판으로 바꿔 넣고 다시 엽니다. <b>나중에</b>나 <b>이 판은 건너뛰기</b>도 고를 수 있습니다.</p>
+          <h3>First launch</h3>
+          <p class="store-only">If you installed with the .exe and see “Windows protected your PC”, click <b>More info → Run anyway</b>. Installs from the Microsoft Store open right away.</p>
+          <p class="exe-only">On Windows, if you see “Windows protected your PC”, click <b>More info → Run anyway</b>. It shows up because the app isn't code-signed yet.</p>
+          <p>On the Mac, if macOS asks whether to open an app downloaded from the internet, click <b>Open</b>.</p>
+          <h3>Updates</h3>
+          <p>The app checks for a new version as soon as it starts and every six hours after that. When one is out, the app downloads it in the background, shows a window and says so in the status bar. Choose <b>Update Now</b> and the app asks about unsaved documents, swaps in the new version and reopens. You can also choose <b>Later</b> or <b>Skip This Version</b>.</p>
           <ul>
-            <li>다운로드 폴더에 예전에 받은 설치 파일이 남아 있으면, 휴지통으로 옮길지 한 번 묻습니다.</li>
-            <li>Microsoft Store에서 설치한 앱처럼 스스로 바꿀 수 없는 설치에서는 <b>내려받기 페이지 열기</b>가 대신 나옵니다.</li>
-            <li>3.5.11 이하를 쓰고 있다면 최신 판을 한 번 직접 설치합니다. 그다음부터는 앱이 스스로 바꿉니다.</li>
-            <li>설치 파일을 다시 받지 않아도 되는 고침은 ‘새 기능’ 창으로 알립니다. <b>지금 다시 시작</b>하거나 다음에 켤 때 적용됩니다.</li>
-            <li>꼭 고쳐야 하는 문제가 있을 때만 닫을 수 없는 업데이트 창이 뜹니다. 이때는 <b>저장하고 종료</b>로 문서를 지킨 뒤 새 버전을 받습니다.</li>
-            <li>직접 확인하려면 맥 앱 메뉴의 <span class="menu ui">HyperSeven Office › 새 버전 확인…</span> 또는 <span class="menu">도움말 › 새 버전 확인…</span>을 고릅니다.</li>
-            <li>새 설치 파일로 응용 프로그램 폴더의 앱을 바꿔 넣어도(윈도우는 새 .exe를 실행해 그 위에 설치해도) 문서와 설정은 그대로입니다.</li>
+            <li>If an old installer is still in your Downloads folder, the app asks once whether to move it to the Trash.</li>
+            <li>Where the app can't replace itself, as with a Microsoft Store install, you see <b>Open Download Page</b> instead.</li>
+            <li>On 3.5.11 or earlier, install the latest version by hand once. After that, the app updates itself.</li>
+            <li>Fixes that don't need a new installer arrive as a “What's New” window. They take effect when you choose <b>Restart Now</b>, or the next time you open the app.</li>
+            <li>Only when something must be fixed does an update window appear that can't be closed. Use <b>Save and Quit</b> to keep your work, then install the new version.</li>
+            <li>To check yourself, choose <span class="menu ui">HyperSeven Office › Check for Updates…</span> or <span class="menu">Help › Check for Updates…</span>.</li>
+            <li>Replacing the app in Applications with a new installer (on Windows, running the new .exe over the old one) keeps your documents and settings.</li>
           </ul>
         </section>
 
         <section>
-          <h2 id="screen">화면 둘러보기</h2>
-          <p>위에서부터 <b>메뉴 막대</b>, <b>도구 상자</b>, <b>서식 도구 모음</b>, <b>문서 탭</b>, <b>편집 화면과 작업 창</b>, <b>상태 표시줄</b>이 차례로 있습니다.</p>
+          <h2 id="screen">The window</h2>
+          <p>From top to bottom: the <b>menu bar</b>, the <b>toolbar</b>, the <b>formatting bar</b>, <b>document tabs</b>, the <b>editing area with the task pane</b>, and the <b>status bar</b>.</p>
           <ul>
-            <li><b>신호등</b> — 메뉴 막대 왼쪽의 <b>글</b>(파랑)·<b>셈</b>(초록)·<b>발표</b>(주황)는 지금 문서의 종류를 색으로 알려 줍니다. 누르면 그 종류의 열린 문서로 가고, 없으면 새로 만듭니다. <kbd>Shift</kbd>를 누른 채 누르면 늘 새로 만듭니다.</li>
-            <li><b>메뉴 막대</b> 오른쪽에 명령 찾기 · AI · 단축키 · 작업 창 단추, <b>버그·의견</b> 단추(<kbd>Shift+F1</kbd>)와 로그인이 있습니다. 왼쪽 로고를 누르면 앱 정보가 열립니다. 매뉴얼은 <span class="menu">도움말 › 매뉴얼</span>로 엽니다.</li>
-            <li><b>메뉴</b> — 이름을 누르면 아래 도구 상자가 그 메뉴의 것으로 바뀌고, 옆의 ▾를 누르거나 이름을 한 번 더 누르면 메뉴가 펼쳐집니다.</li>
-            <li><b>메뉴는 문서 종류에 따라 바뀝니다.</b> 글 문서, 셈, 발표가 각자 메뉴를 쓰고, 표 안에서는 ‘표’, 개체를 고르면 ‘개체’, PDF 에서는 ‘PDF’ 메뉴가 더 붙습니다.</li>
-            <li><b>서식 도구 모음</b>에는 스타일, 글꼴, 크기, 진하게·기울임·밑줄·취소선·위/아래 첨자, 글자 색, 형광펜, 정렬, 줄 간격, 문단 번호와 글머리표가 있습니다.</li>
-            <li><b>문서 탭</b>은 문서가 둘 이상 열리면 나타납니다. 형식(HWP·PDF 등)과, 고친 뒤 저장하지 않은 문서에는 ● 표시가 붙습니다. 탭이 많으면 좁아지고, 지금 문서의 탭은 늘 보입니다.</li>
-            <li><b>여러 창</b> — <span class="menu">파일 › 새 창</span>으로 글·셈·발표를 따로 창에 열고, <span class="menu">보기 › 창 나란히 놓기</span>로 왼쪽·오른쪽에 놓습니다. 창 사이에서 셈을 복사해도 수식째 붙고, 문서 탭은 <span class="menu">보기 › 이 문서를 새 창으로</span>로 옮깁니다.</li>
-            <li><b>첨삭 펜</b> — 문서 창 오른쪽 아래의 펜 단추로 문서 위에 긋고 칠합니다. 화면에만 남고 인쇄·저장 파일에는 들어가지 않습니다.</li>
-            <li><b>작업 창</b>에는 개체 · 표 · 서식 · 스타일 · 개요 탭이 있습니다. <span class="menu">보기 › 작업 창</span>으로 켜고 끕니다.</li>
-            <li><b>명령 찾기</b> <kbd>⌘K</kbd> — 메뉴가 어디 있는지 몰라도 이름이나 초성 몇 자로 명령을 찾아 바로 실행합니다. 하이퍼세븐의 다른 도구에서도 같은 키입니다.</li>
-            <li><b>상태 표시줄</b>은 쪽·단·줄·칸·구역, 삽입/수정 상태와 확대 막대(10~400%)를 보여 줍니다. 쪽 칸을 누르면 찾아가기가 열립니다.</li>
+            <li><b>Mode lights</b> — <b>Docs</b> (blue), <b>Sheets</b> (green) and <b>Slides</b> (orange) at the left of the menu bar show the kind of the current document by color. Click one to go to an open document of that kind, or to create one; <kbd>Shift</kbd>-click always creates a new one.</li>
+            <li>The right end of the <b>menu bar</b> holds Find a Command, AI, Shortcuts, Task Pane and <b>Feedback</b> (<kbd>Shift+F1</kbd>) buttons, plus Sign in. Click the logo on the left for app info. Open this manual with <span class="menu">Help › Manual</span>.</li>
+            <li><b>Find a Command</b> <kbd>⌘K</kbd> — no need to know where a menu lives. Type a few letters of a command and run it. It's the same key in every HyperSeven tool.</li>
+            <li><b>Menus</b> — click a name to switch the toolbar below to that menu; click the ▾ beside it, or the name again, to open the menu.</li>
+            <li><b>Menus change with the document.</b> Documents, Sheets and Slides each have their own menus. Inside a table a Table menu appears, selecting an object adds an Object menu, and PDFs get a PDF menu.</li>
+            <li>The <b>formatting bar</b> has styles, font, size, bold, italic, underline, strikethrough, superscript and subscript, text color, highlight, alignment, line spacing, numbering and bullets.</li>
+            <li><b>Document tabs</b> appear once two or more documents are open. Each tab shows the format, and a ● marks unsaved changes. With many tabs they narrow, and the current document's tab always stays visible.</li>
+            <li><b>Multiple windows</b> — <span class="menu">File › New Window</span> opens documents, sheets and slides in separate windows, and <span class="menu">View › Tile Windows Side by Side</span> places them left and right. Cells copied between windows keep their formulas, and <span class="menu">View › Move Document to New Window</span> moves a tab into its own window.</li>
+            <li><b>Markup pen</b> — draw and highlight on the document with the pen button at the bottom right of the document window. Markup stays on screen only; it is not printed or saved into the file.</li>
+            <li>The <b>task pane</b> has Object, Table, Format, Styles and Outline tabs. Turn it on and off with <span class="menu">View › Task Pane</span>.</li>
+            <li>The <b>status bar</b> shows page, column, line, cell and section, insert/overwrite mode and a zoom slider (10–400%). Click the page field to go to a page.</li>
           </ul>
-          <div class="callout"><p>메뉴 항목이나 도구 단추를 오른쪽 단추로 누르면 그 기능의 단축키를 바로 바꿀 수 있습니다. 화면은 밝고 투명한 ‘맑은 유리’가 기본입니다. 어둡게 쓰거나 전의 화면으로 돌리려면 <span class="menu">보기 › 화면 테마</span>에서 고릅니다.</p></div>
+          <div class="callout"><p>Right-click any menu item or toolbar button to change its shortcut on the spot. The bright, translucent Clear Glass look is the default. For a dark window or the previous look, choose <span class="menu">View › Appearance</span>.</p></div>
         </section>
 
         <!--GUIDES-->
         <section>
-          <h2 id="guides">따라 하기</h2>
-          <p>자주 하는 일을 처음부터 끝까지 따라 합니다. 여기 적힌 순서와 그림은 앱을 새로 낼 때마다 실제 앱에서 그대로 해 보고 다시 찍습니다.</p>
-          <div class="g-index"><div><b>글</b><a href="#g-doc-letter">공문 한 장 쓰기</a><a href="#g-doc-convert">받은 한글 파일 고쳐 워드로 보내기</a><a href="#g-doc-table">표 넣고 채우기</a><a href="#g-doc-spell">맞춤법 고치기</a><a href="#g-doc-ink">첨삭 펜으로 표시하기</a></div><div><b>셈</b><a href="#g-sheet-sum">합계와 함수 넣기</a><a href="#g-sheet-chart">차트 만들기</a></div><div><b>발표</b><a href="#g-slide-new">새 발표 만들기</a></div><div><b>PDF</b><a href="#g-pdf-sign">받은 PDF 고치고 서명하기</a></div><div><b>AI</b><a href="#g-ai-connect">하이퍼 AI 켜기</a><a href="#g-ai-mcp">AI 에이전트로 문서 고치기 (MCP)</a></div><div><b>도움</b><a href="#g-report">버그·의견 알리기</a></div></div>
+          <h2 id="guides">Step by step</h2>
+          <p>Follow common tasks from start to finish. Every step and picture here is replayed in the real app and re-captured for each release.</p>
+          <div class="g-index"><div><b>Docs</b><a href="#g-doc-letter">Write a one-page notice</a><a href="#g-doc-convert">Edit a received Hangul file and send it as Word</a><a href="#g-doc-table">Insert and fill a table</a><a href="#g-doc-ink">Mark up with the markup pen</a></div><div><b>Sheets</b><a href="#g-sheet-sum">Add a total and other functions</a><a href="#g-sheet-chart">Make a chart</a></div><div><b>Slides</b><a href="#g-slide-new">Create a presentation</a></div><div><b>PDF</b><a href="#g-pdf-sign">Edit and sign a PDF you received</a></div><div><b>AI</b><a href="#g-ai-connect">Turn on HyperAI</a><a href="#g-ai-mcp">Edit documents with an AI agent (MCP)</a></div><div><b>Help</b><a href="#g-report">Send feedback</a></div></div>
           <article class="guide" id="g-doc-letter">
-            <div class="g-kicker">글</div>
-            <h3>공문 한 장 쓰기</h3>
-            <p class="g-lead">제목을 크게 가운데로 두고, 쪽 번호를 넣고, 한글 파일과 PDF 로 저장합니다.</p>
+            <div class="g-kicker">Docs</div>
+            <h3>Write a one-page notice</h3>
+            <p class="g-lead">Make the title large and centered, add a page number, and save as a Hangul file and a PDF.</p>
             <ol class="g-steps">
-              <li><p>새 문서에 제목과 본문을 칩니다. <kbd>Enter</kbd> 를 한 번 누를 때마다 문단이 하나 생깁니다.</p></li>
-              <li><p>제목을 끌어서 고른 뒤 서식 도구 모음에서 <b>진하게</b>를 누르고, 글자 크기 칸에 <kbd>20</kbd> 을 넣고, <b>가운데 정렬</b>을 누릅니다.</p><figure><img src="assets/manual/ko/doc-letter-title.webp?v=ebd9099b" width="1280" height="330" alt="공문 한 장 쓰기 — 2" loading="lazy"></figure></li>
-              <li><p><span class="menu">쪽 › 쪽 번호 매기기</span>를 누르고, 번호 자리와 모양을 고른 뒤 <b>넣기</b>를 누릅니다.</p><figure><img src="assets/manual/ko/doc-letter-pagenum.webp?v=8036eaa8" width="412" height="261" alt="공문 한 장 쓰기 — 3" loading="lazy"></figure></li>
-              <li><p><kbd>⌘S</kbd>(윈도우는 <kbd>Ctrl+S</kbd>)로 저장합니다. 처음 저장할 때 이름과 형식(HWP·HWPX·DOCX)을 고릅니다. PDF 는 <span class="menu">파일 › PDF로 저장하기</span>로 만듭니다.</p></li>
+              <li><p>Type the title and body in a new document. Each <kbd>Enter</kbd> starts a new paragraph.</p></li>
+              <li><p>Drag over the title to select it. On the formatting toolbar, click <b>Bold</b>, type <kbd>20</kbd> in the font size box, and click <b>Center</b>.</p><figure><img src="assets/manual/en/doc-letter-title.webp?v=1a8709a7" width="1280" height="330" alt="Write a one-page notice — 2" loading="lazy"></figure></li>
+              <li><p>Choose <span class="menu">Page › Page Numbers…</span>, pick the position and style, then click <b>Insert</b>.</p><figure><img src="assets/manual/en/doc-letter-pagenum.webp?v=f6d260f8" width="452" height="260" alt="Write a one-page notice — 3" loading="lazy"></figure></li>
+              <li><p>Press <kbd>⌘S</kbd> (<kbd>Ctrl+S</kbd> on Windows) to save. The first time, choose a name and a format (HWP, HWPX or DOCX). For a PDF, choose <span class="menu">File › Save as PDF…</span>.</p></li>
             </ol>
-            <div class="g-tips"><b>알아 두면 좋은 것</b><ul><li>자주 쓰는 공문 틀은 <span class="menu">파일 › 문서마당</span>에서 골라 시작합니다.</li><li>한컴오피스 한글의 단축키 대부분이 그대로 됩니다. 모든 단축키는 <span class="menu">도움말 › 단축키 도움말</span>에서 봅니다.</li></ul></div>
+            <div class="g-tips"><b>Good to know</b><ul><li>Start from a ready-made form in <span class="menu">File › Templates…</span>.</li><li>Most Hancom Hangul shortcuts work the same way. See every shortcut in <span class="menu">Help › Shortcut Help</span>.</li></ul></div>
           </article>
           <article class="guide" id="g-doc-convert">
-            <div class="g-kicker">글</div>
-            <h3>받은 한글 파일 고쳐 워드로 보내기</h3>
-            <p class="g-lead">HWP·HWPX·DOCX 파일을 바로 열어 고치고, 받는 사람이 쓰는 형식으로 저장합니다. 보내기 전에 표와 쪽 모양을 한번 확인하세요.</p>
+            <div class="g-kicker">Docs</div>
+            <h3>Edit a received Hangul file and send it as Word</h3>
+            <p class="g-lead">Open HWP, HWPX and DOCX files directly, edit them, and save in the format the recipient uses. Check the tables and page layout before you send it.</p>
             <ol class="g-steps">
-              <li><p>파일을 두 번 누르거나 앱 창에 끌어다 놓거나, <kbd>⌘O</kbd>(윈도우는 <kbd>Ctrl+O</kbd>)로 엽니다. 위쪽 신호등은 지금 문서의 종류(글·셈·발표)를 색으로 알려 줍니다.</p><figure><img src="assets/manual/ko/doc-convert-window.webp?v=fd9dbc1c" width="1280" height="800" alt="받은 한글 파일 고쳐 워드로 보내기 — 1" loading="lazy"></figure></li>
-              <li><p>고칠 곳을 눌러 그대로 씁니다. <kbd>⌘S</kbd> 를 누르면 받은 형식(HWP) 그대로 저장됩니다.</p></li>
-              <li><p>워드로 보낼 때는 <span class="menu">파일 › 다른 형식으로 저장하기 › Word 문서 (DOCX)</span>를 고릅니다. 원래 HWP 파일은 그대로 남습니다.</p></li>
+              <li><p>Double-click the file, drag it onto the app window, or press <kbd>⌘O</kbd> (<kbd>Ctrl+O</kbd> on Windows). The lights at the top show the kind of the current document (Docs, Sheets, Slides) by color.</p><figure><img src="assets/manual/en/doc-convert-window.webp?v=f6a1e625" width="1280" height="800" alt="Edit a received Hangul file and send it as Word — 1" loading="lazy"></figure></li>
+              <li><p>Click where you want to edit and type. <kbd>⌘S</kbd> saves in the original format (HWP).</p></li>
+              <li><p>To send it as Word, choose <span class="menu">File › Export As › Word Document (DOCX)</span>. The original HWP file stays as it is.</p></li>
             </ol>
-            <div class="g-tips"><b>알아 두면 좋은 것</b><ul><li>같은 내용을 PDF·HTML·TXT·그림(PNG)으로도 저장할 수 있습니다. 모두 <span class="menu">파일 › 다른 형식으로 저장하기</span>에 있습니다.</li><li>암호가 걸린 문서도 엽니다. 암호를 물으면 넣습니다.</li></ul></div>
+            <div class="g-tips"><b>Good to know</b><ul><li>You can also save as PDF, HTML, TXT or an image (PNG), all from <span class="menu">File › Export As</span>.</li><li>Password-protected documents open too. Enter the password when asked.</li></ul></div>
           </article>
           <article class="guide" id="g-doc-table">
-            <div class="g-kicker">글</div>
-            <h3>표 넣고 채우기</h3>
-            <p class="g-lead">표 단추의 격자에서 크기를 고르고, <kbd>Tab</kbd> 으로 칸을 옮겨 가며 채웁니다.</p>
+            <div class="g-kicker">Docs</div>
+            <h3>Insert and fill a table</h3>
+            <p class="g-lead">Pick the size on the table button's grid, then fill the cells, moving with <kbd>Tab</kbd>.</p>
             <ol class="g-steps">
-              <li><p>메뉴 막대의 <b>입력</b>을 눌러 도구 상자를 바꾸고 <b>표</b> 단추를 누릅니다. 격자에서 원하는 크기(여기서는 3 × 2)를 누릅니다.</p><figure><img src="assets/manual/ko/doc-table-grid.webp?v=c6fb2849" width="760" height="301" alt="표 넣고 채우기 — 1" loading="lazy"></figure></li>
-              <li><p>글을 치고 <kbd>Tab</kbd> 을 누르면 다음 칸으로 갑니다. 마지막 칸에서 <kbd>Tab</kbd> 을 누르면 줄이 하나 늘어납니다.</p><figure><img src="assets/manual/ko/doc-table-filled.webp?v=75d58fdf" width="968" height="260" alt="표 넣고 채우기 — 2" loading="lazy"></figure></li>
+              <li><p>Click <b>Insert</b> on the menu bar to switch the toolbox, then click the <b>Table</b> button. Click the size you want on the grid (here 3 × 2).</p><figure><img src="assets/manual/en/doc-table-grid.webp?v=02708430" width="760" height="300" alt="Insert and fill a table — 1" loading="lazy"></figure></li>
+              <li><p>Type and press <kbd>Tab</kbd> to go to the next cell. <kbd>Tab</kbd> in the last cell adds a row.</p><figure><img src="assets/manual/en/doc-table-filled.webp?v=6f10bc6e" width="968" height="260" alt="Insert and fill a table — 2" loading="lazy"></figure></li>
             </ol>
-            <div class="g-tips"><b>알아 두면 좋은 것</b><ul><li>표 안을 누르면 메뉴 막대에 <b>표</b> 메뉴가 생깁니다. 줄·칸 넣기, 셀 합치기, 계산식이 거기 있습니다.</li><li>한글처럼 <kbd>F5</kbd> 로 셀 블록을 잡고 <kbd>M</kbd> 을 누르면 셀이 합쳐집니다.</li><li>탭이나 쉼표로 나눈 글은 <span class="menu">입력 › 문자열을 표로</span>로 한 번에 표가 됩니다.</li></ul></div>
-          </article>
-          <article class="guide" id="g-doc-spell">
-            <div class="g-kicker">글</div>
-            <h3>맞춤법 고치기</h3>
-            <p class="g-lead">흔한 틀림은 띄어 쓰는 순간 저절로 고쳐지고, 나머지는 빨간 밑줄로 보입니다.</p>
-            <ol class="g-steps">
-              <li><p><kbd>몇일</kbd> 처럼 자주 틀리는 말은 띄어 쓰면 바로 <kbd>며칠</kbd> 로 바뀝니다.</p></li>
-              <li><p>빨간 밑줄이 그어진 말을 오른쪽 클릭하면 고칠 말이 위에 나옵니다. 골라 누르면 바뀝니다.</p><figure><img src="assets/manual/ko/doc-spell-menu.webp?v=10de972d" width="292" height="200" alt="맞춤법 고치기 — 2" loading="lazy"></figure></li>
-            </ol>
-            <div class="g-tips"><b>알아 두면 좋은 것</b><ul><li>문서 전체는 <span class="menu">검토 › 맞춤법</span>으로 한 번에 봅니다.</li><li>맞는 말인데 밑줄이 그어지면 오른쪽 클릭 › <b>사전에 더하기</b>로 내 사전에 넣습니다.</li></ul></div>
+            <div class="g-tips"><b>Good to know</b><ul><li>Click inside a table and a <b>Table</b> menu appears on the menu bar, with row and column insertion, merging and formulas.</li><li>As in Hangul, select a cell block with <kbd>F5</kbd> and press <kbd>M</kbd> to merge the cells.</li><li>Text separated by tabs or commas becomes a table at once with <span class="menu">Insert › Text to Table…</span>.</li></ul></div>
           </article>
           <article class="guide" id="g-doc-ink">
-            <div class="g-kicker">글</div>
-            <h3>첨삭 펜으로 표시하기</h3>
-            <p class="g-lead">종이에 빨간펜으로 쓰듯 문서 위에 긋고 칠합니다. 첨삭은 화면에만 남고 인쇄·저장 파일에는 들어가지 않습니다.</p>
+            <div class="g-kicker">Docs</div>
+            <h3>Mark up with the markup pen</h3>
+            <p class="g-lead">Draw and highlight on the document as with a red pen on paper. Markup stays on screen only; it is not printed or saved into the file.</p>
             <ol class="g-steps">
-              <li><p>문서 창 오른쪽 아래의 펜 단추나 <span class="menu">입력 › 첨삭 펜</span>을 누르면 펜 도구가 나옵니다. 빨간펜·형광펜·지우개와 색을 고릅니다.</p><figure><img src="assets/manual/ko/doc-ink-tools.webp?v=41625b6a" width="392" height="62" alt="첨삭 펜으로 표시하기 — 1" loading="lazy"></figure></li>
-              <li><p>고칠 말 아래를 끌어 긋습니다. 획은 그 글에 붙어 있어서 글이 밀려도 따라갑니다. <kbd>Esc</kbd> 를 누르면 펜이 꺼집니다.</p><figure><img src="assets/manual/ko/doc-ink-pen.webp?v=6dbcce1d" width="355" height="90" alt="첨삭 펜으로 표시하기 — 2" loading="lazy"></figure></li>
+              <li><p>Click the pen button at the bottom right of the document window, or <span class="menu">Insert › Markup Pen</span>, to show the pen tools. Choose the red pen, highlighter or eraser, and a color.</p><figure><img src="assets/manual/en/doc-ink-tools.webp?v=11df8239" width="392" height="62" alt="Mark up with the markup pen — 1" loading="lazy"></figure></li>
+              <li><p>Drag to draw under the words to fix. Strokes stick to the text and move with it. Press <kbd>Esc</kbd> to put the pen away.</p><figure><img src="assets/manual/en/doc-ink-pen.webp?v=9333f6cb" width="441" height="90" alt="Mark up with the markup pen — 2" loading="lazy"></figure></li>
             </ol>
-            <div class="g-tips"><b>알아 두면 좋은 것</b><ul><li>첨삭을 한 채로 하이퍼 AI 에게 '첨삭대로 고쳐 줘'라고 하면, 그은 자리를 읽고 고칠 안을 냅니다.</li><li>인쇄할 때 첨삭도 함께 찍으려면 인쇄 창에서 <b>첨삭 함께 찍기</b>를 켭니다.</li></ul></div>
+            <div class="g-tips"><b>Good to know</b><ul><li>With markup in place, ask HyperAI to “apply my markup”; it reads where you drew and proposes edits.</li><li>To print the markup too, turn on <b>Print markup</b> in the print window.</li></ul></div>
           </article>
           <article class="guide" id="g-sheet-sum">
-            <div class="g-kicker">셈</div>
-            <h3>합계와 함수 넣기</h3>
-            <p class="g-lead">칸에 = 를 치고 함수 이름을 몇 글자만 치면 목록이 뜹니다. 함수를 고른 뒤 칸을 끌면 범위가 들어갑니다.</p>
+            <div class="g-kicker">Sheets</div>
+            <h3>Add a total and other functions</h3>
+            <p class="g-lead">Type = in a cell and the first letters of a function name, and a list appears. Pick a function, then drag over cells to add the range.</p>
             <ol class="g-steps">
-              <li><p>품목과 금액을 넣습니다. <kbd>Tab</kbd> 을 누르면 오른쪽 칸으로, <kbd>Enter</kbd> 를 누르면 다음 줄의 처음 칸으로 갑니다.</p></li>
-              <li><p>B5 에서 <kbd>=</kbd> 를 치고 <kbd>SU</kbd> 까지 치면 함수 목록이 뜹니다.</p><figure><img src="assets/manual/ko/sheet-sum-list.webp?v=ed098f30" width="560" height="368" alt="합계와 함수 넣기 — 2" loading="lazy"></figure></li>
-              <li><p>목록에서 <b>SUM</b> 을 누르면 <kbd>=SUM(</kbd> 이 들어갑니다. 그대로 B2 부터 B4 까지 끌면 범위가 들어갑니다. 칸 위의 안내도 이렇게 알려 줍니다.</p><figure><img src="assets/manual/ko/sheet-sum-range.webp?v=f5393472" width="560" height="184" alt="합계와 함수 넣기 — 3" loading="lazy"></figure></li>
-              <li><p><kbd>Enter</kbd> 를 누르면 합계가 나옵니다. 닫는 괄호는 앱이 채웁니다. 금액을 고치면 합계도 저절로 다시 계산됩니다.</p><figure><img src="assets/manual/ko/sheet-sum-done.webp?v=d232b64a" width="560" height="180" alt="합계와 함수 넣기 — 4" loading="lazy"></figure></li>
+              <li><p>Enter the items and amounts. <kbd>Tab</kbd> moves to the cell on the right; <kbd>Enter</kbd> moves to the first cell of the next row.</p></li>
+              <li><p>In B5, type <kbd>=</kbd> and then <kbd>SU</kbd>. The function list appears.</p><figure><img src="assets/manual/en/sheet-sum-list.webp?v=818c3ffc" width="560" height="363" alt="Add a total and other functions — 2" loading="lazy"></figure></li>
+              <li><p>Click <b>SUM</b> in the list to insert <kbd>=SUM(</kbd>. Then drag from B2 to B4 to add the range. The hint above the cell says the same.</p><figure><img src="assets/manual/en/sheet-sum-range.webp?v=6a6e1bf0" width="560" height="183" alt="Add a total and other functions — 3" loading="lazy"></figure></li>
+              <li><p>Press <kbd>Enter</kbd> to get the total. The app adds the closing parenthesis. Change an amount and the total updates by itself.</p><figure><img src="assets/manual/en/sheet-sum-done.webp?v=9385c695" width="560" height="180" alt="Add a total and other functions — 4" loading="lazy"></figure></li>
             </ol>
-            <div class="g-tips"><b>알아 두면 좋은 것</b><ul><li>숫자 아래 빈칸을 고르고 <span class="menu">입력 › 자동 합계</span>를 누르면 <kbd>=SUM(…)</kbd> 이 저절로 들어갑니다.</li><li>어떤 함수가 있는지 모르면 <span class="menu">입력 › 함수…</span>에서 찾아 고릅니다.</li><li>한글 입력 상태로 <kbd>=ㄴㅕㅡ</kbd> 처럼 쳐도 <kbd>=SUM</kbd> 으로 바로 바뀝니다. 따옴표 안의 한글은 그대로 둡니다.</li></ul></div>
+            <div class="g-tips"><b>Good to know</b><ul><li>Select the empty cell under the numbers and choose <span class="menu">Insert › AutoSum</span> to insert <kbd>=SUM(…)</kbd> automatically.</li><li>Not sure which function you need? Find it in <span class="menu">Insert › Function…</span>.</li><li>If Korean input is on and you type <kbd>=ㄴㅕㅡ</kbd>, it becomes <kbd>=SUM</kbd> right away. Korean text inside quotes stays as it is.</li></ul></div>
           </article>
           <article class="guide" id="g-sheet-chart">
-            <div class="g-kicker">셈</div>
-            <h3>차트 만들기</h3>
-            <p class="g-lead">표를 골라 차트 종류를 누르면 바로 그려집니다. 값을 고치면 차트도 따라 바뀝니다.</p>
+            <div class="g-kicker">Sheets</div>
+            <h3>Make a chart</h3>
+            <p class="g-lead">Select the data and pick a chart type; the chart appears at once and follows your edits.</p>
             <ol class="g-steps">
-              <li><p>머리글과 값을 넣고 A1 부터 B5 까지 끌어 고릅니다.</p></li>
-              <li><p><span class="menu">입력 › 차트 › 세로 막대형</span>을 누릅니다. 차트를 끌어 옮기고, 모서리를 끌어 크기를 바꿉니다.</p><figure><img src="assets/manual/ko/sheet-chart-chart.webp?v=1d609b5b" width="900" height="460" alt="차트 만들기 — 2" loading="lazy"></figure></li>
+              <li><p>Enter the headers and values, then drag from A1 to B5 to select them.</p></li>
+              <li><p>Choose <span class="menu">Insert › Chart › Column</span>. Drag the chart to move it and drag a corner to resize it.</p><figure><img src="assets/manual/en/sheet-chart-chart.webp?v=9c9ce0d5" width="900" height="460" alt="Make a chart — 2" loading="lazy"></figure></li>
             </ol>
-            <div class="g-tips"><b>알아 두면 좋은 것</b><ul><li>차트를 고른 뒤 <span class="menu">입력 › 차트 고치기…</span>에서 종류·제목·범례를 바꿉니다.</li><li>셈의 표나 차트를 글 문서·발표에 붙일 때 <span class="menu">편집 › 연결하여 복사 (한글·발표로)</span>를 쓰면, 셈에서 값을 고칠 때 함께 바뀝니다.</li></ul></div>
+            <div class="g-tips"><b>Good to know</b><ul><li>Select the chart and change its type, title and legend in <span class="menu">Insert › Edit Chart…</span>.</li><li>To put a table or chart into a document or slides, use <span class="menu">Edit › Copy as Link (to Documents and Slides)</span>; it updates when you change the values in the sheet.</li></ul></div>
           </article>
           <article class="guide" id="g-slide-new">
-            <div class="g-kicker">발표</div>
-            <h3>새 발표 만들기</h3>
-            <p class="g-lead">위쪽 신호등의 <b>발표</b>를 누르면 새 발표가 바로 열립니다. 제목 칸을 한 번 누르고 바로 씁니다.</p>
+            <div class="g-kicker">Slides</div>
+            <h3>Create a presentation</h3>
+            <p class="g-lead">Click <b>Slides</b> in the lights at the top and a new presentation opens at once. Click a title box once and start typing.</p>
             <ol class="g-steps">
-              <li><p>제목 칸과 부제목 칸을 누르고 그대로 씁니다.</p></li>
-              <li><p><span class="menu">슬라이드 › 테마 바꾸기…</span>에서 마음에 드는 테마를 고르고 <b>바꾸기</b>를 누릅니다. 언제든 다시 바꿀 수 있습니다.</p><figure><img src="assets/manual/ko/slide-new-themes.webp?v=a7fe4e06" width="708" height="748" alt="새 발표 만들기 — 2" loading="lazy"></figure></li>
-              <li><p><span class="menu">슬라이드 › 새 슬라이드</span>를 누르고 내용 칸에 씁니다. <kbd>Enter</kbd> 를 누를 때마다 글머리표 한 줄이 생기고, <kbd>Tab</kbd> 을 누르면 한 수준 들어갑니다.</p><figure><img src="assets/manual/ko/slide-new-deck.webp?v=a991143c" width="1280" height="800" alt="새 발표 만들기 — 3" loading="lazy"></figure></li>
-              <li><p><span class="menu">쇼 › 처음부터</span>(<kbd>F5</kbd>)로 발표를 시작합니다. 화살표 키나 누르기로 넘기고, <kbd>Esc</kbd> 로 끝냅니다.</p></li>
+              <li><p>Click the title and subtitle boxes and type.</p></li>
+              <li><p>In <span class="menu">Slide › Change Theme…</span>, pick a theme you like and click <b>Change</b>. You can change it again at any time.</p><figure><img src="assets/manual/en/slide-new-themes.webp?v=984e60d1" width="708" height="748" alt="Create a presentation — 2" loading="lazy"></figure></li>
+              <li><p>Choose <span class="menu">Slide › New Slide</span> and type in the content box. Each <kbd>Enter</kbd> adds a bullet line; <kbd>Tab</kbd> indents it one level.</p><figure><img src="assets/manual/en/slide-new-deck.webp?v=9d9088d4" width="1280" height="800" alt="Create a presentation — 3" loading="lazy"></figure></li>
+              <li><p>Start the show with <span class="menu">Slide Show › From Beginning</span> (<kbd>F5</kbd>). Advance with the arrow keys or a click, and press <kbd>Esc</kbd> to end.</p></li>
             </ol>
-            <div class="g-tips"><b>알아 두면 좋은 것</b><ul><li>글 문서를 발표로 바꾸려면 글 문서에서 <span class="menu">파일 › 이 문서로 발표 만들기…</span>를 누릅니다. 제목마다 슬라이드가 생깁니다.</li><li>개체가 겹쳐 아래 것이 안 눌리면 <kbd>⌥</kbd> 를 누른 채 누르면 차례로 아래 개체가 골라집니다.</li></ul></div>
+            <div class="g-tips"><b>Good to know</b><ul><li>To turn a document into slides, choose <span class="menu">File › Make Slides from This Document…</span> in the document. Each heading becomes a slide.</li><li>When shapes overlap, hold <kbd>⌥</kbd> and click to select the shapes underneath in turn.</li></ul></div>
           </article>
           <article class="guide" id="g-pdf-sign">
             <div class="g-kicker">PDF</div>
-            <h3>받은 PDF 고치고 서명하기</h3>
-            <p class="g-lead">PDF 의 글을 그 자리에서 고치고, 손글씨 서명을 넣어 저장합니다. 한글이나 워드로 바꾸지 않아도 됩니다.</p>
+            <h3>Edit and sign a PDF you received</h3>
+            <p class="g-lead">Fix the text of a PDF right where it is, add a handwritten signature and save. No need to convert it to Hangul or Word first.</p>
             <ol class="g-steps">
-              <li><p>PDF 를 열면 메뉴에 <b>PDF</b> 가 붙고, 도구 모음이 PDF 도구로 바뀝니다.</p><figure><img src="assets/manual/ko/pdf-sign-window.webp?v=3da6fae5" width="1280" height="800" alt="받은 PDF 고치고 서명하기 — 1" loading="lazy"></figure></li>
-              <li><p>글을 고치려면 <span class="menu">PDF › 글·그림 고치기</span>를 고르고 고칠 글을 누릅니다. 그 자리에 같은 글꼴과 크기의 편집 칸이 열리고, 누른 자리에 커서가 놓입니다. 다 고쳤으면 바깥을 누르거나 <kbd>⌘Enter</kbd> 를 누릅니다.</p><figure><img src="assets/manual/ko/pdf-sign-edit.webp?v=3856683d" width="537" height="134" alt="받은 PDF 고치고 서명하기 — 2" loading="lazy"></figure></li>
-              <li><p>서명은 <span class="menu">PDF › 서명 넣기</span>를 누르고, 손글씨 칸에 마우스나 트랙패드로 서명한 뒤 <b>놓기</b>를 누릅니다. 이름을 쳐서 손글씨 글꼴로 만들거나, 도장 그림을 써도 됩니다. 만든 서명은 기억해 두었다가 다음에 바로 씁니다.</p><figure><img src="assets/manual/ko/pdf-sign-signature.webp?v=ace951c7" width="588" height="409" alt="받은 PDF 고치고 서명하기 — 3" loading="lazy"></figure></li>
-              <li><p>서명을 놓을 자리를 누릅니다. 놓은 서명은 끌어서 옮기고, 모서리를 끌어 크기를 바꿉니다.</p><figure><img src="assets/manual/ko/pdf-sign-signed.webp?v=9bbfee5e" width="438" height="221" alt="받은 PDF 고치고 서명하기 — 4" loading="lazy"></figure></li>
-              <li><p><kbd>⌘S</kbd>(윈도우는 <kbd>Ctrl+S</kbd>)로 저장합니다. 고친 글과 서명이 PDF 안에 들어가, 다른 PDF 프로그램에서도 똑같이 보입니다.</p></li>
+              <li><p>When you open a PDF, a <b>PDF</b> menu appears and the toolbar switches to PDF tools.</p><figure><img src="assets/manual/en/pdf-sign-window.webp?v=f63e852a" width="1280" height="800" alt="Edit and sign a PDF you received — 1" loading="lazy"></figure></li>
+              <li><p>To fix text, choose <span class="menu">PDF › Edit Text &amp; Images</span> and click the text. An edit box opens in place with the same font and size, with the cursor where you clicked. When you are done, click outside it or press <kbd>⌘Enter</kbd>.</p><figure><img src="assets/manual/en/pdf-sign-edit.webp?v=cdf3fd80" width="569" height="134" alt="Edit and sign a PDF you received — 2" loading="lazy"></figure></li>
+              <li><p>For a signature, choose <span class="menu">PDF › Add Signature…</span>, sign in the box with your mouse or trackpad, then click <b>Place</b>. You can also type your name in a handwriting font or use a picture of a stamp. Signatures you make are remembered for next time.</p><figure><img src="assets/manual/en/pdf-sign-signature.webp?v=2a1430c3" width="588" height="406" alt="Edit and sign a PDF you received — 3" loading="lazy"></figure></li>
+              <li><p>Click where the signature goes. Drag the placed signature to move it, or drag a corner to resize it.</p><figure><img src="assets/manual/en/pdf-sign-signed.webp?v=c0dca132" width="482" height="221" alt="Edit and sign a PDF you received — 4" loading="lazy"></figure></li>
+              <li><p>Press <kbd>⌘S</kbd> (<kbd>Ctrl+S</kbd> on Windows) to save. The edited text and the signature go into the PDF, so they look the same in any other PDF app.</p></li>
             </ol>
-            <div class="g-tips"><b>알아 두면 좋은 것</b><ul><li>형광펜·밑줄·취소선은 칠할 글을 끌어 고른 뒤 <span class="menu">PDF › 형광펜</span>처럼 고릅니다. 메모·펜·도형·글상자도 <span class="menu">PDF</span> 메뉴에 있습니다.</li><li>여러 PDF 를 하나로 만들려면 <span class="menu">PDF › PDF 합치기…</span>를, 쪽을 지우거나 고른 쪽만 새 PDF 로 빼내려면 <span class="menu">PDF › 쪽 정리</span>를 씁니다.</li><li>많이 고쳐야 하면 <span class="menu">PDF › 한글 문서로 바꾸기</span>나 <span class="menu">PDF › 워드 문서로 바꾸기</span>로 바꿔 자유롭게 고칩니다.</li><li>스캔한 쪽은 <span class="menu">PDF › 글자 인식…</span>으로 글을 읽어 찾고 복사합니다.</li></ul></div>
+            <div class="g-tips"><b>Good to know</b><ul><li>For highlight, underline or strikethrough, drag over the text, then choose <span class="menu">PDF › Highlight</span> or the one you need. Notes, pen, shapes and text boxes are in the <span class="menu">PDF</span> menu too.</li><li>To make several PDFs one, use <span class="menu">PDF › Merge PDFs…</span>. To delete pages or extract chosen pages to a new PDF, use <span class="menu">PDF › Organize Pages</span>.</li><li>For heavy changes, choose <span class="menu">PDF › Convert to Hangul Document</span> or <span class="menu">PDF › Convert to Word Document</span> and edit it freely.</li><li>For scanned pages, <span class="menu">PDF › Recognize Text…</span> reads the text so you can find and copy it.</li></ul></div>
           </article>
           <article class="guide" id="g-ai-connect">
             <div class="g-kicker">AI</div>
-            <h3>하이퍼 AI 켜기</h3>
-            <p class="g-lead">하이퍼 AI 는 문서를 읽고 고칠 안을 냅니다. 내 Claude API 키, 내 컴퓨터의 AI 모델(올라마), 둘 중 하나로 연결합니다.</p>
+            <h3>Turn on HyperAI</h3>
+            <p class="g-lead">HyperAI reads your document and proposes edits. Connect it with your own Claude API key or an AI model on your computer (Ollama).</p>
             <ol class="g-steps">
-              <li><p>메뉴 막대의 <b>AI</b> 단추나 <span class="menu">도구 › 하이퍼 AI</span>로 오른쪽에 하이퍼 AI 창을 엽니다.</p><figure><img src="assets/manual/ko/ai-connect-pane.webp?v=48518bc2" width="340" height="653" alt="하이퍼 AI 켜기 — 1" loading="lazy"></figure></li>
-              <li><p>창 위의 톱니(⚙)를 누르면 연결 화면이 나옵니다. 로그인(애플·구글·카카오)하고 내 Claude API 키를 넣거나 내 컴퓨터 모델을 고르면 바로 씁니다.</p><figure><img src="assets/manual/ko/ai-connect-setup.webp?v=1d7d98c7" width="339" height="577" alt="하이퍼 AI 켜기 — 2" loading="lazy"></figure></li>
-              <li><p>내 컴퓨터 모델은 창 아래 단계 고르기에서 <b>내 컴퓨터 모델 (Ollama)</b>을 고르면 설정이 나옵니다. <a href="https://ollama.com" target="_blank" rel="noopener">Ollama</a>를 설치하고 모델을 받아 두면 주소만 적어 연결됩니다. 이 컴퓨터에서 돌리면 문서가 밖으로 나가지 않고, 사용료도 없습니다.</p><figure><img src="assets/manual/ko/ai-connect-local.webp?v=482f4ad6" width="339" height="337" alt="하이퍼 AI 켜기 — 3" loading="lazy"></figure></li>
+              <li><p>Open the HyperAI panel on the right with the <b>AI</b> button on the menu bar or <span class="menu">Tools › HyperAI</span>.</p><figure><img src="assets/manual/en/ai-connect-pane.webp?v=164dfa9f" width="340" height="651" alt="Turn on HyperAI — 1" loading="lazy"></figure></li>
+              <li><p>Click the gear (⚙) at the top of the panel to open the connection screen. Sign in (Apple, Google or Kakao), then enter your Claude API key or choose a model on your computer.</p><figure><img src="assets/manual/en/ai-connect-setup.webp?v=19395c87" width="339" height="593" alt="Turn on HyperAI — 2" loading="lazy"></figure></li>
+              <li><p>For a model on your computer, choose <b>Model on This Computer (Ollama)</b> in the level menu at the bottom of the panel. Install <a href="https://ollama.com" target="_blank" rel="noopener">Ollama</a> and download a model; then just enter its address. Running on this computer keeps your document on it, with no usage fees.</p><figure><img src="assets/manual/en/ai-connect-local.webp?v=a274581c" width="339" height="372" alt="Turn on HyperAI — 3" loading="lazy"></figure></li>
             </ol>
-            <div class="g-tips"><b>알아 두면 좋은 것</b><ul><li>답이 오는 대로 보이고, 도는 동안 <b>보내기</b> 단추가 <b>멈춤</b>으로 바뀝니다. 고칠 안은 <b>적용</b>을 눌러야 문서에 들어가고, <kbd>⌘Z</kbd> 로 되돌립니다.</li><li>글을 고르고 오른쪽 클릭하면 하이퍼 AI 로 바로 다듬을 수 있습니다.</li><li>AI 사용료는 내 키로 Anthropic 에 냅니다.</li></ul></div>
+            <div class="g-tips"><b>Good to know</b><ul><li>Answers appear as they are written, and the <b>Send</b> button turns into <b>Stop</b> while it runs. Proposed edits only enter the document when you click <b>Apply</b>, and <kbd>⌘Z</kbd> undoes them.</li><li>Select text and right-click to polish it with HyperAI right away.</li><li>AI usage is billed to your own key by Anthropic.</li></ul></div>
           </article>
           <article class="guide" id="g-ai-mcp">
             <div class="g-kicker">AI</div>
-            <h3>AI 에이전트로 문서 고치기 (MCP)</h3>
-            <p class="g-lead">Claude Code·Claude Desktop 같은 AI 에이전트에 하이퍼세븐 오피스를 붙이면, 에이전트가 한글·워드·엑셀·파워포인트 파일을 직접 읽고 고칩니다. 앱 안에 들어 있어 따로 설치할 것은 없습니다.</p>
+            <h3>Edit documents with an AI agent (MCP)</h3>
+            <p class="g-lead">Connect HyperSeven Office to an AI agent such as Claude Code or Claude Desktop, and the agent reads and edits Hangul, Word, Excel and PowerPoint files directly. It comes inside the app, so there is nothing else to install.</p>
             <ol class="g-steps">
-              <li><p><span class="menu">도구 › AI 연결…</span>을 누르면 이 컴퓨터에 깔린 AI 앱이 나옵니다. 쓰는 앱 옆의 <b>연결</b>을 누릅니다. Claude Desktop은 완전히 끈 뒤 다시 켜고, Claude Code와 Codex는 새 대화를 엽니다. 끊을 때는 <b>연결 끊기</b>를 누릅니다. 명령을 직접 넣고 싶으면 <b>직접 연결하기</b>를 펼칩니다. Microsoft Store에서 받은 앱을 Claude Desktop에 이을 때는 창에 나오는 설정을 복사해 넣습니다.</p><figure><img src="assets/manual/ko/ai-mcp-connect.webp?v=508ecfdb" width="588" height="300" alt="AI 에이전트로 문서 고치기 (MCP) — 1" loading="lazy"></figure></li>
-              <li><p>에이전트에게 말로 시킵니다. 예: <b>‘안내문.hwp 에서 이전 날짜를 다음 달 15일로 바꿔 줘’</b>. 에이전트는 문서의 구조를 보고(office_outline), 필요한 문단만 읽고(office_read), 명령으로 고친 뒤(office_apply) 저장합니다(office_save).</p></li>
-              <li><p>고친 파일을 <span class="menu">파일 › 불러오기</span>로 열어 봅니다. 시킨 말만 바뀌고, 제목의 크기·굵기 같은 서식은 그대로입니다.</p><figure><img src="assets/manual/ko/ai-mcp-result.webp?v=2e803a8c" width="521" height="142" alt="AI 에이전트로 문서 고치기 (MCP) — 3" loading="lazy"></figure></li>
+              <li><p>Choose <span class="menu">Tools › Connect AI…</span> to see the AI apps on this computer. Press <b>Connect</b> next to the one you use. Quit and reopen Claude Desktop; in Claude Code or Codex, start a new chat. <b>Disconnect</b> removes it. To enter the commands yourself, open <b>Connect it yourself</b>. If you installed the app from the Microsoft Store, copy the settings shown in the window into Claude Desktop instead.</p><figure><img src="assets/manual/en/ai-mcp-connect.webp?v=aef0715b" width="588" height="318" alt="Edit documents with an AI agent (MCP) — 1" loading="lazy"></figure></li>
+              <li><p>Ask the agent in plain words, for example <b>“In notice.hwp, change the move date to the 15th of next month.”</b> The agent looks at the document structure (office_outline), reads only the paragraphs it needs (office_read), edits them with commands (office_apply) and saves (office_save).</p></li>
+              <li><p>Open the edited file with <span class="menu">File › Open…</span>. Only what you asked for has changed; formatting such as the title size and bold stays as it was.</p><figure><img src="assets/manual/en/ai-mcp-result.webp?v=7e7249e0" width="597" height="142" alt="Edit documents with an AI agent (MCP) — 3" loading="lazy"></figure></li>
             </ol>
-            <div class="g-tips"><b>알아 두면 좋은 것</b><ul><li>원본과 같은 이름으로 저장하면 이전 파일을 .bak 으로 하나 남깁니다.</li><li>엑셀·파워포인트도 같은 도구로 고칩니다. 도구와 명령 목록, 명령줄 쓰는 법은 <a href="#agents">AI 에이전트 연결</a>에 있습니다.</li><li>문서는 이 컴퓨터 안에서만 다룹니다. 하이퍼세븐 오피스가 문서를 밖으로 보내지 않고, 에이전트가 읽은 글만 그 에이전트의 AI 로 갑니다.</li></ul></div>
+            <div class="g-tips"><b>Good to know</b><ul><li>Saving over the original keeps the previous file as one .bak copy.</li><li>Excel and PowerPoint files use the same tools. The tool and command list and the command line are in <a href="#agents">AI agents</a>.</li><li>Documents are handled only on this computer. HyperSeven Office never sends your documents out; only the text the agent reads goes to that agent's AI.</li></ul></div>
           </article>
           <article class="guide" id="g-report">
-            <div class="g-kicker">도움</div>
-            <h3>버그·의견 알리기</h3>
-            <p class="g-lead">이상한 점이 보이면 앱에서 바로 알립니다. 무엇을 했는지 몇 줄 적으면 고치는 데 큰 도움이 됩니다.</p>
+            <div class="g-kicker">Help</div>
+            <h3>Send feedback</h3>
+            <p class="g-lead">If something looks wrong, report it from the app. A few lines on what you did help a lot.</p>
             <ol class="g-steps">
-              <li><p><span class="menu">도움말 › 버그·의견 알리기…</span>를 누르고, 겪은 일을 적어 <b>보내기</b>를 누릅니다. 문서 내용은 보내지 않습니다. 그림을 붙일지는 직접 고릅니다.</p><figure><img src="assets/manual/ko/report-dialog.webp?v=a5e0a6f2" width="548" height="432" alt="버그·의견 알리기 — 1" loading="lazy"></figure></li>
+              <li><p>Choose <span class="menu">Help › Send Feedback…</span>, describe what happened and click <b>Send</b>. Your document's content is not sent; you choose whether to attach a picture.</p><figure><img src="assets/manual/en/report-dialog.webp?v=e6a3700a" width="548" height="462" alt="Send feedback — 1" loading="lazy"></figure></li>
             </ol>
-            <div class="g-tips"><b>알아 두면 좋은 것</b><ul><li>저장하지 않고 앱이 꺼져도, 다시 켜면 되찾을지 묻습니다. <b>되찾기</b>를 누르면 마지막으로 친 글이 돌아옵니다.</li></ul></div>
+            <div class="g-tips"><b>Good to know</b><ul><li>If the app closes before you save, it asks on the next start whether to restore. Click <b>Restore</b> to get back what you typed.</li></ul></div>
           </article>
         </section>
         <!--/GUIDES-->
 
         <section>
-          <h2 id="files">열기와 저장</h2>
-          <h3>주고받는 파일 그대로</h3>
-          <p>받은 파일을 그대로 열고, 상대가 쓰는 형식으로 저장합니다. 상대는 쓰던 프로그램에서 그대로 엽니다.</p>
+          <h2 id="files">Opening and saving</h2>
+          <h3>Your files, as they are</h3>
+          <p>Open what you receive and save it in the format the other side uses. They open it in the program they already have.</p>
           <div class="tbl">
             <table>
-              <thead><tr><th>형식</th><th>열기</th><th>저장</th></tr></thead>
+              <thead><tr><th>Format</th><th>Open</th><th>Save</th></tr></thead>
               <tbody>
-                <tr><td>한글 HWP (5.x)</td><td>됨 · 암호 문서도 · 배포용 문서는 읽기만</td><td>HWP</td></tr>
-                <tr><td>한글 HWPX</td><td>됨 · 암호 문서도</td><td>HWPX</td></tr>
-                <tr><td>워드 DOCX</td><td>됨</td><td>DOCX · 원본 구조를 지키며</td></tr>
-                <tr><td>옛 워드 DOC · RTF · ODT</td><td>됨</td><td>DOCX로 새로 저장 (원본은 그대로)</td></tr>
-                <tr><td>엑셀 XLSX · XLSM</td><td>됨</td><td>그 형식 그대로</td></tr>
-                <tr><td>옛 엑셀 XLS · ODS · HTML 표</td><td>됨</td><td>XLSX로 저장</td></tr>
-                <tr><td>CSV · TSV</td><td>됨</td><td>CSV (시트가 여럿이면 알림)</td></tr>
-                <tr><td>파워포인트 PPTX</td><td>됨</td><td>PPTX</td></tr>
-                <tr><td>옛 파워포인트 PPT</td><td>됨</td><td>PPTX로 새로 저장</td></tr>
-                <tr><td>PDF</td><td>됨 · 암호 문서도</td><td>PDF · 한글·워드·엑셀로 바꾸기</td></tr>
-                <tr><td>텍스트 · 마크다운 · HTML</td><td>됨</td><td>TXT · HTML</td></tr>
+                <tr><td>Hangul HWP (5.x)</td><td>Yes · including password-protected files · distribution documents are read-only</td><td>HWP</td></tr>
+                <tr><td>Hangul HWPX</td><td>Yes · including password-protected files</td><td>HWPX</td></tr>
+                <tr><td>Word DOCX</td><td>Yes</td><td>DOCX · keeps the original structure</td></tr>
+                <tr><td>Older Word DOC · RTF · ODT</td><td>Yes</td><td>Saved as a new DOCX (the original is untouched)</td></tr>
+                <tr><td>Excel XLSX · XLSM</td><td>Yes</td><td>Same format</td></tr>
+                <tr><td>Older Excel XLS · ODS · HTML tables</td><td>Yes</td><td>Saved as XLSX</td></tr>
+                <tr><td>CSV · TSV</td><td>Yes</td><td>CSV (you're warned if there are several sheets)</td></tr>
+                <tr><td>PowerPoint PPTX</td><td>Yes</td><td>PPTX</td></tr>
+                <tr><td>Older PowerPoint PPT</td><td>Yes</td><td>Saved as a new PPTX</td></tr>
+                <tr><td>PDF</td><td>Yes · including password-protected files</td><td>PDF · converts to Hangul, Word and Excel</td></tr>
+                <tr><td>Text · Markdown · HTML</td><td>Yes</td><td>TXT · HTML</td></tr>
               </tbody>
             </table>
           </div>
-          <p>열지 못하는 것: DRM·공인 인증서로 잠근 문서, HWP 3.0 이하, Word 95 이전 문서. 이런 파일이나 다른 프로그램 형식(Pages·Numbers·Keynote·한셀·한쇼 등)을 열면 이유를 알려 줍니다.</p>
-          <h3>여는 법</h3>
+          <p>Not supported: documents locked with DRM or certificates, HWP 3.0 and earlier, and Word 95 and earlier. If you open one of these — or a file from another app such as Pages, Numbers or Keynote — the app tells you why it can't.</p>
+          <h3>Opening</h3>
           <ul>
-            <li><span class="menu">파일 › 불러오기</span> <kbd>⌘O</kbd>, 또는 Finder에서 두 번 누릅니다. 여러 파일을 한꺼번에 열면 한 창의 탭으로 열립니다.</li>
-            <li>도구 상자의 <b>불러오기 ▾</b>를 누르면 최근 문서가 바로 나옵니다. <span class="menu">파일 › 최근 문서</span>와 같은 목록이고 20개까지 남습니다.</li>
-            <li>이름이 같은 문서를 둘 이상 열면 탭에 폴더 이름이 함께 보입니다.</li>
-            <li>창에 끌어다 놓아도 됩니다. 글꼴 파일은 글꼴로 더해지고, 그림은 놓은 자리에 들어갑니다.</li>
+            <li><span class="menu">File › Open…</span> <kbd>⌘O</kbd>, or double-click in Finder. Opening several files at once puts them in tabs of one window.</li>
+            <li>You can also drop files on the window. Font files are added as fonts, and images go where you drop them.</li>
+            <li>Click <b>Open ▾</b> in the toolbar for your recent documents, the same list as <span class="menu">File › Open Recent</span>. It keeps the last 20.</li>
+            <li>When two open documents share a name, their tabs also show the folder.</li>
           </ul>
-          <h3>저장</h3>
+          <h3>Saving</h3>
           <ul>
-            <li><span class="menu">파일 › 저장하기</span> <kbd>⌘S</kbd>, <span class="menu">다른 이름으로 저장하기</span> <kbd>⇧⌘S</kbd>. 처음 저장할 때는 글의 첫 줄(발표는 첫 슬라이드의 제목)을 파일 이름으로 권합니다.</li>
-            <li><span class="menu">파일 › 다른 형식으로 저장하기</span>에서 HWP · HWPX · DOCX · PDF · HTML · TXT · PNG를 고릅니다. PNG는 지금 쪽이나 모든 쪽을 150 또는 300dpi로 냅니다.</li>
-            <li>PDF로 저장하면 글자는 벡터로 남고, 개요는 책갈피로, 하이퍼링크는 누를 수 있는 링크로 들어갑니다.</li>
-            <li>지운 쪽과 글, 그림, 메모는 저장한 파일에서도 빠집니다.</li>
-            <li><span class="menu">파일 › 고른 부분만 저장하기…</span>로 고른 글만 새 파일로 냅니다.</li>
-            <li>저장한 파일을 다시 읽어 원래 문서와 비교하고, 다르면 알려 줍니다. 형식을 바꾸면서 빠지는 내용이 있으면 저장하기 전에 묻습니다.</li>
+            <li><span class="menu">File › Save</span> <kbd>⌘S</kbd> and <span class="menu">File › Save As…</span> <kbd>⇧⌘S</kbd>. The first time you save, the first line (or the first slide's title) is suggested as the file name.</li>
+            <li><span class="menu">File › Export As</span> saves a copy as HWP, HWPX, DOCX, PDF, HTML, TXT or PNG. PNG exports the current page or every page at 150 or 300 dpi.</li>
+            <li>In PDFs, text stays as vector text, the outline becomes bookmarks and hyperlinks stay clickable.</li>
+            <li>Pages, text, pictures and comments you delete are removed from the saved file too.</li>
+            <li><span class="menu">File › Save Selection As…</span> saves just the selected text as a new file.</li>
+            <li>Every save is read back and compared with the original, and you're told if anything differs. If changing format would drop something, you're asked before saving.</li>
           </ul>
-          <h3>새 문서와 문서마당</h3>
+          <h3>New documents and templates</h3>
           <ul>
-            <li><span class="menu">파일 › 새 문서 (HWP)</span> <kbd>⌘N</kbd>는 함초롬바탕 10pt, 줄 간격 160%, A4로 시작합니다. <kbd>⌘N</kbd>은 셈에서는 새 통합 문서를, 발표에서는 새 발표를 엽니다. 도구 상자의 <b>새 문서 ▾</b>에서 종류를 고를 수도 있습니다.</li>
-            <li><span class="menu">파일 › 호환 문서</span> <kbd>⌃N</kbd>, <kbd>D</kbd>로 HWP · HWPX · DOCX 가운데 형식을 정해 새로 만듭니다.</li>
-            <li><span class="menu">파일 › 문서마당</span> <kbd>⌃⌥N</kbd>에는 빈 문서, 공문(기안문), 보고서(개조식), 회의록, 출장 신청서, 휴가 신청서, 이력서, 안내문이 있습니다. 첫 쪽을 미리 보고 두 번 누르면 엽니다.</li>
-            <li><span class="menu">파일 › 이 문서로 발표 만들기…</span>로 이 문서를 발표로 만들고, <span class="menu">파일 › 새 발표 (PPTX)</span>·<span class="menu">파일 › 새 통합 문서 (XLSX)</span>로 다른 종류를 새로 엽니다. 위쪽 신호등의 <b>글</b>·<b>셈</b>·<b>발표</b>를 눌러도 됩니다.</li>
+            <li><span class="menu">File › New Document (HWP)</span> <kbd>⌘N</kbd> starts with Hamchorom Batang 10 pt, 160% line spacing, on A4. In Sheets, <kbd>⌘N</kbd> opens a new workbook, and in Slides a new presentation. You can also choose the kind from <b>New Document ▾</b> in the toolbar.</li>
+            <li><span class="menu">File › New Compatible Document…</span> <kbd>⌃N</kbd>, <kbd>D</kbd> lets you pick HWP, HWPX or DOCX up front.</li>
+            <li><span class="menu">File › Templates…</span> <kbd>⌃⌥N</kbd> offers a blank document and seven Korean-format templates: official letter, bulleted report, meeting minutes, business trip request, leave request, résumé and notice. Preview the first page, double-click to open.</li>
+            <li><span class="menu">File › Make Slides from This Document…</span> turns the current document into slides, and <span class="menu">File › New Presentation (PPTX)</span> and <span class="menu">File › New Workbook (XLSX)</span> open other kinds. The <b>Docs</b>, <b>Sheets</b> and <b>Slides</b> lights at the top do the same.</li>
           </ul>
-          <h3>자동 저장과 복구</h3>
-          <p>기본으로 1분마다 자동 저장하고, <span class="menu">도구 › 환경 설정…</span>의 <b>파일</b>에서 1~60분으로 바꿉니다. 자동 저장본은 이 컴퓨터 안에만 둡니다. 앱이 갑자기 꺼졌다면 다음에 켤 때 ‘문서 복구’ 창이 뜹니다. 되살린 문서는 원래 형식 그대로이고, 처음 저장할 때 원래 파일에 저장할지 새 이름으로 저장할지 고릅니다. 암호를 건 글·셈·발표 문서는 같은 암호로 잠가 보관합니다. 암호를 건 PDF는 자동 저장하지 않습니다.</p>
-          <h3>문서 암호</h3>
+          <h3>Autosave and recovery</h3>
+          <p>Changed documents are autosaved every minute by default; set 1–60 minutes in <span class="menu">Tools › Settings…</span> › <b>File</b>. Autosaves stay on your computer. If the app quits unexpectedly, a Document Recovery window appears the next time you open it. Recovered documents keep their original format, and the first time you save you choose between the original file and a new name. Password-protected documents, sheets and slides are kept locked with the same password. Password-protected PDFs aren't autosaved.</p>
+          <h3>Passwords</h3>
           <ul>
-            <li>암호 문서를 열면 암호를 묻습니다. 한글(HWP·HWPX), 오피스(DOCX·XLSX·PPTX), 옛 doc·xls·ppt, PDF 암호 문서를 엽니다.</li>
-            <li><span class="menu">파일 › 문서 암호…</span>로 암호를 정하거나 바꾸거나 풉니다. 4글자 이상이어야 하고, HWPX · DOCX · XLSX · PPTX에 걸 수 있습니다. 암호로 연 HWP는 같은 암호로 다시 잠급니다. 암호 문서를 PDF로 저장하면 PDF에도 같은 암호를 걸지 묻습니다.</li>
-            <li>PDF 암호는 <span class="menu">PDF › 암호…</span>에서 정합니다. 만든 사람이 인쇄·복사·고치기를 막아 둔 PDF는 권한 암호를 넣어야 풀립니다.</li>
-          </ul>
-        </section>
-
-        <section>
-          <h2 id="writer">글 문서 쓰기</h2>
-          <h3>글자와 문단</h3>
-          <ul>
-            <li><b>글자 모양</b> <kbd>⌘L</kbd> — 기본 탭에서 글꼴·크기·장평·자간·글자 위치와 속성(진하게·기울임·밑줄·취소선·외곽선·그림자·양각·음각·첨자)을, 확장 탭에서 그림자·밑줄·강조점·커닝을 정합니다. 테두리/배경 탭이 따로 있습니다.</li>
-            <li><b>문단 모양</b> <kbd>⌘T</kbd> — 정렬, 여백, 첫 줄, 줄 간격, 문단 위·아래 간격, 줄 나눔 기준(한글 어절·글자, 영어 단어·하이픈·글자)을 정합니다. 확장 탭에는 외톨이줄 보호, 다음 문단과 함께 같은 아홉 가지 설정이 있습니다.</li>
-            <li><b>스타일</b> <kbd>F6</kbd> — 목록에서 적용하고 더하고 고칩니다. 스타일을 고치면 그 스타일을 쓰는 문단이 함께 바뀝니다. 스타일 1~10은 <kbd>⌃1</kbd>~<kbd>⌃0</kbd>로 바로 씁니다. 제목 하나를 꾸민 뒤 <span class="menu">서식 › 같은 제목 모두 이 모양으로</span>를 누르면 같은 수준의 제목이 한꺼번에 바뀝니다.</li>
-            <li><b>문단 번호와 개요</b> — <span class="menu">서식 › 문단 번호 모양</span>, <span class="menu">개요 번호 모양</span>, 한 수준 증가·감소로 번호를 매깁니다. ‘1. ’·‘가. ’·‘- ’로 시작한 줄에서 <kbd>Enter</kbd>를 누르면 다음 번호가 붙습니다(환경 설정의 <b>번호 이어 매기기</b>에서 끕니다). 끊긴 번호는 <span class="menu">서식 › 앞 번호에 이어 매기기</span>로 잇습니다.</li>
-            <li><b>모양 복사</b> <kbd>⌥C</kbd> — 도구 상자의 <b>모양 복사</b>를 누르고 바를 글을 끌어 고릅니다. 두 번 누르면 <kbd>Esc</kbd>를 누를 때까지 이어서 바릅니다.</li>
-          </ul>
-          <h3>넣기</h3>
-          <ul>
-            <li><b>그림</b> <kbd>⌃N</kbd>, <kbd>I</kbd> — bmp · gif · jpg · png · webp · svg와 아이폰 사진(HEIC). 개체 속성에서 회색조·흑백, 밝기·대비를 바꾸고, 그림을 오른쪽 단추로 눌러 <b>그림 자르기…</b>와 <b>그림에서 글자 가져오기…</b>를 씁니다.</li>
-            <li><b>도형</b> — <span class="menu">입력 › 도형</span>에서 고르고 쪽 위에서 끌어 그립니다. 그냥 누르면 기본 크기로 들어갑니다.</li>
-            <li><b>글상자</b> <kbd>⌃N</kbd>, <kbd>B</kbd> · <b>수식</b> <kbd>⌃N</kbd>, <kbd>M</kbd>(한글 수식 스크립트, <kbd>Tab</kbd>으로 다음 빈칸) · <b>문자표</b> <kbd>⌘F10</kbd> · <b>한자</b> <kbd>⌘F9</kbd></li>
-            <li><b>각주</b> <kbd>⌃N</kbd>, <kbd>N</kbd> · <b>미주</b> <kbd>⌃N</kbd>, <kbd>E</kbd> · <b>책갈피</b> <kbd>⌃K</kbd>, <kbd>B</kbd> · <b>하이퍼링크</b> <kbd>⌃K</kbd>, <kbd>H</kbd> · <b>상호 참조</b> <kbd>⌃K</kbd>, <kbd>R</kbd> · <b>누름틀</b> <kbd>⌃K</kbd>, <kbd>E</kbd></li>
-            <li><b>차트</b> — 문서 안의 차트는 그림으로 저장되고, 두 번 누르면 다시 고칩니다.</li>
-            <li><b>캡션</b> <kbd>⌃N</kbd>, <kbd>C</kbd> — <span class="menu">입력 › 캡션</span>에서 넣고, 위나 아래로 옮기고, 지웁니다. 상호 참조는 그림·표·수식·제목·책갈피를 고르면 들어갈 글을 미리 보여 줍니다.</li>
-            <li><b>양식의 □</b> — 두 번 누르면 ☑로 바뀝니다.</li>
-            <li><b>붙이기</b> <kbd>⌘V</kbd> — 엑셀 표, 웹의 표, AI의 답을 붙이면 제목·목록·표 모양으로 들어갑니다.</li>
-            <li><b>메모</b> — <span class="menu">입력 › 메모</span>에서 넣고, 답글을 달고, 해결로 표시합니다. 작성자 이름은 환경 설정의 사용자 이름을 씁니다.</li>
-          </ul>
-          <h3>찾기와 바꾸기</h3>
-          <p><span class="menu">편집 › 찾기</span> <kbd>⌘F</kbd>, <span class="menu">찾아 바꾸기</span> <kbd>⇧⌘H</kbd>. 대소문자 구별, 온전한 낱말, 띄어쓰기 무시, 아무개 문자(<code>?</code> <code>*</code>), 정규식을 고를 수 있습니다. <kbd>⌘G</kbd>로 다시 찾고, <kbd>⌥G</kbd>로 쪽·줄·구역·책갈피를 찾아갑니다.</p>
-          <h3>검토와 비교</h3>
-          <ul>
-            <li><b>변경 내용</b> — <span class="menu">검토 › 변경 내용 기록</span>을 켜고 고치면 넣은 글과 지운 글이 표시로 남습니다. <span class="menu">검토 › 변경 내용</span>에서 하나씩, 또는 모두 적용하거나 취소합니다. 기록은 HWPX와 DOCX에 함께 저장됩니다.</li>
-            <li><b>문서 비교</b> — <span class="menu">검토 › 문서 비교…</span>에서 두 문서를 고르면 달라진 곳을 표시한 문서를 만듭니다.</li>
-            <li><b>개인 정보 가리기</b> — <span class="menu">검토 › 개인 정보 찾아서 가리기…</span>가 본문과 메모, 링크에서 전화번호·이메일 같은 것을 찾아 가립니다.</li>
-          </ul>
-          <h3>그 밖에</h3>
-          <ul>
-            <li><b>차례와 색인</b> — <span class="menu">도구 › 차례 › 차례 만들기</span>로 넣고, 글을 고친 뒤 <span class="menu">도구 › 차례 › 차례 새로 고침</span>으로 쪽 번호를 맞춥니다. 쪽 번호가 달라졌으면 인쇄할 때 알려 줍니다. 색인은 <span class="menu">도구 › 색인</span>에 있습니다.</li>
-            <li><b>메일 머지와 라벨</b> — <span class="menu">도구 › 메일 머지</span>.</li>
-            <li><b>서식 자동 채우기</b> — 성명·소속·연락처 같은 빈칸을 <span class="menu">도구 › 내 정보…</span>에 적어 둔 값으로 채웁니다.</li>
-            <li><b>시트 값 연결</b> — 셈에서 <span class="menu">편집 › 연결하여 복사 (한글·발표로)</span>한 값을 문서에 <span class="menu">편집 › 연결하여 붙이기 (시트 값)</span>하고, 시트가 바뀌면 <span class="menu">도구 › 연결 갱신 (시트 값)</span>으로 맞춥니다.</li>
-            <li><b>문서 끼워 넣기</b> <kbd>⌃O</kbd> — 다른 문서를 지금 자리에 넣습니다.</li>
+            <li>Opening a protected file asks for its password. This works for Hangul (HWP, HWPX), Office (DOCX, XLSX, PPTX), older doc/xls/ppt files and PDFs.</li>
+            <li><span class="menu">File › Password…</span> sets, changes or removes a password (four characters or more) on HWPX, DOCX, XLSX and PPTX files. An HWP opened with a password is locked again with the same one. When you save a protected document as PDF, you're asked whether to lock the PDF too.</li>
+            <li>Set a PDF's password in <span class="menu">PDF › Password…</span>. If its author blocked printing, copying or editing, enter the owner password to unlock it.</li>
           </ul>
         </section>
 
         <section>
-          <h2 id="tables">표</h2>
+          <h2 id="writer">Writing</h2>
+          <h3>Characters and paragraphs</h3>
           <ul>
-            <li><b>만들기</b> <kbd>⌃N</kbd>, <kbd>T</kbd> — 기본 5줄 5칸이고, 줄은 500, 칸은 62까지 됩니다. 글을 고른 뒤 <span class="menu">입력 › 문자열을 표로</span>로도 만듭니다.</li>
-            <li><b>칸 고르기</b> — 표 안에서 <kbd>F5</kbd>로 셀 블록을 시작하고, <kbd>⇧F5</kbd>로 범위를 넓힙니다. 셀 블록에서 <kbd>⇧</kbd>+방향키는 칸 크기를 바꿉니다.</li>
-            <li><b>블록에서 한 글자로</b> — <kbd>M</kbd> 합치기, <kbd>S</kbd> 나누기, <kbd>L</kbd> 테두리, <kbd>C</kbd> 배경, <kbd>P</kbd> 표/셀 속성, <kbd>H</kbd>·<kbd>W</kbd> 높이·너비를 같게, <kbd>A</kbd> 자동 채우기.</li>
-            <li><b>줄과 칸</b> — <kbd>⌃Return</kbd> 줄 추가, <kbd>⌃⌫</kbd> 줄 지우기, <kbd>⌃I</kbd>·<kbd>⌃D</kbd> 줄/칸 추가·지우기 창.</li>
-            <li><b>여러 쪽에 걸친 표</b> — <span class="menu">표 › 제목 줄 반복</span>을 켜면 쪽마다 제목 줄이 되풀이됩니다.</li>
-            <li><b>크기</b> — 표의 선을 끌면 칸 너비와 줄 높이가 바뀝니다. 칸 사이 선은 표 너비를 그대로 두고, 오른쪽 끝선은 표를 넓힙니다. 되돌리기 한 번으로 돌아옵니다.</li>
-            <li><b>계산</b> — <span class="menu">표 › 계산식</span> <kbd>⌃N</kbd>, <kbd>F</kbd>에서 SUM · AVG · PRODUCT · MIN · MAX · COUNT를 LEFT · RIGHT · ABOVE · BELOW나 A1 같은 칸 이름과 함께 씁니다. 계산한 값이 글로 들어갑니다. 블록 합계·평균·곱은 셀 블록에서 <kbd>⌃⇧S</kbd>·<kbd>⌃⇧A</kbd>·<kbd>⌃⇧P</kbd>.</li>
-            <li><b>꾸미기</b> — 표 마당 10가지, 셀 테두리/배경, 정렬(기준 3개까지), 1,000 단위 쉼표, 표 나누기 <kbd>⌃N</kbd>, <kbd>A</kbd>와 붙이기 <kbd>⌃N</kbd>, <kbd>Z</kbd>.</li>
+            <li><b>Character…</b> <kbd>⌘L</kbd> — the Basic tab sets font, size, width, spacing, baseline shift and attributes (bold, italic, underline, strikethrough, outline, shadow, emboss, engrave, super- and subscript); Advanced covers shadow, underline, emphasis marks and kerning; there's also a Borders/Background tab.</li>
+            <li><b>Paragraph…</b> <kbd>⌘T</kbd> — alignment, margins, first line, line spacing, space before and after, and how lines break (Korean by word or character, English by word, hyphen or character). The Advanced tab has widow/orphan control, keep with next and more.</li>
+            <li><b>Styles…</b> <kbd>F6</kbd> — apply, add and edit styles. Changing a style updates every paragraph that uses it. Styles 1–10 are on <kbd>⌃1</kbd>–<kbd>⌃0</kbd>. After formatting one heading, <span class="menu">Format › Match All Same-Level Headings</span> changes every heading at that level.</li>
+            <li><b>Numbering and outlines</b> — <span class="menu">Format › Numbering…</span>, <span class="menu">Format › Outline Numbering…</span>, and raising or lowering levels. Press <kbd>Enter</kbd> on a line that starts with “1. ” or “- ” and the next number follows (you can turn this off in Settings). Pick up a broken list with <span class="menu">Format › Continue Previous Numbering</span>.</li>
+            <li><b>Copy Format</b> <kbd>⌥C</kbd> — click <b>Copy Format</b> in the toolbar, then drag over the text to format. Double-click it to keep going until you press <kbd>Esc</kbd>.</li>
+          </ul>
+          <h3>Inserting</h3>
+          <ul>
+            <li><b>Picture</b> <kbd>⌃N</kbd>, <kbd>I</kbd> — bmp, gif, jpg, png, webp, svg and iPhone photos (HEIC). Object properties offer grayscale, black-and-white, brightness and contrast; right-click a picture for <b>Crop Picture…</b> and <b>Get Text from Picture…</b>.</li>
+            <li><b>Shapes</b> — pick one from <span class="menu">Insert › Shape</span> and drag on the page; a single click inserts it at the default size.</li>
+            <li><b>Text Box</b> <kbd>⌃N</kbd>, <kbd>B</kbd> · <b>Equation</b> <kbd>⌃N</kbd>, <kbd>M</kbd> (Hangul equation script; <kbd>Tab</kbd> moves to the next blank) · <b>Symbols</b> <kbd>⌘F10</kbd> · <b>Hanja</b> <kbd>⌘F9</kbd></li>
+            <li><b>Footnote</b> <kbd>⌃N</kbd>, <kbd>N</kbd> · <b>Endnote</b> <kbd>⌃N</kbd>, <kbd>E</kbd> · <b>Bookmark</b> <kbd>⌃K</kbd>, <kbd>B</kbd> · <b>Hyperlink</b> <kbd>⌃K</kbd>, <kbd>H</kbd> · <b>Cross-reference</b> <kbd>⌃K</kbd>, <kbd>R</kbd> · <b>Field</b> <kbd>⌃K</kbd>, <kbd>E</kbd></li>
+            <li><b>Charts</b> in documents are saved as pictures; double-click one to edit it again.</li>
+            <li><b>Captions</b> <kbd>⌃N</kbd>, <kbd>C</kbd> — add one from <span class="menu">Insert › Caption</span>, move it above or below, or delete it. Cross-references let you pick a figure, table, equation, heading or bookmark and preview the text.</li>
+            <li><b>□ in a form</b> — double-click it to turn it into ☑.</li>
+            <li><b>Pasting</b> <kbd>⌘V</kbd> — an Excel table, a web table or an AI answer comes in as headings, lists and tables.</li>
+            <li><b>Comments</b> — add them from <span class="menu">Insert › Comment</span>, reply, and mark them resolved. The author name comes from the user name in Settings.</li>
+          </ul>
+          <h3>Find and replace</h3>
+          <p><span class="menu">Edit › Find…</span> <kbd>⌘F</kbd> and <span class="menu">Edit › Find and Replace…</span> <kbd>⇧⌘H</kbd>, with options for case, whole words, ignoring spaces, wildcards (<code>?</code> <code>*</code>) and regular expressions. <kbd>⌘G</kbd> finds the next match and <kbd>⌥G</kbd> goes to a page, line, section or bookmark.</p>
+          <h3>Reviewing and comparing</h3>
+          <ul>
+            <li><b>Track changes</b> — turn on <span class="menu">Review › Track Changes</span> and your insertions and deletions stay marked. Accept or reject them one by one, or all at once, from the <span class="menu">Changes</span> submenu just below it. The marks are saved in HWPX and DOCX files.</li>
+            <li><b>Compare documents</b> — <span class="menu">Review › Compare Documents…</span> takes two documents and makes one with the differences marked.</li>
+            <li><b>Redact personal info</b> — <span class="menu">Review › Redact Personal Info…</span> finds phone numbers, email addresses and the like in the text, comments and links, and hides them.</li>
+          </ul>
+          <h3>More</h3>
+          <ul>
+            <li><b>Table of contents and index</b> — insert one with <span class="menu">Tools › Contents › Table of Contents…</span>, and after editing, <span class="menu">Tools › Contents › Update Table of Contents</span> corrects the page numbers. If they are out of date, you're told when you print. The index is in <span class="menu">Tools › Index</span>.</li>
+            <li><b>Mail merge and labels</b> — <span class="menu">Tools › Mail Merge</span>.</li>
+            <li><b>AutoFill My Info</b> — fills blanks such as name, department and phone number from what you saved in <span class="menu">Tools › My Info…</span>.</li>
+            <li><b>Linked sheet values</b> — in Sheets, <span class="menu">Edit › Copy as Link (to Documents and Slides)</span>, then <span class="menu">Edit › Paste Link (Sheet Values)</span> in a document. When the sheet changes, <span class="menu">Tools › Update Links (Sheet Values)</span> brings it up to date.</li>
+            <li><b>Insert File…</b> <kbd>⌃O</kbd> — inserts another document at the cursor.</li>
           </ul>
         </section>
 
         <section>
-          <h2 id="pages">쪽과 인쇄</h2>
+          <h2 id="tables">Tables</h2>
           <ul>
-            <li><b>편집 용지</b> <kbd>F7</kbd> — A4 · A3 · A5 · B4 · B5 · 레터 · 리걸 · 신국판 · 사용자 정의, 방향, 제본(한쪽·맞쪽·위로), 여백 일곱 가지, 적용 범위(현재 구역·문서 전체).</li>
-            <li><b>머리말/꼬리말</b> <kbd>⌃N</kbd>, <kbd>H</kbd> — 양 쪽·짝수 쪽·홀수 쪽을 따로 둘 수 있습니다. 다 쓰면 <kbd>⇧Esc</kbd>로 본문에 돌아옵니다.</li>
-            <li><b>쪽 번호</b> <kbd>⌃N</kbd>, <kbd>P</kbd> — 위치 11가지, 모양 17가지, 줄표와 앞뒤 장식 문자, 시작 번호. 같은 창의 <b>첫 쪽(표지)</b>에서 표지의 번호를 빼고 본문을 1쪽부터 셉니다. 이 쪽에서만 감추려면 <kbd>⌃N</kbd>, <kbd>S</kbd>.</li>
-            <li><b>다단</b> — 1~10단, 일반·배분·평행 다단과 구분선. 적용 범위를 <b>여기부터 아래로</b>로 고르면 그 아래만 단이 나뉩니다.</li>
-            <li><b>나누기</b> — 쪽 <kbd>⌃Return</kbd>, 단 <kbd>⌃⇧Return</kbd>, 다단 <kbd>⌃⌥Return</kbd>, 구역 <kbd>⌥⇧Return</kbd>.</li>
-            <li>쪽 테두리/배경, 바탕쪽, 각주/미주 모양, 구역 설정 <kbd>⌃N</kbd>, <kbd>G</kbd>도 <span class="menu">쪽</span> 메뉴에 있습니다.</li>
+            <li><b>Creating</b> <kbd>⌃N</kbd>, <kbd>T</kbd> — 5 rows by 5 columns by default, up to 500 rows and 62 columns. You can also select text and use <span class="menu">Insert › Text to Table…</span>.</li>
+            <li><b>Selecting cells</b> — inside a table, <kbd>F5</kbd> starts a cell block and <kbd>⇧F5</kbd> extends it. In a cell block, <kbd>⇧</kbd>+arrow keys resize cells.</li>
+            <li><b>One-key commands in a cell block</b> — <kbd>M</kbd> Merge Cells, <kbd>S</kbd> Split Cells, <kbd>L</kbd> borders, <kbd>C</kbd> shading, <kbd>P</kbd> Table/Cell Properties, <kbd>H</kbd>·<kbd>W</kbd> equal heights and widths, <kbd>A</kbd> auto fill.</li>
+            <li><b>Rows and columns</b> — <kbd>⌃Return</kbd> adds a row, <kbd>⌃⌫</kbd> deletes one, <kbd>⌃I</kbd>·<kbd>⌃D</kbd> open the insert and delete windows.</li>
+            <li><b>Tables across pages</b> — <span class="menu">Table › Repeat Header Row</span> repeats the header row on every page.</li>
+            <li><b>Sizing</b> — drag a table line to change column widths and row heights. Lines between columns keep the table width; the right edge widens the table. One undo puts it back.</li>
+            <li><b>Formulas</b> — <span class="menu">Table › Formula…</span> <kbd>⌃N</kbd>, <kbd>F</kbd> uses SUM, AVG, PRODUCT, MIN, MAX and COUNT with LEFT, RIGHT, ABOVE, BELOW or cell names like A1. The result goes in as text. Block sum, average and product are <kbd>⌃⇧S</kbd>·<kbd>⌃⇧A</kbd>·<kbd>⌃⇧P</kbd> in a cell block.</li>
+            <li><b>Formatting</b> — ten Table Styles, Cell Borders/Shading, sorting by up to three keys, thousands separators, Split Table <kbd>⌃N</kbd>, <kbd>A</kbd> and Join Tables <kbd>⌃N</kbd>, <kbd>Z</kbd>.</li>
           </ul>
-          <h3>인쇄</h3>
-          <p><span class="menu">파일 › 인쇄</span> <kbd>⌘P</kbd>에서 범위(모두·현재 쪽·현재 구역·일부분 — 예: <code>1-3, 5, 7~9</code>), 홀수·짝수 쪽, 끝 쪽부터 거꾸로, 모아 찍기(2·4·6·8·9·16쪽), 소책자 모양, 글씨 워터마크를 고르고, 찍힐 쪽을 옆에서 넘겨 봅니다. 같은 창에서 <b>PDF로 저장</b>도 됩니다. 마지막 설정은 기억해 둡니다. <span class="menu">파일 › 미리 보기</span>에서는 <kbd>←</kbd> <kbd>→</kbd>로 쪽을 넘깁니다.</p>
         </section>
 
         <section>
-          <h2 id="proof">맞춤법과 교정</h2>
+          <h2 id="pages">Pages and printing</h2>
           <ul>
-            <li><b>빨간 물결 밑줄</b> — 맞춤법 도우미가 기본으로 켜져 있어, 쓰는 동안 틀렸을 수 있는 말에 밑줄을 긋습니다. 밑줄 친 말을 오른쪽 단추로 누르면 고칠 말이 나옵니다. 인쇄와 PDF 에는 나오지 않고, <span class="menu">검토 › 맞춤법 도우미</span>로 끕니다.</li>
-            <li><b>맞춤법 검사</b> <kbd>F8</kbd> — 커서 뒤부터 한 곳씩 보여 줍니다. 바꾸기 · 모두 바꾸기 · 건너뛰기 · 모두 건너뛰기 · 사전에 더하기를 고릅니다.</li>
-            <li><b>내 맞춤법 사전</b> — 자주 쓰는 이름과 용어를 5,000개까지 더해 둡니다. 조사가 붙어도 알아봅니다. 문서에서 세 번 넘게 되풀이되는 말에는 밑줄을 긋지 않습니다.</li>
-            <li><b>빠른 교정</b>과 <b>한/영 자동 전환</b> — 기본으로 켜져 있습니다. 빠른 교정 내용은 <kbd>⇧F8</kbd>.</li>
-            <li><b>글자 수 세기</b> — <span class="menu">검토 › 글자 수 세기</span>.</li>
+            <li><b>Page Setup…</b> <kbd>F7</kbd> — A4, A3, A5, B4, B5, Letter, Legal, Korean book size or custom; orientation, binding (single, facing, top), seven margins, and whether it applies to the current section or the whole document.</li>
+            <li><b>Header/Footer…</b> <kbd>⌃N</kbd>, <kbd>H</kbd> — separate ones for all, even and odd pages. Press <kbd>⇧Esc</kbd> to return to the body.</li>
+            <li><b>Page Numbers…</b> <kbd>⌃N</kbd>, <kbd>P</kbd> — 11 positions, 17 styles, dashes and decorations, a starting number. In the same window, <b>First page (cover)</b> leaves the number off the cover and counts the body from page 1. To hide it on one page, use <kbd>⌃N</kbd>, <kbd>S</kbd>.</li>
+            <li><b>Columns…</b> — 1 to 10 columns: normal, balanced or parallel, with an optional line between. Apply them to <b>This Point Forward</b> to change only what follows.</li>
+            <li><b>Breaks</b> — page <kbd>⌃Return</kbd>, column <kbd>⌃⇧Return</kbd>, multi-column <kbd>⌃⌥Return</kbd>, section <kbd>⌥⇧Return</kbd>.</li>
+            <li>Page Borders…, Master Page…, Footnote/Endnote Format… and Section… <kbd>⌃N</kbd>, <kbd>G</kbd> are in the <span class="menu">Page</span> menu.</li>
           </ul>
-          <div class="callout"><p>셈과 발표에서는 <kbd>F7</kbd>로 맞춤법을 검사합니다. 낱말 하나하나를 사전에 비추는 방식이라 문맥에 따른 교정과 띄어쓰기 전반은 보지 않습니다. 사전은 hunspell-dict-ko 0.7.94 입니다.</p></div>
+          <h3>Printing</h3>
+          <p><span class="menu">File › Print…</span> <kbd>⌘P</kbd> sets the range (all, current page, current section or pages like <code>1-3, 5, 7~9</code>), odd or even pages, reverse order, 2/4/6/8/9/16 pages per sheet, booklet printing and a text watermark, with a preview you can page through. The same window can <b>Save as PDF</b>, and it remembers your last settings. In <span class="menu">File › Print Preview</span>, <kbd>←</kbd> <kbd>→</kbd> turn pages.</p>
         </section>
 
         <section>
-          <h2 id="sheet">셈 (엑셀)</h2>
-          <p>엑셀 파일(XLSX·XLSM·XLS·ODS·CSV, 은행에서 받은 HTML 표)은 셈로 열립니다. 저장하면 손대지 않은 셀과 서식은 원본 그대로 남습니다.</p>
+          <h2 id="proof">Spelling and AutoCorrect</h2>
           <ul>
-            <li><b>함수</b> — 420여 개. <code>=합계(A1:A10)</code> 같은 우리말 이름도 됩니다. 목록에 없는 함수가 든 셀은 파일에 저장된 값을 그대로 보여 줍니다. XLSX는 열 때 다시 계산하지 않고 저장된 값을 씁니다.</li>
-            <li><b>자동 합계</b> <kbd>⇧⌘T</kbd> — 단추 옆 <b>▾</b>에서 평균·숫자 개수·최대값·최소값도 고릅니다.</li>
-            <li><b>셀 서식</b> <kbd>⌘1</kbd> — 표시 형식 · 맞춤 · 글꼴 · 테두리 · 채우기. 금액을 한글로 쓰는 표시 형식도 있습니다.</li>
-            <li><b>조건부 서식</b> — 도구 상자의 <b>조건부 서식</b>에서 셀 강조, 상위/하위, 데이터 막대, 색조, 아이콘, 수식으로 지정, 규칙 관리를 고릅니다. 범위 칸은 시트를 끌어 채웁니다.</li>
-            <li><b>데이터</b> — 정렬, 필터 <kbd>⌘⇧L</kbd>, 텍스트 나누기(필요하면 열을 끼워 넣음), 중복된 항목 제거, 데이터 유효성 검사, 부분합, 이름 관리자.</li>
-            <li><b>피벗 테이블</b> — <span class="menu">데이터 › 피벗 테이블…</span>로 만들고 필드 창에서 여러 필드를 행·열·값에 놓습니다. 날짜는 월별로 묶고, 피벗 차트로도 그립니다. 원본을 고쳤으면 <span class="menu">데이터 › 피벗 테이블 고치기 › 새로 고침</span>을 누릅니다.</li>
-            <li><b>차트</b> — 세로 막대 · 가로 막대 · 꺾은선 · 원 · 도넛 · 영역 · 분산 · 혼합 · 히스토그램 · 파레토 · 폭포 · 상자 수염 · 트리맵 · 선버스트 · 깔때기. 엑셀의 표준 차트로 저장됩니다.</li>
-            <li><b>보기</b> — 틀 고정(첫 행·첫 열), 눈금선. 시트 탭을 오른쪽 단추로 누르면 이동·탭 색. 시트가 많으면 시트 탭 옆의 <b>≡</b>에서 골라 갑니다.</li>
-            <li><b>링크와 그림</b> — <span class="menu">입력 › 하이퍼링크…</span> <kbd>⌃K</kbd>, <span class="menu">입력 › 그림 › 그림 자르기…</span>.</li>
-            <li><b>글과 발표에 붙이기</b> — 표나 차트를 복사해 문서나 발표에 붙이면 표와 차트로 들어갑니다.</li>
-            <li><b>문서로 연결</b> — <span class="menu">편집 › 연결하여 복사 (한글·발표로)</span> 한 뒤 문서나 발표에 붙이면, 시트가 바뀔 때 <span class="menu">도구 › 연결 갱신 (시트 값)</span>으로 따라옵니다.</li>
-            <li><b>인쇄</b> <kbd>⌘P</kbd> — 지금 시트·고른 범위·모든 시트, 방향, 한 쪽에 맞추기, 용지 가운데 놓기를 고르고 찍힐 쪽을 넘겨 봅니다. 여백과 되풀이할 행은 <span class="menu">파일 › 페이지 설정…</span>, 찍을 곳은 <span class="menu">파일 › 인쇄 영역</span>에서 정합니다.</li>
+            <li><b>Red wavy underlines</b> — Check Spelling as You Type is on by default and marks words that may be misspelled. Right-click one for suggestions. Underlines never print or appear in PDFs; turn them off with <span class="menu">Review › Check Spelling as You Type</span>.</li>
+            <li><b>Spelling…</b> <kbd>F8</kbd> — walks through issues from the cursor onward, with Change, Change All, Ignore, Ignore All and Add to Dictionary.</li>
+            <li><b>My Dictionary</b> — add up to 5,000 names and terms you use often; they're recognized even with Korean particles attached. Words repeated more than three times in a document aren't underlined.</li>
+            <li><b>AutoCorrect</b> and <b>Auto Korean/English Switch</b> are on by default. AutoCorrect entries are on <kbd>⇧F8</kbd>.</li>
+            <li><b>Word Count</b> — <span class="menu">Review › Word Count</span>.</li>
+          </ul>
+          <div class="callout"><p>In Sheets and Slides, press <kbd>F7</kbd> to check spelling. Spell check covers Korean. It checks word by word against the dictionary, so it doesn't correct grammar in context or spacing in general. The dictionary is hunspell-dict-ko 0.7.94.</p></div>
+        </section>
+
+        <section>
+          <h2 id="sheet">Sheets (Excel)</h2>
+          <p>Excel files (XLSX, XLSM, XLS, ODS, CSV and HTML tables from banks) open in Sheets. Cells and formatting you don't touch are saved exactly as they were.</p>
+          <ul>
+            <li><b>Functions</b> — over 420. A cell using a function the app doesn't know shows the value saved in the file. XLSX files show their saved values on open rather than recalculating.</li>
+            <li><b>AutoSum</b> <kbd>⇧⌘T</kbd> — the <b>▾</b> beside the button also offers average, count, maximum and minimum.</li>
+            <li><b>Format Cells…</b> <kbd>⌘1</kbd> — Number, Alignment, Font, Border and Fill, including a format that writes amounts out in Korean.</li>
+            <li><b>Conditional Formatting</b> — the toolbar button offers highlight rules, top/bottom, data bars, color scales, icons, formula rules and a rule manager. Drag over the sheet to fill in a range box.</li>
+            <li><b>Data</b> — sorting, Filter <kbd>⌘⇧L</kbd>, Text to Columns… (adding columns if needed), Remove Duplicates…, Data Validation…, Subtotal and Name Manager….</li>
+            <li><b>PivotTables</b> — create one with <span class="menu">Data › PivotTable…</span> and place several fields in rows, columns and values in the field pane. Group dates by month and draw a PivotChart. After changing the source, refresh it from <span class="menu">Data › Edit Pivot Table</span>.</li>
+            <li><b>Charts</b> — column, bar, line, pie, doughnut, area, scatter, combo, histogram, Pareto, waterfall, box and whisker, treemap, sunburst and funnel, saved as standard Excel charts.</li>
+            <li><b>View</b> — Freeze Panes (top row, first column) and Gridlines. Right-click a sheet tab to move it or set a Tab Color. With many sheets, pick one from <b>≡</b> beside the tabs.</li>
+            <li><b>Links and pictures</b> — <span class="menu">Insert › Hyperlink…</span> <kbd>⌃K</kbd> and <span class="menu">Insert › Pictures › Crop Picture…</span>.</li>
+            <li><b>Pasting into documents and slides</b> — copy cells or a chart and paste; they arrive as a table or a chart.</li>
+            <li><b>Linking to documents</b> — <span class="menu">Edit › Copy as Link (to Documents and Slides)</span>, paste into a document or deck, and <span class="menu">Tools › Update Links (Sheet Values)</span> keeps it current.</li>
+            <li><b>Printing</b> <kbd>⌘P</kbd> — choose the current sheet, the selection or all sheets, orientation, fit to one page and centering, and page through the preview. Set margins and repeated rows in <span class="menu">File › Page Setup…</span> and what to print in <span class="menu">File › Print Area</span>.</li>
           </ul>
           <div class="tbl">
             <table>
-              <thead><tr><th>셈 키</th><th>기능</th></tr></thead>
+              <thead><tr><th>Key</th><th>Action</th></tr></thead>
               <tbody>
-                <tr><td><kbd>⌘</kbd>+방향 · <kbd>⇧</kbd>+방향</td><td>자료 끝으로 가기 · 고른 범위 넓히기</td></tr>
-                <tr><td><kbd>F2</kbd> · <kbd>Delete</kbd></td><td>셀 고치기 · 내용 지우기</td></tr>
-                <tr><td><kbd>⌥Enter</kbd></td><td>셀 안에서 줄 바꾸기</td></tr>
-                <tr><td><kbd>⌘⇧V</kbd> · <kbd>⌃⌘V</kbd></td><td>값만 붙이기 · 선택하여 붙여넣기</td></tr>
-                <tr><td><kbd>⌘D</kbd> · <kbd>⌘R</kbd></td><td>아래로 · 오른쪽으로 채우기</td></tr>
-                <tr><td><kbd>⌘;</kbd> · <kbd>⌘⇧;</kbd></td><td>오늘 날짜 · 지금 시각</td></tr>
-                <tr><td><kbd>⌘1</kbd></td><td>셀 서식</td></tr>
-                <tr><td><kbd>⌃⇧1</kbd> <kbd>⌃⇧4</kbd> <kbd>⌃⇧5</kbd></td><td>숫자 · 통화 · 백분율 표시</td></tr>
-                <tr><td><kbd>⌘-</kbd> · <kbd>⌘⇧=</kbd></td><td>셀 삭제 · 삽입</td></tr>
-                <tr><td><kbd>⇧⌘T</kbd> · <kbd>⌘T</kbd></td><td>자동 합계 · 표 만들기</td></tr>
-                <tr><td><kbd>⌘9</kbd> · <kbd>⌘0</kbd></td><td>행 숨기기 · 열 숨기기</td></tr>
-                <tr><td><kbd>⌘PageUp</kbd> · <kbd>⌘PageDown</kbd></td><td>앞뒤 시트로</td></tr>
-                <tr><td><kbd>⇧F11</kbd></td><td>시트 삽입</td></tr>
-                <tr><td><kbd>F4</kbd> (수식 입력 줄)</td><td>참조의 $ 바꾸기</td></tr>
+                <tr><td><kbd>⌘</kbd>+arrow · <kbd>⇧</kbd>+arrow</td><td>Jump to the edge of data · extend the selection</td></tr>
+                <tr><td><kbd>F2</kbd> · <kbd>Delete</kbd></td><td>Edit cell · clear contents</td></tr>
+                <tr><td><kbd>⌥Enter</kbd></td><td>New line within a cell</td></tr>
+                <tr><td><kbd>⌘⇧V</kbd> · <kbd>⌃⌘V</kbd></td><td>Paste values only · Paste Special</td></tr>
+                <tr><td><kbd>⌘D</kbd> · <kbd>⌘R</kbd></td><td>Fill down · fill right</td></tr>
+                <tr><td><kbd>⌘;</kbd> · <kbd>⌘⇧;</kbd></td><td>Today's date · current time</td></tr>
+                <tr><td><kbd>⌘1</kbd></td><td>Format Cells</td></tr>
+                <tr><td><kbd>⌃⇧1</kbd> <kbd>⌃⇧4</kbd> <kbd>⌃⇧5</kbd></td><td>Number · currency · percent</td></tr>
+                <tr><td><kbd>⌘-</kbd> · <kbd>⌘⇧=</kbd></td><td>Delete · insert cells</td></tr>
+                <tr><td><kbd>⇧⌘T</kbd> · <kbd>⌘T</kbd></td><td>AutoSum · create a table</td></tr>
+                <tr><td><kbd>⌘9</kbd> · <kbd>⌘0</kbd></td><td>Hide rows · hide columns</td></tr>
+                <tr><td><kbd>⌘PageUp</kbd> · <kbd>⌘PageDown</kbd></td><td>Previous · next sheet</td></tr>
+                <tr><td><kbd>⇧F11</kbd></td><td>Insert sheet</td></tr>
+                <tr><td><kbd>F4</kbd> (formula bar)</td><td>Cycle $ in references</td></tr>
               </tbody>
             </table>
           </div>
-          <p class="muted small">셈에서는 <kbd>⌘</kbd>와 <kbd>⌃</kbd>가 거의 같은 일을 합니다. 윈도우에서는 엑셀과 같은 키를 쓰고, 전체 목록은 <span class="menu">도움말 › 단축키 도움말</span>에서 봅니다.</p>
+          <p class="muted small">In Sheets, <kbd>⌘</kbd> and <kbd>⌃</kbd> do almost the same thing. On Windows the keys match Excel; see the full list in <span class="menu">Help › Shortcut Help</span>.</p>
         </section>
 
         <section>
-          <h2 id="slides">발표 (파워포인트)</h2>
-          <p>파워포인트 파일(PPTX·PPSX·POTX, 옛 PPT)은 발표로 열립니다. 옛 PPT는 PPTX로 새로 저장합니다.</p>
+          <h2 id="slides">Slides (PowerPoint)</h2>
+          <p>PowerPoint files (PPTX, PPSX, POTX and older PPT) open in Slides. Older PPT files are saved as new PPTX files.</p>
           <ul>
-            <li><b>새 발표</b> — 테마 열 가지에서 골라 시작합니다. <b>새 슬라이드 ▾</b>에서 레이아웃을 그림으로 보고 고릅니다.</li>
-            <li><b>한글 문서로 발표 만들기</b> — 글 문서에서 <span class="menu">파일 › 이 문서로 발표 만들기…</span>. 제목과 본문이 슬라이드가 되고, 슬라이드를 오른쪽 단추로 누르면 원본 문단으로 갑니다.</li>
-            <li><b>편집</b> — 글상자, 도형, 그림, 표를 넣고 맞춤·앞뒤 순서·묶기·회전을 씁니다. <kbd>⌃M</kbd> 새 슬라이드, <kbd>⌘D</kbd> 복제, <kbd>⌘G</kbd>·<kbd>⌘⇧G</kbd> 묶기·풀기, <kbd>Return</kbd>이나 <kbd>F2</kbd>로 글 고치기. 방향키로 옮기고 <kbd>⇧</kbd>를 함께 누르면 10배씩 움직입니다.</li>
-            <li><b>이어 치기</b> — <kbd>Tab</kbd>으로 목록 수준을 내리고, <kbd>⌘Enter</kbd>로 다음 글상자로 넘어갑니다.</li>
-            <li><b>표</b> — <span class="menu">입력 › 표…</span>에서 격자로 크기를 고릅니다. 표를 누르면 줄과 칸을 다루는 ‘표’ 메뉴가 붙습니다.</li>
-            <li><b>동영상·소리</b> — <span class="menu">입력 › 동영상·소리…</span>를 누르거나 파일을 끌어다 놓습니다(mp4 · m4v · mov · mp3 · m4a · wav). 다음을 누르면, 슬라이드가 열리면, 누를 때만 가운데 언제 재생할지 고릅니다.</li>
-            <li><b>다른 발표에서 가져오기</b> — <span class="menu">슬라이드 › 다른 발표에서 슬라이드 가져오기…</span>에서 파일을 열고 쓸 슬라이드를 고릅니다. 원래 모양을 지킬 수도 있습니다.</li>
-            <li><b>한꺼번에 바꾸기</b> — <span class="menu">슬라이드 › 모든 슬라이드에 로고…</span>, <span class="menu">슬라이드 › 글꼴 한꺼번에 바꾸기…</span>, <span class="menu">입력 › 슬라이드 번호·날짜·바닥글…</span>.</li>
-            <li><b>애니메이션</b> — 나타내기 다섯, 강조 둘, 끝내기 네 가지. 클릭할 때 · 이전 효과와 함께 · 이전 효과 다음에 시작합니다. 화면 전환은 여덟 가지입니다.</li>
+            <li><b>New decks</b> start from one of ten themes. Pick a layout by its picture from <b>New Slide ▾</b>.</li>
+            <li><b>Slides from a document</b> — in a document, <span class="menu">File › Make Slides from This Document…</span>. Headings and body text become slides; right-click a slide to jump to its source paragraph.</li>
+            <li><b>Editing</b> — add text boxes, shapes, pictures and tables; align, order, group and rotate. <kbd>⌃M</kbd> adds a slide, <kbd>⌘D</kbd> duplicates, <kbd>⌘G</kbd>·<kbd>⌘⇧G</kbd> group and ungroup, <kbd>Return</kbd> or <kbd>F2</kbd> edits text. Arrow keys nudge, ten times farther with <kbd>⇧</kbd>.</li>
+            <li><b>Typing on</b> — <kbd>Tab</kbd> lowers the list level and <kbd>⌘Enter</kbd> moves to the next text box.</li>
+            <li><b>Tables</b> — pick the size from a grid in <span class="menu">Insert › Table…</span>. Click a table and a Table menu appears for its rows and columns.</li>
+            <li><b>Video and sound</b> — choose <span class="menu">Insert › Video or Audio…</span> or drop a file in (mp4, m4v, mov, mp3, m4a, wav). Play it on Next, as soon as the slide opens, or only when clicked.</li>
+            <li><b>Slides from another deck</b> — <span class="menu">Slide › Import Slides from Another Presentation…</span> opens a file so you can pick slides, and you can keep their original look.</li>
+            <li><b>Change everything at once</b> — <span class="menu">Slide › Logo on All Slides…</span>, <span class="menu">Slide › Change All Fonts…</span> and <span class="menu">Insert › Slide Number, Date &amp; Footer…</span>.</li>
+            <li><b>Animations</b> — five entrance, two emphasis and four exit effects, starting on click, with previous or after previous, plus eight Transitions.</li>
           </ul>
-          <h3>인쇄와 연습</h3>
+          <h3>Printing and rehearsing</h3>
           <ul>
-            <li><b>인쇄</b> <kbd>⌘P</kbd> — 슬라이드, 유인물(한 쪽에 1~9장), 발표자 메모 가운데 고릅니다. <span class="menu">파일 › 다른 형식으로 저장하기 › 그림 (PNG)</span>로 슬라이드를 그림으로 냅니다.</li>
-            <li><b>예행연습</b> — <span class="menu">쇼 › 예행연습 (시간 재기)</span>가 슬라이드마다 걸린 시간을 잽니다.</li>
-            <li><b>재구성한 쇼</b> — <span class="menu">쇼 › 재구성한 쇼…</span>에서 이번에 보일 슬라이드만 골라 묶습니다.</li>
+            <li><b>Printing</b> <kbd>⌘P</kbd> — slides, handouts (one to nine per page) or speaker notes. <span class="menu">File › Export As › Image (PNG)</span> saves slides as pictures.</li>
+            <li><b>Rehearsing</b> — <span class="menu">Slide Show › Rehearse Timings</span> times each slide.</li>
+            <li><b>Custom shows</b> — <span class="menu">Slide Show › Custom Shows…</span> groups just the slides you want to show.</li>
           </ul>
-          <h3>발표하기</h3>
+          <h3>Presenting</h3>
           <div class="tbl">
             <table>
-              <thead><tr><th>키</th><th>기능</th></tr></thead>
+              <thead><tr><th>Key</th><th>Action</th></tr></thead>
               <tbody>
-                <tr><td><kbd>F5</kbd> · <kbd>⇧F5</kbd></td><td>처음부터 · 현재 슬라이드부터</td></tr>
-                <tr><td><kbd>⌥F5</kbd></td><td>발표자 보기 — 지금·다음 슬라이드, 메모, 지난 시간</td></tr>
-                <tr><td><kbd>→</kbd> <kbd>Space</kbd> <kbd>Return</kbd> · 클릭</td><td>다음</td></tr>
-                <tr><td><kbd>←</kbd> <kbd>⌫</kbd></td><td>이전</td></tr>
-                <tr><td>번호 + <kbd>Return</kbd></td><td>그 슬라이드로</td></tr>
-                <tr><td><kbd>B</kbd> · <kbd>W</kbd></td><td>검은 화면 · 흰 화면</td></tr>
-                <tr><td><kbd>Esc</kbd></td><td>끝내기</td></tr>
+                <tr><td><kbd>F5</kbd> · <kbd>⇧F5</kbd></td><td>From Beginning · From Current Slide</td></tr>
+                <tr><td><kbd>⌥F5</kbd></td><td>Presenter View — current and next slide, notes, elapsed time</td></tr>
+                <tr><td><kbd>→</kbd> <kbd>Space</kbd> <kbd>Return</kbd> · click</td><td>Next</td></tr>
+                <tr><td><kbd>←</kbd> <kbd>⌫</kbd></td><td>Previous</td></tr>
+                <tr><td>Number + <kbd>Return</kbd></td><td>Go to that slide</td></tr>
+                <tr><td><kbd>B</kbd> · <kbd>W</kbd></td><td>Black screen · white screen</td></tr>
+                <tr><td><kbd>Esc</kbd></td><td>End the show</td></tr>
               </tbody>
             </table>
           </div>
-          <p>모니터가 둘이면 청중 화면은 다른 모니터 전체에 띄우고, 이 화면에는 발표자 보기를 띄웁니다.</p>
+          <p>With two displays, the audience view fills the other display and Presenter View stays on yours.</p>
         </section>
 
         <section>
           <h2 id="pdf">PDF</h2>
-          <p>PDF를 열면 메뉴에 ‘PDF’가 붙습니다. 처음부터 끝까지 해 보려면 <a href="#g-pdf-sign">받은 PDF 고치고 서명하기</a>를 따라 합니다.</p>
+          <p>Opening a PDF adds a PDF menu. For a walk-through, follow <a href="#g-pdf-sign">Edit and sign a PDF you received</a>.</p>
           <ul>
-            <li><b>글·그림 고치기</b> — <span class="menu">PDF › 글·그림 고치기</span>를 고르고 글을 누르면 그 자리에서 고칩니다. 원래 글꼴과 자간, 맞춤을 따릅니다. 그림은 옮기고 지웁니다.</li>
-            <li><b>빈칸 채우기와 서명</b> — 입력 칸은 바로 치고, 칸이 없는 서식에는 <span class="menu">PDF › 글상자</span>와 <span class="menu">PDF › 체크</span>를 씁니다. <span class="menu">PDF › 서명 넣기</span>로 서명이나 도장 사진을 넣고, 쓴 서명은 다음에 바로 씁니다.</li>
-            <li><b>형광펜과 메모</b> — 글을 끌어 고르고 형광펜·밑줄·취소선을 누릅니다. 칠한 곳을 누르면 색을 바꾸고 메모를 달고 지우는 막대가 뜹니다. 펜과 도형은 <span class="menu">PDF › 그리기</span>에 있습니다.</li>
-            <li><b>합치기와 쪽 정리</b> — <span class="menu">PDF › PDF 합치기…</span>에서 PDF와 사진을 늘어놓고 차례를 정해 하나로 만듭니다. 왼쪽 작은 그림을 여러 장 골라 옮기고 돌리고 지웁니다. 쪽 번호 넣기와 쪽 자르기는 <span class="menu">PDF › 쪽 정리</span>에 있습니다.</li>
-            <li><b>개인 정보 가리기</b> — <span class="menu">PDF › 가리기 › 가릴 곳 표시</span>나 <span class="menu">PDF › 가리기 › 가릴 곳 찾기…</span>로 표시하고 저장하면, 가린 글과 그림이 파일에서 빠집니다.</li>
-            <li><b>스캔한 쪽</b> — <span class="menu">PDF › 글자 인식…</span>이 쪽의 글을 읽어 찾고 고르고 복사할 수 있게 합니다. 이 컴퓨터 안에서만 읽습니다.</li>
-            <li><b>암호와 용량</b> — <span class="menu">PDF › 암호…</span>에서 암호를 걸고 풀고, <span class="menu">PDF › 용량 줄이기…</span>로 사진이 큰 파일을 줄입니다.</li>
-            <li><b>한글·워드·엑셀로 바꾸기</b> — 도구 상자의 <b>변환</b>이나 PDF 메뉴에서 고릅니다. 엑셀로 바꾸면 표가 셀로 들어가고, 여러 쪽에 이어진 표는 하나로 붙습니다.</li>
-            <li><b>하이퍼 AI</b> — 오른쪽 창에서 PDF 내용을 묻고, 고칠 곳을 말로 시킵니다.</li>
+            <li><b>Edit text and pictures</b> — choose <span class="menu">PDF › Edit Text &amp; Images</span> and click the text to edit it in place, in its original font, spacing and alignment. Pictures can be moved or deleted.</li>
+            <li><b>Fill in and sign</b> — type straight into form fields; where there are none, use <span class="menu">PDF › Text Box</span> and <span class="menu">PDF › Check Mark</span>. <span class="menu">PDF › Add Signature…</span> adds a signature or a picture of a stamp and keeps it for next time.</li>
+            <li><b>Highlights and notes</b> — drag over text, then choose highlight, underline or strikethrough. Click a mark to change its color, add a note or delete it. The pen and shapes are in <span class="menu">PDF › Draw</span>.</li>
+            <li><b>Merge and organize</b> — in <span class="menu">PDF › Merge PDFs…</span>, line up PDFs and photos and make them one file. Select several thumbnails on the left to move, rotate or delete them. Page numbers and cropping are in <span class="menu">PDF › Organize Pages</span>.</li>
+            <li><b>Redact</b> — mark areas with <span class="menu">PDF › Redact › Mark for Redaction</span> or <span class="menu">PDF › Redact › Find Text to Redact…</span>. When you save, the text and pictures underneath are removed from the file.</li>
+            <li><b>Scanned pages</b> — <span class="menu">PDF › Recognize Text…</span> reads them so you can find, select and copy the text. It runs entirely on this computer.</li>
+            <li><b>Password and size</b> — set or remove a password in <span class="menu">PDF › Password…</span>, and shrink files with large pictures in <span class="menu">PDF › Reduce File Size…</span>.</li>
+            <li><b>Convert to Hangul, Word or Excel</b> — from <b>Convert</b> in the toolbar or the PDF menu. In Excel, tables land in cells and a table that runs over several pages becomes one.</li>
+            <li><b>HyperAI</b> — ask about the PDF in the panel on the right, or tell it what to change.</li>
           </ul>
-          <div class="callout"><p>세로쓰기, 돌린 글, 스캔한 쪽은 글을 바로 고칠 수 없습니다. 한글·워드·엑셀로 바꾼 뒤에는 모양이 조금 다를 수 있으니 한 번 살펴보세요.</p></div>
+          <div class="callout"><p>Vertical text, rotated text and scanned pages can't be edited in place. After converting to Hangul, Word or Excel, the layout may differ slightly, so give it a quick look.</p></div>
         </section>
 
         <section>
-          <h2 id="fonts">글꼴</h2>
+          <h2 id="fonts">Fonts</h2>
           <ul>
-            <li>글꼴 상자에서 글꼴마다 그 모양으로 보며 고릅니다. 이 문서의 글꼴, 최근 쓴 글꼴, 한글·워드 글꼴, 이 컴퓨터의 모든 글꼴을 이름이나 초성으로 찾습니다.</li>
-            <li>글꼴 파일(.ttf·.otf)을 창에 끌어다 놓거나 <span class="menu">도구 › 글꼴 추가…</span>로 더합니다. <span class="menu">도구 › 글꼴 관리…</span>에서 글꼴 폴더를 열고 빼냅니다.</li>
-            <li>나눔고딕·나눔명조·Pretendard·송명이 함께 들어 있습니다. Calibri·Cambria 자리에는 글자 폭이 같은 Carlito·Caladea가 들어갑니다.</li>
-            <li>문서에 쓴 글꼴이 없으면 비슷한 글꼴로 보이되, 줄 바꿈은 원래 글꼴의 글자 폭대로 맞춥니다. 셈과 발표에서도 위쪽 띠로 알리고 <b>글꼴 추가…</b>로 이어집니다. 파일에 적힌 글꼴 이름은 바꾸지 않습니다. 한글이 설치된 맥이면 함초롬체 같은 한글 글꼴을 함께 씁니다.</li>
-          </ul>
-        </section>
-
-        <section>
-          <h2 id="assistant">하이퍼 AI</h2>
-          <p>메뉴 막대의 <b>AI</b> 단추나 <span class="menu">도구 › 하이퍼 AI</span>로 오른쪽에 엽니다. 문서·셈·발표를 읽고, 말로 시킨 일을 고칠 안으로 냅니다. 처음 켜는 법은 <a href="#g-ai-connect">하이퍼 AI 켜기</a>에 있습니다.</p>
-          <h3>연결하는 법</h3>
-          <ul>
-            <li><b>로그인</b> — 애플·구글·카카오로 로그인하면 연결을 켤 수 있습니다.</li>
-            <li><b>내 Claude API 키</b> — 창 위 톱니(⚙)의 설정에 Anthropic API 키(<code>sk-ant-…</code>)를 넣습니다. 키는 이 컴퓨터의 열쇠고리에 암호화해 두고, 쓴 만큼의 사용료는 내 Anthropic 계정에 붙습니다.</li>
-            <li><b>내 컴퓨터 모델</b> — 창 아래 단계 고르기에서 <b>내 컴퓨터 모델 (Ollama)</b>를 고르고 Ollama·LM Studio 의 주소를 적습니다. 이 컴퓨터에서 돌리면 문서가 밖으로 나가지 않고 사용료가 없습니다. 같은 망의 다른 컴퓨터(예: <code>http://192.168.0.10:11434</code>)도 됩니다.</li>
-          </ul>
-          <h3>쓰는 법</h3>
-          <ul>
-            <li><b>단계</b> — 창 아래에서 <b>자동</b>·<b>하이퍼 AI 라이트</b>·<b>하이퍼 AI</b>·<b>하이퍼 AI 프로</b>·<b>하이퍼 AI 맥스</b>를 고릅니다. 자동이면 요청을 보고 고르고, 높을수록 꼼꼼하지만 오래 걸리고 사용료가 큽니다.</li>
-            <li><b>실시간 답과 멈춤</b> — 답이 쓰는 대로 보이고, 도는 동안 <b>보내기</b> 단추가 <b>멈춤</b>이 됩니다.</li>
-            <li><b>적용</b> — 고칠 안은 카드로 나옵니다. 하나씩 골라 <b>적용</b>을 눌러야 문서가 바뀌고, 카드를 누르면 문서의 그 자리로 갑니다. <kbd>⌘Z</kbd>로 되돌립니다.</li>
-            <li><b>오른쪽 클릭</b> — 글을 고르고 오른쪽 클릭하면 그 부분만 하이퍼 AI 로 다듬습니다.</li>
-            <li><b>첨삭과 함께</b> — <a href="#g-doc-ink">첨삭 펜</a>으로 표시한 뒤 ‘첨삭대로 고쳐 줘’라고 하면 표시한 자리를 읽습니다.</li>
-            <li><b>말로 시키기</b> <kbd>⌥⌘K</kbd>(윈도우 <kbd>Ctrl+Alt+K</kbd>) — 운영체제의 받아쓰기로 명령을 말하면 바로 실행합니다. 하이퍼 AI 창의 마이크 단추도 같습니다.</li>
-            <li>고른 부분만 보낼 수 있고, 복사를 막은 배포용 문서는 보내지 않습니다.</li>
+            <li>The font menu shows each font in its own face. Search by name across this document's fonts, recent fonts, Hangul and Word fonts and every font on your Mac.</li>
+            <li>Drop .ttf or .otf files on the window, or use <span class="menu">Tools › Add Fonts…</span>. <span class="menu">Tools › Manage Fonts…</span> opens the font folder and removes fonts.</li>
+            <li>Nanum Gothic, Nanum Myeongjo, Pretendard and Song Myung are built in. Carlito and Caladea, with the same letter widths, stand in for Calibri and Cambria.</li>
+            <li>When a document's font is missing, a similar one is drawn, but lines still break at the original font's widths. Sheets and Slides tell you in a bar at the top, which leads to <b>Add Fonts…</b>. The font names in the file stay as they are. If Hangul is installed on your Mac, its fonts such as Hamchorom are used too.</li>
           </ul>
         </section>
 
         <section>
-          <h2 id="account">계정</h2>
-          <p>편집 기능은 로그인 없이 쓰고, 로그인은 하이퍼 AI 연결에 씁니다.</p>
+          <h2 id="assistant">HyperAI</h2>
+          <p>Open it on the right with the <b>AI</b> button in the menu bar or <span class="menu">Tools › HyperAI</span>. It reads your documents, sheets and slides and turns plain-language requests into proposed edits. To set it up the first time, see <a href="#g-ai-connect">Turn on HyperAI</a>.</p>
+          <h3>Ways to connect</h3>
           <ul>
-            <li><b>로그인</b> — 메뉴 막대 오른쪽의 <b>로그인</b>에서 애플·구글·카카오 중 하나로 합니다. 오피스와 캐드는 같은 계정을 씁니다.</li>
-            <li><b>하이퍼 AI</b> — 로그인한 뒤 내 Claude API 키나 내 컴퓨터 모델을 연결해 씁니다. AI 사용료는 내 키로 Anthropic 에 냅니다.</li>
+            <li><b>Sign in</b> — sign in with Apple, Google or Kakao to turn on the connection.</li>
+            <li><b>Your Claude API key</b> — enter an Anthropic API key (<code>sk-ant-…</code>) in the settings under the gear (⚙) at the top of the panel. The key is encrypted in this computer's keychain, and usage is billed to your own Anthropic account.</li>
+            <li><b>A model on your computer</b> — choose <b>Model on This Computer (Ollama)</b> in the level menu at the bottom of the panel and enter the address of Ollama or LM Studio. Running on this computer keeps your document on it, with no usage fees. Another computer on your network (for example <code>http://192.168.0.10:11434</code>) works too.</li>
+          </ul>
+          <h3>Using it</h3>
+          <ul>
+            <li><b>Levels</b> — at the bottom of the panel choose <b>Auto</b>, <b>HyperAI Lite</b>, <b>HyperAI</b>, <b>HyperAI Pro</b> or <b>HyperAI Max</b>. Auto picks for each request; higher levels are more thorough but slower and cost more.</li>
+            <li><b>Live answers and Stop</b> — answers appear as they are written, and the <b>Send</b> button becomes <b>Stop</b> while it runs.</li>
+            <li><b>Apply</b> — proposed edits arrive as cards. Nothing changes until you pick one and click <b>Apply</b>; clicking a card jumps to that place in the document. <kbd>⌘Z</kbd> undoes it.</li>
+            <li><b>Right-click</b> — select text and right-click to polish just that part with HyperAI.</li>
+            <li><b>With markup</b> — mark up with the <a href="#g-doc-ink">review pen</a>, then ask to “apply my markup”; HyperAI reads where you drew.</li>
+            <li><b>Voice Commands</b> <kbd>⌥⌘K</kbd> (<kbd>Ctrl+Alt+K</kbd> on Windows) — say a command using your system's dictation and it runs right away. The microphone button in the HyperAI panel does the same.</li>
+            <li>You can send just a selection, and copy-protected distribution documents are never sent. In the English interface, HyperAI answers in English.</li>
           </ul>
         </section>
 
         <section>
-          <h2 id="agents">AI 에이전트 연결 (MCP · 명령줄)</h2>
-          <p>앱 안에 창 없이 돌아가는 명령줄 도구와 MCP 서버가 들어 있습니다. 따로 설치할 것은 없습니다. Claude Code·Claude Desktop 같은 에이전트가 한글(HWP·HWPX)·워드·엑셀·파워포인트 파일을 구조로 읽고, 명령으로 고쳐 저장합니다. 붙이는 순서는 <a href="#g-ai-mcp">AI 에이전트로 문서 고치기</a>에 그림과 함께 있습니다.</p>
-          <h3>붙이기</h3>
-          <p><span class="menu">도구 › AI 연결…</span>에서 쓰는 AI 앱 옆의 <b>연결</b>을 누릅니다. 직접 넣으려면 같은 창의 <b>직접 연결하기</b>를 펼쳐 아래 명령을 복사합니다.</p>
+          <h2 id="account">Account</h2>
+          <p>Sign in to connect HyperAI.</p>
+          <ul>
+            <li><b>Sign in</b> — use <b>Sign in</b> at the right of the menu bar with Apple, Google or Kakao. HyperSeven Office and CAD share one account.</li>
+            <li><b>HyperAI</b> — after signing in, connect your own Claude API key or a model on your computer. AI usage is billed to your own key by Anthropic.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2 id="agents">Connecting AI agents (MCP and the command line)</h2>
+          <p>A command-line tool and an MCP server run inside the app without opening a window; there's nothing else to install. Agents such as Claude Code and Claude Desktop read Hangul (HWP, HWPX), Word, Excel and PowerPoint files by their structure, edit them with commands, and save. For the steps with pictures, see <a href="#g-ai-mcp">Edit documents with an AI agent</a>.</p>
+          <h3>Connecting</h3>
+          <p>Choose <span class="menu">Tools › Connect AI…</span> and press <b>Connect</b> next to the AI app you use. To set it up by hand, open <b>Connect it yourself</b> in the same window and copy this command:</p>
           <pre class="code">claude mcp add hyperseven -- "/Applications/HyperSeven Office.app/Contents/Resources/cli/hyperseven" mcp</pre>
-          <p>Claude Desktop은 <code>claude_desktop_config.json</code> 의 <code>mcpServers</code> 에 넣습니다.</p>
+          <p>In Claude Desktop, add it under <code>mcpServers</code> in <code>claude_desktop_config.json</code>:</p>
           <pre class="code">"hyperseven": {
   "command": "/Applications/HyperSeven Office.app/Contents/Resources/cli/hyperseven",
   "args": ["mcp"]
 }</pre>
-          <p>윈도우에서 직접 넣을 때는 <b>직접 연결하기</b>에 나오는 명령을 그대로 복사합니다. 앱 실행 파일(<code>HyperSeven Office.exe</code>)에 <code>ELECTRON_RUN_AS_NODE=1</code> 을 붙여 <code>resources\cli\hyperseven.cjs</code> 를 넘기는 모양입니다 — 많은 에이전트가 <code>.cmd</code> 파일을 바로 띄우지 못해서입니다. 사람이 쓰는 명령줄은 설치 폴더의 <code>resources\cli\hyperseven.cmd</code> 입니다.</p>
-          <h3>앱 없이 붙이기</h3>
-          <p>앱이 없는 컴퓨터나 리눅스에서는 Node.js 20 이상이 있으면 아래 한 줄로 붙입니다. 새 대화부터 도구가 보입니다.</p>
+          <p>To set it up by hand on Windows, copy the command shown under <b>Connect it yourself</b>. It runs the app (<code>HyperSeven Office.exe</code>) with <code>ELECTRON_RUN_AS_NODE=1</code> and passes it <code>resources\cli\hyperseven.cjs</code>, because many agents can't start a <code>.cmd</code> file directly. For your own terminal, use <code>resources\cli\hyperseven.cmd</code> in the install folder.</p>
+          <h3>Connecting without the app</h3>
+          <p>On a computer without the app, or on Linux, one line is enough if you have Node.js 20 or later. The tools appear in your next chat.</p>
           <pre class="code">claude mcp add --scope user hyperseven "--" npx -y hyperseven-office mcp
 codex mcp add hyperseven "--" npx -y hyperseven-office mcp</pre>
-          <p>다른 앱은 MCP 설정에 이렇게 넣습니다.</p>
+          <p>For other apps, add this to their MCP settings:</p>
           <pre class="code">"hyperseven": { "command": "npx", "args": ["-y", "hyperseven-office", "mcp"] }</pre>
-          <p>명령줄도 <code>hyperseven</code> 대신 <code>npx -y hyperseven-office</code> 로 부르면 같습니다. PowerShell에서 스크립트를 실행할 수 없다고 나오면 <code>npx</code> 대신 <code>npx.cmd</code> 로 쓰세요. PDF로 저장하기, PDF 읽기, 쪽을 그림으로 보기는 맥이나 윈도우에 앱이 있어야 합니다.</p>
-          <h3>도구와 순서</h3>
-          <p><code>office_outline</code>(구조만) → <code>office_read</code>(문단 범위, 주소 <code>p0.12</code>) → <code>office_find</code> · <code>office_table</code> → <code>office_preview</code> / <code>office_apply</code>(명령) → <code>office_save</code>. 그 밖에 <code>office_new</code>(새 파일) · <code>office_pdf</code>(PDF 합치기·쪽 빼기) · <code>office_page_image</code>(쪽을 그림으로) · <code>office_diff</code>(두 문서 비교) · <code>office_guide</code>(쓸 수 있는 명령) · <code>office_export</code> · <code>office_convert</code> · <code>office_close</code>.</p>
-          <p>글 문서 명령은 <code>replace_text</code> · <code>set_paragraph</code> · <code>insert_paragraphs</code> · <code>fill_field</code> · <code>set_cell</code> 입니다. 서식은 보내지 않습니다. 새 글은 그 자리의 글자 모양을 따릅니다. 워드 표의 칸을 고쳐도 표 스타일과 열 너비가 그대로 남습니다(3.5.23부터). 3.5.22 이하에서는 표 스타일 연결이 풀리고 열 너비가 고정될 수 있으니 원본과 비교해 보세요. 엑셀·파워포인트도 같은 도구로 다루고(<code>set_cells</code> · <code>add_sheet</code> · <code>add_slide</code> · <code>set_shape_text</code> 등), 암호 파일은 <code>password</code> 를 넘깁니다.</p>
-          <h3>명령줄</h3>
-          <pre class="code">hyperseven outline 문서.hwp
-hyperseven read 문서.hwp --from p0.3 --to p0.40
-hyperseven convert 문서.hwp 문서.docx
-hyperseven read 계약서.pdf --from 1 --to 5
-hyperseven convert 계약서.pdf 계약서.docx
-hyperseven pdf 앞.pdf:1-3 뒤.pdf -o 합본.pdf
-hyperseven apply 문서.hwp 명령.json -o 결과.hwp     # --dry로 미리 보기
-hyperseven diff 문서.hwp 결과.hwp                    # 달라진 곳 보기(3.5.23부터)</pre>
+          <p>The command line works the same way: use <code>npx -y hyperseven-office</code> in place of <code>hyperseven</code>. If PowerShell says that running scripts is disabled, use <code>npx.cmd</code> instead of <code>npx</code>. Saving as PDF, reading PDFs and page pictures need the app on a Mac or Windows PC.</p>
+          <h3>Tools, in order</h3>
+          <p><code>office_outline</code> (structure only) → <code>office_read</code> (a paragraph range, addresses like <code>p0.12</code>) → <code>office_find</code> · <code>office_table</code> → <code>office_preview</code> / <code>office_apply</code> (edit operations) → <code>office_save</code>. Also <code>office_new</code> (a new file), <code>office_pdf</code> (merge PDFs or take out pages), <code>office_page_image</code> (pages as pictures), <code>office_diff</code> (compare two documents), <code>office_guide</code> (available edits), <code>office_export</code>, <code>office_convert</code> and <code>office_close</code>.</p>
+          <p>Document edits are <code>replace_text</code>, <code>set_paragraph</code>, <code>insert_paragraphs</code>, <code>fill_field</code> and <code>set_cell</code>. Formatting is never sent; new text takes the character formatting of the text it replaces. Editing a cell in a Word table keeps the table style and column widths (3.5.23 and later). In 3.5.22 and earlier the table can lose its style link and get fixed column widths, so compare it with the original. Excel and PowerPoint use the same tools (<code>set_cells</code>, <code>add_sheet</code>, <code>add_slide</code>, <code>set_shape_text</code> and more), and protected files take a <code>password</code>.</p>
+          <h3>Command line</h3>
+          <pre class="code">hyperseven outline report.hwp
+hyperseven read report.hwp --from p0.3 --to p0.40
+hyperseven convert report.hwp report.docx
+hyperseven read contract.pdf --from 1 --to 5
+hyperseven convert contract.pdf contract.docx
+hyperseven pdf front.pdf:1-3 back.pdf -o merged.pdf
+hyperseven apply report.hwp edits.json -o result.hwp     # --dry to preview
+hyperseven diff report.hwp result.hwp                    # see what changed (3.5.23 and later)</pre>
           <ul>
-            <li>원본과 같은 경로에 저장하면 <code>.bak</code> 을 남깁니다.</li>
-            <li>배포용 문서는 열지 않습니다.</li>
-            <li>에이전트를 위한 요약은 <a href="llms.txt">llms.txt</a> 에 있습니다.</li>
+            <li>Saving over the original leaves a <code>.bak</code>.</li>
+            <li>Distribution documents aren't opened.</li>
+            <li>A short summary for agents lives in <a href="llms.txt">llms.txt</a>.</li>
           </ul>
         </section>
 
         <section>
-          <h2 id="keys">단축키</h2>
-          <p>윈도우판은 한글 Windows 방식 키를 씁니다. 한글에서 쓰던 그대로이고, 아래 표는 맥 키입니다 — 윈도우 키 목록은 <span class="menu">도움말 › 단축키 도움말</span>에서 봅니다.</p>
-          <p>맥에서는 ‘한글 Mac 방식’ 키가 먼저이고, 겹치지 않는 한글 Windows 키도 함께 됩니다. 셈·발표·PDF에서는 엑셀·파워포인트와 같은 키를 씁니다. 윈도우의 파일 키는 <kbd>Ctrl+N</kbd>·<kbd>O</kbd>·<kbd>S</kbd>·<kbd>P</kbd>·<kbd>W</kbd>, 다른 이름으로 저장은 <kbd>F12</kbd>입니다. <span class="menu">도구 › 단축키 설정…</span>에서 ‘Windows 한글 방식 우선’으로 바꾸거나 키를 하나씩 바꿀 수 있습니다.</p>
-          <div class="callout"><p><b>겹글쇠</b> — <kbd>⌃N</kbd>, <kbd>T</kbd>는 <kbd>⌃N</kbd>을 누르고 4초 안에 <kbd>T</kbd>를 누르는 것입니다. 둘째 키는 <kbd>⌃</kbd>를 누른 채여도 됩니다.</p><p>F1~F12는 맥 키보드 설정에 따라 <kbd>fn</kbd>과 함께 눌러야 할 수 있습니다. <kbd>⌘Q</kbd> <kbd>⌘H</kbd> <kbd>⌘M</kbd> <kbd>⌘Tab</kbd> <kbd>⌘Space</kbd>처럼 macOS가 먼저 쓰는 키는 바꿀 수 없습니다.</p></div>
-          <h3>파일 · 편집</h3>
+          <h2 id="keys">Keyboard shortcuts</h2>
+          <p>The Windows version uses the Hangul Windows keys, just as in Hangul. The table below lists Mac keys; for the Windows list, see <span class="menu">Help › Shortcut Help</span>.</p>
+          <p>On the Mac, the Hangul Mac layout comes first, and Hangul Windows keys that don't clash work too. Sheets, Slides and PDF use the same keys as Excel and PowerPoint. On Windows the file keys there are <kbd>Ctrl+N</kbd>, <kbd>O</kbd>, <kbd>S</kbd>, <kbd>P</kbd> and <kbd>W</kbd>, with <kbd>F12</kbd> for Save As. In <span class="menu">Tools › Keyboard Shortcuts…</span> you can switch to “Prefer Hangul Windows keys” or change keys one by one.</p>
+          <div class="callout"><p><b>Two-step keys</b> — <kbd>⌃N</kbd>, <kbd>T</kbd> means press <kbd>⌃N</kbd>, then <kbd>T</kbd> within four seconds. You can keep holding <kbd>⌃</kbd> for the second key.</p><p>Depending on your keyboard settings, F1–F12 may need <kbd>fn</kbd>. Keys macOS reserves, such as <kbd>⌘Q</kbd> <kbd>⌘H</kbd> <kbd>⌘M</kbd> <kbd>⌘Tab</kbd> <kbd>⌘Space</kbd>, can't be reassigned.</p></div>
+          <h3>File · Edit</h3>
           <div class="tbl">
             <table>
-              <thead><tr><th>기능</th><th>키</th></tr></thead>
+              <thead><tr><th>Action</th><th>Keys</th></tr></thead>
               <tbody>
-                <tr><td>새 문서 · 문서마당</td><td><kbd>⌘N</kbd> · <kbd>⌃⌥N</kbd></td></tr>
-                <tr><td>불러오기 · 문서 끼워 넣기</td><td><kbd>⌘O</kbd> · <kbd>⌃O</kbd></td></tr>
-                <tr><td>저장 · 다른 이름으로</td><td><kbd>⌘S</kbd> · <kbd>⇧⌘S</kbd></td></tr>
-                <tr><td>편집 용지 · 인쇄</td><td><kbd>F7</kbd> · <kbd>⌘P</kbd></td></tr>
-                <tr><td>문서 닫기 · 끝</td><td><kbd>⌘W</kbd> · <kbd>⌘Q</kbd></td></tr>
-                <tr><td>되돌리기 · 다시 실행</td><td><kbd>⌘Z</kbd> · <kbd>⇧⌘Z</kbd></td></tr>
-                <tr><td>골라 붙이기 · 모양 복사</td><td><kbd>⌃⌥V</kbd> · <kbd>⌥C</kbd></td></tr>
-                <tr><td>블록 · 칸 블록 · 개체 선택</td><td><kbd>F3</kbd> · <kbd>F4</kbd> · <kbd>F11</kbd></td></tr>
-                <tr><td>찾기 · 찾아 바꾸기</td><td><kbd>⌘F</kbd> · <kbd>⇧⌘H</kbd></td></tr>
-                <tr><td>다시 찾기 · 거꾸로 찾기 · 찾아가기</td><td><kbd>⌘G</kbd> · <kbd>⇧⌘G</kbd> · <kbd>⌥G</kbd></td></tr>
-                <tr><td>문단 위로 · 아래로 옮기기</td><td><kbd>⌥⇧↑</kbd> · <kbd>⌥⇧↓</kbd></td></tr>
+                <tr><td>New Document · Templates</td><td><kbd>⌘N</kbd> · <kbd>⌃⌥N</kbd></td></tr>
+                <tr><td>Open · Insert File</td><td><kbd>⌘O</kbd> · <kbd>⌃O</kbd></td></tr>
+                <tr><td>Save · Save As</td><td><kbd>⌘S</kbd> · <kbd>⇧⌘S</kbd></td></tr>
+                <tr><td>Page Setup · Print</td><td><kbd>F7</kbd> · <kbd>⌘P</kbd></td></tr>
+                <tr><td>Close Document · Quit</td><td><kbd>⌘W</kbd> · <kbd>⌘Q</kbd></td></tr>
+                <tr><td>Undo · Redo</td><td><kbd>⌘Z</kbd> · <kbd>⇧⌘Z</kbd></td></tr>
+                <tr><td>Paste Special · Copy Format</td><td><kbd>⌃⌥V</kbd> · <kbd>⌥C</kbd></td></tr>
+                <tr><td>Select Block · cell block · Select Objects</td><td><kbd>F3</kbd> · <kbd>F4</kbd> · <kbd>F11</kbd></td></tr>
+                <tr><td>Find · Find and Replace</td><td><kbd>⌘F</kbd> · <kbd>⇧⌘H</kbd></td></tr>
+                <tr><td>Find Next · Find Previous · Go To</td><td><kbd>⌘G</kbd> · <kbd>⇧⌘G</kbd> · <kbd>⌥G</kbd></td></tr>
+                <tr><td>Move paragraph up · down</td><td><kbd>⌥⇧↑</kbd> · <kbd>⌥⇧↓</kbd></td></tr>
+                <tr><td>Find a Command · Voice Commands</td><td><kbd>⌘K</kbd> · <kbd>⌥⌘K</kbd></td></tr>
               </tbody>
             </table>
           </div>
-          <h3>보기 · 입력</h3>
+          <h3>View · Insert</h3>
           <div class="tbl">
             <table>
-              <thead><tr><th>기능</th><th>키</th></tr></thead>
+              <thead><tr><th>Action</th><th>Keys</th></tr></thead>
               <tbody>
-                <tr><td>확대 · 축소</td><td><kbd>⌘=</kbd> · <kbd>⌘-</kbd></td></tr>
-                <tr><td>쪽 맞춤 · 폭 맞춤 · 100%</td><td><kbd>⌃G</kbd>, <kbd>P</kbd> · <kbd>⌃G</kbd>, <kbd>W</kbd> · <kbd>⌃G</kbd>, <kbd>Q</kbd></td></tr>
-                <tr><td>조판 부호 · 문단 부호</td><td><kbd>⌃G</kbd>, <kbd>C</kbd> · <kbd>⌃G</kbd>, <kbd>T</kbd></td></tr>
-                <tr><td>전체 화면</td><td><kbd>⌃⌘F</kbd></td></tr>
-                <tr><td>표 · 그림 · 글상자</td><td><kbd>⌃N</kbd>, <kbd>T</kbd> · <kbd>⌃N</kbd>, <kbd>I</kbd> · <kbd>⌃N</kbd>, <kbd>B</kbd></td></tr>
-                <tr><td>수식 · 캡션</td><td><kbd>⌃N</kbd>, <kbd>M</kbd> · <kbd>⌃N</kbd>, <kbd>C</kbd></td></tr>
-                <tr><td>각주 · 미주</td><td><kbd>⌃N</kbd>, <kbd>N</kbd> · <kbd>⌃N</kbd>, <kbd>E</kbd></td></tr>
-                <tr><td>문자표 · 한자</td><td><kbd>⌘F10</kbd> · <kbd>⌘F9</kbd></td></tr>
-                <tr><td>날짜 문자열 · 날짜 코드</td><td><kbd>⌃K</kbd>, <kbd>D</kbd> · <kbd>⌃K</kbd>, <kbd>C</kbd></td></tr>
-                <tr><td>책갈피 · 하이퍼링크 · 누름틀</td><td><kbd>⌃K</kbd>, <kbd>B</kbd> · <kbd>⌃K</kbd>, <kbd>H</kbd> · <kbd>⌃K</kbd>, <kbd>E</kbd></td></tr>
-                <tr><td>줄 나누기 · 묶음 빈칸</td><td><kbd>⇧Return</kbd> · <kbd>⌃⌥Space</kbd></td></tr>
+                <tr><td>Zoom In · Zoom Out</td><td><kbd>⌘=</kbd> · <kbd>⌘-</kbd></td></tr>
+                <tr><td>Fit Page · Fit Width · 100%</td><td><kbd>⌃G</kbd>, <kbd>P</kbd> · <kbd>⌃G</kbd>, <kbd>W</kbd> · <kbd>⌃G</kbd>, <kbd>Q</kbd></td></tr>
+                <tr><td>Formatting Marks · Paragraph Marks</td><td><kbd>⌃G</kbd>, <kbd>C</kbd> · <kbd>⌃G</kbd>, <kbd>T</kbd></td></tr>
+                <tr><td>Full Screen</td><td><kbd>⌃⌘F</kbd></td></tr>
+                <tr><td>Table · Picture · Text Box</td><td><kbd>⌃N</kbd>, <kbd>T</kbd> · <kbd>⌃N</kbd>, <kbd>I</kbd> · <kbd>⌃N</kbd>, <kbd>B</kbd></td></tr>
+                <tr><td>Equation · Caption</td><td><kbd>⌃N</kbd>, <kbd>M</kbd> · <kbd>⌃N</kbd>, <kbd>C</kbd></td></tr>
+                <tr><td>Footnote · Endnote</td><td><kbd>⌃N</kbd>, <kbd>N</kbd> · <kbd>⌃N</kbd>, <kbd>E</kbd></td></tr>
+                <tr><td>Symbols · Hanja</td><td><kbd>⌘F10</kbd> · <kbd>⌘F9</kbd></td></tr>
+                <tr><td>Date text · date code</td><td><kbd>⌃K</kbd>, <kbd>D</kbd> · <kbd>⌃K</kbd>, <kbd>C</kbd></td></tr>
+                <tr><td>Bookmark · Hyperlink · Field</td><td><kbd>⌃K</kbd>, <kbd>B</kbd> · <kbd>⌃K</kbd>, <kbd>H</kbd> · <kbd>⌃K</kbd>, <kbd>E</kbd></td></tr>
+                <tr><td>Line break · non-breaking space</td><td><kbd>⇧Return</kbd> · <kbd>⌃⌥Space</kbd></td></tr>
               </tbody>
             </table>
           </div>
-          <h3>서식 · 문단 · 쪽</h3>
+          <h3>Format · Paragraph · Page</h3>
           <div class="tbl">
             <table>
-              <thead><tr><th>기능</th><th>키</th></tr></thead>
+              <thead><tr><th>Action</th><th>Keys</th></tr></thead>
               <tbody>
-                <tr><td>글자 모양 · 문단 모양 · 스타일</td><td><kbd>⌘L</kbd> · <kbd>⌘T</kbd> · <kbd>F6</kbd></td></tr>
-                <tr><td>진하게 · 기울임 · 밑줄</td><td><kbd>⌘B</kbd> · <kbd>⌘I</kbd> · <kbd>⌘U</kbd></td></tr>
-                <tr><td>위 첨자 · 아래 첨자 · 보통 모양</td><td><kbd>⌃⌘P</kbd> · <kbd>⌃⌘S</kbd> · <kbd>⌃⌘C</kbd></td></tr>
-                <tr><td>글자 크게 · 작게</td><td><kbd>⇧⌘E</kbd> · <kbd>⇧⌘R</kbd></td></tr>
-                <tr><td>자간 넓게 · 좁게</td><td><kbd>⇧⌘W</kbd> · <kbd>⇧⌘N</kbd></td></tr>
-                <tr><td>장평 넓게 · 좁게</td><td><kbd>⇧⌘K</kbd> · <kbd>⇧⌘J</kbd></td></tr>
-                <tr><td>스타일 1~10</td><td><kbd>⌃1</kbd> ~ <kbd>⌃0</kbd></td></tr>
-                <tr><td>양쪽 · 왼쪽 · 가운데 · 오른쪽 정렬</td><td><kbd>⌃⇧M</kbd> · <kbd>⌃⇧L</kbd> · <kbd>⌃⇧C</kbd> · <kbd>⌃⇧R</kbd></td></tr>
-                <tr><td>줄 간격 넓게 · 좁게</td><td><kbd>⌥⇧Z</kbd> · <kbd>⌥⇧A</kbd></td></tr>
-                <tr><td>빠른 내어 쓰기</td><td><kbd>⇧Tab</kbd></td></tr>
-                <tr><td>머리말/꼬리말 · 쪽 번호</td><td><kbd>⌃N</kbd>, <kbd>H</kbd> · <kbd>⌃N</kbd>, <kbd>P</kbd></td></tr>
-                <tr><td>쪽 나누기 · 단 나누기</td><td><kbd>⌃Return</kbd> · <kbd>⌃⇧Return</kbd></td></tr>
-                <tr><td>명령 찾기 · 말로 시키기</td><td><kbd>⌘K</kbd> · <kbd>⌥⌘K</kbd></td></tr>
-                <tr><td>맞춤법 · 단축키 도움말 · 환경 설정</td><td><kbd>F8</kbd> · <kbd>⇧⌘/</kbd> · <kbd>⌘,</kbd></td></tr>
+                <tr><td>Character · Paragraph · Styles</td><td><kbd>⌘L</kbd> · <kbd>⌘T</kbd> · <kbd>F6</kbd></td></tr>
+                <tr><td>Bold · Italic · Underline</td><td><kbd>⌘B</kbd> · <kbd>⌘I</kbd> · <kbd>⌘U</kbd></td></tr>
+                <tr><td>Superscript · Subscript · Plain Text</td><td><kbd>⌃⌘P</kbd> · <kbd>⌃⌘S</kbd> · <kbd>⌃⌘C</kbd></td></tr>
+                <tr><td>Bigger · smaller text</td><td><kbd>⇧⌘E</kbd> · <kbd>⇧⌘R</kbd></td></tr>
+                <tr><td>Wider · narrower spacing</td><td><kbd>⇧⌘W</kbd> · <kbd>⇧⌘N</kbd></td></tr>
+                <tr><td>Wider · narrower character width</td><td><kbd>⇧⌘K</kbd> · <kbd>⇧⌘J</kbd></td></tr>
+                <tr><td>Styles 1–10</td><td><kbd>⌃1</kbd> ~ <kbd>⌃0</kbd></td></tr>
+                <tr><td>Justify · Align Left · Center · Align Right</td><td><kbd>⌃⇧M</kbd> · <kbd>⌃⇧L</kbd> · <kbd>⌃⇧C</kbd> · <kbd>⌃⇧R</kbd></td></tr>
+                <tr><td>More · less line spacing</td><td><kbd>⌥⇧Z</kbd> · <kbd>⌥⇧A</kbd></td></tr>
+                <tr><td>Quick hanging indent</td><td><kbd>⇧Tab</kbd></td></tr>
+                <tr><td>Header/Footer · Page Numbers</td><td><kbd>⌃N</kbd>, <kbd>H</kbd> · <kbd>⌃N</kbd>, <kbd>P</kbd></td></tr>
+                <tr><td>Page Break · Column Break</td><td><kbd>⌃Return</kbd> · <kbd>⌃⇧Return</kbd></td></tr>
+                <tr><td>Spelling · Shortcut Help · Settings</td><td><kbd>F8</kbd> · <kbd>⇧⌘/</kbd> · <kbd>⌘,</kbd></td></tr>
               </tbody>
             </table>
           </div>
-          <h3>커서 옮기기</h3>
+          <h3>Moving the cursor</h3>
           <div class="tbl">
             <table>
-              <thead><tr><th>기능</th><th>키</th></tr></thead>
+              <thead><tr><th>Action</th><th>Keys</th></tr></thead>
               <tbody>
-                <tr><td>줄 처음 · 끝</td><td><kbd>⌘←</kbd> · <kbd>⌘→</kbd></td></tr>
-                <tr><td>낱말 단위</td><td><kbd>⌥←</kbd> · <kbd>⌥→</kbd></td></tr>
-                <tr><td>문단 단위</td><td><kbd>⌘↑</kbd> · <kbd>⌘↓</kbd></td></tr>
-                <tr><td>한 쪽씩</td><td><kbd>⌥⌘↑</kbd> · <kbd>⌥⌘↓</kbd></td></tr>
-                <tr><td>문서 처음 · 끝</td><td><kbd>⌘PageUp</kbd> · <kbd>⌘PageDown</kbd></td></tr>
-                <tr><td>낱말 지우기 · 앞 낱말 지우기</td><td><kbd>⌘⌫</kbd> · <kbd>⌥⌫</kbd></td></tr>
+                <tr><td>Start · end of line</td><td><kbd>⌘←</kbd> · <kbd>⌘→</kbd></td></tr>
+                <tr><td>By word</td><td><kbd>⌥←</kbd> · <kbd>⌥→</kbd></td></tr>
+                <tr><td>By paragraph</td><td><kbd>⌘↑</kbd> · <kbd>⌘↓</kbd></td></tr>
+                <tr><td>By page</td><td><kbd>⌥⌘↑</kbd> · <kbd>⌥⌘↓</kbd></td></tr>
+                <tr><td>Start · end of document</td><td><kbd>⌘PageUp</kbd> · <kbd>⌘PageDown</kbd></td></tr>
+                <tr><td>Delete word · previous word</td><td><kbd>⌘⌫</kbd> · <kbd>⌥⌫</kbd></td></tr>
               </tbody>
             </table>
           </div>
         </section>
 
         <section>
-          <h2 id="prefs">설정과 정보</h2>
+          <h2 id="prefs">Settings and info</h2>
           <ul>
-            <li><b>환경 설정</b> <kbd>⌘,</kbd> — [편집] 빠른 교정, 번호 이어 매기기, 한/영 자동 전환, 맞춤법 도우미 · [파일] 자동 저장과 간격, 최근 문서 지우기 · [보기] 화면 테마, 작업 창, 언어(한국어·English) · [사용자] 이름(메모 작성자), 내 정보(서식 자동 채우기).</li>
-            <li><b>단축키 설정</b> — 이름이나 키로 찾고, 분류별로 보거나 ‘바꾼 것만’ 거릅니다. 칩을 눌러 키를 바꾸고, ＋ 로 하나 더 붙이고, × 로 지웁니다. 언제든 기본값으로 돌아갑니다.</li>
-            <li><b>이용 정보</b> — <span class="menu">도움말 › 이용 정보…</span>에서 판 번호와 서버 확인 상태를 봅니다.</li>
-            <li><b>앱 정보</b> — 판 번호와 함께 든 글꼴·사전의 출처와 라이선스를 봅니다.</li>
+            <li><b>Settings</b> <kbd>⌘,</kbd> — [Edit] AutoCorrect, Auto Korean/English Switch, Check Spelling as You Type · [File] Autosave and interval, Clear Recent Documents · [View] Appearance, Task Pane, Language (한국어 · English) · [User] your name (used for comments) and My Info for AutoFill. Changing the language takes effect after <b>Restart Now</b>.</li>
+            <li><b>Keyboard Shortcuts</b> — search by name or key, browse by category or show only changed keys. Click a key to change it, ＋ to add another, × to remove; <b>Reset All</b> goes back to the defaults.</li>
+            <li><b>About HyperSeven Office</b> — the version, plus where the bundled fonts and dictionary come from and their licenses.</li>
           </ul>
         </section>
 
         <section>
-          <h2 id="trouble">문제가 생겼을 때</h2>
-          <p>하이퍼세븐은 쓰는 사람과 함께 만듭니다. 걸리는 곳이 있으면 한 줄로 알려 주세요.</p>
-          <h3>앱이 열리지 않아요</h3>
-          <p><a href="#start">처음 열 때</a>의 순서를 따릅니다. “이 Mac에서 지원되지 않음”이라고 나오면 인텔 맥에 Apple Silicon용을 받은 것입니다. 홈페이지 내려받기 단추 아래의 <b>인텔 맥용 다운로드</b>로 다시 받아 바꿔 넣습니다.</p>
-          <h3>문서가 한글과 다르게 보여요</h3>
-          <p>대개 글꼴 때문입니다. 문서에 쓴 글꼴을 이 컴퓨터에 넣으면 더 비슷해집니다. 한컴 글꼴(함초롬체 등)은 한컴 홈페이지에서 받을 수 있습니다. 그래도 다르면 문서와 함께 알려 주세요. 고치는 데 가장 큰 도움이 됩니다.</p>
-          <h3>버그·의견 알리기</h3>
-          <p><span class="menu">도움말 › 버그·의견 알리기…</span>(또는 메뉴 막대의 ‘버그·의견’ 단추, <kbd>Shift+F1</kbd>)를 누르고 한 줄만 쓰면 됩니다. 비워 둬도 됩니다. 앱 판과 오류 기록, 최근에 쓴 명령과 키 순서(무슨 글자를 쳤는지는 없음)가 저절로 붙고, 문서 글은 가지 않습니다.</p>
+          <h2 id="trouble">Troubleshooting</h2>
+          <p>HyperSeven is built together with the people who use it. If something gets in your way, tell us in one line.</p>
+          <h3>The app won't open</h3>
+          <p>Follow the <a href="#start">first launch</a> steps. If macOS says the app isn't supported on this Mac, you have the Apple Silicon version on an Intel Mac. Download again with <b>Download for Intel Mac</b> under the download button and replace it.</p>
+          <h3>A document looks different from Hangul</h3>
+          <p>Usually it's the fonts. Installing the fonts the document uses brings it closer. If it still looks off, please send us the document — it's the most useful report we can get.</p>
+          <h3>Reporting a problem</h3>
+          <p>Choose <span class="menu">Help › Send Feedback…</span> (or <b>Feedback</b> in the menu bar, <kbd>Shift+F1</kbd>) and write one line, or nothing at all. The app version, error log and your recent commands come along automatically; your document's text never does.</p>
           <ul>
-            <li>문서 모양이 문제라면 ‘내용 지운 사본’을 붙여 주세요. 글자는 아무 글자로, 그림은 회색으로 바뀌고 쪽 배치만 남습니다. 보내기 전에 첫 쪽을 미리 봅니다.</li>
-            <li>오류가 나면 뜨는 알림의 <b>알리기</b>로도 보냅니다. 자동 알림을 켜 두면 다음부터는 오류 정보만 저절로 갑니다.</li>
-            <li>보낸 문제가 고쳐지면 앱이 알려 드립니다.</li>
+            <li>If the problem is how a document looks, attach a scrubbed copy. Letters become random letters, pictures turn gray, and only the layout stays. You see its first page before sending.</li>
+            <li>You can also send from the <b>Report</b> button on the notice that appears when something goes wrong. Turn on automatic reports and future errors are sent on their own, with error details only.</li>
+            <li>When a problem you reported is fixed, the app lets you know.</li>
           </ul>
-          <h3>준비 중인 것</h3>
-          <p>필요한 기능을 알려 주시면 다음 버전의 순서를 정하는 데 씁니다.</p>
+          <h3>On the way</h3>
+          <p>Tell us which features you need, and we use that to decide what comes next.</p>
           <ul>
-            <li>OLE 개체를 새로 만들 수 없고, 글맵시와 양식 개체에는 제한이 있습니다.</li>
-            <li>시트의 다른 통합 문서 참조.</li>
-            <li>발표의 3D, wmv 같은 옛 미디어 재생.</li>
-            <li>문맥에 따른 맞춤법 교정과 띄어쓰기 전반.</li>
+            <li>Creating new OLE objects; WordArt and form objects are limited.</li>
+            <li>References to other workbooks in sheets.</li>
+            <li>3D in slides, and older media such as wmv.</li>
+            <li>Context-aware spelling and general spacing correction.</li>
           </ul>
         </section>
 
         <section>
-          <h2 id="cad">하이퍼세븐 캐드 매뉴얼</h2>
-          <div class="callout blue"><p>하이퍼세븐 캐드는 <a href="cad-quick.html">캐드 퀵매뉴얼</a>로 10분 만에 둘러보고, <a href="cad-manual.html">캐드 매뉴얼</a>에서 따라 합니다. 도구를 모두 보려면 <a href="cad-features.html">기능 모두 보기</a>로 갑니다.</p></div>
+          <h2 id="cad">HyperSeven CAD manual</h2>
+          <div class="callout blue"><p>Take a ten-minute tour of HyperSeven CAD with the <a href="cad-quick.html">CAD quick guide</a>, and learn it step by step in the <a href="cad-manual.html">CAD manual</a>. To see every tool, see <a href="cad-features.html">All features</a>.</p></div>
         </section>
       </article>
     </div>
@@ -719,48 +707,48 @@ hyperseven diff 문서.hwp 결과.hwp                    # 달라진 곳 보기(
   <footer id="footer">
     <div class="wrap">
       <div>
-        <a class="brand" href="index.html"><svg class="logo" role="img" aria-label="HyperSeven Labs" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 871 94.2" width="871" height="94.2" data-hs7="still"><g class="hs7" transform="translate(0 0) scale(1.03975)" data-front="#111318" data-back="#F2481D"><path class="hs7-front" d="M0 0L58 0L50.36 18L0 18Z" fill="#111318"/><path class="hs7-stem" d="M58 0L69.91 18L48.69 68L29.14 68Z" fill="#F2481D"/></g><path transform="translate(84.29 70.7)" fill="#111318" d="M5.37 0H21.97V-28.61H50.39V0H66.99V-70.7H50.39V-42.19H21.97V-70.7H5.37Z M84.01 19.92C96.41 19.92 102.46 13.87 105.39 5.18L125.51 -53.03H108.13L98.07 -14.94H97.48L87.42 -53.03H70.24L89.09 1.86L88.5 3.52C87.03 7.03 84.98 7.32 82.25 7.32C80.3 7.32 77.95 7.32 75.8 7.13V19.63C77.95 19.82 80.88 19.92 84.01 19.92Z M128.86 19.92H145.36V-8.59H145.75C147.8 -3.81 152.49 0.78 160.69 0.78C172.41 0.78 181.89 -8.5 181.89 -26.46C181.89 -45.12 171.93 -53.71 160.69 -53.71C152.3 -53.71 147.71 -48.73 145.75 -43.95H145.17V-53.03H128.86ZM144.97 -26.56C144.97 -35.35 148.68 -40.82 155.03 -40.82C161.48 -40.82 164.99 -35.16 164.99 -26.56C164.99 -17.77 161.48 -12.11 155.03 -12.11C148.68 -12.11 144.97 -17.77 144.97 -26.56Z M213.48 0.98C227.25 0.98 236.34 -5.66 238.29 -16.02H222.96C221.59 -12.89 218.27 -10.94 213.78 -10.94C207.14 -10.94 202.94 -15.33 202.94 -22.17V-22.46H238.48V-26.66C238.48 -44.24 227.74 -53.71 212.9 -53.71C196.98 -53.71 186.73 -42.68 186.73 -26.27C186.73 -9.38 196.88 0.98 213.48 0.98ZM202.94 -32.13C203.18 -37.65 207.43 -41.8 213.29 -41.8C218.95 -41.8 223.05 -37.79 223.15 -32.13Z M245.18 0H261.68V-29C261.68 -35.35 266.18 -39.65 272.33 -39.65C274.38 -39.65 277.31 -39.36 278.87 -38.87V-53.22C277.5 -53.52 275.75 -53.81 274.18 -53.81C268.32 -53.81 263.64 -50.39 261.68 -43.46H261.2V-53.03H245.18Z M321.79 -49.71H337.81C337.61 -62.79 327.16 -71.68 310.86 -71.68C294.84 -71.68 283.22 -62.89 283.32 -49.8C283.32 -39.16 290.74 -33.11 302.95 -30.27L310.37 -28.52C318.18 -26.76 321.79 -24.61 321.89 -20.51C321.79 -16.02 317.59 -12.89 310.56 -12.89C302.95 -12.89 297.87 -16.41 297.48 -23.24H281.46C281.75 -7.03 293.18 0.98 310.76 0.98C328.34 0.98 338.69 -7.13 338.79 -20.51C338.69 -31.84 330.78 -38.57 317.2 -41.6L311.05 -43.07C304.7 -44.43 300.41 -46.58 300.5 -50.98C300.6 -54.98 304.02 -57.91 310.76 -57.91C317.59 -57.91 321.4 -54.88 321.79 -49.71Z M369.59 0.98C383.36 0.98 392.44 -5.66 394.39 -16.02H379.06C377.69 -12.89 374.37 -10.94 369.88 -10.94C363.24 -10.94 359.04 -15.33 359.04 -22.17V-22.46H394.59V-26.66C394.59 -44.24 383.85 -53.71 369 -53.71C353.09 -53.71 342.83 -42.68 342.83 -26.27C342.83 -9.38 352.99 0.98 369.59 0.98ZM359.04 -32.13C359.29 -37.65 363.53 -41.8 369.39 -41.8C375.06 -41.8 379.16 -37.79 379.26 -32.13Z M451.16 -53.03H433.78L423.82 -16.21H423.23L413.17 -53.03H395.89L414.05 0H432.9Z M479.21 0.98C492.98 0.98 502.07 -5.66 504.02 -16.02H488.69C487.32 -12.89 484 -10.94 479.51 -10.94C472.87 -10.94 468.67 -15.33 468.67 -22.17V-22.46H504.21V-26.66C504.21 -44.24 493.47 -53.71 478.63 -53.71C462.71 -53.71 452.46 -42.68 452.46 -26.27C452.46 -9.38 462.61 0.98 479.21 0.98ZM468.67 -32.13C468.91 -37.65 473.16 -41.8 479.02 -41.8C484.68 -41.8 488.78 -37.79 488.88 -32.13Z M527.41 -30.37C527.41 -36.52 531.03 -40.23 536.5 -40.23C541.96 -40.23 545.19 -36.62 545.19 -30.66V0H561.59V-33.79C561.69 -45.8 554.37 -53.71 543.23 -53.71C535.42 -53.71 529.56 -49.8 527.12 -43.36H526.54V-53.03H510.91V0H527.41Z"/><path transform="translate(662.49 70.7)" fill="#111318" d="M8.4 0H48.83V-6.25H15.33V-70.7H8.4Z M57.51 -14.84C57.51 -4.59 65.33 1.17 75 1.17C83.88 1.17 89.16 -3.61 91.3 -8.2H91.69V0H98.34V-35.84C98.34 -50.39 87.1 -53.81 79.19 -53.81C68.16 -53.81 60.05 -48.24 58.98 -39.84H65.91C67.18 -44.63 71.87 -47.85 78.8 -47.85C87.1 -47.85 91.69 -43.55 91.69 -36.43V-31.45C89.16 -31.3 80.56 -30.81 77.05 -30.57C66.21 -29.69 57.51 -25.59 57.51 -14.84ZM64.16 -14.55C64.16 -20.61 68.65 -24.22 78.02 -24.9L91.69 -25.88V-20.21C91.69 -11.82 85.74 -4.79 75.97 -4.79C69.14 -4.79 64.16 -8.3 64.16 -14.55Z M114.36 0H120.81V-9.57H121.59C123.74 -4.98 128.03 1.07 137.7 1.07C150.79 1.07 159.67 -9.86 159.67 -26.37C159.67 -42.87 150.69 -53.81 137.6 -53.81C127.84 -53.81 123.64 -47.66 121.59 -43.16H121V-70.7H114.36ZM120.9 -26.46C120.9 -38.96 126.66 -47.75 136.82 -47.75C147.37 -47.75 152.93 -38.48 152.93 -26.46C152.93 -14.36 147.27 -4.88 136.82 -4.88C126.76 -4.88 120.9 -13.87 120.9 -26.46Z M201.19 -39.84H207.83C206.65 -48.14 200.01 -53.71 189.56 -53.81C178.43 -53.81 170.81 -47.46 170.81 -38.67C170.81 -31.64 175.6 -26.66 184.49 -24.61L192.59 -22.66C198.84 -21.19 201.77 -18.26 201.77 -14.06C201.77 -8.4 196.6 -4.79 188.59 -4.79C181.36 -4.79 177.06 -7.71 175.99 -13.48H169.06C170.42 -4.1 177.36 1.07 188.69 1.07C201.19 1.07 208.51 -5.37 208.51 -14.45C208.51 -21.58 204.12 -26.27 195.13 -28.52L187.03 -30.47C180.58 -32.03 177.55 -34.86 177.55 -38.96C177.55 -44.14 182.44 -48.05 189.56 -47.95C196.11 -47.95 200.01 -44.82 201.19 -39.84Z"/></svg></a>
-        <p class="tagline">글짓기부터 집짓기까지.</p>
-        <p class="social"><span>소식</span><a href="https://x.com/hypersevenlabs" target="_blank" rel="noopener">X</a><a href="https://www.instagram.com/hypersevenlabs/" target="_blank" rel="noopener">Instagram</a><a href="https://www.threads.com/@hypersevenlabs" target="_blank" rel="noopener">Threads</a><a href="https://www.youtube.com/@hypersevenlabs" target="_blank" rel="noopener">YouTube</a></p>
-        <p class="seven-mail mail-only"><img src="assets/seven/letter.webp" alt="" width="44" height="44" loading="lazy" /><span>쓰다 걸린 그 한 줄, 세븐이 연구소로 날라 올게요. <a data-email href="#"></a></span></p>
-        <p class="legal">본 제품은 한글과컴퓨터의 한글 문서 파일(.hwp) 공개 문서를 참고하여 개발하였습니다. ‘한글’과 ‘HWP’는 한글과컴퓨터의 상표입니다.</p>
-        <p class="legal">하이퍼세븐랩스 (HyperSeven Labs) · hypersevenlabs@gmail.com</p>
-        <p class="legal">© 2027 하이퍼세븐랩스 · 하이퍼세븐은 하이퍼세븐랩스의 제품입니다.</p>
+        <a class="brand" href="en/index.html"><svg class="logo" role="img" aria-label="HyperSeven Labs" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 871 94.2" width="871" height="94.2" data-hs7="still"><g class="hs7" transform="translate(0 0) scale(1.03975)" data-front="#111318" data-back="#F2481D"><path class="hs7-front" d="M0 0L58 0L50.36 18L0 18Z" fill="#111318"/><path class="hs7-stem" d="M58 0L69.91 18L48.69 68L29.14 68Z" fill="#F2481D"/></g><path transform="translate(84.29 70.7)" fill="#111318" d="M5.37 0H21.97V-28.61H50.39V0H66.99V-70.7H50.39V-42.19H21.97V-70.7H5.37Z M84.01 19.92C96.41 19.92 102.46 13.87 105.39 5.18L125.51 -53.03H108.13L98.07 -14.94H97.48L87.42 -53.03H70.24L89.09 1.86L88.5 3.52C87.03 7.03 84.98 7.32 82.25 7.32C80.3 7.32 77.95 7.32 75.8 7.13V19.63C77.95 19.82 80.88 19.92 84.01 19.92Z M128.86 19.92H145.36V-8.59H145.75C147.8 -3.81 152.49 0.78 160.69 0.78C172.41 0.78 181.89 -8.5 181.89 -26.46C181.89 -45.12 171.93 -53.71 160.69 -53.71C152.3 -53.71 147.71 -48.73 145.75 -43.95H145.17V-53.03H128.86ZM144.97 -26.56C144.97 -35.35 148.68 -40.82 155.03 -40.82C161.48 -40.82 164.99 -35.16 164.99 -26.56C164.99 -17.77 161.48 -12.11 155.03 -12.11C148.68 -12.11 144.97 -17.77 144.97 -26.56Z M213.48 0.98C227.25 0.98 236.34 -5.66 238.29 -16.02H222.96C221.59 -12.89 218.27 -10.94 213.78 -10.94C207.14 -10.94 202.94 -15.33 202.94 -22.17V-22.46H238.48V-26.66C238.48 -44.24 227.74 -53.71 212.9 -53.71C196.98 -53.71 186.73 -42.68 186.73 -26.27C186.73 -9.38 196.88 0.98 213.48 0.98ZM202.94 -32.13C203.18 -37.65 207.43 -41.8 213.29 -41.8C218.95 -41.8 223.05 -37.79 223.15 -32.13Z M245.18 0H261.68V-29C261.68 -35.35 266.18 -39.65 272.33 -39.65C274.38 -39.65 277.31 -39.36 278.87 -38.87V-53.22C277.5 -53.52 275.75 -53.81 274.18 -53.81C268.32 -53.81 263.64 -50.39 261.68 -43.46H261.2V-53.03H245.18Z M321.79 -49.71H337.81C337.61 -62.79 327.16 -71.68 310.86 -71.68C294.84 -71.68 283.22 -62.89 283.32 -49.8C283.32 -39.16 290.74 -33.11 302.95 -30.27L310.37 -28.52C318.18 -26.76 321.79 -24.61 321.89 -20.51C321.79 -16.02 317.59 -12.89 310.56 -12.89C302.95 -12.89 297.87 -16.41 297.48 -23.24H281.46C281.75 -7.03 293.18 0.98 310.76 0.98C328.34 0.98 338.69 -7.13 338.79 -20.51C338.69 -31.84 330.78 -38.57 317.2 -41.6L311.05 -43.07C304.7 -44.43 300.41 -46.58 300.5 -50.98C300.6 -54.98 304.02 -57.91 310.76 -57.91C317.59 -57.91 321.4 -54.88 321.79 -49.71Z M369.59 0.98C383.36 0.98 392.44 -5.66 394.39 -16.02H379.06C377.69 -12.89 374.37 -10.94 369.88 -10.94C363.24 -10.94 359.04 -15.33 359.04 -22.17V-22.46H394.59V-26.66C394.59 -44.24 383.85 -53.71 369 -53.71C353.09 -53.71 342.83 -42.68 342.83 -26.27C342.83 -9.38 352.99 0.98 369.59 0.98ZM359.04 -32.13C359.29 -37.65 363.53 -41.8 369.39 -41.8C375.06 -41.8 379.16 -37.79 379.26 -32.13Z M451.16 -53.03H433.78L423.82 -16.21H423.23L413.17 -53.03H395.89L414.05 0H432.9Z M479.21 0.98C492.98 0.98 502.07 -5.66 504.02 -16.02H488.69C487.32 -12.89 484 -10.94 479.51 -10.94C472.87 -10.94 468.67 -15.33 468.67 -22.17V-22.46H504.21V-26.66C504.21 -44.24 493.47 -53.71 478.63 -53.71C462.71 -53.71 452.46 -42.68 452.46 -26.27C452.46 -9.38 462.61 0.98 479.21 0.98ZM468.67 -32.13C468.91 -37.65 473.16 -41.8 479.02 -41.8C484.68 -41.8 488.78 -37.79 488.88 -32.13Z M527.41 -30.37C527.41 -36.52 531.03 -40.23 536.5 -40.23C541.96 -40.23 545.19 -36.62 545.19 -30.66V0H561.59V-33.79C561.69 -45.8 554.37 -53.71 543.23 -53.71C535.42 -53.71 529.56 -49.8 527.12 -43.36H526.54V-53.03H510.91V0H527.41Z"/><path transform="translate(662.49 70.7)" fill="#111318" d="M8.4 0H48.83V-6.25H15.33V-70.7H8.4Z M57.51 -14.84C57.51 -4.59 65.33 1.17 75 1.17C83.88 1.17 89.16 -3.61 91.3 -8.2H91.69V0H98.34V-35.84C98.34 -50.39 87.1 -53.81 79.19 -53.81C68.16 -53.81 60.05 -48.24 58.98 -39.84H65.91C67.18 -44.63 71.87 -47.85 78.8 -47.85C87.1 -47.85 91.69 -43.55 91.69 -36.43V-31.45C89.16 -31.3 80.56 -30.81 77.05 -30.57C66.21 -29.69 57.51 -25.59 57.51 -14.84ZM64.16 -14.55C64.16 -20.61 68.65 -24.22 78.02 -24.9L91.69 -25.88V-20.21C91.69 -11.82 85.74 -4.79 75.97 -4.79C69.14 -4.79 64.16 -8.3 64.16 -14.55Z M114.36 0H120.81V-9.57H121.59C123.74 -4.98 128.03 1.07 137.7 1.07C150.79 1.07 159.67 -9.86 159.67 -26.37C159.67 -42.87 150.69 -53.81 137.6 -53.81C127.84 -53.81 123.64 -47.66 121.59 -43.16H121V-70.7H114.36ZM120.9 -26.46C120.9 -38.96 126.66 -47.75 136.82 -47.75C147.37 -47.75 152.93 -38.48 152.93 -26.46C152.93 -14.36 147.27 -4.88 136.82 -4.88C126.76 -4.88 120.9 -13.87 120.9 -26.46Z M201.19 -39.84H207.83C206.65 -48.14 200.01 -53.71 189.56 -53.81C178.43 -53.81 170.81 -47.46 170.81 -38.67C170.81 -31.64 175.6 -26.66 184.49 -24.61L192.59 -22.66C198.84 -21.19 201.77 -18.26 201.77 -14.06C201.77 -8.4 196.6 -4.79 188.59 -4.79C181.36 -4.79 177.06 -7.71 175.99 -13.48H169.06C170.42 -4.1 177.36 1.07 188.69 1.07C201.19 1.07 208.51 -5.37 208.51 -14.45C208.51 -21.58 204.12 -26.27 195.13 -28.52L187.03 -30.47C180.58 -32.03 177.55 -34.86 177.55 -38.96C177.55 -44.14 182.44 -48.05 189.56 -47.95C196.11 -47.95 200.01 -44.82 201.19 -39.84Z"/></svg></a>
+        <p class="tagline">From words to walls.</p>
+        <p class="social"><span>Follow</span><a href="https://x.com/hypersevenlabs" target="_blank" rel="noopener">X</a><a href="https://www.instagram.com/hypersevenlabs/" target="_blank" rel="noopener">Instagram</a><a href="https://www.threads.com/@hypersevenlabs" target="_blank" rel="noopener">Threads</a><a href="https://www.youtube.com/@hypersevenlabs" target="_blank" rel="noopener">YouTube</a></p>
+        <p class="seven-mail mail-only"><img src="assets/seven/letter.webp" alt="" width="44" height="44" loading="lazy" /><span>Hit a snag? Send one line, and Seven will fly it to the lab. <a data-email href="#"></a></span></p>
+        <p class="legal">본 제품은 한글과컴퓨터의 한글 문서 파일(.hwp) 공개 문서를 참고하여 개발하였습니다. (This product was developed with reference to Hancom’s published HWP document file format.) Hangul and HWP are trademarks of Hancom Inc.</p>
+        <p class="legal">Operated by HyperSeven Labs · hypersevenlabs@gmail.com</p>
+        <p class="legal">© 2027 HyperSeven Labs · HyperSeven is a product of HyperSeven Labs.</p>
       </div>
       <div class="cols">
         <div>
-          <h4>제품</h4>
+          <h4>Products</h4>
           <ul>
-            <li><a href="cad.html">하이퍼세븐 캐드</a></li>
-            <li><a href="office.html">하이퍼세븐 오피스</a></li>
-            <li><a href="studio.html">하이퍼세븐 스튜디오</a></li>
-            <li><a href="design.html">하이퍼세븐 디자인</a></li>
-            <li><a href="https://compe.hypersevenlabs.com/ko/">하이퍼세븐 컴페티션</a></li>
-            <li><a href="https://cherrysette.com/">체리셋</a></li>
-            <li><a href="dave.html">No Way Out, Dave</a></li>
-            <li><a href="summer-creek.html">여름 계곡</a></li>
-            <li><a href="https://house.hypersevenlabs.com/">AI의 집</a></li><li><a href="references.html">레퍼런스 갤러리</a></li>
+            <li><a href="en/cad.html">HyperSeven CAD</a></li>
+            <li><a href="en/office.html">HyperSeven Office</a></li>
+            <li><a href="en/studio.html">HyperSeven Studio</a></li>
+            <li><a href="en/design.html">HyperSeven Design</a></li>
+            <li><a href="https://compe.hypersevenlabs.com/">HyperSeven Competitions</a></li>
+            <li><a href="https://cherrysette.com/en">cherrysette</a></li>
+            <li><a href="en/dave.html">No Way Out, Dave</a></li>
+            <li><a href="en/summer-creek.html">Summer Creek</a></li>
+            <li><a href="https://house.hypersevenlabs.com/">A house for AIs</a></li><li><a href="en/references.html">Reference gallery</a></li>
           </ul>
         </div>
         <div>
-          <h4>지원</h4>
+          <h4>Help</h4>
           <ul>
-            <li><a href="download.html">모든 앱 내려받기</a></li>
-            <li><a href="features.html">기능 보기</a></li>
-            <li><a href="notes.html">업데이트 내역</a></li>
-            <li><a href="office.html#faq">자주 묻는 질문</a></li>
-            <li><a href="llms.txt">AI 에이전트용 안내</a></li>
+            <li><a href="en/download.html">Download all apps</a></li>
+            <li><a href="en/features.html">Features</a></li>
+            <li><a href="en/notes.html">Release notes</a></li>
+            <li><a href="en/office.html#faq">FAQ</a></li>
+            <li><a href="llms.txt">Guide for AI agents</a></li>
           </ul>
         </div>
         <div>
-          <h4>문의</h4>
+          <h4>Contact</h4>
           <ul>
-            <li><a href="business.html">협력과 투자</a></li>
-            <li><a data-contact href="https://github.com/dongyoun/sejong/issues">GitHub에 남기기</a></li>
-            <li class="mail-only"><a data-email href="#">이메일로 연락하기</a></li>
-            <li><a href="terms.html">이용약관</a></li>
-            <li><a href="refund.html">환불 안내</a></li>
-            <li><a href="privacy.html">개인정보 처리방침</a></li>
+            <li><a href="en/business.html">Partnerships</a></li>
+            <li><a data-contact href="https://github.com/dongyoun/sejong/issues">Report on GitHub</a></li>
+            <li class="mail-only"><a data-email href="#">Email us</a></li>
+            <li><a href="en/terms.html">Terms of service</a></li>
+            <li><a href="en/refund.html">Refund policy</a></li>
+            <li><a href="en/privacy.html">Privacy policy</a></li>
           </ul>
         </div>
       </div>

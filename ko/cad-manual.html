@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="ko" data-store data-mail data-page data-field>
+<head>
+  <meta charset="utf-8" />
+  <script>(function(){var o={"dongyoun.github.io":7,"hyperseven.pages.dev":0};if(location.host in o)location.replace("https://hypersevenlabs.com"+location.pathname.slice(o[location.host])+location.search+location.hash)})()</script>
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light" />
+  <meta name="theme-color" content="#ffffff" />
+  <title>캐드 사용법: 도면 그리기, 3D 모델링, BIM, 렌더 — 하이퍼세븐 캐드 매뉴얼</title>
+  <meta name="description" content="하이퍼세븐 캐드 매뉴얼: 설치와 처음 열기, 화면 둘러보기, 2D 도면·3D 모델·BIM·섞어서 따라 하기, 하이퍼 AI와 AI 에이전트 연결, 의견 보내기, 단축키." />
+  <meta property="og:site_name" content="HyperSeven" />
+  <meta property="og:title" content="캐드 사용법: 도면 그리기, 3D 모델링, BIM, 렌더 — 하이퍼세븐 캐드 매뉴얼" />
+  <meta property="og:description" content="하이퍼세븐 캐드 매뉴얼: 설치와 처음 열기, 화면 둘러보기, 2D 도면·3D 모델·BIM·섞어서 따라 하기, 하이퍼 AI와 AI 에이전트 연결, 의견 보내기, 단축키." />
+  <meta property="og:image" content="https://hypersevenlabs.com/assets/og.png?v=2" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="canonical" href="https://hypersevenlabs.com/ko/cad-manual" />
+  <meta property="og:url" content="https://hypersevenlabs.com/ko/cad-manual" />
+  <link rel="alternate" hreflang="ko" href="https://hypersevenlabs.com/ko/cad-manual" />
+  <link rel="alternate" hreflang="en" href="https://hypersevenlabs.com/en/cad-manual" />
+  <link rel="alternate" hreflang="x-default" href="https://hypersevenlabs.com/en/cad-manual" />
+  <link rel="icon" href="../assets/favicon-32.png" sizes="32x32" />
+  <link rel="icon" href="../assets/brand/icon-labs.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="../assets/style.css?v=fde32539c1" />
+  <link rel="stylesheet" href="../assets/home/field.css?v=98c47863ea" />
+  <link rel="stylesheet" href="../assets/home/pages.css?v=0187b13fe3" />
+  <style>.hs7-pre [data-hs7] .hs7-stem{opacity:0}</style>
+  <script>document.documentElement.classList.add('hs7-pre');setTimeout(function(){document.documentElement.classList.remove('hs7-pre')},2500)</script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" data-home href="index.html" aria-label="하이퍼세븐 처음 화면"><svg class="logo" role="img" aria-label="HyperSeven Labs" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 871 94.2" width="871" height="94.2" data-hs7="drop"><g class="hs7" transform="translate(0 0) scale(1.03975)" data-front="#111318" data-back="#F2481D"><path class="hs7-front" d="M0 0L58 0L50.36 18L0 18Z" fill="#111318"/><path class="hs7-stem" d="M58 0L69.91 18L48.69 68L29.14 68Z" fill="#F2481D"/></g><path transform="translate(84.29 70.7)" fill="#111318" d="M5.37 0H21.97V-28.61H50.39V0H66.99V-70.7H50.39V-42.19H21.97V-70.7H5.37Z M84.01 19.92C96.41 19.92 102.46 13.87 105.39 5.18L125.51 -53.03H108.13L98.07 -14.94H97.48L87.42 -53.03H70.24L89.09 1.86L88.5 3.52C87.03 7.03 84.98 7.32 82.25 7.32C80.3 7.32 77.95 7.32 75.8 7.13V19.63C77.95 19.82 80.88 19.92 84.01 19.92Z M128.86 19.92H145.36V-8.59H145.75C147.8 -3.81 152.49 0.78 160.69 0.78C172.41 0.78 181.89 -8.5 181.89 -26.46C181.89 -45.12 171.93 -53.71 160.69 -53.71C152.3 -53.71 147.71 -48.73 145.75 -43.95H145.17V-53.03H128.86ZM144.97 -26.56C144.97 -35.35 148.68 -40.82 155.03 -40.82C161.48 -40.82 164.99 -35.16 164.99 -26.56C164.99 -17.77 161.48 -12.11 155.03 -12.11C148.68 -12.11 144.97 -17.77 144.97 -26.56Z M213.48 0.98C227.25 0.98 236.34 -5.66 238.29 -16.02H222.96C221.59 -12.89 218.27 -10.94 213.78 -10.94C207.14 -10.94 202.94 -15.33 202.94 -22.17V-22.46H238.48V-26.66C238.48 -44.24 227.74 -53.71 212.9 -53.71C196.98 -53.71 186.73 -42.68 186.73 -26.27C186.73 -9.38 196.88 0.98 213.48 0.98ZM202.94 -32.13C203.18 -37.65 207.43 -41.8 213.29 -41.8C218.95 -41.8 223.05 -37.79 223.15 -32.13Z M245.18 0H261.68V-29C261.68 -35.35 266.18 -39.65 272.33 -39.65C274.38 -39.65 277.31 -39.36 278.87 -38.87V-53.22C277.5 -53.52 275.75 -53.81 274.18 -53.81C268.32 -53.81 263.64 -50.39 261.68 -43.46H261.2V-53.03H245.18Z M321.79 -49.71H337.81C337.61 -62.79 327.16 -71.68 310.86 -71.68C294.84 -71.68 283.22 -62.89 283.32 -49.8C283.32 -39.16 290.74 -33.11 302.95 -30.27L310.37 -28.52C318.18 -26.76 321.79 -24.61 321.89 -20.51C321.79 -16.02 317.59 -12.89 310.56 -12.89C302.95 -12.89 297.87 -16.41 297.48 -23.24H281.46C281.75 -7.03 293.18 0.98 310.76 0.98C328.34 0.98 338.69 -7.13 338.79 -20.51C338.69 -31.84 330.78 -38.57 317.2 -41.6L311.05 -43.07C304.7 -44.43 300.41 -46.58 300.5 -50.98C300.6 -54.98 304.02 -57.91 310.76 -57.91C317.59 -57.91 321.4 -54.88 321.79 -49.71Z M369.59 0.98C383.36 0.98 392.44 -5.66 394.39 -16.02H379.06C377.69 -12.89 374.37 -10.94 369.88 -10.94C363.24 -10.94 359.04 -15.33 359.04 -22.17V-22.46H394.59V-26.66C394.59 -44.24 383.85 -53.71 369 -53.71C353.09 -53.71 342.83 -42.68 342.83 -26.27C342.83 -9.38 352.99 0.98 369.59 0.98ZM359.04 -32.13C359.29 -37.65 363.53 -41.8 369.39 -41.8C375.06 -41.8 379.16 -37.79 379.26 -32.13Z M451.16 -53.03H433.78L423.82 -16.21H423.23L413.17 -53.03H395.89L414.05 0H432.9Z M479.21 0.98C492.98 0.98 502.07 -5.66 504.02 -16.02H488.69C487.32 -12.89 484 -10.94 479.51 -10.94C472.87 -10.94 468.67 -15.33 468.67 -22.17V-22.46H504.21V-26.66C504.21 -44.24 493.47 -53.71 478.63 -53.71C462.71 -53.71 452.46 -42.68 452.46 -26.27C452.46 -9.38 462.61 0.98 479.21 0.98ZM468.67 -32.13C468.91 -37.65 473.16 -41.8 479.02 -41.8C484.68 -41.8 488.78 -37.79 488.88 -32.13Z M527.41 -30.37C527.41 -36.52 531.03 -40.23 536.5 -40.23C541.96 -40.23 545.19 -36.62 545.19 -30.66V0H561.59V-33.79C561.69 -45.8 554.37 -53.71 543.23 -53.71C535.42 -53.71 529.56 -49.8 527.12 -43.36H526.54V-53.03H510.91V0H527.41Z"/><path transform="translate(662.49 70.7)" fill="#111318" d="M8.4 0H48.83V-6.25H15.33V-70.7H8.4Z M57.51 -14.84C57.51 -4.59 65.33 1.17 75 1.17C83.88 1.17 89.16 -3.61 91.3 -8.2H91.69V0H98.34V-35.84C98.34 -50.39 87.1 -53.81 79.19 -53.81C68.16 -53.81 60.05 -48.24 58.98 -39.84H65.91C67.18 -44.63 71.87 -47.85 78.8 -47.85C87.1 -47.85 91.69 -43.55 91.69 -36.43V-31.45C89.16 -31.3 80.56 -30.81 77.05 -30.57C66.21 -29.69 57.51 -25.59 57.51 -14.84ZM64.16 -14.55C64.16 -20.61 68.65 -24.22 78.02 -24.9L91.69 -25.88V-20.21C91.69 -11.82 85.74 -4.79 75.97 -4.79C69.14 -4.79 64.16 -8.3 64.16 -14.55Z M114.36 0H120.81V-9.57H121.59C123.74 -4.98 128.03 1.07 137.7 1.07C150.79 1.07 159.67 -9.86 159.67 -26.37C159.67 -42.87 150.69 -53.81 137.6 -53.81C127.84 -53.81 123.64 -47.66 121.59 -43.16H121V-70.7H114.36ZM120.9 -26.46C120.9 -38.96 126.66 -47.75 136.82 -47.75C147.37 -47.75 152.93 -38.48 152.93 -26.46C152.93 -14.36 147.27 -4.88 136.82 -4.88C126.76 -4.88 120.9 -13.87 120.9 -26.46Z M201.19 -39.84H207.83C206.65 -48.14 200.01 -53.71 189.56 -53.81C178.43 -53.81 170.81 -47.46 170.81 -38.67C170.81 -31.64 175.6 -26.66 184.49 -24.61L192.59 -22.66C198.84 -21.19 201.77 -18.26 201.77 -14.06C201.77 -8.4 196.6 -4.79 188.59 -4.79C181.36 -4.79 177.06 -7.71 175.99 -13.48H169.06C170.42 -4.1 177.36 1.07 188.69 1.07C201.19 1.07 208.51 -5.37 208.51 -14.45C208.51 -21.58 204.12 -26.27 195.13 -28.52L187.03 -30.47C180.58 -32.03 177.55 -34.86 177.55 -38.96C177.55 -44.14 182.44 -48.05 189.56 -47.95C196.11 -47.95 200.01 -44.82 201.19 -39.84Z"/></svg></a>
+      <nav aria-label="주 메뉴">
+        <a data-home href="index.html">홈</a>
+        <details class="apps"><summary>제품<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9.500 6 6 6-6" /></svg></summary><div><div class="apps-row" style="--n:9"><a href="cad.html"><img src="../assets/brand/icon-cad.svg" alt="" width="52" height="52" /><b>캐드</b><small>도면 · 3D</small></a><a href="office.html"><img src="../assets/brand/icon-office.svg" alt="" width="52" height="52" /><b>오피스</b><small>문서 · 시트</small></a><a href="studio.html"><img src="../assets/brand/icon-studio.svg" alt="" width="52" height="52" /><b>스튜디오</b><small>음악 제작</small></a><a href="design.html"><img src="../assets/brand/icon-design.svg" alt="" width="52" height="52" /><b>디자인</b><small>사진 · 벡터</small></a><a href="https://compe.hypersevenlabs.com/ko/" class="cut"><img src="../assets/home/apps/compe.svg" alt="" width="52" height="52" /><b>컴페티션</b><small>건축 설계공모</small></a><a href="https://cherrysette.com/"><img src="../assets/home/apps/cherrysette.png" alt="" width="52" height="52" /><b>체리셋</b><small>옷장 · 코디</small></a><a href="dave.html"><img src="../assets/dave/icon.webp?v=2" alt="" width="52" height="52" /><b>데이브</b><small>퍼즐 게임</small></a><a href="summer-creek.html"><img src="../assets/summer-creek/icon.webp?v=1" alt="" width="52" height="52" /><b>여름 계곡</b><small>쉬는 게임</small></a><a href="https://house.hypersevenlabs.com/"><img src="../assets/home/apps/house.svg" alt="" width="52" height="52" /><b>AI의 집</b><small>AI를 위한 방</small></a></div><p class="apps-all"><a href="download.html">모든 앱 내려받기</a></p></div></details>
+        <a href="index.html#lectures">강의</a>
+        <a href="features.html" aria-current="page">기능 보기</a>
+        <a href="notes.html">업데이트</a>
+      </nav>
+      <div class="top-tools"><details class="lang"><summary aria-label="언어 바꾸기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z" /></svg><span>한국어</span></summary><div class="lang-list"><a href="../en/cad-manual.html" hreflang="en" lang="en" data-l="en">English</a><a href="../ja/index.html" hreflang="ja" lang="ja" data-l="ja">日本語</a><a href="../ko/cad-manual.html" hreflang="ko" lang="ko" data-l="ko" aria-current="true">한국어</a></div></details><a class="acct-link" href="login.html" data-in-href="account.html" data-in-label="내 계정"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8.5" r="3.8"/><path d="M4.8 20c1.4-3.6 4-5.4 7.2-5.4s5.8 1.8 7.2 5.4"/></svg><span>로그인</span></a></div>
+    </div>
+  </header>
+
+<!-- 이 쪽은 캐드 저장소의 scripts/manual/build.py 가 docs/manual/ 에서 만든다. 여기서 고치지 않는다. -->
+  <main>
+    <div class="wrap doc-head">
+      <div class="kicker blue">매뉴얼 · 하이퍼세븐 캐드</div>
+      <h1>처음 여는 날부터 손에 익을 때까지</h1>
+      <p>설치하고, 첫 화면을 고르고, 도면 한 장과 집 한 채를 따라 만들어 봅니다. 메뉴 이름과 단축키는 앱에 보이는 그대로 적었습니다.</p>
+      <div class="fmts hero-fmts" aria-label="여는 형식"><span class="fmt">DWG</span><span class="fmt">DXF</span><span class="fmt">SKP</span><span class="fmt">3DM</span><span class="fmt">RVT</span><span class="fmt">IFC</span><span class="fmt">PDF</span></div>
+    </div>
+
+    <div class="wrap doc">
+      <nav class="toc" aria-label="매뉴얼 목차">
+        <details open>
+          <summary>목차</summary>
+          <div class="grp">시작</div>
+          <a href="#start">시작하기</a>
+          <a href="#screen">화면 둘러보기</a>
+          <div class="grp">따라 하기</div>
+          <a href="#g-2d">2D 도면 한 장 그리기</a>
+          <a href="#g-3d">3D 모델 만들기</a>
+          <a href="#g-bim">BIM으로 집 한 채 짓기</a>
+          <a href="#g-mix">3D 덩어리를 건물로 바꾸고 평면에 치수 넣기</a>
+          <div class="grp">AI</div>
+          <a href="#assistant">하이퍼 AI 켜기</a>
+          <a href="#agents">AI 에이전트 연결</a>
+          <div class="grp">도움</div>
+          <a href="#report">의견 보내기</a>
+          <a href="#keys">단축키</a>
+          <a href="#next">이어서 나올 것</a>
+        </details>
+      </nav>
+
+      <article class="manual">
+        <section>
+          <h2 id="start">시작하기</h2>
+          <h3>설치</h3>
+          <p>맥(Apple Silicon·인텔)과 윈도우 10·11 (64비트)에서 돌아갑니다.</p>
+          <ul>
+            <li><b>맥</b> — <a href="cad.html#download">내려받기</a>에서 .dmg를 받아 열고, <b>HyperSeven CAD</b>를 <b>응용 프로그램</b> 폴더로 끌어 놓습니다. 인텔 맥은 다운로드 단추 아래의 <b>인텔 맥용</b>을 받습니다.</li>
+            <li><b>윈도우</b> — <b>윈도우용 다운로드</b>를 누르면 Microsoft Store에서 설치합니다. 그 아래 <b>설치 파일 다운로드 (.exe)</b>로 받으면 받은 파일을 열어 설치합니다.</li>
+          </ul>
+          <h3>처음 열 때</h3>
+          <p>맥에서 인터넷에서 받은 앱을 열지 묻는 창이 나오면 <b>열기</b>를 누릅니다. 윈도우에서 설치 파일(.exe)을 열 때 “Windows의 PC 보호” 창이 뜨면 <b>추가 정보 → 실행</b>을 누릅니다.</p>
+          <p>처음 열면 시작 화면이 <b>무엇을 하시나요?</b> 하나를 묻습니다. <b>2D 도면</b>, <b>3D 모델</b>, <b>곡면 모델</b>, <b>건축 설계</b>, <b>처음입니다</b> 가운데 고르면 작업 공간·도구·단축키가 함께 맞춰지고, 그 일의 시작 셋(새 문서 · 예제 하나 · 파일 열기)이 위에 놓입니다. 나머지 시작은 그 아래 <b>다른 시작</b>에 있고, <b>다시 선택</b>으로 답을 바꿉니다. <b>나중에</b>를 누르면 3D 모델링으로 시작합니다.</p>
+          <figure><div class="window dark"><img src="../assets/manual/cad/ko/start.webp" loading="lazy" width="1600" height="1004" alt="‘무엇을 하시나요?’ 물음과 시작하기 목록이 있는 시작 화면"></div><figcaption>시작 화면. 위에서 답을 고르고, 아래 시작하기에서 빈 문서나 예제를 엽니다.</figcaption></figure>
+          <ul>
+            <li><b>시작하기</b> — <b>빈 3D 모델</b>, <b>빈 도면</b>, <b>새 건축 프로젝트</b>, <b>예제 둘러보기</b>, <b>AI로 시작</b> 가운데 하나를 누릅니다. <b>10분 따라 하기: 내 집 한 채</b>를 누르면 앱이 다음에 누를 곳을 짚어 주며 집 한 채를 함께 짓습니다(아래 따라 하기 ‘BIM으로 집 한 채 짓기’와 같은 걸음).</li>
+            <li><b>최근 파일</b> — <b>파일 열기…</b>를 누르거나 파일을 창에 끌어다 놓습니다.</li>
+          </ul>
+          <h3>키·마우스 방식 고르기</h3>
+          <p>단축키와 마우스 끌기는 네 가지 방식 가운데 하나를 씁니다. <span class="menu">설정 › 일반 › 키·마우스 방식</span>에서 언제든 바꿉니다. 설정은 <kbd>⌘,</kbd>(<kbd>Ctrl+,</kbd>)나 왼쪽 도구 줄 아래의 <b>설정</b>으로 엽니다.</p>
+          <figure><div class="window dark"><img src="../assets/manual/cad/ko/keys.webp" loading="lazy" width="1600" height="1120" alt="설정 창의 일반 탭. 키·마우스 방식에 명령형, 한 글자형, 곡면형, 두 글자형이 있다"></div><figcaption>설정 › 일반. 고른 방식이 하는 일이 바로 아래에 적힙니다.</figcaption></figure>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>방식</th><th>도구를 드는 법</th><th>처음 물음의 답</th></tr></thead>
+              <tbody>
+                <tr><td>명령형</td><td>명령 이름이나 줄임말(<kbd>L</kbd> 선, <kbd>C</kbd> 원, <kbd>TR</kbd> 자르기)을 치고 <kbd>Enter</kbd>나 <kbd>Space</kbd></td><td>2D 도면</td></tr>
+                <tr><td>한 글자형</td><td>글자 하나로 곧장(<kbd>L</kbd> 선, <kbd>R</kbd> 사각형, <kbd>P</kbd> 밀기·당기기). <kbd>Space</kbd>는 고르기</td><td>3D 모델 · 처음입니다</td></tr>
+                <tr><td>곡면형</td><td>명령 이름을 치고 <kbd>Enter</kbd>나 <kbd>Space</kbd>. 곡면 명령의 줄임말이 먼저</td><td>곡면 모델</td></tr>
+                <tr><td>두 글자형</td><td>두 글자로 곧장(<kbd>WA</kbd> 벽, <kbd>DR</kbd> 문, <kbd>WN</kbd> 창)</td><td>건축 설계</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>어느 방식에서나 <kbd>⌘K</kbd>(<kbd>Ctrl+K</kbd>) 찾기와 한국어 명령 이름은 그대로 됩니다. 손에 익은 키를 하나씩 바꾸려면 <span class="menu">설정 › 단축키</span>를 엽니다.</p>
+          <h3>쓰던 파일 열기</h3>
+          <p>파일을 창에 끌어다 놓거나 <span class="menu">파일 › 열기…</span>(<kbd>⌘O</kbd>, 윈도우 <kbd>Ctrl+O</kbd>)로 엽니다. DWG · DXF · SKP · 3DM · RVT · IFC · PDF를 바로 엽니다.</p>
+          <ul>
+            <li>다른 형식의 파일을 열면 무엇을 읽었는지 카드 한 장으로 알려 주고, 파일 형식에 맞는 작업 공간으로 열립니다.</li>
+            <li>PDF는 선 · 채움 · 글자로 들어옵니다. 종이 크기 그대로 들어오니 배율로 실제 크기에 맞춥니다.</li>
+            <li>예제는 시작 화면의 <b>예제 둘러보기</b>나 <span class="menu">파일 › 예제 모음…</span>에서 고르면 새 문서로 열립니다.</li>
+          </ul>
+          <h3>저장</h3>
+          <p><kbd>⌘S</kbd>(<kbd>Ctrl+S</kbd>)로 저장합니다. 처음 저장할 때 이름을 정하고, 문서는 설계 소스(.sdz) 한 파일에 담깁니다. 2D 도면, 3D 모델, 건물 모델, 시트가 모두 그 안에 있습니다.</p>
+          <ul>
+            <li>다른 형식으로 넘길 때는 <span class="menu">파일 › 다른 이름으로 저장…</span>(<kbd>⇧⌘S</kbd>, 윈도우 <kbd>Ctrl+Shift+S</kbd>)이나 <span class="menu">파일 › 내보내기…</span>(<kbd>⇧⌘E</kbd>, 윈도우 <kbd>Ctrl+Shift+E</kbd>)를 씁니다.</li>
+            <li>인쇄와 PDF는 <span class="menu">파일 › 출력…</span>(<kbd>⌘P</kbd>, 윈도우 <kbd>Ctrl+P</kbd>) 창 하나에서 합니다. 도곽이 여럿 놓인 도면은 <b>도곽마다 한 장</b>이 골라져 있어 한 번에 여러 쪽 PDF가 되고, 도면에 저장된 페이지 설정(종이 · 축척 · 펜 표)이 있으면 그대로 따릅니다.</li>
+            <li>저장은 문서 폴더에서 시작하고, 이미 있는 파일은 덮어쓸지 한 번 묻습니다.</li>
+          </ul>
+          <p>새 버전이 나오면 앱이 알려 줍니다. 맥에서는 새 버전을 뒤에서 받아 두었다가 <b>지금 업데이트</b>를 누르면, 고친 문서는 저장을 묻고 앱을 닫은 뒤 새 버전으로 바꿔 다시 엽니다(1.4.0부터). 다시 연 뒤에는 내려받기 폴더에 남은 설치 파일(dmg · zip)을 휴지통으로 옮길지 묻습니다. <b>응용 프로그램</b> 폴더로 옮기지 않고 디스크 이미지에서 바로 연 앱은 바꿔 넣지 못해 <b>내려받기</b>가 나옵니다. Microsoft Store에서 설치한 앱은 스토어가 새 버전으로 올립니다. 윈도우에서 설치 파일이나 .zip으로 받은 앱은 1.7.2부터 <b>지금 업데이트</b>를 누르면 새 버전을 받아 바꿔 넣습니다(1.7.1 이하 .zip 판은 한 번 새로 받아 주세요).</p>
+        </section>
+
+        <section>
+          <h2 id="screen">화면 둘러보기</h2>
+          <p>위에서부터 <b>위 막대</b>, 가운데의 <b>도구 줄 · 탐색기 · 뷰포트 · 오른쪽 패널</b>, 아래의 <b>명령줄</b>과 <b>상태 표시줄</b>이 차례로 있습니다.</p>
+          <figure><div class="window dark"><img src="../assets/manual/cad/ko/screen.webp" loading="lazy" width="1600" height="1004" alt="예제 ‘중정 주택’을 연 화면. 왼쪽 도구 줄과 탐색기, 가운데 3D 뷰포트, 오른쪽 패널, 아래 명령줄"></div><figcaption>예제 ‘중정 주택’에서 벽 하나를 선택한 화면. 길이가 뷰포트에 숫자로 뜨고, 오른쪽 패널에 그 벽의 값이 나옵니다.</figcaption></figure>
+          <ul>
+            <li><b>위 막대</b> — 왼쪽에 문서 이름과 되돌리기 · 다시, 가운데에 작업 공간 여섯(<b>CAD 제도</b> · <b>3D 모델링</b> · <b>곡면 모델링</b> · <b>BIM 설계</b> · <b>렌더</b> · <b>노드 트리</b> — 창이 좁으면 2D · 3D · 곡면 · BIM · 렌더 · 노드로 짧게), 오른쪽에 <b>찾기</b>와 AI 버튼, 탐색기 · 오른쪽 패널을 여닫는 버튼이 있습니다.</li>
+            <li><b>작업 공간</b> — 따로 도는 프로그램이 아니라 도구 묶음입니다. 모델은 하나이고, 어디서 만들든 같은 모델에 쌓입니다. 모든 작업 공간의 도구는 찾기(<kbd>⌘K</kbd>)의 <b>모든 도구</b>에서 <b>모든 작업 공간</b>을 누르면 한눈에 보입니다.</li>
+            <li><b>도구 줄</b> — 왼쪽에 지금 작업 공간의 도구가 이름과 함께 있습니다. 맨 아래 <b>이름 접기</b>를 누르면 아이콘만 남고, <b>모든 도구</b>(찾기 창의 같은 보기를 엽니다)와 <b>설정</b>이 그 위에 있습니다.</li>
+            <li><b>탐색기</b> — 도구 줄 옆에서 모델을 <b>공간</b> · <b>종류</b> · <b>구성</b>으로 보여 줍니다. 위의 아이콘 탭(아래에 이름이 함께 보입니다)으로 <b>레이어</b> · <b>뷰·시트</b> · <b>라이브러리</b> · <b>재질</b>로 바꿉니다.</li>
+            <li><b>뷰 탭</b> — 뷰포트 위에 3D · 평면 · 단면 · 시트가 탭으로 열립니다. 옆의 <b>+</b>로 새 뷰를 엽니다. 모듈도 탐색기 <b>뷰·시트</b>의 <b>모듈</b> 묶음이나 <kbd>⌘K</kbd>에서 이름으로 열면 이 자리에 탭으로 열립니다.</li>
+            <li><b>오른쪽 패널</b> — 오른쪽에 선택한 것의 값이 나옵니다. 아무것도 선택하지 않으면 맨 위에 <b>할 일</b>이 나옵니다. 볼 것이 있는 모듈과 지금 뷰에서 흔히 하는 일이 여기에 모입니다. 평면에서는 <b>벽 그리기</b> · <b>문 넣기</b> · <b>창 넣기</b> · <b>단면 만들기</b> · <b>이 뷰를 PDF로</b> · <b>도면 세트 만들기</b>를 한 번에 누르고, 지금 뷰와 문서의 설정은 그 아래 <b>뷰 설정</b>에 접혀 있습니다. 10분 따라 하기처럼 하는 중인 일은 맨 위에 늘 있고, 패널을 닫으면 뷰포트 왼쪽 아래에 카드로 남습니다. 요소 하나를 선택하면 맨 아래 접힌 <b>이력</b>에서 그 요소에 있었던 일(생긴 때, 바꾼 것과 누가 바꿨는지, 마지막 변경)을 새것부터 봅니다(1.4.0부터). 이번에 파일을 연 뒤 바꾼 것은 파일에 저장되지 않고, 파일에는 요소마다 마지막 변경만 남습니다.</li>
+            <li><b>명령줄</b> — 화면 아래 한 줄입니다. 어디서든 글자를 치면 여기로 들어가고, 명령이 묻는 말과 옵션이 여기에 보입니다. 명령 이름은 한글(<b>벽</b> · <b>문</b> · <b>창</b> · <b>치수</b>)로 쳐도 <kbd>Enter</kbd>로 돕니다.</li>
+            <li><b>상태 표시줄</b> — 맨 아래에 스냅 · 직교 같은 그리기 도움 버튼과 좌표, 지금 레이어와 층, 요소 수가 있습니다.</li>
+          </ul>
+          <p>빈 문서는 양쪽 패널을 접은 넓은 뷰포트로 시작합니다. 무언가를 그리면 탐색기가, 선택하면 오른쪽 패널이 열립니다. 창 폭이 1440 이하인 노트북에서는 탐색기를 접은 채로 시작합니다(위 막대의 탐색기 버튼으로 엽니다). <kbd>⌘0</kbd>(<kbd>Ctrl+0</kbd>)을 누르면 틀을 모두 숨기고 뷰포트만 봅니다.</p>
+          <h3>찾기 — ⌘K</h3>
+          <p><kbd>⌘K</kbd>(<kbd>Ctrl+K</kbd>)나 위 막대의 <b>찾기</b>를 누르고 아는 이름을 칩니다. 한국어 · 영문 · 초성 · 줄임말로 찾고, <kbd>Enter</kbd>를 누르면 그 명령이 시작됩니다. 모든 명령에 무엇을 하는지 한 줄과 분류가 함께 보입니다. 찾는 칸 아래에는 탭 둘이 있습니다: <b>찾기</b>(다른 프로그램에서 쓰던 이름으로도 찾습니다)와 <b>모든 도구</b>(지금 작업 공간의 도구. <b>모든 작업 공간</b>을 누르면 모두 보입니다). 칸에 친 글은 어느 탭에서나 목록을 거릅니다.</p>
+          <figure><div class="window dark"><img src="../assets/manual/cad/ko/palette.webp" loading="lazy" width="1174" height="1030" alt="찾기 창에 ‘치수’를 친 화면. 치수 명령들이 줄지어 나오고 첫 줄에 설명이 붙어 있다"></div><figcaption>‘치수’를 친 찾기. ↑↓로 선택하고 Enter로 실행합니다.</figcaption></figure>
+          <h3>PDF로 내기 — 이 뷰를 PDF로</h3>
+          <p><b>이 뷰를 PDF로</b>는 종이와 축척만 묻고, 지금 보는 평면 · 단면 · 입면 · 3D를 시트에 놓아 PDF로 냅니다. 만든 시트는 되돌리기 한 번에 사라지고, 같은 뷰로 다시 내면 앞의 시트를 고칩니다. 같은 창에서 <b>도면 세트</b>를 고르면 층마다 평면, 입면 넷, 단면을 같은 축척으로 한 장씩 놓아 PDF 하나로 냅니다. 문·창이나 실이 있으면 일람표 시트도 한 장 들어갑니다(1.3.13부터). <b>할 일</b>, 출력 창 맨 위, <b>파일</b> 메뉴, <kbd>⌘K</kbd>에서 부릅니다.</p>
+          <h3>지금 명령의 쓰는 법 — F1</h3>
+          <p>명령이 도는 동안 <kbd>F1</kbd>을 누르면 <b>명령 도움말</b> 창의 <b>현재 명령</b> 칸에 그 명령의 쓰는 법 세 줄과 지금 묻는 말, 고를 수 있는 옵션이 나옵니다. 도구 버튼에 포인터를 올리면 무엇을 하는지 한 줄이 뜹니다.</p>
+          <figure><div class="window dark"><img src="../assets/manual/cad/ko/f1.webp" loading="lazy" width="1448" height="805" alt="선 명령을 쓰는 중에 연 명령 도움말. 현재 명령 칸에 쓰는 법 세 줄이 있다"></div><figcaption>선을 그리다가 F1을 누른 화면.</figcaption></figure>
+        </section>
+
+        <section>
+          <h2 id="guides">따라 하기</h2>
+          <p>네 가지 길을 처음부터 끝까지 따라 합니다. 2D 만으로, 3D부터, BIM부터, 섞어서 — 어느 길로 시작해도 같은 파일에서 이어집니다. 그림은 모두 앱의 실제 화면입니다.</p>
+          <div class="g-index"><div><b>네 가지 길</b><a href="#g-2d">2D 도면 한 장 그리기</a><a href="#g-3d">3D 모델 만들기</a><a href="#g-bim">BIM으로 집 한 채 짓기</a><a href="#g-mix">3D 덩어리를 건물로 바꾸고 평면에 치수 넣기</a></div></div>
+          <article class="guide" id="g-2d" data-script="flow_manual_01_d2_plan" data-digest="ac9f7af4ecfe">
+            <div class="g-kicker">2D</div>
+            <h3>2D 도면 한 장 그리기</h3>
+            <p class="g-lead">8 × 6 m 방 하나를 그리고, 치수와 글자를 넣어 출력 창까지 갑니다. 명령 이름을 치고 <kbd>Enter</kbd>를 누르는 방식입니다.</p>
+            <ol class="g-steps">
+              <li data-mark="시작"><p>시작 화면의 <b>빈 도면</b>을 누르면 CAD 제도 화면이 열립니다. ‘무엇을 하시나요?’가 보이면 먼저 <b>2D 도면</b>을 고릅니다.</p></li>
+              <li data-mark="외곽"><p><kbd>REC</kbd>를 치고 <kbd>Enter</kbd>를 누릅니다. 첫 구석으로 <kbd>0,0</kbd>을 치고 <kbd>Enter</kbd>, 맞은편 구석으로 <kbd>@8000,6000</kbd>을 치고 <kbd>Enter</kbd>를 누르면 가로 8000 · 세로 6000 mm 사각형이 그려집니다. 치는 글자는 화면 아래 명령줄에 들어갑니다.</p></li>
+              <li data-mark="벽 두께"><p><kbd>O</kbd>를 치고 <kbd>Enter</kbd>, 띄울 거리 <kbd>200</kbd>을 치고 <kbd>Enter</kbd>를 누릅니다. 사각형을 누르고 그 안쪽을 한 번 더 누르면 200 mm 안쪽에 나란한 사각형이 생깁니다. <kbd>Enter</kbd>로 끝냅니다.</p><figure><div class="window dark"><img src="../assets/manual/cad/ko/g-2d-offset.webp" loading="lazy" width="1600" height="1004" alt="8000 × 6000 사각형 안쪽에 200 띄운 사각형이 그려진 CAD 제도 화면"></div></figure></li>
+              <li data-mark="치수"><p><kbd>DLI</kbd>를 치고 <kbd>Enter</kbd>를 누릅니다. 아래 변의 왼쪽 끝과 오른쪽 끝을 차례로 누르고, 치수선이 놓일 자리를 누릅니다. <kbd>DLI</kbd>를 한 번 더 불러 오른쪽 변의 아래 끝과 위 끝을 누르면 세로 치수가 들어갑니다.</p></li>
+              <li data-mark="글자"><p><kbd>DT</kbd>를 치고 <kbd>Enter</kbd>, 글자가 놓일 자리를 누릅니다. 높이 <kbd>300</kbd>을 치고 <kbd>Enter</kbd>, 회전 각도는 <kbd>Enter</kbd>로 넘어갑니다. <kbd>거실</kbd>을 치고 <kbd>Enter</kbd>를 두 번 누르면 글자가 놓입니다.</p></li>
+              <li data-mark="범위"><p><kbd>Z</kbd>를 치고 <kbd>Enter</kbd>, <kbd>E</kbd>를 치고 <kbd>Enter</kbd>를 누르면 그린 것 전체가 화면에 맞춰집니다.</p><figure><div class="window dark"><img src="../assets/manual/cad/ko/g-2d-done.webp" loading="lazy" width="1600" height="1004" alt="가로 8000 · 세로 6000 치수와 ‘거실’ 글자가 들어간 방 도면"></div></figure></li>
+              <li data-mark="출력"><p><kbd>⌘P</kbd>(<kbd>Ctrl+P</kbd>)를 누르면 출력 창이 열립니다. 가운데 미리보기는 실제 PDF와 같은 그림이고, 오른쪽에서 보낼 곳 · 범위 · 종이와 축척 · 선과 색을 차례로 고릅니다.</p><figure><div class="window dark"><img src="../assets/manual/cad/ko/g-2d-output.webp" loading="lazy" width="1600" height="1004" alt="가운데 미리보기와 오른쪽 설정 카드가 있는 출력 창"></div></figure></li>
+            </ol>
+            <div class="tbl">
+              <table>
+                <thead><tr><th>여기서 쓴 명령</th><th>쓰는 법</th></tr></thead>
+                <tbody>
+                  <tr><td>사각형 <kbd>REC</kbd></td><td>첫 구석을 누릅니다 → 맞은편 구석을 누르면 사각형이 그려집니다 → 크기를 정하려면 구석 대신 @가로,세로 를 치고 Enter 를 누릅니다</td></tr>
+                  <tr><td>간격 띄우기 <kbd>O</kbd></td><td>띄울 거리를 치고 Enter 를 누릅니다 → 띄울 객체를 누르고, 띄울 쪽을 누릅니다 → 다른 객체로 되풀이하다가 Enter 로 끝냅니다</td></tr>
+                  <tr><td>수평·수직 치수 <kbd>DLI</kbd></td><td>잴 첫 점을 누릅니다 → 둘째 점을 누릅니다 → 치수선이 놓일 자리를 누릅니다</td></tr>
+                  <tr><td>글자 <kbd>DT</kbd></td><td>글자의 시작점을 누릅니다 → 높이와 회전 각도를 치거나 Enter 로 넘어갑니다 → 글자를 치고 Enter, 빈 줄에서 Enter 를 한 번 더 누릅니다</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="g-tips"><b>알아 두면 좋은 것</b><ul><li>명령은 한국어 이름으로 쳐도 됩니다. <kbd>사각형</kbd>, <kbd>치수</kbd>처럼 치고 <kbd>Enter</kbd>를 누릅니다.</li><li>명령이 도는 동안 <kbd>F1</kbd>을 누르면 그 명령의 쓰는 법 세 줄이 보입니다.</li><li>치수는 mm·소수 없음이 기본입니다. 그린 치수를 선택하면 속성 패널의 <b>치수 단위</b>에서 <kbd>0.0</kbd> · <kbd>0.00</kbd>(소수 둘째 자리까지), <kbd>ft-in</kbd>(피트·인치), <kbd>in</kbd>(인치)을 고를 수 있고, 문서의 치수가 모두 바뀌며 <kbd>⌘Z</kbd> 한 번으로 돌아갑니다.</li><li>저장은 <kbd>⌘S</kbd>(<kbd>Ctrl+S</kbd>)입니다. 다른 형식으로 넘길 때는 <span class="menu">파일 › 다른 이름으로 저장…</span>이나 <span class="menu">파일 › 내보내기…</span>를 씁니다.</li></ul></div>
+          </article>
+          <article class="guide" id="g-3d" data-script="flow_manual_02_m3d_mass" data-digest="e3bda62af451">
+            <div class="g-kicker">3D</div>
+            <h3>3D 모델 만들기</h3>
+            <p class="g-lead">사각형을 그리고 밀어 올려 8 × 6 × 4 m 상자를 만든 뒤, 가운데를 뚫고 재질을 입힙니다. 글자 하나로 도구를 드는 방식입니다.</p>
+            <ol class="g-steps">
+              <li data-mark="시작"><p>시작 화면의 <b>빈 3D 모델</b>을 누르면 3D 모델링 화면이 열립니다. ‘무엇을 하시나요?’가 보이면 먼저 <b>3D 모델</b>을 고릅니다.</p></li>
+              <li data-mark="사각형"><p><kbd>R</kbd>을 누르고 바닥의 원점을 누릅니다. <kbd>8000,6000</kbd>을 치고 <kbd>Enter</kbd>를 누르면 가로 8 m · 세로 6 m 면이 생깁니다.</p></li>
+              <li data-mark="상자"><p><kbd>P</kbd>를 누르고 그 면을 누른 뒤 포인터를 위로 조금 올립니다. <kbd>4000</kbd>을 치고 <kbd>Enter</kbd>를 누르면 면이 4 m 올라가 상자가 됩니다. <kbd>Space</kbd>를 누르면 선택 도구로 돌아갑니다.</p><figure><div class="window dark"><img src="../assets/manual/cad/ko/g-3d-box.webp" loading="lazy" width="1600" height="1004" alt="사각형 면을 4 m 밀어 올려 만든 상자"></div></figure></li>
+              <li data-mark="뚫기"><p><kbd>R</kbd>을 누르고 윗면 위의 한 점을 누른 뒤 <kbd>4000,2000</kbd>을 치고 <kbd>Enter</kbd>를 누릅니다. <kbd>P</kbd>를 누르고 방금 그린 면을 누른 뒤 포인터를 아래로 내려 <kbd>4000</kbd>을 치고 <kbd>Enter</kbd>를 누르면, 바닥까지 밀려 구멍이 뚫립니다. <kbd>Space</kbd>로 도구를 놓습니다.</p><figure><div class="window dark"><img src="../assets/manual/cad/ko/g-3d-hole.webp" loading="lazy" width="1600" height="1004" alt="윗면의 사각형을 바닥까지 밀어 가운데가 뚫린 상자"></div></figure></li>
+              <li data-mark="그룹"><p>상자의 면을 빠르게 세 번 누르면 이어진 면과 모서리가 모두 선택됩니다. <kbd>⌘K</kbd>(<kbd>Ctrl+K</kbd>)를 누르고 <kbd>그룹 만들기</kbd>를 친 뒤 <kbd>Enter</kbd>를 누르면 한 덩어리로 묶입니다.</p></li>
+              <li data-mark="재질"><p><kbd>Space</kbd>를 누른 뒤 <kbd>B</kbd>를 누르면 왼쪽에 재질 패널이 열립니다. <b>벽돌</b>을 고르고 상자의 앞면을 누르면 재질이 입혀집니다. <kbd>Space</kbd>로 끝냅니다.</p><figure><div class="window dark"><img src="../assets/manual/cad/ko/g-3d-paint.webp" loading="lazy" width="1600" height="1004" alt="가운데가 뚫린 상자에 벽돌 재질을 입힌 화면"></div></figure></li>
+            </ol>
+            <div class="tbl">
+              <table>
+                <thead><tr><th>여기서 쓴 명령</th><th>쓰는 법</th></tr></thead>
+                <tbody>
+                  <tr><td>사각형 <kbd>R</kbd></td><td>첫 구석을 누릅니다 → 맞은편 구석을 누릅니다 — 가로,세로 를 쳐서 Enter 도 됩니다 → 닫힌 사각형은 바로 면이 됩니다</td></tr>
+                  <tr><td>밀기·당기기 <kbd>P</kbd></td><td>밀거나 당길 면을 누릅니다 → 움직여 누르거나 거리를 치고 Enter 를 누릅니다 → 곧바로 거리를 다시 치면 방금 값이 고쳐집니다</td></tr>
+                  <tr><td>그룹 만들기</td><td>묶을 형상을 고릅니다 → 명령을 부르면 고른 것이 그룹이 됩니다 → 그룹을 두 번 누르면 안으로 들어가 고칩니다</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="g-tips"><b>알아 두면 좋은 것</b><ul><li>그룹을 두 번 누르면 안으로 들어가 고치고, <kbd>Esc</kbd>로 나옵니다.</li><li>돌려 보기는 오른쪽 버튼으로 끌고, 옮겨 보기는 <kbd>Shift</kbd>를 누른 채 오른쪽 버튼으로 끕니다. 굴리면 포인터 자리로 확대·축소됩니다.</li><li>방금 한 일은 <kbd>⌘Z</kbd>(<kbd>Ctrl+Z</kbd>)로 되돌립니다.</li></ul></div>
+          </article>
+          <article class="guide" id="g-bim" data-script="flow_manual_03_bim_house" data-digest="6db55c9464fc">
+            <div class="g-kicker">BIM</div>
+            <h3>BIM으로 집 한 채 짓기</h3>
+            <p class="g-lead">벽 · 문 · 창 · 바닥 · 지붕 · 실을 차례로 놓아 8 × 6 m 집을 짓고, 단면을 그어 엽니다. 두 글자로 도구를 드는 방식입니다.</p>
+            <ol class="g-steps">
+              <li data-mark="시작"><p>시작 화면의 <b>새 건축 프로젝트</b>를 누릅니다. 층(1F · 2F)이 만들어지고 1F 평면 탭이 열립니다. ‘무엇을 하시나요?’가 보이면 먼저 <b>건축 설계</b>를 고릅니다.</p></li>
+              <li data-mark="외벽"><p><kbd>WA</kbd>를 누르고 집의 네 구석을 차례로 누른 뒤, 처음 점을 다시 눌러 닫습니다. <kbd>Esc</kbd>를 두 번 누릅니다 — 처음은 이 벽 잇기를 끝내고, 다음은 도구를 놓습니다.</p><figure><div class="window dark"><img src="../assets/manual/cad/ko/g-bim-walls.webp" loading="lazy" width="1600" height="1004" alt="1F 평면에 벽 넷으로 둘러싼 8 × 6 m 집"></div></figure></li>
+              <li data-mark="문과 창"><p><kbd>DR</kbd>을 누르고 아래쪽 벽 위를 누르면 문이 납니다. <kbd>Esc</kbd>를 누른 뒤 <kbd>WN</kbd>을 누르고 위쪽 벽을 두 곳 누르면 창이 둘 납니다. <kbd>Esc</kbd>로 도구를 놓습니다.</p></li>
+              <li data-mark="3D 로 보기"><p>평면 탭 옆의 <b>3D</b> 탭을 누르면 방금 그린 벽 · 문 · 창이 선 모습이 보입니다. 평면과 3D는 한 모델이라 어느 쪽에서 고쳐도 함께 바뀝니다.</p></li>
+              <li data-mark="바닥과 지붕"><p><b>1F 평면</b> 탭을 눌러 평면으로 돌아옵니다. <kbd>FL</kbd>을 누르고 벽 바깥 네 구석을 차례로 누른 뒤 <kbd>Enter</kbd>를 누르면 바닥이 생깁니다. <kbd>Esc</kbd>를 누르고, <kbd>RF</kbd>를 눌러 같은 네 구석을 누른 뒤 <kbd>Enter</kbd>를 누르면 지붕이 벽 위에 얹힙니다. <kbd>Esc</kbd>로 도구를 놓습니다.</p></li>
+              <li data-mark="실"><p><kbd>RM</kbd>을 누르고 방 안쪽을 누르면 실이 생깁니다. <kbd>Esc</kbd>로 도구를 놓습니다.</p><figure><div class="window dark"><img src="../assets/manual/cad/ko/g-bim-plan.webp" loading="lazy" width="1600" height="1004" alt="문과 창, 실이 들어간 1F 평면"></div></figure></li>
+              <li data-mark="단면"><p><kbd>VSE</kbd>를 치고 <kbd>Enter</kbd>를 누른 뒤, 집을 가로지르도록 왼쪽 바깥과 오른쪽 바깥을 차례로 눌러 단면선을 긋습니다. <kbd>Esc</kbd>를 누르고 단면선을 두 번 누르면 단면 탭이 열립니다.</p><figure><div class="window dark"><img src="../assets/manual/cad/ko/g-bim-section.webp" loading="lazy" width="1600" height="1004" alt="단면선을 두 번 눌러 연 단면 뷰"></div></figure></li>
+            </ol>
+            <div class="tbl">
+              <table>
+                <thead><tr><th>여기서 쓴 명령</th><th>쓰는 법</th></tr></thead>
+                <tbody>
+                  <tr><td>벽 <kbd>WA</kbd></td><td>벽의 시작점을 누릅니다 → 다음 점을 누릅니다 — 방향을 잡고 길이를 쳐도 됩니다 → 이어서 그리다가 Enter 로 끝냅니다</td></tr>
+                  <tr><td>문 <kbd>DR</kbd></td><td>문을 낼 벽 위의 자리를 누릅니다 → 다른 자리도 잇달아 누릅니다 → Enter 로 끝냅니다</td></tr>
+                  <tr><td>창 <kbd>WN</kbd></td><td>창을 낼 벽 위의 자리를 누릅니다 → 다른 자리도 잇달아 누릅니다 → Enter 로 끝냅니다</td></tr>
+                  <tr><td>슬래브 <kbd>FL</kbd></td><td>'벽 외곽' 옵션을 고르면 벽을 따라 바로 생깁니다 → 직접 그리려면 윤곽의 점을 누르고 첫 점을 다시 누릅니다 → Enter 를 누르면 슬래브가 생깁니다</td></tr>
+                  <tr><td>지붕 <kbd>RF</kbd></td><td>'벽 외곽' 옵션을 고르면 벽을 따라 바로 생깁니다 → 직접 그리려면 윤곽의 점을 누르고 첫 점을 다시 누릅니다 → Enter 를 누르면 지붕이 생깁니다</td></tr>
+                  <tr><td>실 <kbd>RM</kbd></td><td>'이름' 옵션으로 실 이름을 정합니다 → 실이 될 칸의 안쪽을 누릅니다 — 면적이 함께 나옵니다 → Enter 로 끝냅니다</td></tr>
+                  <tr><td>단면 뷰 <kbd>VSE</kbd></td><td>단면선의 시작점을 누릅니다 → 끝점을 누릅니다 — 보는 쪽은 옵션으로 바꿉니다 → 그은 단면선을 두 번 누르면 단면 뷰가 열립니다</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="g-tips"><b>알아 두면 좋은 것</b><ul><li>뷰 탭 옆의 <b>+</b>로 다른 층 평면 · 단면 · 입면 · 일람표를 탭으로 엽니다.</li><li>벽을 누르면 길이와 이웃까지의 거리가 숫자로 뜹니다. 숫자를 눌러 값을 치면 벽이 옮겨 가고 이어진 벽 · 실 · 치수가 따라옵니다.</li><li>도구는 왼쪽 도구 줄의 버튼으로도 듭니다. 이름을 모르면 <kbd>⌘K</kbd>(<kbd>Ctrl+K</kbd>)에서 찾습니다.</li></ul></div>
+          </article>
+          <article class="guide" id="g-mix" data-script="flow_manual_04_mass_to_bim" data-digest="53f2e8267491">
+            <div class="g-kicker">섞어서</div>
+            <h3>3D 덩어리를 건물로 바꾸고 평면에 치수 넣기</h3>
+            <p class="g-lead">3D로 형태를 먼저 잡고, 그것을 벽 · 바닥 · 지붕으로 바꾼 뒤 평면에서 치수를 넣습니다. 모델은 하나이고, 어디서 만들든 같은 모델에 쌓입니다.</p>
+            <ol class="g-steps">
+              <li data-mark="시작"><p>시작 화면의 <b>빈 3D 모델</b>을 누릅니다. ‘무엇을 하시나요?’가 보이면 먼저 <b>3D 모델</b>을 고릅니다.</p></li>
+              <li data-mark="덩어리"><p><kbd>R</kbd>을 누르고 바닥의 원점을 누른 뒤 <kbd>8000,6000</kbd>을 치고 <kbd>Enter</kbd>를 누릅니다. <kbd>P</kbd>를 누르고 그 면을 누른 뒤 포인터를 위로 올려 <kbd>6600</kbd>을 치고 <kbd>Enter</kbd>를 누르면 두 층 높이의 덩어리가 됩니다. <kbd>Space</kbd>로 도구를 놓습니다.</p><figure><div class="window dark"><img src="../assets/manual/cad/ko/g-mix-mass.webp" loading="lazy" width="1600" height="1004" alt="8 × 6 m 바닥을 6.6 m 밀어 올린 덩어리"></div></figure></li>
+              <li data-mark="BIM"><p>덩어리의 면을 빠르게 세 번 눌러 모두 선택합니다. <kbd>⌘K</kbd>(<kbd>Ctrl+K</kbd>)를 누르고 <kbd>BIM으로 변환</kbd>을 친 뒤 <kbd>Enter</kbd>를 누릅니다. 층 높이를 물으면 <kbd>Enter</kbd>로 권한 값 3300을 받습니다. 층마다 벽과 바닥이, 맨 위에 지붕이 생깁니다. <kbd>Space</kbd>로 선택 도구로 돌아갑니다.</p><figure><div class="window dark"><img src="../assets/manual/cad/ko/g-mix-bim.webp" loading="lazy" width="1600" height="1004" alt="덩어리가 두 층의 벽 · 바닥 · 지붕으로 바뀐 3D 화면"></div></figure></li>
+              <li data-mark="평면"><p><kbd>⌘K</kbd>(<kbd>Ctrl+K</kbd>)를 누르고 <kbd>평면 뷰</kbd>를 친 뒤 <kbd>Enter</kbd>를 누르면 1F 평면 탭이 열립니다.</p></li>
+              <li data-mark="치수"><p><kbd>⌘K</kbd>(<kbd>Ctrl+K</kbd>)를 누르고 <kbd>치수</kbd>를 친 뒤 <kbd>Enter</kbd>를 누릅니다. 아래쪽 벽의 바깥면을 누르고, 치수선이 놓일 자리를 누르면 8000이 재어집니다. <kbd>Esc</kbd>로 끝냅니다.</p><figure><div class="window dark"><img src="../assets/manual/cad/ko/g-mix-dim.webp" loading="lazy" width="1600" height="1004" alt="1F 평면에서 아래 벽 바깥면을 재어 넣은 8000 치수"></div></figure></li>
+            </ol>
+            <div class="tbl">
+              <table>
+                <thead><tr><th>여기서 쓴 명령</th><th>쓰는 법</th></tr></thead>
+                <tbody>
+                  <tr><td>사각형 <kbd>R</kbd></td><td>첫 구석을 누릅니다 → 맞은편 구석을 누릅니다 — 가로,세로 를 쳐서 Enter 도 됩니다 → 닫힌 사각형은 바로 면이 됩니다</td></tr>
+                  <tr><td>밀기·당기기 <kbd>P</kbd></td><td>밀거나 당길 면을 누릅니다 → 움직여 누르거나 거리를 치고 Enter 를 누릅니다 → 곧바로 거리를 다시 치면 방금 값이 고쳐집니다</td></tr>
+                  <tr><td>BIM으로 변환</td><td>바꿀 입체를 고르고 Enter 를 누릅니다 → 층 높이를 치고 Enter 를 누릅니다 — Enter 만 누르면 권한 값입니다 → 원본은 매스 레이어로 옮겨 숨깁니다 — '원본 남김'은 그대로 둡니다</td></tr>
+                  <tr><td>치수</td><td>잴 선이나 벽면을 누릅니다 — 두 점을 차례로 눌러도 됩니다 → 치수선이 놓일 자리를 누릅니다 → 이어서 다른 곳을 재고 Enter 로 끝냅니다</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="g-tips"><b>알아 두면 좋은 것</b><ul><li>바꾼 뒤 원래 덩어리는 매스 레이어에 숨겨 둡니다. <kbd>⌘K</kbd>(<kbd>Ctrl+K</kbd>)에서 <kbd>매스 켜고 끄기</kbd>로 다시 봅니다.</li><li>평면에 넣은 치수와 선은 그 뷰에만 속하고, 벽을 옮기면 벽면에 붙은 치수가 따라옵니다.</li><li>2D로 시작해도 됩니다. 2D 도면 · 3D 모델 · 건물 모델은 한 파일 안에서 오갑니다.</li></ul></div>
+          </article>
+        </section>
+
+        <section>
+          <h2 id="assistant">하이퍼 AI 켜기</h2>
+          <p>AI는 편한 길로 씁니다. 앱 안의 하이퍼 AI는 로그인하고 내 API 키(Claude · GPT · Gemini 가운데 하나)를 넣어 씁니다. 키 없이 쓰려면 Claude 같은 밖의 AI를 연결 도구(MCP)로 붙입니다(아래 'AI 에이전트 연결'). 하이퍼 AI는 모델을 읽고, 말로 시킨 일을 보라색 제안으로 냅니다.</p>
+          <ol class="g-steps">
+            <li data-script="fixF2_05_signed_out_free_ai_panel"><p>위 막대의 AI 버튼을 누르면 오른쪽에 <b>하이퍼 AI</b> 창이 열립니다. 맨 위 카드가 두 길을 보입니다. <b>내 API 키</b> 아래의 <b>카카오 로그인</b>, <b>Apple로 로그인</b>, <b>Google 계정으로 로그인</b> 가운데 하나로 로그인합니다.</p><figure><div class="window dark"><img src="../assets/manual/cad/ko/ai-login.webp" loading="lazy" width="1184" height="1085" alt="하이퍼 AI 창. &#x27;AI는 편한 길로 쓰세요.&#x27; 카드에 내 API 키와 로그인 버튼 셋, 밖의 AI와 연결 설정 복사 버튼이 있다"></div><figcaption>로그인하기 전의 하이퍼 AI 창. AI는 두 길로 씁니다.</figcaption></figure></li>
+            <li><p>로그인하면 창 맨 위에 <b>내 AI 키</b> 카드가 나옵니다. <b>Claude</b> · <b>GPT</b> · <b>Gemini</b> 가운데 키를 가진 회사를 고르고, 그 회사에서 만든 API 키를 두 줄 칸에 붙여 넣은 뒤(<b>붙여넣기</b> 버튼으로도 넣습니다) <b>저장</b>을 누릅니다. 붙여 넣은 키의 앞부분(<kbd>sk-ant-</kbd> · <kbd>sk-</kbd> · <kbd>AIza</kbd>)으로 회사를 알아봅니다. 키가 아직 없으면 <b>키 만들기</b>가 그 회사의 키 화면을 엽니다. 키는 이 컴퓨터의 키체인에만 저장되어 다음부터는 다시 넣지 않습니다. 저장하면 그 키로 쓸 수 있는 모델 목록을 받아 오고, 카드의 <b>모델</b>에서 고릅니다. 회사를 바꾸면 대화를 새로 시작합니다(1.4.0부터).</p><figure><div class="window dark"><img src="../assets/manual/cad/ko/ai-key.webp" loading="lazy" width="1184" height="827" alt="로그인한 뒤의 하이퍼 AI 창. 맨 위 내 AI 키 카드에 Claude · GPT · Gemini 고르기, 두 줄 키 칸, 붙여넣기 · 저장 버튼이 있다"></div><figcaption>로그인한 뒤. 내 AI 키 카드에 키를 넣습니다.</figcaption></figure></li>
+            <li><p>창 아래 칸에 할 일을 말로 적고 <b>보내기</b>를 누릅니다. AI가 만든 것은 보라색 제안으로 화면에 놓이고, 뷰 아래 가운데의 제안 카드에 몇 개가 들어오는지와 점검 결과가 보입니다. <b>수락</b>을 눌러야 모델이 바뀌고, <b>거부</b>를 누르면 사라집니다. 이미 있는 것을 고치거나 옮기거나 지운 것도 제안이고, 거부하면 고치기 전 그대로 돌아옵니다(1.3.12부터).</p><figure><div class="window dark shot-ex"><span class="shot-tag">예시 장면</span><img src="../assets/manual/cad/ko/ai-proposal.webp" loading="lazy" width="1600" height="1004" alt="옥상에 태양광 패널을 놓아 달라는 말에 AI가 패널 104장을 보라색 제안으로 놓은 화면. 뷰 아래 가운데의 제안 카드에 수락과 거부 버튼이 있다"></div><figcaption>말로 시키면 결과가 보라색 제안으로 남습니다. 미리 짠 대화로 찍은 예시 장면입니다.</figcaption></figure></li>
+          </ol>
+          <div class="g-tips"><b>알아 두면 좋은 것</b><ul><li>하이퍼 AI는 내 키로 그 AI 회사(Anthropic · OpenAI · Google)에 바로 보냅니다. 밖의 AI(MCP)로는 키 없이 씁니다.</li><li>치는 대신 말해도 됩니다. <b>보내기</b> 옆의 마이크나 <kbd>⌘⇧D</kbd>(윈도우 <kbd>Ctrl+Shift+D</kbd>)를 누르고 말한 뒤 <kbd>Enter</kbd>를 누르면 보냅니다. 마이크를 다시 누르면 글만 남고, <kbd>Esc</kbd>는 버립니다. 맥에서는 소리를 컴퓨터 안에서 글로 바꾸고 밖으로 보내지 않습니다. 윈도우에서는 윈도우의 음성 입력(<kbd>Win+H</kbd>)이 켜집니다.</li><li>AI 답은 틀릴 수 있으니 확인하고 수락합니다.</li><li>로그인은 하이퍼세븐 오피스와 같은 계정을 씁니다.</li></ul></div>
+        </section>
+
+        <section>
+          <h2 id="agents">AI 에이전트 연결 (MCP)</h2>
+          <p>앱 안에 MCP 서버가 들어 있어 따로 설치할 것이 없습니다. Claude Code · Claude Desktop 같은 AI 에이전트를 붙이면, 에이전트가 열려 있는 문서를 읽고 함께 고칩니다.</p>
+          <h3>붙이기</h3>
+          <p>하이퍼 AI 창의 <b>다른 AI 앱 연결</b>(또는 <b>연결 방법</b>)에서 <b>Codex에 연결</b>·<b>Claude Code에 연결</b>을 한 번 누르면 터미널 없이 붙습니다(1.3.12부터, 그 앱이 이 컴퓨터에 있을 때). 누르면 먼저 무엇을 바꾸는지 보이고, <b>설정에 넣기</b>를 눌러야 바뀝니다. 넣은 뒤에는 <b>실행 취소</b>로 뺍니다. Codex는 설정 파일(~/.codex/config.toml) 끝에 세 줄을 더하고 고치기 전 사본을 남기며, Claude Code는 Claude Code 자신의 명령(<code>claude mcp add --scope user</code>)으로 넣습니다. 붙인 뒤에는 "하이퍼세븐 캐드로 모델링해서 디자인해"처럼 말로 시킵니다.</p>
+          <p>이 컴퓨터에 Claude Code나 Codex가 있으면 앱이 오른쪽 아래에서 연결할지 한 번 묻습니다(1.8.1부터). <b>연결</b>을 누르면 설정과 함께 사용법(스킬) 글도 들어가, 에이전트가 단위와 명령을 찾아 헤매지 않습니다. 묻는 카드를 닫아도 위의 단추로 언제든 연결합니다.</p>
+          <p>터미널로 넣으려면, 맥의 Claude Code는 아래 한 줄을 한 번 실행합니다.</p>
+          <pre class="code">claude mcp add hyperseven-cad -- "/Applications/HyperSeven CAD.app/Contents/MacOS/supercad" mcp</pre>
+          <ul>
+            <li><b>Claude Desktop</b> — 이 컴퓨터에 Claude 데스크톱이 있으면 하이퍼 AI 창의 카드에서 <b>밖의 AI</b> 아래 <b>Claude 데스크톱에 연결</b>을 한 번 누릅니다(1.3.11부터). Claude의 설정 파일에 이 앱 한 줄만 들어가고 다른 서버는 그대로이며, 고치기 전 설정은 같은 폴더에 사본으로 남습니다. Claude를 완전히 끈 뒤 다시 켜면 붙습니다. 손으로 넣으려면 <b>연결 설정 복사</b>를 눌러 Claude 데스크톱의 설정 › 개발자 › 구성 편집에 붙여 넣습니다.</li>
+            <li><b>Codex</b> — Codex(앱·명령줄·IDE가 같은 설정을 씁니다)는 터미널에서 같은 꼴의 한 줄을 한 번 실행합니다: <code>codex mcp add hyperseven-cad -- "/Applications/HyperSeven CAD.app/Contents/MacOS/supercad" mcp</code>. 하이퍼 AI 창의 <b>다른 AI 앱 연결</b>에 이 컴퓨터에 맞는 줄과 <b>복사</b>가 있습니다(1.3.11부터).</li>
+            <li><b>윈도우의 Claude Code</b> — 같은 자리의 <b>다른 AI 앱 연결</b>을 누르면 이 컴퓨터에 맞는 명령이 나옵니다. <b>복사</b>로 복사해 터미널에 붙여 넣습니다. 로그인한 뒤에는 창 위쪽의 <b>연결 방법</b>에 같은 것이 있습니다.</li>
+          </ul>
+          <p>밖의 AI는 하이퍼세븐 로그인도 API 키도 없이 붙습니다.</p>
+          <h3>제안으로 남습니다</h3>
+          <p>앱 창이 열려 있으면 에이전트는 사람이 보는 그 문서를 함께 고칩니다. 에이전트가 만든 것은 보라색 제안으로 남고, 사람이 <b>수락</b>하거나 <b>거부</b>합니다. 이미 있는 것을 고치거나 옮기거나 지운 것도 제안입니다(1.3.12부터). 고친 것은 바뀐 모습이 보라로, 고치기 전 모습이 흐린 보라로 겹쳐 보이고, 뷰 아래 가운데의 제안 카드에 '폭 1200 mm → 1800 mm'처럼 무엇이 바뀌는지 나옵니다. 지울 것은 반투명 보라로 남아 수락해야 지워집니다. 거부하면 고치기 전 그대로 돌아옵니다. 하이퍼 AI 창 위쪽의 초록 점은 바깥 AI가 이 창에 붙을 수 있다는 표시입니다.</p>
+        </section>
+
+        <section>
+          <h2 id="report">의견 보내기</h2>
+          <p>개선할 점 · 기능 제안 · 버그를 그 자리에서 짧게 적어 보냅니다. 보내주시면 다음 버전에 반영됩니다.</p>
+          <ol>
+            <li>위 막대 오른쪽 끝의 <b>말풍선</b>을 누릅니다(<kbd>⌘⇧F</kbd>, 윈도우 <kbd>Ctrl+Shift+F</kbd>, <span class="menu">도움말 › 의견 보내기…</span>, 또는 <kbd>⌘K</kbd>에서 ‘의견 보내기’).</li>
+            <li>종류(<b>개선</b> · <b>기능 제안</b> · <b>버그</b>)를 고르고 한 칸에 적은 뒤 <b>보내기</b>를 누릅니다. 지금 화면 그림을 함께 보내려면 체크합니다(체크하면 미리 보입니다). 답을 받고 싶으면 메일을 적습니다(선택).</li>
+            <li><b>접수 번호</b>가 나옵니다. 인터넷이 없으면 이 컴퓨터에 모아 두었다가 다음에 앱을 열 때 보냅니다. 반영하면 다음에 앱을 열 때 알려 드립니다.</li>
+          </ol>
+          <p>버전 · 운영체제 · 작업 공간 · 도구 · 최근 명령 · 마지막 메시지 · 오류가 함께 갑니다. 도면 파일은 보내지 않습니다. 인스타그램 DM과 홈페이지로도 받습니다(창 아래 링크). 오류와 막힌 순간을 도면 파일 없이 알리는 자동 알림은 <span class="menu">설정 › 일반</span>에서 끌 수 있습니다.</p>
+        </section>
+
+        <section>
+          <h2 id="keys">단축키</h2>
+          <p>아래는 어느 키·마우스 방식에서나 같은 키입니다. 맥 키를 먼저 적고 윈도우 키를 괄호에 적었습니다. 도구를 드는 글자는 방식마다 다르고, <a href="#start">키·마우스 방식 고르기</a>에 있습니다.</p>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>기능</th><th>키</th></tr></thead>
+              <tbody>
+                <tr><td>찾기</td><td><kbd>⌘K</kbd> (<kbd>Ctrl+K</kbd>)</td></tr>
+                <tr><td>명령 도움말</td><td><kbd>F1</kbd></td></tr>
+                <tr><td>새로 만들기 · 열기</td><td><kbd>⌘N</kbd> · <kbd>⌘O</kbd> (<kbd>Ctrl+N</kbd> · <kbd>Ctrl+O</kbd>)</td></tr>
+                <tr><td>저장 · 다른 이름으로 저장</td><td><kbd>⌘S</kbd> · <kbd>⇧⌘S</kbd> (<kbd>Ctrl+S</kbd> · <kbd>Ctrl+Shift+S</kbd>)</td></tr>
+                <tr><td>내보내기 · 출력</td><td><kbd>⇧⌘E</kbd> · <kbd>⌘P</kbd> (<kbd>Ctrl+Shift+E</kbd> · <kbd>Ctrl+P</kbd>)</td></tr>
+                <tr><td>되돌리기</td><td><kbd>⌘Z</kbd> (<kbd>Ctrl+Z</kbd>)</td></tr>
+                <tr><td>탭 닫기</td><td><kbd>⌘W</kbd> (<kbd>Ctrl+W</kbd>)</td></tr>
+                <tr><td>열린 문서 사이 오가기(앞 · 다음)</td><td><kbd>⇧⌘[</kbd> · <kbd>⇧⌘]</kbd> (<kbd>Ctrl+Shift+[</kbd> · <kbd>Ctrl+Shift+]</kbd>)</td></tr>
+                <tr><td>설정</td><td><kbd>⌘,</kbd> (<kbd>Ctrl+,</kbd>)</td></tr>
+                <tr><td>집중 모드</td><td><kbd>⌘0</kbd> (<kbd>Ctrl+0</kbd>)</td></tr>
+                <tr><td>의견 보내기</td><td><kbd>⌘⇧F</kbd> (<kbd>Ctrl+Shift+F</kbd>)</td></tr>
+                <tr><td>말로 적기(하이퍼 AI)</td><td><kbd>⌘⇧D</kbd> (<kbd>Ctrl+Shift+D</kbd>)</td></tr>
+                <tr><td>확정 · 한 단계 뒤로</td><td><kbd>Enter</kbd> · <kbd>Esc</kbd></td></tr>
+                <tr><td>기준 축에 묶기(선 · 이동 · 복사) · 3D에서 회전축 고르기</td><td><kbd>→</kbd> X · <kbd>←</kbd> Y · <kbd>↑</kbd> Z(3D) · <kbd>↓</kbd> 풀기</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>마우스와 트랙패드</h3>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>손</th><th>하는 일</th></tr></thead>
+              <tbody>
+                <tr><td>굴리기 (휠 · 트랙패드 두 손가락)</td><td>포인터 자리로 확대 · 축소</td></tr>
+                <tr><td>오른쪽 끌기</td><td>3D에서는 어느 방식에서나 돌려 보기(1.4.0부터), 평면 · 2D에서는 이동</td></tr>
+                <tr><td><kbd>Shift</kbd> + 오른쪽 끌기</td><td>3D에서 이동</td></tr>
+                <tr><td>가운데 끌기 (휠을 누른 채)</td><td>3D에서 명령형 · 두 글자형은 이동, 한 글자형 · 곡면형은 돌려 보기(<kbd>Shift</kbd>를 누르면 서로 바뀝니다). 평면 · 2D에서는 이동</td></tr>
+                <tr><td>빈 곳 왼쪽 끌기</td><td>상자로 선택 — 왼쪽에서 오른쪽은 안에 든 것만, 오른쪽에서 왼쪽은 걸친 것까지</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section>
+          <h2 id="next">이어서 나올 것</h2>
+          <div class="callout blue"><p>명령마다의 쓰는 법을 모은 명령 찾아보기와 도면 세트 · 출력 · 파일 주고받기를 다루는 긴 글이 이어서 나옵니다. 그때까지는 쓰는 중에 <kbd>F1</kbd>, 이름을 모르면 <kbd>⌘K</kbd>(<kbd>Ctrl+K</kbd>)가 가장 빠릅니다. 기능 소개는 <a href="cad.html">캐드</a> 쪽에 있습니다.</p></div>
+        </section>
+      </article>
+    </div>
+  </main>
+
+
+  <footer id="footer">
+    <div class="wrap">
+      <div>
+        <a class="brand" href="index.html"><svg class="logo" role="img" aria-label="HyperSeven Labs" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 871 94.2" width="871" height="94.2" data-hs7="still"><g class="hs7" transform="translate(0 0) scale(1.03975)" data-front="#111318" data-back="#F2481D"><path class="hs7-front" d="M0 0L58 0L50.36 18L0 18Z" fill="#111318"/><path class="hs7-stem" d="M58 0L69.91 18L48.69 68L29.14 68Z" fill="#F2481D"/></g><path transform="translate(84.29 70.7)" fill="#111318" d="M5.37 0H21.97V-28.61H50.39V0H66.99V-70.7H50.39V-42.19H21.97V-70.7H5.37Z M84.01 19.92C96.41 19.92 102.46 13.87 105.39 5.18L125.51 -53.03H108.13L98.07 -14.94H97.48L87.42 -53.03H70.24L89.09 1.86L88.5 3.52C87.03 7.03 84.98 7.32 82.25 7.32C80.3 7.32 77.95 7.32 75.8 7.13V19.63C77.95 19.82 80.88 19.92 84.01 19.92Z M128.86 19.92H145.36V-8.59H145.75C147.8 -3.81 152.49 0.78 160.69 0.78C172.41 0.78 181.89 -8.5 181.89 -26.46C181.89 -45.12 171.93 -53.71 160.69 -53.71C152.3 -53.71 147.71 -48.73 145.75 -43.95H145.17V-53.03H128.86ZM144.97 -26.56C144.97 -35.35 148.68 -40.82 155.03 -40.82C161.48 -40.82 164.99 -35.16 164.99 -26.56C164.99 -17.77 161.48 -12.11 155.03 -12.11C148.68 -12.11 144.97 -17.77 144.97 -26.56Z M213.48 0.98C227.25 0.98 236.34 -5.66 238.29 -16.02H222.96C221.59 -12.89 218.27 -10.94 213.78 -10.94C207.14 -10.94 202.94 -15.33 202.94 -22.17V-22.46H238.48V-26.66C238.48 -44.24 227.74 -53.71 212.9 -53.71C196.98 -53.71 186.73 -42.68 186.73 -26.27C186.73 -9.38 196.88 0.98 213.48 0.98ZM202.94 -32.13C203.18 -37.65 207.43 -41.8 213.29 -41.8C218.95 -41.8 223.05 -37.79 223.15 -32.13Z M245.18 0H261.68V-29C261.68 -35.35 266.18 -39.65 272.33 -39.65C274.38 -39.65 277.31 -39.36 278.87 -38.87V-53.22C277.5 -53.52 275.75 -53.81 274.18 -53.81C268.32 -53.81 263.64 -50.39 261.68 -43.46H261.2V-53.03H245.18Z M321.79 -49.71H337.81C337.61 -62.79 327.16 -71.68 310.86 -71.68C294.84 -71.68 283.22 -62.89 283.32 -49.8C283.32 -39.16 290.74 -33.11 302.95 -30.27L310.37 -28.52C318.18 -26.76 321.79 -24.61 321.89 -20.51C321.79 -16.02 317.59 -12.89 310.56 -12.89C302.95 -12.89 297.87 -16.41 297.48 -23.24H281.46C281.75 -7.03 293.18 0.98 310.76 0.98C328.34 0.98 338.69 -7.13 338.79 -20.51C338.69 -31.84 330.78 -38.57 317.2 -41.6L311.05 -43.07C304.7 -44.43 300.41 -46.58 300.5 -50.98C300.6 -54.98 304.02 -57.91 310.76 -57.91C317.59 -57.91 321.4 -54.88 321.79 -49.71Z M369.59 0.98C383.36 0.98 392.44 -5.66 394.39 -16.02H379.06C377.69 -12.89 374.37 -10.94 369.88 -10.94C363.24 -10.94 359.04 -15.33 359.04 -22.17V-22.46H394.59V-26.66C394.59 -44.24 383.85 -53.71 369 -53.71C353.09 -53.71 342.83 -42.68 342.83 -26.27C342.83 -9.38 352.99 0.98 369.59 0.98ZM359.04 -32.13C359.29 -37.65 363.53 -41.8 369.39 -41.8C375.06 -41.8 379.16 -37.79 379.26 -32.13Z M451.16 -53.03H433.78L423.82 -16.21H423.23L413.17 -53.03H395.89L414.05 0H432.9Z M479.21 0.98C492.98 0.98 502.07 -5.66 504.02 -16.02H488.69C487.32 -12.89 484 -10.94 479.51 -10.94C472.87 -10.94 468.67 -15.33 468.67 -22.17V-22.46H504.21V-26.66C504.21 -44.24 493.47 -53.71 478.63 -53.71C462.71 -53.71 452.46 -42.68 452.46 -26.27C452.46 -9.38 462.61 0.98 479.21 0.98ZM468.67 -32.13C468.91 -37.65 473.16 -41.8 479.02 -41.8C484.68 -41.8 488.78 -37.79 488.88 -32.13Z M527.41 -30.37C527.41 -36.52 531.03 -40.23 536.5 -40.23C541.96 -40.23 545.19 -36.62 545.19 -30.66V0H561.59V-33.79C561.69 -45.8 554.37 -53.71 543.23 -53.71C535.42 -53.71 529.56 -49.8 527.12 -43.36H526.54V-53.03H510.91V0H527.41Z"/><path transform="translate(662.49 70.7)" fill="#111318" d="M8.4 0H48.83V-6.25H15.33V-70.7H8.4Z M57.51 -14.84C57.51 -4.59 65.33 1.17 75 1.17C83.88 1.17 89.16 -3.61 91.3 -8.2H91.69V0H98.34V-35.84C98.34 -50.39 87.1 -53.81 79.19 -53.81C68.16 -53.81 60.05 -48.24 58.98 -39.84H65.91C67.18 -44.63 71.87 -47.85 78.8 -47.85C87.1 -47.85 91.69 -43.55 91.69 -36.43V-31.45C89.16 -31.3 80.56 -30.81 77.05 -30.57C66.21 -29.69 57.51 -25.59 57.51 -14.84ZM64.16 -14.55C64.16 -20.61 68.65 -24.22 78.02 -24.9L91.69 -25.88V-20.21C91.69 -11.82 85.74 -4.79 75.97 -4.79C69.14 -4.79 64.16 -8.3 64.16 -14.55Z M114.36 0H120.81V-9.57H121.59C123.74 -4.98 128.03 1.07 137.7 1.07C150.79 1.07 159.67 -9.86 159.67 -26.37C159.67 -42.87 150.69 -53.81 137.6 -53.81C127.84 -53.81 123.64 -47.66 121.59 -43.16H121V-70.7H114.36ZM120.9 -26.46C120.9 -38.96 126.66 -47.75 136.82 -47.75C147.37 -47.75 152.93 -38.48 152.93 -26.46C152.93 -14.36 147.27 -4.88 136.82 -4.88C126.76 -4.88 120.9 -13.87 120.9 -26.46Z M201.19 -39.84H207.83C206.65 -48.14 200.01 -53.71 189.56 -53.81C178.43 -53.81 170.81 -47.46 170.81 -38.67C170.81 -31.64 175.6 -26.66 184.49 -24.61L192.59 -22.66C198.84 -21.19 201.77 -18.26 201.77 -14.06C201.77 -8.4 196.6 -4.79 188.59 -4.79C181.36 -4.79 177.06 -7.71 175.99 -13.48H169.06C170.42 -4.1 177.36 1.07 188.69 1.07C201.19 1.07 208.51 -5.37 208.51 -14.45C208.51 -21.58 204.12 -26.27 195.13 -28.52L187.03 -30.47C180.58 -32.03 177.55 -34.86 177.55 -38.96C177.55 -44.14 182.44 -48.05 189.56 -47.95C196.11 -47.95 200.01 -44.82 201.19 -39.84Z"/></svg></a>
+        <p class="tagline">글짓기부터 집짓기까지.</p>
+        <p class="social"><span>소식</span><a href="https://x.com/hypersevenlabs" target="_blank" rel="noopener">X</a><a href="https://www.instagram.com/hypersevenlabs/" target="_blank" rel="noopener">Instagram</a><a href="https://www.threads.com/@hypersevenlabs" target="_blank" rel="noopener">Threads</a><a href="https://www.youtube.com/@hypersevenlabs" target="_blank" rel="noopener">YouTube</a></p>
+        <p class="seven-mail mail-only"><img src="../assets/seven/letter.webp" alt="" width="44" height="44" loading="lazy" /><span>쓰다 걸린 그 한 줄, 세븐이 연구소로 날라 올게요. <a data-email href="#"></a></span></p>
+        <p class="legal">본 제품은 한글과컴퓨터의 한글 문서 파일(.hwp) 공개 문서를 참고하여 개발하였습니다. ‘한글’과 ‘HWP’는 한글과컴퓨터의 상표입니다.</p>
+        <p class="legal">하이퍼세븐랩스 (HyperSeven Labs) · hypersevenlabs@gmail.com</p>
+        <p class="legal">© 2027 하이퍼세븐랩스 · 하이퍼세븐은 하이퍼세븐랩스의 제품입니다.</p>
+      </div>
+      <div class="cols">
+        <div>
+          <h4>제품</h4>
+          <ul>
+            <li><a href="cad.html">하이퍼세븐 캐드</a></li>
+            <li><a href="office.html">하이퍼세븐 오피스</a></li>
+            <li><a href="studio.html">하이퍼세븐 스튜디오</a></li>
+            <li><a href="design.html">하이퍼세븐 디자인</a></li>
+            <li><a href="https://compe.hypersevenlabs.com/ko/">하이퍼세븐 컴페티션</a></li>
+            <li><a href="https://cherrysette.com/">체리셋</a></li>
+            <li><a href="dave.html">No Way Out, Dave</a></li>
+            <li><a href="summer-creek.html">여름 계곡</a></li>
+            <li><a href="https://house.hypersevenlabs.com/">AI의 집</a></li><li><a href="references.html">레퍼런스 갤러리</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>지원</h4>
+          <ul>
+            <li><a href="download.html">모든 앱 내려받기</a></li>
+            <li><a href="features.html">기능 보기</a></li>
+            <li><a href="notes.html">업데이트 내역</a></li>
+            <li><a href="office.html#faq">자주 묻는 질문</a></li>
+            <li><a href="../llms.txt">AI 에이전트용 안내</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>문의</h4>
+          <ul>
+            <li><a href="business.html">협력과 투자</a></li>
+            <li><a data-contact href="https://github.com/dongyoun/sejong/issues">GitHub에 남기기</a></li>
+            <li class="mail-only"><a data-email href="#">이메일로 연락하기</a></li>
+            <li><a href="terms.html">이용약관</a></li>
+            <li><a href="refund.html">환불 안내</a></li>
+            <li><a href="privacy.html">개인정보 처리방침</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="../assets/site.js?v=242d064257" data-root="../"></script>
+  <script src="../assets/brand/hs7.js?v=53fdd6db13" defer></script>
+  <script src="../assets/seven.js?v=462602d61c" defer></script>
+</body>
+</html>

@@ -98,12 +98,12 @@ Files are never rewritten as a whole, so edits cost few tokens. Example: changin
 
 ## For people
 
-- Website: https://hypersevenlabs.com/en/ · 日本語 https://hypersevenlabs.com/ja/ · 한국어 https://hypersevenlabs.com/
-- HyperSeven CAD: en/cad.html (ja/cad.html · 한국어 cad.html)
-- HyperSeven Studio: en/studio.html (ja/studio.html · 한국어 studio.html)
-- HyperSeven Design: en/design.html (ja/design.html · 한국어 design.html)
-- HyperSeven Office: en/office.html (ja/office.html · 한국어 office.html)
-- Manual: en/manual.html (한국어 manual.html) · Release notes: en/notes.html
+- Website: https://hypersevenlabs.com/en/ · 日本語 https://hypersevenlabs.com/ja/ · 한국어 https://hypersevenlabs.com/ko/
+- HyperSeven CAD: en/cad.html (ja/cad.html · 한국어 ko/cad.html)
+- HyperSeven Studio: en/studio.html (ja/studio.html · 한국어 ko/studio.html)
+- HyperSeven Design: en/design.html (ja/design.html · 한국어 ko/design.html)
+- HyperSeven Office: en/office.html (ja/office.html · 한국어 ko/office.html)
+- Manual: en/manual.html (한국어 ko/manual.html) · Release notes: en/notes.html
 - Release files (version, installers, signatures): latest-cad.json · latest-studio.json · latest-design.json · latest.json (Office)
 
 ## Contact
@@ -129,7 +129,7 @@ Files are never rewritten as a whole, so edits cost few tokens. Example: changin
 - 오피스: 구조(office_outline)를 먼저 읽고 필요한 문단 범위만 읽습니다. 서식은 보내지 않습니다. 새 글은 그 자리의 글자 모양을 따릅니다. 워드 표의 칸을 고쳐도 표 스타일과 열 너비가 남는 것은 앱 3.5.23부터입니다. 3.5.22까지는 표 스타일 연결이 풀리고 열 너비가 고정될 수 있으니 원본과 비교합니다.
   - 앱의 도구 › AI 연결…에서 [연결]을 누르면 이 컴퓨터의 Claude Desktop·Claude Code·Codex에 바로 이어집니다(3.5.21부터). 실제 경로로 채운 명령은 같은 창의 직접 연결하기에 있습니다.
   - AI 도구나 명령줄로 앱을 쓴 날에는 도구마다 하루 한 번 앱의 판·운영체제·받은 곳·쓴 방식·정해 둔 목록의 AI 도구 이름·그날과 그 주와 그 달의 첫 사용인지를 보냅니다(3.5.23부터). 문서 내용과 파일 이름, AI에게 한 말은 보내지 않습니다. 끄려면 빈 파일 ~/.hyperseven/no-count를 만듭니다.
-  - 매뉴얼: https://hypersevenlabs.com/manual#agents
+  - 매뉴얼: https://hypersevenlabs.com/ko/manual#agents
 - 캐드: AI가 만든 요소는 '제안'으로 남고 사람이 확정합니다. 잠근 값은 AI가 바꾸지 않습니다. 정확한 명령은 앱 오른쪽 AI 탭의 '연결 방법'이나 `supercad mcp-config`가 알려 줍니다(윈도우 포함). 다섯 캐드와 작업 15가지를 견준 표: https://hypersevenlabs.com/cad#compare
 - 스튜디오: 곡을 완성된 소리 파일로 내놓지 않고 악기의 음표로 적습니다. 만든 곡은 이용자의 것이고 팔 수 있습니다. 앱에 든 소리 파일 자체를 떼어 소리 모음으로 팔거나 나누어 줄 수는 없습니다.
 - 디자인: `mcp --app`으로 끝내면 앱에 열어 둔 문서에서 함께 일합니다. 바꾸는 것은 제안으로 보이고 사람이 받거나 물리칩니다. INDD는 IDML로 저장해 엽니다.
@@ -137,5 +137,5 @@ Files are never rewritten as a whole, so edits cost few tokens. Example: changin
 
 ## 문의
 
-- 이메일 hypersevenlabs@gmail.com · 협력과 투자 안내 https://hypersevenlabs.com/business
+- 이메일 hypersevenlabs@gmail.com · 협력과 투자 안내 https://hypersevenlabs.com/ko/business
 - 버그와 제안: 앱의 도구 › 문제 알리기, 또는 https://github.com/dongyoun/sejong/issues

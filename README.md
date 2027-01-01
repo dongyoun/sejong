@@ -7,7 +7,7 @@ Desktop software for drawings, documents, page design and music, made by HyperSe
 - **HyperSeven Design** does page layout, drawing and photo editing in one document, and exports print-ready PDF. macOS, Windows, and a command line for Linux.
 - **HyperSeven Office** opens, edits and saves Word (DOCX), Excel (XLSX), PowerPoint (PPTX), PDF and Hangul (HWP, HWPX) files in one app. macOS and Windows.
 
-Downloads and guides: **https://hypersevenlabs.com/en/** · [日本語](https://hypersevenlabs.com/ja/) · [한국어](https://hypersevenlabs.com/)
+Downloads and guides: **https://hypersevenlabs.com/en/** · [日本語](https://hypersevenlabs.com/ja/) · [한국어](https://hypersevenlabs.com/ko/)
 
 ## Connecting an outside AI app (MCP)
 
@@ -40,7 +40,7 @@ It holds the Office installers ([Releases](../../releases)), a copy of the websi
 - **하이퍼세븐 디자인**: 편집 디자인과 드로잉, 사진 보정을 한 문서에서 하고 인쇄용 PDF로 냅니다.
 - **하이퍼세븐 오피스**: 한글(HWP·HWPX)·워드(DOCX)·엑셀(XLSX)·파워포인트(PPTX)·PDF를 한 앱에서 열고, 고치고, 저장합니다.
 
-내려받기와 사용법은 [홈페이지](https://hypersevenlabs.com/)에, 외부 AI 앱을 연결하는 명령은 [llms.txt](https://hypersevenlabs.com/llms.txt)에 있습니다. 버그는 [Issues](../../issues)나 hypersevenlabs@gmail.com으로 알려 주세요. 이 저장소에는 오피스 설치 파일과 홈페이지 사본, 앱이 새 버전을 확인하는 안내문이 있습니다.
+내려받기와 사용법은 [홈페이지](https://hypersevenlabs.com/ko/)에, 외부 AI 앱을 연결하는 명령은 [llms.txt](https://hypersevenlabs.com/llms.txt)에 있습니다. 버그는 [Issues](../../issues)나 hypersevenlabs@gmail.com으로 알려 주세요. 이 저장소에는 오피스 설치 파일과 홈페이지 사본, 앱이 새 버전을 확인하는 안내문이 있습니다.
 
 본 제품은 한글과컴퓨터의 한글 문서 파일(.hwp) 공개 문서를 참고하여 개발하였습니다. ‘한글’과 ‘HWP’는 한글과컴퓨터의 상표이며, 하이퍼세븐은 한글과컴퓨터와 관계가 없습니다. Other product names and file format names belong to their owners.
 
