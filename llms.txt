@@ -18,9 +18,9 @@ Files are never rewritten as a whole, so edits cost few tokens. Example: changin
 - Start here (install, build a house, connect): https://hypersevenlabs.com/cad/agents.md
   - Same guide if that does not open: https://dongyoun.github.io/sejong/cad/agents.md
 - No window needed: `supercad run house.json -o house.sdz -o house.ifc` builds a model from JSON; `supercad sheets house.sdz -o set.pdf` writes the drawing set. macOS, Windows and Linux. The Linux build (x86_64, arm64, glibc 2.28+) is the command line and MCP server without an app window: https://hypersevenlabs.com/latest-cad.json → `linux.x64.tgz` / `linux.arm64.tgz`.
-- With Node.js 18 or later: `npx -y hyperseven-cad run house.json -o house.ifc`. On Linux there is no install step: npm brings the app, about 50 MB the first time. On macOS and Windows install the app first; the same command then finds it — https://www.npmjs.com/package/hyperseven-cad
+- With Node.js 18 or later: `npx -y hyperseven-cad run house.json -o house.ifc`. On Linux there is no install step: npm brings the app, about 60 MB the first time. On macOS and Windows install the app first; the same command then finds it — https://www.npmjs.com/package/hyperseven-cad
 - MCP server, macOS: `claude mcp add hyperseven-cad -- "/Applications/HyperSeven CAD.app/Contents/MacOS/supercad" mcp`
-- The exact command for this computer, Windows included, is in the **AI** tab on the right of the app (with a copy button) or from `supercad mcp-config`.
+- To connect without a terminal, open the Tools menu in the app and choose **Connect Claude or Codex…**. `supercad mcp-config` prints the exact command for this computer, Windows included.
 - When a window is open, the agent works in the window the person is looking at. Without one it runs headless.
   - supercad_command: the same commands a person types
   - supercad_context: what is selected now, and the current level
@@ -28,13 +28,14 @@ Files are never rewritten as a whole, so edits cost few tokens. Example: changin
   - supercad_mark: leaves a mark on screen
   - supercad_ask: asks the person about something it cannot decide, as a card in the window
 - What an agent makes stays a proposal until the person accepts it. Agents do not change locked values.
-- Change a window or door in an IFC file you received, from version 1.8.3: "Change an IFC file you received" in https://hypersevenlabs.com/cad/agents.md
+- Change a window or door in an IFC file you received (update to 2027.0.0 first: older versions could change the thickness of a window): "Change an IFC file you received" in https://hypersevenlabs.com/cad/agents.md
 - Opens and saves DWG, DXF, SKP, 3DM, STEP, IFC (2x3, 4, 4.3), glTF, OBJ and PDF. RVT, RFA and GH are import only.
 - A worked example from one floor plan picture to a BIM draft (picture, SDZ, IFC, drawings): https://hypersevenlabs.com/en/agents#plan
   - Files: https://hypersevenlabs.com/examples/cad/plan/plan.png (same folder: house.sdz, house.ifc, house.json, drawings.pdf)
   - Same files if those do not open: https://dongyoun.github.io/sejong/examples/cad/plan/plan.png
 - Examples and plugin: https://github.com/dongyoun/hyperseven-cad-mcp
-- A 15-task comparison with AutoCAD, SketchUp, Rhino, Revit and Archicad, with an official source for every cell: https://hypersevenlabs.com/en/cad#compare
+- Solids such as brackets, plates and cabinets: make them, then change a hole or an outer size by value: "Change a solid later" in https://hypersevenlabs.com/cad/agents.md
+- A 23-task comparison with AutoCAD, SketchUp, Rhino, Revit, Archicad, SOLIDWORKS and Autodesk Alias, with an official source for every cell: https://hypersevenlabs.com/en/cad#compare
 
 ## Music for agents (Studio)
 

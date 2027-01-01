@@ -71,7 +71,7 @@ if (PV_ON)
   });
 // 받기 쪽(/download)의 '컴퓨터로 보내기': 들어온 꼬리표를 지킨다 (2027-01-01)
 if (TAG)
-  document.querySelectorAll('.dn-send').forEach((box) => {
+  document.querySelectorAll('.dn-send, .get-send').forEach((box) => {
     box.querySelectorAll('[data-share]').forEach((b) => (b.dataset.share += TAG));
     box.querySelectorAll('[data-copy]').forEach((b) => (b.dataset.copy += TAG));
     box.querySelectorAll('code').forEach((c) => (c.textContent += TAG));
@@ -83,6 +83,20 @@ if (!OS && navigator.maxTouchPoints > 0 && navigator.share)
     if (b.previousElementSibling) b.previousElementSibling.hidden = true;
     b.addEventListener('click', () => navigator.share({ title: b.dataset.shareTitle, url: b.dataset.share }).catch(() => {}));
   });
+// 소개 쪽의 '컴퓨터로 보내기' (2027-01-02): 손가락으로 쓰는 기기에서만 보이고, 컴퓨터용 단추를 누르면 받기 대신 이 칸을 먼저 알려 준다. 그대로 받는 길은 칸 안에 둔다
+if (!OS && navigator.maxTouchPoints > 0) {
+  const box = document.querySelector('.get-send');
+  if (box) {
+    box.hidden = false;
+    document.addEventListener('click', (e) => {
+      const a = e.target.closest && e.target.closest('.hero .get-btns a[href]');
+      if (!a || a.getAttribute('href')[0] === '#') return;
+      e.preventDefault(); e.stopPropagation();
+      const any = box.querySelector('.any'); any.href = a.href; any.hidden = false;
+      box.classList.add('on'); box.scrollIntoView({ block: 'center', behavior: 'smooth' });
+    }, true);
+  }
+}
 // 복사 단추: 누르면 data-copy 를 클립보드로, 잠깐 data-done 글로 바꿨다가 되돌린다
 document.querySelectorAll('[data-copy]').forEach((b) =>
   b.addEventListener('click', async () => {
@@ -91,7 +105,7 @@ document.querySelectorAll('[data-copy]').forEach((b) =>
       await navigator.clipboard.writeText(b.dataset.copy);
     } catch {
       // 클립보드를 못 쓰면 주소 글자를 골라 옛 방식으로 복사해 보고, 그것도 안 되면 골라 둔 채로 (직접 복사하게)
-      const code = (b.closest('[data-inapp], .dn-send') || b.parentElement || b).querySelector('code');
+      const code = (b.closest('[data-inapp], .dn-send, .get-send') || b.parentElement || b).querySelector('code');
       if (code) getSelection().selectAllChildren(code);
       let ok = false;
       try {
