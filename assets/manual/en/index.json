@@ -10,8 +10,8 @@
   "guide": "doc-letter",
   "name": "pagenum",
   "file": "doc-letter-pagenum.webp",
-  "w": 452,
-  "h": 260
+  "w": 696,
+  "h": 326
  },
  {
   "guide": "doc-convert",
@@ -25,13 +25,13 @@
   "name": "grid",
   "file": "doc-table-grid.webp",
   "w": 760,
-  "h": 300
+  "h": 306
  },
  {
   "guide": "doc-table",
   "name": "filled",
   "file": "doc-table-filled.webp",
-  "w": 968,
+  "w": 929,
   "h": 260
  },
  {
@@ -45,29 +45,29 @@
   "guide": "doc-ink",
   "name": "pen",
   "file": "doc-ink-pen.webp",
-  "w": 441,
-  "h": 90
+  "w": 400,
+  "h": 102
  },
  {
   "guide": "sheet-sum",
   "name": "list",
   "file": "sheet-sum-list.webp",
   "w": 560,
-  "h": 363
+  "h": 357
  },
  {
   "guide": "sheet-sum",
   "name": "range",
   "file": "sheet-sum-range.webp",
   "w": 560,
-  "h": 183
+  "h": 177
  },
  {
   "guide": "sheet-sum",
   "name": "done",
   "file": "sheet-sum-done.webp",
   "w": 560,
-  "h": 180
+  "h": 168
  },
  {
   "guide": "sheet-chart",
@@ -80,7 +80,7 @@
   "guide": "slide-new",
   "name": "themes",
   "file": "slide-new-themes.webp",
-  "w": 708,
+  "w": 790,
   "h": 748
  },
  {
@@ -101,63 +101,63 @@
   "guide": "pdf-sign",
   "name": "edit",
   "file": "pdf-sign-edit.webp",
-  "w": 569,
-  "h": 134
+  "w": 548,
+  "h": 131
  },
  {
   "guide": "pdf-sign",
   "name": "signature",
   "file": "pdf-sign-signature.webp",
-  "w": 588,
-  "h": 406
+  "w": 655,
+  "h": 447
  },
  {
   "guide": "pdf-sign",
   "name": "signed",
   "file": "pdf-sign-signed.webp",
-  "w": 482,
-  "h": 221
+  "w": 976,
+  "h": 363
+ },
+ {
+  "guide": "ai-mcp",
+  "name": "connect",
+  "file": "ai-mcp-connect.webp",
+  "w": 655,
+  "h": 349
+ },
+ {
+  "guide": "ai-mcp",
+  "name": "result",
+  "file": "ai-mcp-result.webp",
+  "w": 382,
+  "h": 105
+ },
+ {
+  "guide": "report",
+  "name": "dialog",
+  "file": "report-dialog.webp",
+  "w": 610,
+  "h": 482
  },
  {
   "guide": "ai-connect",
   "name": "pane",
   "file": "ai-connect-pane.webp",
   "w": 340,
-  "h": 651
+  "h": 608
  },
  {
   "guide": "ai-connect",
   "name": "setup",
   "file": "ai-connect-setup.webp",
-  "w": 339,
-  "h": 593
+  "w": 323,
+  "h": 358
  },
  {
   "guide": "ai-connect",
   "name": "local",
   "file": "ai-connect-local.webp",
-  "w": 339,
-  "h": 372
- },
- {
-  "guide": "ai-mcp",
-  "name": "connect",
-  "file": "ai-mcp-connect.webp",
-  "w": 588,
-  "h": 318
- },
- {
-  "guide": "ai-mcp",
-  "name": "result",
-  "file": "ai-mcp-result.webp",
-  "w": 597,
-  "h": 142
- },
- {
-  "guide": "report",
-  "name": "dialog",
-  "file": "report-dialog.webp",
-  "w": 548,
-  "h": 462
+  "w": 323,
+  "h": 366
  }
 ]

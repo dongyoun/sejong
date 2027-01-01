@@ -42,6 +42,6 @@ It holds the Office installers ([Releases](../../releases)), a copy of the websi
 
 내려받기와 사용법은 [홈페이지](https://hypersevenlabs.com/ko/)에, 외부 AI 앱을 연결하는 명령은 [llms.txt](https://hypersevenlabs.com/llms.txt)에 있습니다. 버그는 [Issues](../../issues)나 hypersevenlabs@gmail.com으로 알려 주세요. 이 저장소에는 오피스 설치 파일과 홈페이지 사본, 앱이 새 버전을 확인하는 안내문이 있습니다.
 
-본 제품은 한글과컴퓨터의 한글 문서 파일(.hwp) 공개 문서를 참고하여 개발하였습니다. ‘한글’과 ‘HWP’는 한글과컴퓨터의 상표이며, 하이퍼세븐은 한글과컴퓨터와 관계가 없습니다. Other product names and file format names belong to their owners.
+본 제품은 한컴의 HWP 문서 파일(.hwp) 공개 문서를 참고하여 개발하였습니다. ‘한글’과 ‘HWP’는 한컴의 상표이며, 하이퍼세븐은 한컴과 관계가 없습니다. Other product names and file format names belong to their owners.
 
 © 2026–2027 HyperSeven Labs (하이퍼세븐랩스)
