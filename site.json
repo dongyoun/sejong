@@ -33,6 +33,7 @@
   ],
   "global": true,
   "webAccount": true,
+  "dayFlags": { "office": "3.5.13", "cad": "1.5.1" },
   "mailLogin": "2027-01-01",
   "verify": {
     "google-site-verification": "wkoWrRZsDibrETesO2gaxx5NlfQxjyRj25LeMOwFz4M",
