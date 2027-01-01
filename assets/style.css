@@ -219,6 +219,7 @@ code {
 .apps-row { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); width: min(1100px, 100% - 40px); margin: 0 auto; padding: 18px 0 24px }
 .top nav .apps-row a { display: grid; justify-items: center; align-content: start; gap: 0; padding: 14px 4px 12px; border-radius: 10px; font-weight: 400; text-align: center; white-space: normal }
 .top nav .apps-row a::after { content: none }
+.apps-all { width: min(1100px, 100% - 40px); margin: 0 auto; padding: 0 0 18px; text-align: center } .top nav .apps-all a { display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border-radius: 8px; font-size: 14px; font-weight: 500; color: #111215 } .top nav .apps-all a::after { content: none }
 .apps-row img { width: 52px; height: 52px; margin-bottom: 11px; border-radius: 22.7%; background: #fff }
 .apps-row img[src*="cherrysette"], .v-tab img[src*="cherrysette"] { box-shadow: 0 0 0 1px rgb(60 20 10 / .1) }
 .apps-row b { color: #111215; font-size: 15px; font-weight: 700; line-height: 1.4; letter-spacing: -.03em }
