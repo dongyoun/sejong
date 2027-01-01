@@ -119,6 +119,17 @@ document.querySelectorAll('.lang-list a[data-l]').forEach((a) =>
   }),
 );
 
+// 아이폰·안드로이드 앱의 '계정 관리'에서 넘어온 탭(#app, 서버 lib/web.js handoffNext): 이 탭에서는 사는 고리와 값 칸을 보이지 않는다 (2027-01-01)
+try {
+  if (location.hash === '#app') {
+    sessionStorage.setItem('hs.site.app', '1');
+    history.replaceState(null, '', location.pathname + location.search);
+  }
+  if (sessionStorage.getItem('hs.site.app') === '1') document.querySelectorAll('a[href*="buy.html"], #price').forEach((a) => (a.closest('#price, .get-note, .dn-pro, li') || a).remove());
+} catch {
+  /* 저장소를 못 쓰면 그대로 */
+}
+
 // 머리글의 제품 메뉴: 바깥을 누르거나 Esc 를 누르거나 초점이 나가면 닫힌다. 스크립트가 없어도 단추를 다시 누르면 닫힌다(details)
 (() => {
   const menu = document.querySelector('.apps');
