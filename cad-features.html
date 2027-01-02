@@ -125,9 +125,10 @@
 
         <section>
           <h2 id="authoring">Workspaces</h2>
-          <p>The same order and groups as <b>All tools</b> in Find (<kbd>⌘K</kbd>). Within a workspace each tool is listed once, and tools whose name or job matches a tool on that workspace's rail are gathered under <b>Other ways</b> at the end. A tool found in several workspaces is listed in each of them.</p>
+          <p>The same families and order as <b>All tools</b> in Find (<kbd>⌘K</kbd>). Within a workspace each tool is listed once, and tools whose name or job matches a tool on that workspace's rail are gathered under <b>Other ways</b> at the end of each family. A tool found in several workspaces is listed in each of them.</p>
           <h3 id="ws-draft">Drawings</h3>
           <p>Draw plan drawings with lines, circles and dimensions, like using a ruler on paper (DWG, DXF)</p>
+          <h4>Draw</h4>
           <div class="tbl">
             <table>
               <thead><tr><th>Draw</th><th>What it does</th></tr></thead>
@@ -137,6 +138,7 @@
                 <tr><td>Rectangle</td><td>Two corners. Fillet, rotation and dimension options</td></tr>
                 <tr><td>Circle</td><td>Center and radius, 3 points, 2 points, tangent</td></tr>
                 <tr><td>Arc</td><td>11 ways to draw</td></tr>
+                <tr><td>Hatch</td><td>Fill a closed curve</td></tr>
                 <tr><td>Ellipse</td><td>Axis and distance. Elliptical arc</td></tr>
                 <tr><td>Polygon</td><td>Inscribed, circumscribed, edge</td></tr>
                 <tr><td>Spline</td><td>Draw a smooth curve through the picked points</td></tr>
@@ -147,26 +149,16 @@
                 <tr><td>Multiline</td><td>A set of parallel lines</td></tr>
                 <tr><td>Revision cloud</td><td>Review mark</td></tr>
                 <tr><td>Wipeout</td><td>Masks what is behind</td></tr>
-              </tbody>
-            </table>
-          </div>
-          <div class="tbl">
-            <table>
-              <thead><tr><th>Annotation</th><th>What it does</th></tr></thead>
-              <tbody>
-                <tr><td>Chain dimension</td><td>Click walls, grids, columns and doors in turn to dimension them in a chain. Follows the elements</td></tr>
-                <tr><td>Dimension</td><td>Click a line or wall face, or pick two points, then click where the dimension line goes</td></tr>
-                <tr><td>Text</td><td>Click a point and type text</td></tr>
-                <tr><td>Leader</td><td>Arrow and text</td></tr>
-                <tr><td>Hatch</td><td>Fill a closed curve</td></tr>
-                <tr><td>Tag</td><td>Attach an element's number beside it. It follows the element</td></tr>
-                <tr><td>Tag all</td><td>Tag the doors and windows on this level</td></tr>
-                <tr><td>Spot elevation</td><td>Shows the height of a slab, roof or section</td></tr>
-                <tr><td>Coordinates</td><td>Shows the N and E values</td></tr>
-                <tr><td>Slope</td><td>Shows the slope of a roof face</td></tr>
-                <tr><td>North arrow</td><td>Place a symbol that points north on the drawing</td></tr>
-                <tr><td>View reference</td><td>Follows the number of the sheet the view is placed on</td></tr>
-                <tr><td>Material tag</td><td>Tag the element you click with its material name, where you place it</td></tr>
+                <tr><td>2D solid</td><td>Draw filled triangles or quadrilaterals</td></tr>
+                <tr><td>Region</td><td>Create regions from closed loops of curves</td></tr>
+                <tr><td>Boundary</td><td>Create a closed polyline around a point inside an area</td></tr>
+                <tr><td>Gradient</td><td>Fill a boundary with a two-color gradient</td></tr>
+                <tr><td>Divide</td><td>Place points that divide the selected curve into equal parts</td></tr>
+                <tr><td>Measure by length</td><td>Place points along the selected curve at a set interval</td></tr>
+                <tr><td>Helix</td><td>Draw a helix from an axis, radius and number of turns</td></tr>
+                <tr><td>Sketch</td><td>Draw freehand lines by dragging</td></tr>
+                <tr><td>Break line</td><td>Draw a break line with a break symbol</td></tr>
+                <tr><td>Tile blocks</td><td>Fill a boundary with a grid of blocks</td></tr>
               </tbody>
             </table>
           </div>
@@ -185,6 +177,7 @@
               </tbody>
             </table>
           </div>
+          <h4>Edit</h4>
           <div class="tbl">
             <table>
               <thead><tr><th>Modify</th><th>What it does</th></tr></thead>
@@ -212,6 +205,19 @@
                 <tr><td>Remove duplicates</td><td>Clean up overlapping lines and identical objects</td></tr>
                 <tr><td>Match properties</td><td>Copy properties from the source</td></tr>
                 <tr><td>Group</td><td>Group as a component</td></tr>
+                <tr><td>Path array</td><td>Array objects along a path curve</td></tr>
+                <tr><td>Reverse direction</td><td>Reverse the direction of lines, polylines, and splines</td></tr>
+                <tr><td>Edit spline</td><td>Edit a spline: open, close, join, or change fit points</td></tr>
+                <tr><td>Edit hatch</td><td>Edit the pattern, scale and angle of a hatch</td></tr>
+                <tr><td>Edit multiline</td><td>Edit multiline crossings, tees, corners and vertices</td></tr>
+                <tr><td>Display order</td><td>Bring the selected objects in front of or behind others</td></tr>
+                <tr><td>Break at point</td><td>Break an object into two at a point</td></tr>
+                <tr><td>Copy inner lines</td><td>Copy objects nested in a block out of it</td></tr>
+                <tr><td>Copy with base point</td><td>Copy the selected objects to the clipboard with a base point</td></tr>
+                <tr><td>Paste in place</td><td>Paste clipboard objects at their original coordinates</td></tr>
+                <tr><td>Properties</td><td>Open the properties panel</td></tr>
+                <tr><td>Properties by layer</td><td>Make object properties follow their layer</td></tr>
+                <tr><td>Ungroup</td><td>Ungroup the selected groups</td></tr>
               </tbody>
             </table>
           </div>
@@ -235,6 +241,107 @@
               </tbody>
             </table>
           </div>
+          <h4>Dimension</h4>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>Dimension</th><th>What it does</th></tr></thead>
+              <tbody>
+                <tr><td>Dimension</td><td>Click a line or wall face, or pick two points, then click where the dimension line goes</td></tr>
+                <tr><td>Chain dimension</td><td>Click walls, grids, columns and doors in turn to dimension them in a chain. Follows the elements</td></tr>
+                <tr><td>Horizontal/vertical dimension</td><td>Dimension the horizontal or vertical distance between two points</td></tr>
+                <tr><td>Aligned dimension</td><td>Dimension the straight distance between two points, along their direction</td></tr>
+                <tr><td>Angular dimension</td><td>Dimension the angle between two lines or of an arc</td></tr>
+                <tr><td>Arc length dimension</td><td>Dimension the length of an arc or arc segment</td></tr>
+                <tr><td>Radius dimension</td><td>Dimension the radius of a circle or arc</td></tr>
+                <tr><td>Diameter dimension</td><td>Dimension the diameter of a circle or arc</td></tr>
+                <tr><td>Jogged dimension</td><td>Place a jogged radius dimension for a distant center</td></tr>
+                <tr><td>Ordinate dimension</td><td>Place an ordinate dimension measuring a point's X or Y</td></tr>
+                <tr><td>Continued dimension</td><td>Add the next dimension continuing from the end of the last one</td></tr>
+                <tr><td>Baseline dimension</td><td>Add the next dimension from the same base point as the last one</td></tr>
+                <tr><td>Quick dimension</td><td>Dimension the selected objects all at once</td></tr>
+                <tr><td>Dimension spacing</td><td>Space parallel dimensions evenly</td></tr>
+                <tr><td>Dimension break</td><td>Break dimension lines where they cross other lines</td></tr>
+                <tr><td>Move dimension text</td><td>Move or rotate dimension text</td></tr>
+                <tr><td>Oblique dimension extension lines</td><td>Slant dimension extension lines to an angle</td></tr>
+                <tr><td>Apply dimension style</td><td>Apply the current dimension style to the selected dimensions</td></tr>
+                <tr><td>Geometric tolerance</td><td>Place a geometric tolerance frame</td></tr>
+                <tr><td>Center mark</td><td>Place an associative center mark on a circle or arc</td></tr>
+                <tr><td>Center</td><td>Draw a centerline between two lines</td></tr>
+                <tr><td>Dimension style</td><td>Open dimension styles to create and edit them</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h4>Text &amp; symbols</h4>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>Annotation</th><th>What it does</th></tr></thead>
+              <tbody>
+                <tr><td>Text</td><td>Click a point and type text</td></tr>
+                <tr><td>Leader</td><td>Arrow and text</td></tr>
+                <tr><td>Tag</td><td>Attach an element's number beside it. It follows the element</td></tr>
+                <tr><td>Tag all</td><td>Tag the doors and windows on this level</td></tr>
+                <tr><td>Spot elevation</td><td>Shows the height of a slab, roof or section</td></tr>
+                <tr><td>Coordinates</td><td>Shows the N and E values</td></tr>
+                <tr><td>Slope</td><td>Shows the slope of a roof face</td></tr>
+                <tr><td>North arrow</td><td>Place a symbol that points north on the drawing</td></tr>
+                <tr><td>View reference</td><td>Follows the number of the sheet the view is placed on</td></tr>
+                <tr><td>Material tag</td><td>Tag the element you click with its material name, where you place it</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>Text · tables</th><th>What it does</th></tr></thead>
+              <tbody>
+                <tr><td>Multiline text</td><td>Write multi-line text in a box set by two corners</td></tr>
+                <tr><td>Edit text</td><td>Edit the text of text objects, dimensions and leaders</td></tr>
+                <tr><td>Text style</td><td>Open text styles to create and edit them</td></tr>
+                <tr><td>Find and replace</td><td>Find and replace in text, dimension text, and table cells</td></tr>
+                <tr><td>Spell check</td><td>Check the spelling of text in the document</td></tr>
+                <tr><td>Text height</td><td>Change the height of the selected text at once</td></tr>
+                <tr><td>Text justification</td><td>Change text justification without moving the text</td></tr>
+                <tr><td>Align text</td><td>Align text objects to a reference text</td></tr>
+                <tr><td>Merge text</td><td>Combine text objects top to bottom into one text block</td></tr>
+                <tr><td>Arc text</td><td>Place text along an arc</td></tr>
+                <tr><td>Mask text</td><td>Mask the area behind text</td></tr>
+                <tr><td>Change case</td><td>Change the case of selected text</td></tr>
+                <tr><td>Field</td><td>Insert a field whose value updates automatically</td></tr>
+                <tr><td>Tables</td><td>Create a table whose cells you fill in later</td></tr>
+                <tr><td>Edit table cell</td><td>Edit the text in a table cell</td></tr>
+                <tr><td>Link table to file</td><td>Open the window for linking tables to CSV or XLSX files</td></tr>
+                <tr><td>Multileader</td><td>Place a multileader starting from arrow, landing or content</td></tr>
+                <tr><td>Align leaders</td><td>Align multileader text along a line</td></tr>
+                <tr><td>Collect leaders</td><td>Gather several leaders into one, joining their text</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h4>Blocks &amp; xrefs</h4>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>Blocks &amp; xrefs</th><th>What it does</th></tr></thead>
+              <tbody>
+                <tr><td>Block definition</td><td>Group the selected objects into a named block</td></tr>
+                <tr><td>Insert block</td><td>Place a block chosen from the block palette on the drawing</td></tr>
+                <tr><td>Export block</td><td>Write a block, the selection, or the whole drawing to its own file</td></tr>
+                <tr><td>Edit block</td><td>Open a block definition for editing</td></tr>
+                <tr><td>Attribute definition</td><td>Define an attribute for a block</td></tr>
+                <tr><td>Attribute values</td><td>Edit the attribute values of a block reference</td></tr>
+                <tr><td>Block attributes</td><td>Show and manage a block's attribute definitions</td></tr>
+                <tr><td>Edit block in place</td><td>Edit a placed block in place and update every instance</td></tr>
+                <tr><td>Replace block</td><td>Replace block references with another block</td></tr>
+                <tr><td>Count blocks</td><td>Find and count every instance of the selected block</td></tr>
+                <tr><td>Attach external reference</td><td>Attach a file as an external reference</td></tr>
+                <tr><td>External references</td><td>Manage external references: attach, reload, unload, detach, bind</td></tr>
+                <tr><td>Attach image</td><td>Attach an image file to the drawing at a chosen width</td></tr>
+                <tr><td>Attach PDF</td><td>Attach a file as a reference of the matching type</td></tr>
+                <tr><td>Import PDF</td><td>Import PDF lines, fills, and text as editable geometry</td></tr>
+                <tr><td>Clipped view</td><td>Clip a block reference to a rectangle or polygon</td></tr>
+                <tr><td>Content</td><td>Open the window for bringing in definitions and styles from other files</td></tr>
+                <tr><td>Tool palettes</td><td>Open the tool palettes window</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h4>Layer</h4>
           <div class="tbl">
             <table>
               <thead><tr><th>Layer</th><th>What it does</th></tr></thead>
@@ -245,9 +352,23 @@
                 <tr><td>Turn all on</td><td>Turn on all layers</td></tr>
                 <tr><td>Freeze layer</td><td>Freeze the layers of the selected objects</td></tr>
                 <tr><td>Lock layer</td><td>Lock the layers of the selected objects</td></tr>
+                <tr><td>Layer</td><td>Open the layer manager to create and edit layers</td></tr>
+                <tr><td>Set current layer to object's layer</td><td>Make the layer of a chosen object current</td></tr>
+                <tr><td>Move to current layer</td><td>Move selected objects to the current layer</td></tr>
+                <tr><td>Match layer</td><td>Move objects to the layer of a target object</td></tr>
+                <tr><td>Thaw layers</td><td>Thaw all frozen layers</td></tr>
+                <tr><td>Unlock layers</td><td>Unlock the layer of a selected object</td></tr>
+                <tr><td>Merge layers</td><td>Merge a layer into a target layer</td></tr>
+                <tr><td>Delete layers</td><td>Delete a layer and every object on it</td></tr>
+                <tr><td>Layer walk</td><td>Step through layers, showing one at a time</td></tr>
+                <tr><td>Previous layer</td><td>Restore the previous layer settings</td></tr>
+                <tr><td>Layer states</td><td>Save, restore, and delete layer states</td></tr>
+                <tr><td>Copy to layer</td><td>Copy selected objects to another layer</td></tr>
+                <tr><td>Keep layers in view</td><td>Freeze the selected elements' layers in other sheet views</td></tr>
               </tbody>
             </table>
           </div>
+          <h4>View &amp; measure</h4>
           <div class="tbl">
             <table>
               <thead><tr><th>Query</th><th>What it does</th></tr></thead>
@@ -257,11 +378,52 @@
                 <tr><td>Object info</td><td>View the values of the selected object</td></tr>
                 <tr><td>Point coordinates</td><td>View a point's coordinates</td></tr>
                 <tr><td>Load LISP</td><td>Load a .lsp file. You can also drag and drop it</td></tr>
+                <tr><td>Mass properties</td><td>Calculate the mass properties of closed regions and solids</td></tr>
+                <tr><td>Calculate</td><td>Open the quick calculator</td></tr>
+                <tr><td>Compare versions</td><td>Overlay another file to compare it with this document</td></tr>
+                <tr><td>Purge</td><td>Purge unused layers, types, materials, and blocks</td></tr>
+                <tr><td>Check</td><td>Check the model for problems and fix what can be fixed</td></tr>
+                <tr><td>Units</td><td>Set length and angle unit formats and precision</td></tr>
+                <tr><td>Extract attributes</td><td>Open the window for extracting block attributes to CSV</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>Select · view</th><th>What it does</th></tr></thead>
+              <tbody>
+                <tr><td>Quick select</td><td>Select objects by type, property and value conditions</td></tr>
+                <tr><td>Select similar</td><td>Select all objects similar to the selected ones</td></tr>
+                <tr><td>Show only this</td><td>Hide everything except the selected objects</td></tr>
+                <tr><td>Hide</td><td>Hide the selected objects</td></tr>
+                <tr><td>Show all</td><td>Show all hidden or isolated objects</td></tr>
+                <tr><td>Split viewports</td><td>Split the view into panes, or make viewports on a sheet</td></tr>
+                <tr><td>Named view</td><td>Save, restore, and delete named views</td></tr>
+                <tr><td>User coordinate system</td><td>Define the user coordinate system by origin and axes</td></tr>
+                <tr><td>Regenerate</td><td>End at once, as the view is always kept up to date</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h4>Layout &amp; plot</h4>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>Layout &amp; plot</th><th>What it does</th></tr></thead>
+              <tbody>
+                <tr><td>Layouts</td><td>Create, copy, rename, and delete layouts</td></tr>
+                <tr><td>Model viewport</td><td>Create, switch or lock model viewports on a sheet</td></tr>
+                <tr><td>Viewport clip</td><td>Clip a sheet viewport to a rectangle or polygon</td></tr>
+                <tr><td>Maximize view</td><td>Open the selected sheet view full size to work in it</td></tr>
+                <tr><td>Move space</td><td>Move the selected elements between sheet and model</td></tr>
+                <tr><td>Page setup</td><td>Open the properties panel for page setup</td></tr>
+                <tr><td>Plot</td><td>Print the drawing, or make a PDF, to a paper size and scale</td></tr>
+                <tr><td>Issued</td><td>Open the window for publishing sheets in a batch</td></tr>
+                <tr><td>Plot style</td><td>Set the plot style of selected or new elements</td></tr>
               </tbody>
             </table>
           </div>
           <h3 id="ws-model">Modeling</h3>
           <p>Push and pull faces, or join curves into surfaces, to shape furniture, products and buildings (SKP, 3DM, STEP)</p>
+          <h4>Draw</h4>
           <div class="tbl">
             <table>
               <thead><tr><th>Draw</th><th>What it does</th></tr></thead>
@@ -282,30 +444,35 @@
           </div>
           <div class="tbl">
             <table>
-              <thead><tr><th>Curve</th><th>What it does</th></tr></thead>
+              <thead><tr><th>Drafting</th><th>What it does</th></tr></thead>
               <tbody>
-                <tr><td>Curve (control points)</td><td>Draw with control points</td></tr>
-                <tr><td>Curve (through points)</td><td>Passes through the clicked points</td></tr>
-                <tr><td>Conic</td><td>Both ends, apex, ratio</td></tr>
-                <tr><td>Continue curve</td><td>Place more control points from the end</td></tr>
-                <tr><td>Blend curves</td><td>Join two curve ends keeping tangency</td></tr>
-                <tr><td>Arc blend</td><td>Join two curve ends with two arcs</td></tr>
-                <tr><td>To NURBS</td><td>Lines, circles and arcs to control point curves</td></tr>
+                <tr><td>Polyline</td><td>Lines and arcs as one. Width can be set</td></tr>
+                <tr><td>Hatch</td><td>Fill a closed curve</td></tr>
+                <tr><td>Ellipse</td><td>Axis and distance. Elliptical arc</td></tr>
+                <tr><td>Spline</td><td>Draw a smooth curve through the picked points</td></tr>
+                <tr><td>Point</td><td>Place a point where you click</td></tr>
+                <tr><td>Donut</td><td>A ring with width</td></tr>
+                <tr><td>Construction line</td><td>Reference line. Horizontal, vertical, angle, bisector</td></tr>
+                <tr><td>Ray</td><td>A line extending in one direction</td></tr>
+                <tr><td>Multiline</td><td>A set of parallel lines</td></tr>
+                <tr><td>Revision cloud</td><td>Review mark</td></tr>
+                <tr><td>Wipeout</td><td>Masks what is behind</td></tr>
               </tbody>
             </table>
           </div>
           <div class="tbl">
             <table>
-              <thead><tr><th>Guides</th><th>What it does</th></tr></thead>
+              <thead><tr><th>Other ways</th><th>What it does</th></tr></thead>
               <tbody>
-                <tr><td>Tape measure</td><td>Measure two points and place guide points. Drag from an edge for a parallel guide line</td></tr>
-                <tr><td>Protractor</td><td>Set a center and baseline, then place a guide line by angle</td></tr>
-                <tr><td>Delete guides</td><td>Delete all guides in the current context</td></tr>
-                <tr><td>Dimension</td><td>Measure two points or an edge and place it in the air. It follows when the edge moves</td></tr>
-                <tr><td>Leader text</td><td>Read the length, area or coordinates at the clicked point and attach them as text</td></tr>
+                <tr><td>Line</td><td>Draw lines continuously</td></tr>
+                <tr><td>Rectangle</td><td>Two corners. Fillet, rotation and dimension options</td></tr>
+                <tr><td>Circle</td><td>Center and radius, 3 points, 2 points, tangent</td></tr>
+                <tr><td>Arc</td><td>11 ways to draw</td></tr>
+                <tr><td>Polygon</td><td>Inscribed, circumscribed, edge</td></tr>
               </tbody>
             </table>
           </div>
+          <h4>Create solid</h4>
           <div class="tbl">
             <table>
               <thead><tr><th>Faces and edges</th><th>What it does</th></tr></thead>
@@ -313,15 +480,7 @@
                 <tr><td>Push/Pull</td><td>Click a face and drag. Pushing through to the opposite side makes a hole</td></tr>
                 <tr><td>Offset</td><td>Draw a loop inside a face</td></tr>
                 <tr><td>Follow me</td><td>Sweep a face along a chosen path</td></tr>
-                <tr><td>Move</td><td>Move the selection. Attached geometry stretches along</td></tr>
-                <tr><td>Copy</td><td>Like Move, but the original stays. Then type 3x to make three</td></tr>
-                <tr><td>Rotate</td><td>Rotate the selection. On a face, it turns about that face's axis</td></tr>
-                <tr><td>Scale</td><td>Drag the box handles. Corners scale uniformly, edges on two axes, faces on one</td></tr>
-                <tr><td>Eraser</td><td>Erasing an edge removes its faces too, and coplanar faces merge</td></tr>
-                <tr><td>Create group</td><td>A group does not stick to the surrounding geometry. Double-click to enter</td></tr>
                 <tr><td>Component</td><td>Copies change together. Double-click to enter</td></tr>
-                <tr><td>Explode group</td><td>Explode the group and attach it to the surrounding geometry</td></tr>
-                <tr><td>Divide edge</td><td>Divide more toward the end. Type the number of pieces</td></tr>
                 <tr><td>Join into curve</td><td>Connected edges are selected as one</td></tr>
               </tbody>
             </table>
@@ -339,9 +498,97 @@
                 <tr><td>Subdivide</td><td>Smooth a polygon cage</td></tr>
                 <tr><td>Bevel</td><td>Bevel the edges</td></tr>
                 <tr><td>Contour</td><td>Slice a solid at regular intervals</td></tr>
+                <tr><td>Box</td><td>Make a box from two base corners and a height</td></tr>
+                <tr><td>Sphere</td><td>Create a solid sphere from a center and radius</td></tr>
+                <tr><td>Cylinder</td><td>Make a cylinder from a base center, radius and height</td></tr>
+                <tr><td>Cone</td><td>Create a solid cone or truncated cone</td></tr>
+                <tr><td>Torus solid</td><td>Create a torus from its ring and tube radii</td></tr>
+                <tr><td>Pyramid</td><td>Create a solid pyramid from its number of sides and height</td></tr>
+                <tr><td>Wedge</td><td>Create a solid wedge that slopes down to one side</td></tr>
               </tbody>
             </table>
           </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>Other ways</th><th>What it does</th></tr></thead>
+              <tbody>
+                <tr><td>Push/Pull</td><td>Click a face and drag</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h4>Edit</h4>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>Edit faces &amp; edges</th><th>What it does</th></tr></thead>
+              <tbody>
+                <tr><td>Move</td><td>Move the selection. Attached geometry stretches along</td></tr>
+                <tr><td>Copy</td><td>Like Move, but the original stays. Then type 3x to make three</td></tr>
+                <tr><td>Rotate</td><td>Rotate the selection. On a face, it turns about that face's axis</td></tr>
+                <tr><td>Scale</td><td>Drag the box handles. Corners scale uniformly, edges on two axes, faces on one</td></tr>
+                <tr><td>Eraser</td><td>Erasing an edge removes its faces too, and coplanar faces merge</td></tr>
+                <tr><td>Create group</td><td>A group does not stick to the surrounding geometry. Double-click to enter</td></tr>
+                <tr><td>Explode group</td><td>Explode the group and attach it to the surrounding geometry</td></tr>
+                <tr><td>Divide edge</td><td>Divide more toward the end. Type the number of pieces</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>Modify</th><th>What it does</th></tr></thead>
+              <tbody>
+                <tr><td>Mirror</td><td>About a line through two points</td></tr>
+                <tr><td>Trim</td><td>Click the side to trim</td></tr>
+                <tr><td>Extend</td><td>Click the side to extend</td></tr>
+                <tr><td>Fillet</td><td>Join two lines with an arc, or round the edges of a solid</td></tr>
+                <tr><td>Chamfer</td><td>Join two lines with a bevel, or bevel the edges of a solid</td></tr>
+                <tr><td>Stretch</td><td>Move only the points inside the window</td></tr>
+                <tr><td>Array</td><td>Copy in a grid</td></tr>
+                <tr><td>Polar array</td><td>Copy around a center</td></tr>
+                <tr><td>Break</td><td>Remove the part between two points</td></tr>
+                <tr><td>Join</td><td>Join touching curves into one</td></tr>
+                <tr><td>Lengthen</td><td>Delta, percent, total, dynamic</td></tr>
+                <tr><td>Edit polyline</td><td>Close, join, width, vertex, fit</td></tr>
+                <tr><td>Align</td><td>Align source points to destination points</td></tr>
+                <tr><td>Explode</td><td>Break into individual pieces</td></tr>
+                <tr><td>Remove duplicates</td><td>Clean up overlapping lines and identical objects</td></tr>
+                <tr><td>Match properties</td><td>Copy properties from the source</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>Deformation</th><th>What it does</th></tr></thead>
+              <tbody>
+                <tr><td>1-D scale</td><td>Scale objects in one direction only</td></tr>
+                <tr><td>Twist</td><td>Twist objects around an axis</td></tr>
+                <tr><td>Bend</td><td>Bend objects along a spine</td></tr>
+                <tr><td>Taper</td><td>Taper objects along an axis</td></tr>
+                <tr><td>Taper</td><td>Shear objects along a reference direction</td></tr>
+                <tr><td>Flow along curve</td><td>Flow objects from a base curve along a target curve</td></tr>
+                <tr><td>Flow along surface</td><td>Flow objects from one surface onto another</td></tr>
+                <tr><td>Orient on surface</td><td>Copy objects to picked points on a surface, aligned to its normal</td></tr>
+                <tr><td>Orient by 3 points</td><td>Move and rotate objects in 3D so three reference points match three targets</td></tr>
+                <tr><td>Deform with cage</td><td>Deform selected objects with a control cage</td></tr>
+                <tr><td>Maelstrom</td><td>Swirl a mesh, turning more near the center</td></tr>
+                <tr><td>Soft move</td><td>Move curves, surfaces and meshes with a falloff by distance</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>Other ways</th><th>What it does</th></tr></thead>
+              <tbody>
+                <tr><td>Move</td><td>Base point and destination</td></tr>
+                <tr><td>Copy</td><td>Continuous copy, array</td></tr>
+                <tr><td>Rotate</td><td>Angle, reference angle, copy</td></tr>
+                <tr><td>Scale</td><td>Scale factor, reference length, copy</td></tr>
+                <tr><td>Offset</td><td>Distance or through point</td></tr>
+                <tr><td>Delete</td><td>Erase the selection</td></tr>
+                <tr><td>Group</td><td>Group as a component</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h4>Edit solids</h4>
           <div class="tbl">
             <table>
               <thead><tr><th>Edit solid</th><th>What it does</th></tr></thead>
@@ -354,6 +601,14 @@
                 <tr><td>Taper face (draft)</td><td>Tilt a face by an angle so the part comes out of its mold</td></tr>
                 <tr><td>Move face</td><td>Move a face and its neighbors follow</td></tr>
                 <tr><td>Move edge</td><td>Move an edge and its neighbors follow</td></tr>
+                <tr><td>Slice solid</td><td>Cut solids with a plane and keep one or both sides</td></tr>
+                <tr><td>Thicken</td><td>Thicken surfaces into solids</td></tr>
+                <tr><td>Round hole</td><td>Cut a round hole at a clicked point on a face</td></tr>
+                <tr><td>Clip with curve</td><td>Cut solids by pushing a curve along the view direction</td></tr>
+                <tr><td>Boss</td><td>Extrude a closed planar curve to a boundary solid as a boss</td></tr>
+                <tr><td>Rib</td><td>Thicken a planar curve into a rib and extend it to a boundary solid</td></tr>
+                <tr><td>Cap</td><td>Cap planar holes to close a surface or polysurface</td></tr>
+                <tr><td>Extrude thickness</td><td>Offset a curve and extrude the band into a solid</td></tr>
               </tbody>
             </table>
           </div>
@@ -384,10 +639,32 @@
           </div>
           <div class="tbl">
             <table>
-              <thead><tr><th>Assembly</th><th>What it does</th></tr></thead>
+              <thead><tr><th>Other ways</th><th>What it does</th></tr></thead>
               <tbody>
-                <tr><td>Parts list</td><td>Counts and numbers the parts in the selection or the whole document</td></tr>
-                <tr><td>Exploded view</td><td>Makes a drawing with the parts pulled apart and numbered</td></tr>
+                <tr><td>Solid union</td><td>Two closed groups into one</td></tr>
+                <tr><td>Solid subtract</td><td>Subtract the second group from the first</td></tr>
+                <tr><td>Solid intersect</td><td>Only the overlap of two groups</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h4>NURBS surfaces</h4>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>Curve</th><th>What it does</th></tr></thead>
+              <tbody>
+                <tr><td>Curve (control points)</td><td>Draw with control points</td></tr>
+                <tr><td>Curve (through points)</td><td>Passes through the clicked points</td></tr>
+                <tr><td>Conic</td><td>Both ends, apex, ratio</td></tr>
+                <tr><td>Continue curve</td><td>Place more control points from the end</td></tr>
+                <tr><td>Blend curves</td><td>Join two curve ends keeping tangency</td></tr>
+                <tr><td>Arc blend</td><td>Join two curve ends with two arcs</td></tr>
+                <tr><td>To NURBS</td><td>Lines, circles and arcs to control point curves</td></tr>
+                <tr><td>Helix</td><td>Draw a helix from an axis, radius and number of turns</td></tr>
+                <tr><td>Spiral</td><td>Draw a flat or rising spiral</td></tr>
+                <tr><td>Catenary</td><td>Draw a catenary from two ends and a sag depth</td></tr>
+                <tr><td>Parabola</td><td>Draw a parabola from a vertex, focus and end</td></tr>
+                <tr><td>Join section curves</td><td>Create cross-section curves across a set of profile curves</td></tr>
+                <tr><td>A curve through points</td><td>Create a curve through selected points and vertices</td></tr>
               </tbody>
             </table>
           </div>
@@ -403,6 +680,14 @@
                 <tr><td>Patch</td><td>Cover points and curves with a thin sheet</td></tr>
                 <tr><td>Surface from points</td><td>A surface from three or four points</td></tr>
                 <tr><td>Point grid surface</td><td>Passes through the points of a grid</td></tr>
+                <tr><td>Planar surface</td><td>Create planar surfaces from closed planar curves, with inner curves as holes</td></tr>
+                <tr><td>Fillet surfaces</td><td>Fillet between two surfaces with a radius</td></tr>
+                <tr><td>Chamfer surfaces</td><td>Chamfer between two surfaces using two distances</td></tr>
+                <tr><td>Tween surfaces</td><td>Create intermediate surfaces between two surfaces</td></tr>
+                <tr><td>Image height field</td><td>Create a mesh or surface using image brightness as height</td></tr>
+                <tr><td>Extract face</td><td>Extract faces from a polysurface</td></tr>
+                <tr><td>Intersect surfaces</td><td>Create the intersection curve of two surfaces</td></tr>
+                <tr><td>Untrim</td><td>Remove the trim boundary nearest to the picked point</td></tr>
               </tbody>
             </table>
           </div>
@@ -439,6 +724,26 @@
               </tbody>
             </table>
           </div>
+          <h4>Mesh &amp; terrain</h4>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>Mesh</th><th>What it does</th></tr></thead>
+              <tbody>
+                <tr><td>Mesh primitive</td><td>Create primitive meshes such as boxes, cones, spheres or tori</td></tr>
+                <tr><td>Box mesh</td><td>Create a box mesh from two corners and a height</td></tr>
+                <tr><td>Quadrangulate mesh</td><td>Combine pairs of neighboring triangles into quads</td></tr>
+                <tr><td>Triangulate mesh</td><td>Split all quads and n-gons into triangles</td></tr>
+                <tr><td>Reduce mesh</td><td>Reduce a mesh's face count to a given percentage</td></tr>
+                <tr><td>Repair mesh</td><td>Repair a mesh: merge points, drop flat faces, unify normals, fill holes</td></tr>
+                <tr><td>Split mesh</td><td>Split a mesh with a cutter, or split one face between two points</td></tr>
+                <tr><td>Trim mesh</td><td>Trim a mesh with a plane or closed curve and discard the clicked side</td></tr>
+                <tr><td>Mesh patch</td><td>Create a triangulated mesh through points and curves</td></tr>
+                <tr><td>Rebuild mesh</td><td>Rebuild a mesh by joining coincident vertices and unifying faces</td></tr>
+                <tr><td>Convert to SubD</td><td>Convert selected meshes, extrusions or surfaces to SubD</td></tr>
+                <tr><td>Weld vertices</td><td>Merge mesh vertices within a given distance</td></tr>
+              </tbody>
+            </table>
+          </div>
           <div class="tbl">
             <table>
               <thead><tr><th>Terrain</th><th>What it does</th></tr></thead>
@@ -450,6 +755,53 @@
                 <tr><td>Stamp</td><td>Flatten the terrain under a face's outline and connect the surroundings with a slope</td></tr>
                 <tr><td>Add detail</td><td>The selected triangle becomes four</td></tr>
                 <tr><td>Flip diagonal</td><td>Switch the edge between two triangles to the other diagonal</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h4>View &amp; measure</h4>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>Guides</th><th>What it does</th></tr></thead>
+              <tbody>
+                <tr><td>Tape measure</td><td>Measure two points and place guide points. Drag from an edge for a parallel guide line</td></tr>
+                <tr><td>Protractor</td><td>Set a center and baseline, then place a guide line by angle</td></tr>
+                <tr><td>Delete guides</td><td>Delete all guides in the current context</td></tr>
+                <tr><td>Dimension</td><td>Measure two points or an edge and place it in the air. It follows when the edge moves</td></tr>
+                <tr><td>Leader text</td><td>Read the length, area or coordinates at the clicked point and attach them as text</td></tr>
+                <tr><td>Measure</td><td>Distance between two points</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>Select · view</th><th>What it does</th></tr></thead>
+              <tbody>
+                <tr><td>Quick select</td><td>Select objects by type, property and value conditions</td></tr>
+                <tr><td>Select similar</td><td>Select all objects similar to the selected ones</td></tr>
+                <tr><td>Show only this</td><td>Hide everything except the selected objects</td></tr>
+                <tr><td>Hide</td><td>Hide the selected objects</td></tr>
+                <tr><td>Show all</td><td>Show all hidden or isolated objects</td></tr>
+                <tr><td>Split viewports</td><td>Split the view into panes, or make viewports on a sheet</td></tr>
+                <tr><td>Named view</td><td>Save, restore, and delete named views</td></tr>
+                <tr><td>User coordinate system</td><td>Define the user coordinate system by origin and axes</td></tr>
+                <tr><td>Regenerate</td><td>End at once, as the view is always kept up to date</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>Check</th><th>What it does</th></tr></thead>
+              <tbody>
+                <tr><td>Curvature comb</td><td>Show a curvature comb on curves</td></tr>
+                <tr><td>Zebra analysis</td><td>Show zebra stripes to check surface smoothness</td></tr>
+                <tr><td>Environment reflection</td><td>Show an environment map on surfaces to check smoothness</td></tr>
+                <tr><td>Draft angle analysis</td><td>Show face draft angles as colors</td></tr>
+                <tr><td>Curvature analysis</td><td>Show the curvature of selected objects in rainbow colors</td></tr>
+                <tr><td>Thickness analysis</td><td>Measure solid thickness and overlay a color-coded mesh</td></tr>
+                <tr><td>Check curve continuity</td><td>Check the continuity where two curve ends meet</td></tr>
+                <tr><td>Show edges</td><td>Highlight naked and non-manifold edges on screen</td></tr>
+                <tr><td>Check interference</td><td>Report where selected solids overlap and by how much volume</td></tr>
+                <tr><td>Volume</td><td>Calculate the volume of closed solids</td></tr>
               </tbody>
             </table>
           </div>
@@ -469,82 +821,65 @@
               </tbody>
             </table>
           </div>
+          <h4>Render &amp; layers</h4>
           <div class="tbl">
             <table>
               <thead><tr><th>View and materials</th><th>What it does</th></tr></thead>
               <tbody>
                 <tr><td>Paint</td><td>Apply a material</td></tr>
                 <tr><td>Light</td><td>Emits light in renders</td></tr>
-                <tr><td>Measure</td><td>Distance between two points</td></tr>
                 <tr><td>AI render</td><td>Turns the current view into a photo-like image in the mood you describe</td></tr>
               </tbody>
             </table>
           </div>
           <div class="tbl">
             <table>
-              <thead><tr><th>Drafting</th><th>What it does</th></tr></thead>
+              <thead><tr><th>Light · render</th><th>What it does</th></tr></thead>
               <tbody>
-                <tr><td>Polyline</td><td>Lines and arcs as one. Width can be set</td></tr>
-                <tr><td>Ellipse</td><td>Axis and distance. Elliptical arc</td></tr>
-                <tr><td>Spline</td><td>Draw a smooth curve through the picked points</td></tr>
-                <tr><td>Point</td><td>Place a point where you click</td></tr>
-                <tr><td>Donut</td><td>A ring with width</td></tr>
-                <tr><td>Construction line</td><td>Reference line. Horizontal, vertical, angle, bisector</td></tr>
-                <tr><td>Ray</td><td>A line extending in one direction</td></tr>
-                <tr><td>Multiline</td><td>A set of parallel lines</td></tr>
-                <tr><td>Revision cloud</td><td>Review mark</td></tr>
-                <tr><td>Wipeout</td><td>Masks what is behind</td></tr>
+                <tr><td>Render</td><td>Start rendering the current scene</td></tr>
+                <tr><td>Point</td><td>Place a point light that shines in all directions</td></tr>
+                <tr><td>Spot</td><td>Place a spotlight aimed at a target</td></tr>
+                <tr><td>Area</td><td>Place a rectangular area light defined by three points</td></tr>
+                <tr><td>Linear</td><td>Place a linear light between two points</td></tr>
+                <tr><td>Set sun</td><td>Set the sun position by month, day, and hour</td></tr>
+                <tr><td>Environment</td><td>Open the environment image settings for rendering</td></tr>
+                <tr><td>Background</td><td>Set the 3D background to a color, gradient, image, or sky</td></tr>
+                <tr><td>Walkthrough</td><td>Specify an eye path to create a walkthrough</td></tr>
               </tbody>
             </table>
           </div>
           <div class="tbl">
             <table>
-              <thead><tr><th>Modify</th><th>What it does</th></tr></thead>
+              <thead><tr><th>Layer</th><th>What it does</th></tr></thead>
               <tbody>
-                <tr><td>Mirror</td><td>About a line through two points</td></tr>
-                <tr><td>Trim</td><td>Click the side to trim</td></tr>
-                <tr><td>Extend</td><td>Click the side to extend</td></tr>
-                <tr><td>Fillet</td><td>Join two lines with an arc, or round the edges of a solid</td></tr>
-                <tr><td>Chamfer</td><td>Join two lines with a bevel, or bevel the edges of a solid</td></tr>
-                <tr><td>Stretch</td><td>Move only the points inside the window</td></tr>
-                <tr><td>Array</td><td>Copy in a grid</td></tr>
-                <tr><td>Polar array</td><td>Copy around a center</td></tr>
-                <tr><td>Break</td><td>Remove the part between two points</td></tr>
-                <tr><td>Join</td><td>Join touching curves into one</td></tr>
-                <tr><td>Lengthen</td><td>Delta, percent, total, dynamic</td></tr>
-                <tr><td>Edit polyline</td><td>Close, join, width, vertex, fit</td></tr>
-                <tr><td>Align</td><td>Align source points to destination points</td></tr>
-                <tr><td>Explode</td><td>Break into individual pieces</td></tr>
-                <tr><td>Remove duplicates</td><td>Clean up overlapping lines and identical objects</td></tr>
-                <tr><td>Match properties</td><td>Copy properties from the source</td></tr>
+                <tr><td>Layer</td><td>Open the layer manager to create and edit layers</td></tr>
+                <tr><td>Set current layer to object's layer</td><td>Make the layer of a chosen object current</td></tr>
+                <tr><td>Move to current layer</td><td>Move selected objects to the current layer</td></tr>
+                <tr><td>Match layer</td><td>Move objects to the layer of a target object</td></tr>
+                <tr><td>Thaw layers</td><td>Thaw all frozen layers</td></tr>
+                <tr><td>Unlock layers</td><td>Unlock the layer of a selected object</td></tr>
+                <tr><td>Merge layers</td><td>Merge a layer into a target layer</td></tr>
+                <tr><td>Delete layers</td><td>Delete a layer and every object on it</td></tr>
+                <tr><td>Layer walk</td><td>Step through layers, showing one at a time</td></tr>
+                <tr><td>Previous layer</td><td>Restore the previous layer settings</td></tr>
+                <tr><td>Layer states</td><td>Save, restore, and delete layer states</td></tr>
+                <tr><td>Copy to layer</td><td>Copy selected objects to another layer</td></tr>
+                <tr><td>Keep layers in view</td><td>Freeze the selected elements' layers in other sheet views</td></tr>
               </tbody>
             </table>
           </div>
           <div class="tbl">
             <table>
-              <thead><tr><th>Other ways</th><th>What it does</th></tr></thead>
+              <thead><tr><th>Assembly</th><th>What it does</th></tr></thead>
               <tbody>
-                <tr><td>Push/Pull</td><td>Click a face and drag</td></tr>
-                <tr><td>Solid union</td><td>Two closed groups into one</td></tr>
-                <tr><td>Solid subtract</td><td>Subtract the second group from the first</td></tr>
-                <tr><td>Solid intersect</td><td>Only the overlap of two groups</td></tr>
-                <tr><td>Line</td><td>Draw lines continuously</td></tr>
-                <tr><td>Rectangle</td><td>Two corners. Fillet, rotation and dimension options</td></tr>
-                <tr><td>Circle</td><td>Center and radius, 3 points, 2 points, tangent</td></tr>
-                <tr><td>Arc</td><td>11 ways to draw</td></tr>
-                <tr><td>Polygon</td><td>Inscribed, circumscribed, edge</td></tr>
-                <tr><td>Move</td><td>Base point and destination</td></tr>
-                <tr><td>Copy</td><td>Continuous copy, array</td></tr>
-                <tr><td>Rotate</td><td>Angle, reference angle, copy</td></tr>
-                <tr><td>Scale</td><td>Scale factor, reference length, copy</td></tr>
-                <tr><td>Offset</td><td>Distance or through point</td></tr>
-                <tr><td>Delete</td><td>Erase the selection</td></tr>
-                <tr><td>Group</td><td>Group as a component</td></tr>
+                <tr><td>Parts list</td><td>Counts and numbers the parts in the selection or the whole document</td></tr>
+                <tr><td>Exploded view</td><td>Makes a drawing with the parts pulled apart and numbered</td></tr>
               </tbody>
             </table>
           </div>
           <h3 id="ws-bim">BIM</h3>
           <p>BIM is a building information model. You build with parts such as walls, doors, windows and floors, not lines. Plans, sections and quantity tables follow automatically (IFC, RVT)</p>
+          <h4>Building</h4>
           <div class="tbl">
             <table>
               <thead><tr><th>Building elements</th><th>What it does</th></tr></thead>
@@ -583,35 +918,25 @@
           </div>
           <div class="tbl">
             <table>
-              <thead><tr><th>Rooms and levels</th><th>What it does</th></tr></thead>
+              <thead><tr><th>Building details</th><th>What it does</th></tr></thead>
               <tbody>
-                <tr><td>Room</td><td>Click inside the area enclosed by walls</td></tr>
-                <tr><td>Room separator</td><td>Divide rooms without a wall</td></tr>
-                <tr><td>Area</td><td>Area measured to the wall centerline. Shown as a fill in the area plan</td></tr>
-                <tr><td>Area boundary line</td><td>Divide an area</td></tr>
-                <tr><td>Grid</td><td>Place reference lines</td></tr>
-                <tr><td>Add level</td><td>Name and height</td></tr>
-                <tr><td>Level table</td><td>Edit level names and heights in a table</td></tr>
-                <tr><td>Section view</td><td>Draw a section line on the plan. Double-click to open it</td></tr>
-                <tr><td>Callout</td><td>View one part of the plan at a larger scale</td></tr>
+                <tr><td>Soffit</td><td>The roof outline minus the outside of the walls</td></tr>
+                <tr><td>Join roofs</td><td>Extend one edge and end it at another roof</td></tr>
+                <tr><td>Dormer opening</td><td>Cut the roof inside the walls around a dormer</td></tr>
+                <tr><td>Corner window</td><td>A window spanning two walls without a corner post</td></tr>
+                <tr><td>Shell</td><td>Extrude or revolve an outline to make a plate with thickness</td></tr>
+                <tr><td>Split face</td><td>Paint part of a face with another material</td></tr>
+                <tr><td>Decal</td><td>Attach an image to a face. Signs, posters</td></tr>
+                <tr><td>Model text</td><td>Extruded text solid</td></tr>
               </tbody>
             </table>
           </div>
           <div class="tbl">
             <table>
-              <thead><tr><th>Site and other</th><th>What it does</th></tr></thead>
+              <thead><tr><th>Components</th><th>What it does</th></tr></thead>
               <tbody>
-                <tr><td>Terrain</td><td>Build terrain from contour lines or height points</td></tr>
-                <tr><td>Pad</td><td>A slab that cuts into or fills the terrain at the outline</td></tr>
-                <tr><td>Terrain region</td><td>A region of another material following the ground surface. Paths and yards</td></tr>
-                <tr><td>Terrain point</td><td>Add a point and enter its height</td></tr>
-                <tr><td>Contour values</td><td>Writes the height wherever the drawn line meets a contour</td></tr>
-                <tr><td>Property line</td><td>Dash-dot line and area. Becomes the site area in the area schedule</td></tr>
-                <tr><td>Zoning envelope</td><td>Builds the largest mass the north sunlight setback and the housing daylight plane allow, with the size caps</td></tr>
-                <tr><td>Mass</td><td>Create a mass and convert it to a building</td></tr>
-                <tr><td>Attach wall to roof</td><td>Attach the top of the selected walls to the underside of the roof</td></tr>
-                <tr><td>Light</td><td>Emits light in renders</td></tr>
-                <tr><td>Camera</td><td>Click the eye and target points to create a scene</td></tr>
+                <tr><td>Place definition</td><td>Place a definition from the library</td></tr>
+                <tr><td>Save as definition</td><td>Make the selected elements into a reusable definition</td></tr>
               </tbody>
             </table>
           </div>
@@ -633,15 +958,57 @@
             <table>
               <thead><tr><th>Conceptual mass</th><th>What it does</th></tr></thead>
               <tbody>
+                <tr><td>Mass</td><td>Create a mass and convert it to a building</td></tr>
                 <tr><td>Form from outlines</td><td>Extrude one outline or loft several</td></tr>
                 <tr><td>Divide surface</td><td>Divide into cells and place panels</td></tr>
                 <tr><td>Adaptive component</td><td>Stretches to 2 to 4 clicked points</td></tr>
               </tbody>
             </table>
           </div>
+          <h4>Spaces &amp; site</h4>
           <div class="tbl">
             <table>
-              <thead><tr><th>Site works</th><th>What it does</th></tr></thead>
+              <thead><tr><th>Rooms and levels</th><th>What it does</th></tr></thead>
+              <tbody>
+                <tr><td>Room</td><td>Click inside the area enclosed by walls</td></tr>
+                <tr><td>Room separator</td><td>Divide rooms without a wall</td></tr>
+                <tr><td>Area</td><td>Area measured to the wall centerline. Shown as a fill in the area plan</td></tr>
+                <tr><td>Area boundary line</td><td>Divide an area</td></tr>
+                <tr><td>Grid</td><td>Place reference lines</td></tr>
+                <tr><td>Add level</td><td>Name and height</td></tr>
+                <tr><td>Level table</td><td>Edit level names and heights in a table</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>Tags &amp; planes</th><th>What it does</th></tr></thead>
+              <tbody>
+                <tr><td>Room tag</td><td>Click inside to place name, number and area</td></tr>
+                <tr><td>Area tag</td><td>Name and area of the area plan</td></tr>
+                <tr><td>Area scheme</td><td>Scheme table</td></tr>
+                <tr><td>Reference plane</td><td>A reference line visible on all levels and sections. It becomes a work plane</td></tr>
+                <tr><td>Work plane</td><td>Reference plane name, pick, three points</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>Terrain &amp; site</th><th>What it does</th></tr></thead>
+              <tbody>
+                <tr><td>Terrain</td><td>Build terrain from contour lines or height points</td></tr>
+                <tr><td>Pad</td><td>A slab that cuts into or fills the terrain at the outline</td></tr>
+                <tr><td>Terrain region</td><td>A region of another material following the ground surface. Paths and yards</td></tr>
+                <tr><td>Terrain point</td><td>Add a point and enter its height</td></tr>
+                <tr><td>Contour values</td><td>Writes the height wherever the drawn line meets a contour</td></tr>
+                <tr><td>Property line</td><td>Dash-dot line and area. Becomes the site area in the area schedule</td></tr>
+                <tr><td>Zoning envelope</td><td>Builds the largest mass the north sunlight setback and the housing daylight plane allow, with the size caps</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>Grading &amp; parking</th><th>What it does</th></tr></thead>
               <tbody>
                 <tr><td>Grading</td><td>Measure cut and fill against the current ground surface</td></tr>
                 <tr><td>Split terrain</td><td>In two with a polyline</td></tr>
@@ -652,39 +1019,240 @@
               </tbody>
             </table>
           </div>
+          <h4>Edit</h4>
           <div class="tbl">
             <table>
-              <thead><tr><th>Point cloud</th><th>What it does</th></tr></thead>
+              <thead><tr><th>BIM edit</th><th>What it does</th></tr></thead>
               <tbody>
-                <tr><td>Attach point cloud</td><td>Attach a scan point cloud. XYZ, PTS, PLY, LAS</td></tr>
-                <tr><td>Crop point cloud</td><td>Crop with a plan outline</td></tr>
-                <tr><td>Point cloud section</td><td>Connect points on a vertical plane into lines</td></tr>
-                <tr><td>Point cloud contours</td><td>Slice at each height into lines</td></tr>
+                <tr><td>Profile</td><td>Make a named profile from a closed polyline. Columns, beams and sweeps use it</td></tr>
+                <tr><td>Align</td><td>Align an edge parallel to a reference line</td></tr>
+                <tr><td>Create similar</td><td>Start that command with the selected element's type</td></tr>
+                <tr><td>Match type</td><td>Give one element's type to other elements</td></tr>
+                <tr><td>Trim/Extend</td><td>Trim or extend walls to a reference line. Several in a row</td></tr>
+                <tr><td>Split wall</td><td>Split a wall in two at the clicked point</td></tr>
+                <tr><td>Split with gap</td><td>Split a wall leaving a gap</td></tr>
+                <tr><td>Join corner</td><td>Make two walls meet at a corner</td></tr>
+                <tr><td>Flip wall</td><td>Swap a wall's inside and outside. Doors and windows stay in place</td></tr>
+                <tr><td>Disallow join</td><td>The clicked wall end does not join its neighbor</td></tr>
+                <tr><td>Allow join</td><td>Rejoin a disconnected wall end</td></tr>
+                <tr><td>Wall profile</td><td>Draw a loop on the wall face to change its outline</td></tr>
+                <tr><td>Join geometry</td><td>The first element cuts away the overlapping part</td></tr>
+                <tr><td>Unjoin geometry</td><td>Undo the cut made by Join Geometry</td></tr>
+                <tr><td>Join order</td><td>Switch which side cuts</td></tr>
+                <tr><td>Slab shape</td><td>Click points and enter heights. Used for slope and drainage</td></tr>
+                <tr><td>Slab split line</td><td>The part between two points rises and falls together</td></tr>
+                <tr><td>Extruded roof</td><td>Extrude the outline of an upright plane</td></tr>
+                <tr><td>Attach wall to roof</td><td>Attach the top of the selected walls to the underside of the roof</td></tr>
+                <tr><td>Copy to levels</td><td>Place the selected elements identically on other levels</td></tr>
+                <tr><td>Demolish</td><td>Mark as demolished in the current phase. It is not deleted</td></tr>
+                <tr><td>Pin</td><td>Prevent moving or deleting</td></tr>
+                <tr><td>Unpin</td><td>Let pinned elements be moved and deleted again</td></tr>
               </tbody>
             </table>
           </div>
           <div class="tbl">
             <table>
-              <thead><tr><th>Team</th><th>What it does</th></tr></thead>
+              <thead><tr><th>Modify</th><th>What it does</th></tr></thead>
               <tbody>
-                <tr><td>Start collaboration</td><td>Make the current document the central model in a shared folder</td></tr>
-                <tr><td>Join central model</td><td>Create your own copy and work together</td></tr>
-                <tr><td>Sync with central</td><td>Upload yours and receive others'</td></tr>
-                <tr><td>Reload latest</td><td>Receive only, without uploading</td></tr>
-                <tr><td>Relinquish all</td><td>Release every element you hold</td></tr>
-                <tr><td>Borrow</td><td>Take hold of the selected elements</td></tr>
-                <tr><td>Edit requests</td><td>Ask for an element someone else is using, and grant requests that come in</td></tr>
-                <tr><td>Worksets</td><td>Divide the model and turn parts on and off in views</td></tr>
-                <tr><td>Collaborators</td><td>Who synced when and what they hold</td></tr>
-                <tr><td>Central history</td><td>Who uploaded what and when</td></tr>
-                <tr><td>Restore from backup</td><td>Roll the central back to an earlier version</td></tr>
-                <tr><td>Messages</td><td>Leave one for your collaborators</td></tr>
-                <tr><td>Copy/Monitor</td><td>Copy and watch the levels, grids, columns, walls and floors of a link</td></tr>
-                <tr><td>Coordination review</td><td>See what changed in the link and reconcile</td></tr>
-                <tr><td>Coordination settings</td><td>Level height offset and names when copying</td></tr>
+                <tr><td>Move</td><td>Base point and destination</td></tr>
+                <tr><td>Copy</td><td>Continuous copy, array</td></tr>
+                <tr><td>Rotate</td><td>Angle, reference angle, copy</td></tr>
+                <tr><td>Mirror</td><td>About a line through two points</td></tr>
+                <tr><td>Scale</td><td>Scale factor, reference length, copy</td></tr>
+                <tr><td>Offset</td><td>Distance or through point</td></tr>
+                <tr><td>Trim</td><td>Click the side to trim</td></tr>
+                <tr><td>Extend</td><td>Click the side to extend</td></tr>
+                <tr><td>Fillet</td><td>Join two lines with an arc, or round the edges of a solid</td></tr>
+                <tr><td>Chamfer</td><td>Join two lines with a bevel, or bevel the edges of a solid</td></tr>
+                <tr><td>Stretch</td><td>Move only the points inside the window</td></tr>
+                <tr><td>Array</td><td>Copy in a grid</td></tr>
+                <tr><td>Polar array</td><td>Copy around a center</td></tr>
+                <tr><td>Break</td><td>Remove the part between two points</td></tr>
+                <tr><td>Join</td><td>Join touching curves into one</td></tr>
+                <tr><td>Lengthen</td><td>Delta, percent, total, dynamic</td></tr>
+                <tr><td>Edit polyline</td><td>Close, join, width, vertex, fit</td></tr>
+                <tr><td>Explode</td><td>Break into individual pieces</td></tr>
+                <tr><td>Delete</td><td>Erase the selection</td></tr>
+                <tr><td>Remove duplicates</td><td>Clean up overlapping lines and identical objects</td></tr>
+                <tr><td>Match properties</td><td>Copy properties from the source</td></tr>
               </tbody>
             </table>
           </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>Group</th><th>What it does</th></tr></thead>
+              <tbody>
+                <tr><td>Create group</td><td>Group the selected elements. Members are real elements</td></tr>
+                <tr><td>Place group</td><td>One per click</td></tr>
+                <tr><td>Edit group</td><td>Edit one and the others follow</td></tr>
+                <tr><td>Explode group</td><td>Elements remain</td></tr>
+                <tr><td>Load as group</td><td>From another project file</td></tr>
+                <tr><td>Views from another file</td><td>Drafting views together with what is drawn</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>Other ways</th><th>What it does</th></tr></thead>
+              <tbody>
+                <tr><td>Align</td><td>Align source points to destination points</td></tr>
+                <tr><td>Group</td><td>Group as a component</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h4>Annotate</h4>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>Annotation</th><th>What it does</th></tr></thead>
+              <tbody>
+                <tr><td>Text</td><td>Click a point and type text</td></tr>
+                <tr><td>Leader</td><td>Arrow and text</td></tr>
+                <tr><td>Hatch</td><td>Fill a closed curve</td></tr>
+                <tr><td>Tag</td><td>Attach an element's number beside it. It follows the element</td></tr>
+                <tr><td>Tag all</td><td>Tag the doors and windows on this level</td></tr>
+                <tr><td>Spot elevation</td><td>Shows the height of a slab, roof or section</td></tr>
+                <tr><td>Coordinates</td><td>Shows the N and E values</td></tr>
+                <tr><td>Slope</td><td>Shows the slope of a roof face</td></tr>
+                <tr><td>North arrow</td><td>Place a symbol that points north on the drawing</td></tr>
+                <tr><td>View reference</td><td>Follows the number of the sheet the view is placed on</td></tr>
+                <tr><td>Material tag</td><td>Tag the element you click with its material name, where you place it</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>Dimension</th><th>What it does</th></tr></thead>
+              <tbody>
+                <tr><td>Dimension</td><td>Click a line or wall face, or pick two points, then click where the dimension line goes</td></tr>
+                <tr><td>Chain dimension</td><td>Click walls, grids, columns and doors in turn to dimension them in a chain. Follows the elements</td></tr>
+                <tr><td>Horizontal/vertical dimension</td><td>Dimension the horizontal or vertical distance between two points</td></tr>
+                <tr><td>Aligned dimension</td><td>Dimension the straight distance between two points, along their direction</td></tr>
+                <tr><td>Angular dimension</td><td>Dimension the angle between two lines or of an arc</td></tr>
+                <tr><td>Arc length dimension</td><td>Dimension the length of an arc or arc segment</td></tr>
+                <tr><td>Radius dimension</td><td>Dimension the radius of a circle or arc</td></tr>
+                <tr><td>Diameter dimension</td><td>Dimension the diameter of a circle or arc</td></tr>
+                <tr><td>Jogged dimension</td><td>Place a jogged radius dimension for a distant center</td></tr>
+                <tr><td>Ordinate dimension</td><td>Place an ordinate dimension measuring a point's X or Y</td></tr>
+                <tr><td>Continued dimension</td><td>Add the next dimension continuing from the end of the last one</td></tr>
+                <tr><td>Baseline dimension</td><td>Add the next dimension from the same base point as the last one</td></tr>
+                <tr><td>Quick dimension</td><td>Dimension the selected objects all at once</td></tr>
+                <tr><td>Dimension spacing</td><td>Space parallel dimensions evenly</td></tr>
+                <tr><td>Dimension break</td><td>Break dimension lines where they cross other lines</td></tr>
+                <tr><td>Move dimension text</td><td>Move or rotate dimension text</td></tr>
+                <tr><td>Oblique dimension extension lines</td><td>Slant dimension extension lines to an angle</td></tr>
+                <tr><td>Apply dimension style</td><td>Apply the current dimension style to the selected dimensions</td></tr>
+                <tr><td>Geometric tolerance</td><td>Place a geometric tolerance frame</td></tr>
+                <tr><td>Center mark</td><td>Place an associative center mark on a circle or arc</td></tr>
+                <tr><td>Center</td><td>Draw a centerline between two lines</td></tr>
+                <tr><td>Dimension style</td><td>Open dimension styles to create and edit them</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>Text · tables</th><th>What it does</th></tr></thead>
+              <tbody>
+                <tr><td>Multiline text</td><td>Write multi-line text in a box set by two corners</td></tr>
+                <tr><td>Edit text</td><td>Edit the text of text objects, dimensions and leaders</td></tr>
+                <tr><td>Text style</td><td>Open text styles to create and edit them</td></tr>
+                <tr><td>Find and replace</td><td>Find and replace in text, dimension text, and table cells</td></tr>
+                <tr><td>Spell check</td><td>Check the spelling of text in the document</td></tr>
+                <tr><td>Text height</td><td>Change the height of the selected text at once</td></tr>
+                <tr><td>Text justification</td><td>Change text justification without moving the text</td></tr>
+                <tr><td>Align text</td><td>Align text objects to a reference text</td></tr>
+                <tr><td>Merge text</td><td>Combine text objects top to bottom into one text block</td></tr>
+                <tr><td>Arc text</td><td>Place text along an arc</td></tr>
+                <tr><td>Mask text</td><td>Mask the area behind text</td></tr>
+                <tr><td>Change case</td><td>Change the case of selected text</td></tr>
+                <tr><td>Field</td><td>Insert a field whose value updates automatically</td></tr>
+                <tr><td>Tables</td><td>Create a table whose cells you fill in later</td></tr>
+                <tr><td>Edit table cell</td><td>Edit the text in a table cell</td></tr>
+                <tr><td>Link table to file</td><td>Open the window for linking tables to CSV or XLSX files</td></tr>
+                <tr><td>Multileader</td><td>Place a multileader starting from arrow, landing or content</td></tr>
+                <tr><td>Align leaders</td><td>Align multileader text along a line</td></tr>
+                <tr><td>Collect leaders</td><td>Gather several leaders into one, joining their text</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>Draw</th><th>What it does</th></tr></thead>
+              <tbody>
+                <tr><td>Line</td><td>Draw lines continuously</td></tr>
+                <tr><td>Polyline</td><td>Lines and arcs as one. Width can be set</td></tr>
+                <tr><td>Rectangle</td><td>Two corners. Fillet, rotation and dimension options</td></tr>
+                <tr><td>Circle</td><td>Center and radius, 3 points, 2 points, tangent</td></tr>
+                <tr><td>Arc</td><td>11 ways to draw</td></tr>
+                <tr><td>Ellipse</td><td>Axis and distance. Elliptical arc</td></tr>
+                <tr><td>Polygon</td><td>Inscribed, circumscribed, edge</td></tr>
+                <tr><td>Spline</td><td>Draw a smooth curve through the picked points</td></tr>
+                <tr><td>Point</td><td>Place a point where you click</td></tr>
+                <tr><td>Donut</td><td>A ring with width</td></tr>
+                <tr><td>Construction line</td><td>Reference line. Horizontal, vertical, angle, bisector</td></tr>
+                <tr><td>Ray</td><td>A line extending in one direction</td></tr>
+                <tr><td>Multiline</td><td>A set of parallel lines</td></tr>
+                <tr><td>Revision cloud</td><td>Review mark</td></tr>
+                <tr><td>Wipeout</td><td>Masks what is behind</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>Detail</th><th>What it does</th></tr></thead>
+              <tbody>
+                <tr><td>Detail components</td><td>A 2D component placed in a detail view. You can also pick it visually from the library</td></tr>
+                <tr><td>Repeating detail</td><td>Repeat a component along a line</td></tr>
+                <tr><td>Insulation</td><td>A wavy pattern with a set width</td></tr>
+                <tr><td>Symbol</td><td>North, centerline, datum mark, numbered note, block</td></tr>
+                <tr><td>Numbered notes</td><td>Place numbered symbols and collect the contents in a note block</td></tr>
+                <tr><td>Span direction</td><td>Span direction and symbol of a slab</td></tr>
+                <tr><td>Tread numbers</td><td>Number along a stair</td></tr>
+                <tr><td>Beam annotation</td><td>Label the beams on this level</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h4>Views &amp; sheets</h4>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>View</th><th>What it does</th></tr></thead>
+              <tbody>
+                <tr><td>Section view</td><td>Draw a section line on the plan. Double-click to open it</td></tr>
+                <tr><td>Callout</td><td>View one part of the plan at a larger scale</td></tr>
+                <tr><td>Plan view</td><td>Open the plan of the current level</td></tr>
+                <tr><td>Ceiling plan</td><td>Open a plan looking up at the ceiling</td></tr>
+                <tr><td>Area plan</td><td>Measures the area of each level to the wall centerline and creates an area plan</td></tr>
+                <tr><td>Elevation view</td><td>Open the south, north, west and east elevations</td></tr>
+                <tr><td>Interior elevation</td><td>Click a room to create a view of its four walls</td></tr>
+                <tr><td>Drafting view</td><td>Draw details unrelated to the model</td></tr>
+                <tr><td>Schedule</td><td>Go to the schedule in the View tab</td></tr>
+                <tr><td>New sheet</td><td>Open a blank sheet. Drag views onto it</td></tr>
+                <tr><td>Title block</td><td>Go to the sheet's title block cell</td></tr>
+                <tr><td>Duplicate view</td><td>Duplicate the current plan view</td></tr>
+                <tr><td>Scope box</td><td>A crop shared by several views. Pick it in the view cell</td></tr>
+                <tr><td>Plan region</td><td>Cut a rectangle at a different height. Mezzanines, high windows</td></tr>
+                <tr><td>Match line</td><td>Mark where a sheet splits</td></tr>
+                <tr><td>Section view style</td><td>Set the look of section marks, labels and hatches (the AutoCAD way)</td></tr>
+                <tr><td>Detail view style</td><td>Set the look of callout marks, view borders and labels (the AutoCAD way)</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>Select · view</th><th>What it does</th></tr></thead>
+              <tbody>
+                <tr><td>Quick select</td><td>Select objects by type, property and value conditions</td></tr>
+                <tr><td>Select similar</td><td>Select all objects similar to the selected ones</td></tr>
+                <tr><td>Show only this</td><td>Hide everything except the selected objects</td></tr>
+                <tr><td>Hide</td><td>Hide the selected objects</td></tr>
+                <tr><td>Show all</td><td>Show all hidden or isolated objects</td></tr>
+                <tr><td>Split viewports</td><td>Split the view into panes, or make viewports on a sheet</td></tr>
+                <tr><td>Named view</td><td>Save, restore, and delete named views</td></tr>
+                <tr><td>User coordinate system</td><td>Define the user coordinate system by origin and axes</td></tr>
+                <tr><td>Regenerate</td><td>End at once, as the view is always kept up to date</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h4>Structure</h4>
           <div class="tbl">
             <table>
               <thead><tr><th>Structure</th><th>What it does</th></tr></thead>
@@ -755,6 +1323,7 @@
               </tbody>
             </table>
           </div>
+          <h4>MEP</h4>
           <div class="tbl">
             <table>
               <thead><tr><th>MEP</th><th>What it does</th></tr></thead>
@@ -814,108 +1383,22 @@
               </tbody>
             </table>
           </div>
+          <h4>Render &amp; team</h4>
           <div class="tbl">
             <table>
-              <thead><tr><th>Annotation</th><th>What it does</th></tr></thead>
+              <thead><tr><th>Light · render</th><th>What it does</th></tr></thead>
               <tbody>
-                <tr><td>Chain dimension</td><td>Click walls, grids, columns and doors in turn to dimension them in a chain. Follows the elements</td></tr>
-                <tr><td>Dimension</td><td>Click a line or wall face, or pick two points, then click where the dimension line goes</td></tr>
-                <tr><td>Text</td><td>Click a point and type text</td></tr>
-                <tr><td>Leader</td><td>Arrow and text</td></tr>
-                <tr><td>Hatch</td><td>Fill a closed curve</td></tr>
-                <tr><td>Tag</td><td>Attach an element's number beside it. It follows the element</td></tr>
-                <tr><td>Tag all</td><td>Tag the doors and windows on this level</td></tr>
-                <tr><td>Spot elevation</td><td>Shows the height of a slab, roof or section</td></tr>
-                <tr><td>Coordinates</td><td>Shows the N and E values</td></tr>
-                <tr><td>Slope</td><td>Shows the slope of a roof face</td></tr>
-                <tr><td>North arrow</td><td>Place a symbol that points north on the drawing</td></tr>
-                <tr><td>View reference</td><td>Follows the number of the sheet the view is placed on</td></tr>
-                <tr><td>Material tag</td><td>Tag the element you click with its material name, where you place it</td></tr>
-              </tbody>
-            </table>
-          </div>
-          <div class="tbl">
-            <table>
-              <thead><tr><th>Tags and planes</th><th>What it does</th></tr></thead>
-              <tbody>
-                <tr><td>Room tag</td><td>Click inside to place name, number and area</td></tr>
-                <tr><td>Area tag</td><td>Name and area of the area plan</td></tr>
-                <tr><td>Reference plane</td><td>A reference line visible on all levels and sections. It becomes a work plane</td></tr>
-                <tr><td>Work plane</td><td>Reference plane name, pick, three points</td></tr>
-                <tr><td>Soffit</td><td>The roof outline minus the outside of the walls</td></tr>
-                <tr><td>Join roofs</td><td>Extend one edge and end it at another roof</td></tr>
-                <tr><td>Dormer opening</td><td>Cut the roof inside the walls around a dormer</td></tr>
-                <tr><td>Split face</td><td>Paint part of a face with another material</td></tr>
-                <tr><td>Decal</td><td>Attach an image to a face. Signs, posters</td></tr>
-                <tr><td>Corner window</td><td>A window spanning two walls without a corner post</td></tr>
-                <tr><td>Shell</td><td>Extrude or revolve an outline to make a plate with thickness</td></tr>
-                <tr><td>Interior elevation</td><td>Click a room to create a view of its four walls</td></tr>
-                <tr><td>Save as definition</td><td>Make the selected elements into a reusable definition</td></tr>
-                <tr><td>Model text</td><td>Extruded text solid</td></tr>
-                <tr><td>Area scheme</td><td>Scheme table</td></tr>
-              </tbody>
-            </table>
-          </div>
-          <div class="tbl">
-            <table>
-              <thead><tr><th>Group</th><th>What it does</th></tr></thead>
-              <tbody>
-                <tr><td>Create group</td><td>Group the selected elements. Members are real elements</td></tr>
-                <tr><td>Place group</td><td>One per click</td></tr>
-                <tr><td>Edit group</td><td>Edit one and the others follow</td></tr>
-                <tr><td>Explode group</td><td>Elements remain</td></tr>
-                <tr><td>Load as group</td><td>From another project file</td></tr>
-                <tr><td>Views from another file</td><td>Drafting views together with what is drawn</td></tr>
-              </tbody>
-            </table>
-          </div>
-          <div class="tbl">
-            <table>
-              <thead><tr><th>View</th><th>What it does</th></tr></thead>
-              <tbody>
-                <tr><td>Plan view</td><td>Open the plan of the current level</td></tr>
-                <tr><td>Ceiling plan</td><td>Open a plan looking up at the ceiling</td></tr>
-                <tr><td>Area plan</td><td>Measures the area of each level to the wall centerline and creates an area plan</td></tr>
-                <tr><td>Elevation view</td><td>Open the south, north, west and east elevations</td></tr>
-                <tr><td>Drafting view</td><td>Draw details unrelated to the model</td></tr>
-                <tr><td>Schedule</td><td>Go to the schedule in the View tab</td></tr>
-                <tr><td>New sheet</td><td>Open a blank sheet. Drag views onto it</td></tr>
-                <tr><td>Title block</td><td>Go to the sheet's title block cell</td></tr>
-                <tr><td>Duplicate view</td><td>Duplicate the current plan view</td></tr>
-                <tr><td>Scope box</td><td>A crop shared by several views. Pick it in the view cell</td></tr>
-                <tr><td>Plan region</td><td>Cut a rectangle at a different height. Mezzanines, high windows</td></tr>
-                <tr><td>Match line</td><td>Mark where a sheet splits</td></tr>
-                <tr><td>Section view style</td><td>Set the look of section marks, labels and hatches (the AutoCAD way)</td></tr>
-                <tr><td>Detail view style</td><td>Set the look of callout marks, view borders and labels (the AutoCAD way)</td></tr>
-              </tbody>
-            </table>
-          </div>
-          <div class="tbl">
-            <table>
-              <thead><tr><th>BIM edit</th><th>What it does</th></tr></thead>
-              <tbody>
-                <tr><td>Profile</td><td>Make a named profile from a closed polyline. Columns, beams and sweeps use it</td></tr>
-                <tr><td>Align</td><td>Align an edge parallel to a reference line</td></tr>
-                <tr><td>Create similar</td><td>Start that command with the selected element's type</td></tr>
-                <tr><td>Match type</td><td>Give one element's type to other elements</td></tr>
-                <tr><td>Trim/Extend</td><td>Trim or extend walls to a reference line. Several in a row</td></tr>
-                <tr><td>Split wall</td><td>Split a wall in two at the clicked point</td></tr>
-                <tr><td>Split with gap</td><td>Split a wall leaving a gap</td></tr>
-                <tr><td>Join corner</td><td>Make two walls meet at a corner</td></tr>
-                <tr><td>Flip wall</td><td>Swap a wall's inside and outside. Doors and windows stay in place</td></tr>
-                <tr><td>Disallow join</td><td>The clicked wall end does not join its neighbor</td></tr>
-                <tr><td>Allow join</td><td>Rejoin a disconnected wall end</td></tr>
-                <tr><td>Wall profile</td><td>Draw a loop on the wall face to change its outline</td></tr>
-                <tr><td>Join geometry</td><td>The first element cuts away the overlapping part</td></tr>
-                <tr><td>Unjoin geometry</td><td>Undo the cut made by Join Geometry</td></tr>
-                <tr><td>Join order</td><td>Switch which side cuts</td></tr>
-                <tr><td>Slab shape</td><td>Click points and enter heights. Used for slope and drainage</td></tr>
-                <tr><td>Slab split line</td><td>The part between two points rises and falls together</td></tr>
-                <tr><td>Extruded roof</td><td>Extrude the outline of an upright plane</td></tr>
-                <tr><td>Copy to levels</td><td>Place the selected elements identically on other levels</td></tr>
-                <tr><td>Demolish</td><td>Mark as demolished in the current phase. It is not deleted</td></tr>
-                <tr><td>Pin</td><td>Prevent moving or deleting</td></tr>
-                <tr><td>Unpin</td><td>Let pinned elements be moved and deleted again</td></tr>
+                <tr><td>Light</td><td>Emits light in renders</td></tr>
+                <tr><td>Camera</td><td>Click the eye and target points to create a scene</td></tr>
+                <tr><td>Render</td><td>Start rendering the current scene</td></tr>
+                <tr><td>Point</td><td>Place a point light that shines in all directions</td></tr>
+                <tr><td>Spot</td><td>Place a spotlight aimed at a target</td></tr>
+                <tr><td>Area</td><td>Place a rectangular area light defined by three points</td></tr>
+                <tr><td>Linear</td><td>Place a linear light between two points</td></tr>
+                <tr><td>Set sun</td><td>Set the sun position by month, day, and hour</td></tr>
+                <tr><td>Environment</td><td>Open the environment image settings for rendering</td></tr>
+                <tr><td>Background</td><td>Set the 3D background to a color, gradient, image, or sky</td></tr>
+                <tr><td>Walkthrough</td><td>Specify an eye path to create a walkthrough</td></tr>
               </tbody>
             </table>
           </div>
@@ -955,46 +1438,34 @@
           </div>
           <div class="tbl">
             <table>
-              <thead><tr><th>Components</th><th>What it does</th></tr></thead>
+              <thead><tr><th>Team</th><th>What it does</th></tr></thead>
               <tbody>
-                <tr><td>Place definition</td><td>Place a definition from the library</td></tr>
+                <tr><td>Start collaboration</td><td>Make the current document the central model in a shared folder</td></tr>
+                <tr><td>Join central model</td><td>Create your own copy and work together</td></tr>
+                <tr><td>Sync with central</td><td>Upload yours and receive others'</td></tr>
+                <tr><td>Reload latest</td><td>Receive only, without uploading</td></tr>
+                <tr><td>Relinquish all</td><td>Release every element you hold</td></tr>
+                <tr><td>Borrow</td><td>Take hold of the selected elements</td></tr>
+                <tr><td>Edit requests</td><td>Ask for an element someone else is using, and grant requests that come in</td></tr>
+                <tr><td>Worksets</td><td>Divide the model and turn parts on and off in views</td></tr>
+                <tr><td>Collaborators</td><td>Who synced when and what they hold</td></tr>
+                <tr><td>Central history</td><td>Who uploaded what and when</td></tr>
+                <tr><td>Restore from backup</td><td>Roll the central back to an earlier version</td></tr>
+                <tr><td>Messages</td><td>Leave one for your collaborators</td></tr>
+                <tr><td>Copy/Monitor</td><td>Copy and watch the levels, grids, columns, walls and floors of a link</td></tr>
+                <tr><td>Coordination review</td><td>See what changed in the link and reconcile</td></tr>
+                <tr><td>Coordination settings</td><td>Level height offset and names when copying</td></tr>
               </tbody>
             </table>
           </div>
           <div class="tbl">
             <table>
-              <thead><tr><th>Modify</th><th>What it does</th></tr></thead>
+              <thead><tr><th>Point cloud</th><th>What it does</th></tr></thead>
               <tbody>
-                <tr><td>Move</td><td>Base point and destination</td></tr>
-                <tr><td>Copy</td><td>Continuous copy, array</td></tr>
-                <tr><td>Rotate</td><td>Angle, reference angle, copy</td></tr>
-                <tr><td>Mirror</td><td>About a line through two points</td></tr>
-                <tr><td>Scale</td><td>Scale factor, reference length, copy</td></tr>
-                <tr><td>Offset</td><td>Distance or through point</td></tr>
-                <tr><td>Trim</td><td>Click the side to trim</td></tr>
-                <tr><td>Extend</td><td>Click the side to extend</td></tr>
-                <tr><td>Fillet</td><td>Join two lines with an arc, or round the edges of a solid</td></tr>
-                <tr><td>Chamfer</td><td>Join two lines with a bevel, or bevel the edges of a solid</td></tr>
-                <tr><td>Stretch</td><td>Move only the points inside the window</td></tr>
-                <tr><td>Array</td><td>Copy in a grid</td></tr>
-                <tr><td>Polar array</td><td>Copy around a center</td></tr>
-                <tr><td>Break</td><td>Remove the part between two points</td></tr>
-                <tr><td>Join</td><td>Join touching curves into one</td></tr>
-                <tr><td>Lengthen</td><td>Delta, percent, total, dynamic</td></tr>
-                <tr><td>Edit polyline</td><td>Close, join, width, vertex, fit</td></tr>
-                <tr><td>Explode</td><td>Break into individual pieces</td></tr>
-                <tr><td>Delete</td><td>Erase the selection</td></tr>
-                <tr><td>Remove duplicates</td><td>Clean up overlapping lines and identical objects</td></tr>
-                <tr><td>Match properties</td><td>Copy properties from the source</td></tr>
-              </tbody>
-            </table>
-          </div>
-          <div class="tbl">
-            <table>
-              <thead><tr><th>Other ways</th><th>What it does</th></tr></thead>
-              <tbody>
-                <tr><td>Align</td><td>Align source points to destination points</td></tr>
-                <tr><td>Group</td><td>Group as a component</td></tr>
+                <tr><td>Attach point cloud</td><td>Attach a scan point cloud. XYZ, PTS, PLY, LAS</td></tr>
+                <tr><td>Crop point cloud</td><td>Crop with a plan outline</td></tr>
+                <tr><td>Point cloud section</td><td>Connect points on a vertical plane into lines</td></tr>
+                <tr><td>Point cloud contours</td><td>Slice at each height into lines</td></tr>
               </tbody>
             </table>
           </div>
