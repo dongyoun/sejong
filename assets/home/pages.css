@@ -154,3 +154,5 @@
 .cn-fold > summary { display: inline-flex; align-items: center; gap: 9px; min-height: 46px; padding: 0 20px; border-radius: 8px; background: var(--tint); font-weight: 600; cursor: pointer; list-style: none } .cn-fold > summary::-webkit-details-marker { display: none }
 .cn-fold > summary::after { content: ""; width: 7px; height: 7px; margin-top: -4px; border: solid currentColor; border-width: 0 1.6px 1.6px 0; transform: rotate(45deg); transition: transform .2s } .cn-fold[open] > summary::after { margin-top: 4px; transform: rotate(-135deg) }
 [data-page] .cn-fold[open] > summary { margin-bottom: 24px } [data-page] .cn-fold > .wrap { width: 100% }
+/* 캐드 받기 칸(휴대폰): 줄이 바뀌면 끝에 가운뎃점만 남는다. 점을 숨기고 사이를 띄운다 */
+@media (max-width: 760px) { :root main .hero .c7-getm .get-note { font-size: 0 } .c7-getm .get-note a { margin-right: 16px; font-size: 13px } }
