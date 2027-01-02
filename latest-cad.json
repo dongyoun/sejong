@@ -1,66 +1,66 @@
 {
   "product": "hyperseven-cad",
-  "version": "2027.0.0",
+  "version": "2027.0.1",
   "date": "2027-01-02",
   "minVersion": "0.0.0",
-  "page": "https://github.com/dongyoun/hyperseven-cad/releases/tag/v2027.0.0",
-  "notes": "도면과 모델링, BIM을 더 단순해진 한 화면에 모았습니다. 만든 입체를 나중에도 고칩니다. 면이나 모서리를 고르고, 구멍의 지름과 깊이를 바꾸고, 평평한 면에 스케치해 밀어 넣거나 당깁니다. 모깎기와 껍데기, 로프트는 결과를 보면서 값을 고릅니다. STEP을 열거나 내보낼 때 곡면이 정확하게 남습니다. 화면 언어는 영어, 일본어, 한국어입니다. 명령과 단축키, 파일은 쓰던 그대로입니다.",
-  "notes_en": "Drawings, modeling and BIM now share one simpler window. Solids can be changed after they are made: pick a face or an edge, change a hole by its diameter or depth, or sketch on any flat face and push it in or pull it out. Fillet, shell and loft show the result while you choose the value. Curved faces stay exact when you open or export STEP. The app speaks English, Japanese and Korean. Commands, shortcuts and files work as before.",
-  "notes_ja": "図面・モデリング・BIMを、よりわかりやすい1つの画面にまとめました。立体は作ったあとでも直せます。面やエッジを選び、穴の直径や深さを変え、平らな面にスケッチして押し込んだり引き出したりできます。フィレット・シェル・ロフトは結果を見ながら値を決められます。STEPを開くときも書き出すときも、曲面は正確なままです。表示言語は英語・日本語・韓国語です。コマンド・ショートカット・ファイルはこれまでどおりです。",
-  "built": "2027-01-01",
+  "page": "https://github.com/dongyoun/hyperseven-cad/releases/tag/v2027.0.1",
+  "notes": "왼쪽 도구 막대에 하는 일마다 쓰는 도구가 계열별 아이콘으로 모두 나옵니다. 아이콘에 포인터를 올리면 이름이 바로 나오고, 막대를 넓게 끌면 이름이 함께 보입니다. 공개 DWG 157개를 고쳐 저장해도 원래 있던 객체는 하나도 빠지지 않았습니다(AutoCAD 2000 형식부터). 곡선이나 곡면을 두 번 누르면 제어점이 켜지고, 제어점을 끌 때 객체 스냅이 걸립니다. 명령과 단축키, 파일은 쓰던 그대로입니다.",
+  "notes_en": "The left toolbar now shows every tool for the work at hand as icons, grouped by category. Point at an icon to see its name right away, or drag the toolbar wider to show all the names. We edited and saved 157 public DWG drawings, and none of the objects already in them went missing (AutoCAD 2000 format and later). Double-click a curve or a surface to show its control points, and they snap as you drag. Commands, shortcuts and files work as before.",
+  "notes_ja": "左のツールバーに、作業ごとのツールがすべて種類別のアイコンで並びます。アイコンにポインターを合わせると名前がすぐに出て、ツールバーを広げると名前も並びます。公開DWG図面157個を編集して保存しても、元からあったオブジェクトは一つも失われませんでした（AutoCAD 2000形式以降）。曲線や曲面をダブルクリックすると制御点が表示され、ドラッグするとオブジェクトスナップが効きます。コマンド・ショートカット・ファイルはこれまでどおりです。",
+  "built": "2027-01-02",
   "mac": {
     "arm64": {
       "dmg": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v2027.0.0/HyperSeven-CAD-2027.0.0-arm64.dmg",
-        "size": 76385904,
-        "sha256": "df9d378455cef0e6bad9f09800dff6c623d1209dc5c035e13e2f4b0f567a46f7"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v2027.0.1/HyperSeven-CAD-2027.0.1-arm64.dmg",
+        "size": 76618291,
+        "sha256": "e582275c0e4c51f51da2c485d0399c5dcc06553c8802106f7e540aa6822a2685"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v2027.0.0/HyperSeven-CAD-2027.0.0-arm64.zip",
-        "size": 69134032,
-        "sha256": "3d0953e9ecbb72fb908f395d27c4e35d7f8b120ed3e9de9a9686ebae3779f837"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v2027.0.1/HyperSeven-CAD-2027.0.1-arm64.zip",
+        "size": 68775803,
+        "sha256": "b181e4998e0ae866921b5c341b0153f9ff63aac4479d7c19e18dd507decbfe9a"
       }
     },
     "x64": {
       "dmg": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v2027.0.0/HyperSeven-CAD-2027.0.0-x64.dmg",
-        "size": 86445677,
-        "sha256": "3f997ef12425897bdfd9d6336407bb1cdccac6a9273b4b1b044c35b13f606e3d"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v2027.0.1/HyperSeven-CAD-2027.0.1-x64.dmg",
+        "size": 86014254,
+        "sha256": "831a777b2aa299368991793d502d5425f3a578f6c835a4f97c8de9532c83de6a"
       },
       "zip": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v2027.0.0/HyperSeven-CAD-2027.0.0-x64.zip",
-        "size": 77319310,
-        "sha256": "fb4fdb8e7e41dc4f6bd542c663b677dead42e6b8ebc10b78a42e1d2b235923f6"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v2027.0.1/HyperSeven-CAD-2027.0.1-x64.zip",
+        "size": 76871880,
+        "sha256": "dda2934db4a2249972eaeeaf16559ac5ffdd28d30f2360b3b8e1321295e1f190"
       }
     }
   },
   "win": {
     "x64": {
       "zip": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v2027.0.0/HyperSeven-CAD-2027.0.0-win-x64.zip",
-        "size": 87797586,
-        "sha256": "5d9477051ebb48075f59f31617eca1aef04cbcf8f1b58a80d95dd1a448bdad8b"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v2027.0.1/HyperSeven-CAD-2027.0.1-win-x64.zip",
+        "size": 89298851,
+        "sha256": "1865e17ab4a1f52d0e58bc173d702b08737c228e8246f8f81fba7190d2ad6939"
       },
       "exe": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v2027.0.0/HyperSeven-CAD-2027.0.0-win-x64.exe",
-        "size": 60747293,
-        "sha256": "956a9287828f5a48c591ad5845d89a5d93a069770e9e7c971cc618959f052e57"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v2027.0.1/HyperSeven-CAD-2027.0.1-win-x64.exe",
+        "size": 60422853,
+        "sha256": "0ef8d19b85747a7d2c1fe6fd40712221b14d9979f8bf3a50f0ae39f49225a1dd"
       }
     }
   },
   "linux": {
     "x64": {
       "tgz": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v2027.0.0/HyperSeven-CAD-2027.0.0-linux-x64.tar.gz",
-        "size": 59263449,
-        "sha256": "ec36f41817173af79f7f0d8706e6ca9d1ff7ca2bac981512fdb5d6ebd8ec8104"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v2027.0.1/HyperSeven-CAD-2027.0.1-linux-x64.tar.gz",
+        "size": 59408027,
+        "sha256": "69b115753888a45dd4528dff1601fc55e4d8101025ec31dccc08c721efe3e86d"
       }
     },
     "arm64": {
       "tgz": {
-        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v2027.0.0/HyperSeven-CAD-2027.0.0-linux-arm64.tar.gz",
-        "size": 54142622,
-        "sha256": "ecf4961fe9e65ecb4aebd71c2a67179562be038af20637e6e9de0150c8c8c19f"
+        "url": "https://github.com/dongyoun/hyperseven-cad/releases/download/v2027.0.1/HyperSeven-CAD-2027.0.1-linux-arm64.tar.gz",
+        "size": 54288409,
+        "sha256": "05cd400815bc1d683835ecfcdae5882331565469eb4aec50cd9c26989d503c85"
       }
     }
   }
